@@ -1,0 +1,190 @@
+{
+  "ramp_min": 0.0,
+  "ramp_max": 0.4839,
+  "p99_exact": 0.483908,
+  "total_annual_cells": 5214752,
+  "stops": [
+    {
+      "t": 0.0,
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "t": 0.25,
+      "rgb": [
+        199,
+        233,
+        192
+      ]
+    },
+    {
+      "t": 0.5,
+      "rgb": [
+        116,
+        196,
+        118
+      ]
+    },
+    {
+      "t": 0.75,
+      "rgb": [
+        35,
+        139,
+        69
+      ]
+    },
+    {
+      "t": 1.0,
+      "rgb": [
+        0,
+        68,
+        27
+      ]
+    }
+  ],
+  "states": {
+    "Chhattisgarh": {
+      "slug": "Chhattisgarh",
+      "bounds": [
+        [
+          17.741727,
+          80.201589
+        ],
+        [
+          24.164681,
+          84.45062
+        ]
+      ],
+      "layers": {
+        "2022": "Chhattisgarh-2022-V2H.png",
+        "2023": "Chhattisgarh-2023-V2H.png",
+        "2024": "Chhattisgarh-2024-V2H.png",
+        "2025": "Chhattisgarh-2025-V2H.png",
+        "outlook": "Chhattisgarh-outlook.png"
+      }
+    },
+    "Jharkhand": {
+      "slug": "Jharkhand",
+      "bounds": [
+        [
+          21.918893,
+          83.28281
+        ],
+        [
+          25.38639,
+          88.034898
+        ]
+      ],
+      "layers": {
+        "2022": "Jharkhand-2022-V2H.png",
+        "2023": "Jharkhand-2023-V2H.png",
+        "2024": "Jharkhand-2024-V2H.png",
+        "2025": "Jharkhand-2025-V2H.png",
+        "outlook": "Jharkhand-outlook.png"
+      }
+    },
+    "Karnataka": {
+      "slug": "Karnataka",
+      "bounds": [
+        [
+          11.534368,
+          74.003213
+        ],
+        [
+          18.514278,
+          78.647503
+        ]
+      ],
+      "layers": {
+        "2022": "Karnataka-2022-V2H.png",
+        "2023": "Karnataka-2023-V2H.png",
+        "2024": "Karnataka-2024-V2H.png",
+        "2025": "Karnataka-2025-V2H.png",
+        "outlook": "Karnataka-outlook.png"
+      }
+    },
+    "Kerala": {
+      "slug": "Kerala",
+      "bounds": [
+        [
+          8.237551,
+          74.82068
+        ],
+        [
+          12.854892,
+          77.47071
+        ]
+      ],
+      "layers": {
+        "2022": "Kerala-2022-V2H.png",
+        "2023": "Kerala-2023-V2H.png",
+        "2024": "Kerala-2024-V2H.png",
+        "2025": "Kerala-2025-V2H.png",
+        "outlook": "Kerala-outlook.png"
+      }
+    },
+    "Madhya Pradesh": {
+      "slug": "MadhyaPradesh",
+      "bounds": [
+        [
+          21.020578,
+          73.985247
+        ],
+        [
+          26.931492,
+          82.869585
+        ]
+      ],
+      "layers": {
+        "2022": "MadhyaPradesh-2022-V2H.png",
+        "2023": "MadhyaPradesh-2023-V2H.png",
+        "2024": "MadhyaPradesh-2024-V2H.png",
+        "2025": "MadhyaPradesh-2025-V2H.png",
+        "outlook": "MadhyaPradesh-outlook.png"
+      }
+    },
+    "Maharashtra": {
+      "slug": "Maharashtra",
+      "bounds": [
+        [
+          15.558821,
+          72.601841
+        ],
+        [
+          22.089573,
+          80.956173
+        ]
+      ],
+      "layers": {
+        "2022": "Maharashtra-2022-V2H.png",
+        "2023": "Maharashtra-2023-V2H.png",
+        "2024": "Maharashtra-2024-V2H.png",
+        "2025": "Maharashtra-2025-V2H.png",
+        "outlook": "Maharashtra-outlook.png"
+      }
+    },
+    "Odisha": {
+      "slug": "Odisha",
+      "bounds": [
+        [
+          17.759693,
+          81.342449
+        ],
+        [
+          22.628562,
+          87.540824
+        ]
+      ],
+      "layers": {
+        "2022": "Odisha-2022-V2H.png",
+        "2023": "Odisha-2023-V2H.png",
+        "2024": "Odisha-2024-V2H.png",
+        "2025": "Odisha-2025-V2H.png",
+        "outlook": "Odisha-outlook.png"
+      }
+    }
+  }
+}

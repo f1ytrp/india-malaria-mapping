@@ -1,0 +1,2881 @@
+{
+ "Maharashtra": {
+  "name": "Maharashtra",
+  "slug": "maharashtra",
+  "file": "maharashtra-malaria-observations.geojson",
+  "features": 35,
+  "layers": {
+   "2022": {
+    "total": {
+     "field": "total_cases_2022",
+     "breaks": [
+      3,
+      6,
+      21,
+      130,
+      9205
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Maharashtra, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Mumbai -> Mumbai + Mumbai Suburban (union of polygons); Nashik MC# -> Nagpur (aggregated up); label probably wrong; this row is treated as the Nagpur corporation (user decision, 12 Nov 2026); Pune MC# -> Pune (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 15451 + unallocated 0 = printed state total 15451."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2022",
+     "breaks": [
+      2,
+      5,
+      17,
+      97,
+      9205
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Maharashtra, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Mumbai -> Mumbai + Mumbai Suburban (union of polygons); Nashik MC# -> Nagpur (aggregated up); label probably wrong; this row is treated as the Nagpur corporation (user decision, 12 Nov 2026); Pune MC# -> Pune (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 15014 + unallocated 0 = printed state total 15014."
+     ]
+    },
+    "api": {
+     "field": "api_2022",
+     "breaks": [
+      0.00087,
+      0.0025,
+      0.0069,
+      0.065,
+      7.8
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Maharashtra, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Raigarh: population may exclude Panvel corporation (2023-24 cases include Panvel).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Mumbai -> Mumbai + Mumbai Suburban (union of polygons); Nashik MC# -> Nagpur (aggregated up); label probably wrong; this row is treated as the Nagpur corporation (user decision, 12 Nov 2026); Pune MC# -> Pune (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 129745k + unallocated 0k = printed state population 129745k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2023": {
+    "total": {
+     "field": "total_cases_2023",
+     "breaks": [
+      3,
+      6,
+      21,
+      130,
+      9205
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Maharashtra, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Mumbai -> Mumbai + Mumbai Suburban (union of polygons); Nashik MC# -> Nagpur (aggregated up); label probably wrong; this row is treated as the Nagpur corporation (user decision, 12 Nov 2026); Pune MC# -> Pune (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 16159 + unallocated 0 = printed state total 16159."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2023",
+     "breaks": [
+      2,
+      5,
+      17,
+      97,
+      9205
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Maharashtra, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Mumbai -> Mumbai + Mumbai Suburban (union of polygons); Nashik MC# -> Nagpur (aggregated up); label probably wrong; this row is treated as the Nagpur corporation (user decision, 12 Nov 2026); Pune MC# -> Pune (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 15206 + unallocated 0 = printed state total 15206."
+     ]
+    },
+    "api": {
+     "field": "api_2023",
+     "breaks": [
+      0.00087,
+      0.0025,
+      0.0069,
+      0.065,
+      7.8
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Maharashtra, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Mumbai -> Mumbai + Mumbai Suburban (union of polygons); Nashik MC# -> Nagpur (aggregated up); label probably wrong; this row is treated as the Nagpur corporation (user decision, 12 Nov 2026); Pune MC# -> Pune (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 131261k + unallocated 0k = printed state population 131261k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2024": {
+    "total": {
+     "field": "total_cases_2024",
+     "breaks": [
+      3,
+      6,
+      21,
+      130,
+      9205
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Maharashtra, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Mumbai## -> Mumbai + Mumbai Suburban (union of polygons).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 21078 + unallocated 0 = printed state total 21078."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2024",
+     "breaks": [
+      2,
+      5,
+      17,
+      97,
+      9205
+     ],
+     "no_data": 0,
+     "warning": "split not reliable",
+     "notes": [
+      "Maharashtra, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "WARNING (split not reliable): Gadchiroli shows 0 indigenous and 6,698 imported cases (2023: 5,866 and 0), and the state indigenous count falls from 15,206 (2023) to 1,724 (2024). A reclassification is one possible reason; it is not established. Use total cases.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Mumbai## -> Mumbai + Mumbai Suburban (union of polygons).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 1724 + unallocated 0 = printed state total 1724."
+     ]
+    },
+    "api": {
+     "field": "api_2024",
+     "breaks": [
+      0.00087,
+      0.0025,
+      0.0069,
+      0.065,
+      7.8
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Maharashtra, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Sindhudurg: imputed denominator: population 634k replaced by 845.5k (mean of the other two years).",
+      "Population flags follow DECISIONS.md D5. 2024 PDF p. 6 prints Sindhudurg 634 (same as the sheet).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Mumbai## -> Mumbai + Mumbai Suburban (union of polygons).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 132477k + unallocated 0k = printed state population 132477k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2025": {
+    "total": {
+     "field": "total_cases_2025",
+     "breaks": [
+      4,
+      9,
+      40,
+      150,
+      10163
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Maharashtra, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Mumbai## -> Mumbai + Mumbai Suburban (union of polygons); Nagpur Mc# -> Nagpur (aggregated up); Pune Mc# -> Pune (aggregated up); Thane Mc# -> Thane (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 23821 + unallocated 0 = printed state total 23821.",
+      "PDF page index 8; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Maharashtra         Total Maharashtra           140655639   29594707      2024940        0   29594707      2024940           0    31619647      31619647 13540         8453          272          0        0   22265       1082       421          53          0        0    1556 14622       8874       325           0        0   23821       38.62   22.48   0.17     0.08   0.07   0.03    23757    5    23"
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2025",
+     "breaks": [
+      3,
+      7,
+      21,
+      100,
+      9600
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Maharashtra, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Mumbai## -> Mumbai + Mumbai Suburban (union of polygons); Nagpur Mc# -> Nagpur (aggregated up); Pune Mc# -> Pune (aggregated up); Thane Mc# -> Thane (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 22265 + unallocated 0 = printed state total 22265.",
+      "PDF page index 8; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Maharashtra         Total Maharashtra           140655639   29594707      2024940        0   29594707      2024940           0    31619647      31619647 13540         8453          272          0        0   22265       1082       421          53          0        0    1556 14622       8874       325           0        0   23821       38.62   22.48   0.17     0.08   0.07   0.03    23757    5    23"
+     ]
+    },
+    "api": {
+     "field": "api_2025",
+     "breaks": [
+      0.0012,
+      0.003,
+      0.013,
+      0.069,
+      7.8
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Maharashtra, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: API = Total Cases / Total divided by the same-year NCVBDC population in thousands. Source persons are converted once by population_000(). It is not Census population.",
+      "denominator: district row only; Mc# population overlaps (2023 district + MC sums match 2025 district rows). User-approved overlap hypothesis; 2025 only. Cases are added; the raw Mc# populations remain in the source sum check.",
+      "Population flag, Pune: denominator: district row only; Mc# population overlaps (2023 district + MC sums match 2025 district rows).",
+      "Population flag, Thane: denominator: district row only; Mc# population overlaps (2023 district + MC sums match 2025 district rows).",
+      "Population flag, Nagpur: denominator: district row only; Mc# population overlaps (2023 district + MC sums match 2025 district rows).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Mumbai## -> Mumbai + Mumbai Suburban (union of polygons); Nagpur Mc# -> Nagpur (aggregated up); Pune Mc# -> Pune (aggregated up); Thane Mc# -> Thane (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 140655.639k + unallocated 0k = printed state population 140655.639k (before any imputed denominator).",
+      "PDF page index 8; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Maharashtra         Total Maharashtra           140655639   29594707      2024940        0   29594707      2024940           0    31619647      31619647 13540         8453          272          0        0   22265       1082       421          53          0        0    1556 14622       8874       325           0        0   23821       38.62   22.48   0.17     0.08   0.07   0.03    23757    5    23"
+     ]
+    }
+   }
+  }
+ },
+ "MadhyaPradesh": {
+  "name": "Madhya Pradesh",
+  "slug": "madhya-pradesh",
+  "file": "madhya-pradesh-malaria-observations.geojson",
+  "features": 50,
+  "layers": {
+   "2022": {
+    "total": {
+     "field": "total_cases_2022",
+     "breaks": [
+      5,
+      13,
+      32,
+      68,
+      1900
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Madhya Pradesh, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Agar Malwa -> Shajapur (aggregated up); Niwari -> Tikamgarh (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 3826 + unallocated 0 = printed state total 3826."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2022",
+     "breaks": [
+      5,
+      11,
+      27,
+      66,
+      1900
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Madhya Pradesh, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Agar Malwa -> Shajapur (aggregated up); Niwari -> Tikamgarh (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 3664 + unallocated 0 = printed state total 3664."
+     ]
+    },
+    "api": {
+     "field": "api_2022",
+     "breaks": [
+      0.0031,
+      0.0076,
+      0.018,
+      0.049,
+      0.9709
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Madhya Pradesh, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Agar Malwa -> Shajapur (aggregated up); Niwari -> Tikamgarh (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 88884k + unallocated 0k = printed state population 88884k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2023": {
+    "total": {
+     "field": "total_cases_2023",
+     "breaks": [
+      5,
+      13,
+      32,
+      68,
+      1900
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Madhya Pradesh, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Agar Malwa -> Shajapur (aggregated up); Niwari -> Tikamgarh (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 3794 + unallocated 0 = printed state total 3794."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2023",
+     "breaks": [
+      5,
+      11,
+      27,
+      66,
+      1900
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Madhya Pradesh, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Agar Malwa -> Shajapur (aggregated up); Niwari -> Tikamgarh (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 3535 + unallocated 0 = printed state total 3535."
+     ]
+    },
+    "api": {
+     "field": "api_2023",
+     "breaks": [
+      0.0031,
+      0.0076,
+      0.018,
+      0.049,
+      0.9709
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Madhya Pradesh, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Agar Malwa -> Shajapur (aggregated up); Niwari -> Tikamgarh (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 90363k + unallocated 0k = printed state population 90363k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2024": {
+    "total": {
+     "field": "total_cases_2024",
+     "breaks": [
+      5,
+      13,
+      32,
+      68,
+      1900
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Madhya Pradesh, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Agar-Malwa -> Shajapur (aggregated up); Mauganj -> Rewa (aggregated up); Niwari -> Tikamgarh (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 3247 + unallocated 0 = printed state total 3247."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2024",
+     "breaks": [
+      5,
+      11,
+      27,
+      66,
+      1900
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Madhya Pradesh, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Agar-Malwa -> Shajapur (aggregated up); Mauganj -> Rewa (aggregated up); Niwari -> Tikamgarh (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 2900 + unallocated 0 = printed state total 2900."
+     ]
+    },
+    "api": {
+     "field": "api_2024",
+     "breaks": [
+      0.0031,
+      0.0076,
+      0.018,
+      0.049,
+      0.9709
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Madhya Pradesh, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Agar-Malwa -> Shajapur (aggregated up); Mauganj -> Rewa (aggregated up); Niwari -> Tikamgarh (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 91636k + unallocated 0k = printed state population 91636k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2025": {
+    "total": {
+     "field": "total_cases_2025",
+     "breaks": [
+      5,
+      12,
+      32,
+      66,
+      1900
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Madhya Pradesh, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Agar-Malwa -> Shajapur (aggregated up); Niwari -> Tikamgarh (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 2347 + unallocated 0 = printed state total 2347.",
+      "PDF page index 7; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Madhya Pradesh   Total Madhya Pradesh          88884000   2344314    7710662       19536   2197200       7710662       19536    10074512      9927398      903      1183          108          3        0    2197            98        25       27          0        0     150   1001      1208       135           3        0     2347      56.80   11.17   0.03     0.02   0.01   0.01     1458    0     0"
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2025",
+     "breaks": [
+      5,
+      11,
+      28,
+      62,
+      1900
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Madhya Pradesh, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Agar-Malwa -> Shajapur (aggregated up); Niwari -> Tikamgarh (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 2197 + unallocated 0 = printed state total 2197.",
+      "PDF page index 7; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Madhya Pradesh   Total Madhya Pradesh          88884000   2344314    7710662       19536   2197200       7710662       19536    10074512      9927398      903      1183          108          3        0    2197            98        25       27          0        0     150   1001      1208       135           3        0     2347      56.80   11.17   0.03     0.02   0.01   0.01     1458    0     0"
+     ]
+    },
+    "api": {
+     "field": "api_2025",
+     "breaks": [
+      0.0031,
+      0.0074,
+      0.018,
+      0.049,
+      0.9709
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Madhya Pradesh, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: API = Total Cases / Total divided by the same-year NCVBDC population in thousands. Source persons are converted once by population_000(). It is not Census population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Agar-Malwa -> Shajapur (aggregated up); Niwari -> Tikamgarh (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 88884k + unallocated 0k = printed state population 88884k (before any imputed denominator).",
+      "PDF page index 7; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Madhya Pradesh   Total Madhya Pradesh          88884000   2344314    7710662       19536   2197200       7710662       19536    10074512      9927398      903      1183          108          3        0    2197            98        25       27          0        0     150   1001      1208       135           3        0     2347      56.80   11.17   0.03     0.02   0.01   0.01     1458    0     0"
+     ]
+    }
+   }
+  }
+ },
+ "Jharkhand": {
+  "name": "Jharkhand",
+  "slug": "jharkhand",
+  "file": "jharkhand-malaria-observations.geojson",
+  "features": 24,
+  "layers": {
+   "2022": {
+    "total": {
+     "field": "total_cases_2022",
+     "breaks": [
+      69,
+      170,
+      280,
+      900,
+      19199
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Jharkhand, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 19167 + unallocated 0 = printed state total 19167."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2022",
+     "breaks": [
+      69,
+      170,
+      280,
+      900,
+      19199
+     ],
+     "no_data": 0,
+     "warning": "no imported cases reported",
+     "notes": [
+      "Jharkhand, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "WARNING (no imported cases reported): every row reports 0 imported cases, so indigenous = total. This is probably a reporting convention, not a measured zero (hypothesis).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 19167 + unallocated 0 = printed state total 19167."
+     ]
+    },
+    "api": {
+     "field": "api_2022",
+     "breaks": [
+      0.038,
+      0.09,
+      0.24,
+      0.71,
+      9.9
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Jharkhand, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 42287k + unallocated 0k = printed state population 42287k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2023": {
+    "total": {
+     "field": "total_cases_2023",
+     "breaks": [
+      69,
+      170,
+      280,
+      900,
+      19199
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Jharkhand, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 34087 + unallocated 0 = printed state total 34087."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2023",
+     "breaks": [
+      69,
+      170,
+      280,
+      900,
+      19199
+     ],
+     "no_data": 0,
+     "warning": "no imported cases reported",
+     "notes": [
+      "Jharkhand, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "WARNING (no imported cases reported): every row reports 0 imported cases, so indigenous = total. This is probably a reporting convention, not a measured zero (hypothesis).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 34087 + unallocated 0 = printed state total 34087."
+     ]
+    },
+    "api": {
+     "field": "api_2023",
+     "breaks": [
+      0.038,
+      0.09,
+      0.24,
+      0.71,
+      9.9
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Jharkhand, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 43257k + unallocated 0k = printed state population 43257k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2024": {
+    "total": {
+     "field": "total_cases_2024",
+     "breaks": [
+      69,
+      170,
+      280,
+      900,
+      19199
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Jharkhand, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 42352 + unallocated 0 = printed state total 42352."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2024",
+     "breaks": [
+      69,
+      170,
+      280,
+      900,
+      19199
+     ],
+     "no_data": 0,
+     "warning": "no imported cases reported",
+     "notes": [
+      "Jharkhand, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "WARNING (no imported cases reported): every row reports 0 imported cases, so indigenous = total. This is probably a reporting convention, not a measured zero (hypothesis).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 42352 + unallocated 0 = printed state total 42352."
+     ]
+    },
+    "api": {
+     "field": "api_2024",
+     "breaks": [
+      0.038,
+      0.09,
+      0.24,
+      0.71,
+      9.9
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Jharkhand, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 44253k + unallocated 0k = printed state population 44253k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2025": {
+    "total": {
+     "field": "total_cases_2025",
+     "breaks": [
+      63,
+      170,
+      250,
+      980,
+      19199
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Jharkhand, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 42236 + unallocated 0 = printed state total 42236.",
+      "PDF page index 6; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Jharkhand           Total Jharkhand             45271221    5508928     1469564         0    5508928      1469564           0     6978492       6978492     9475      30545       2216           0        0   42236             0         0          0        0        0       0   9475      30545     2216           0        0   42236       77.57   15.41   0.93     0.61   0.72   0.44    42236    0     2"
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2025",
+     "breaks": [
+      63,
+      170,
+      250,
+      980,
+      19199
+     ],
+     "no_data": 0,
+     "warning": "no imported cases reported",
+     "notes": [
+      "Jharkhand, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "WARNING (no imported cases reported): every row reports 0 imported cases, so indigenous = total. This is probably a reporting convention, not a measured zero (hypothesis).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 42236 + unallocated 0 = printed state total 42236.",
+      "PDF page index 6; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Jharkhand           Total Jharkhand             45271221    5508928     1469564         0    5508928      1469564           0     6978492       6978492     9475      30545       2216           0        0   42236             0         0          0        0        0       0   9475      30545     2216           0        0   42236       77.57   15.41   0.93     0.61   0.72   0.44    42236    0     2"
+     ]
+    },
+    "api": {
+     "field": "api_2025",
+     "breaks": [
+      0.034,
+      0.081,
+      0.23,
+      0.88,
+      9.9
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Jharkhand, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: API = Total Cases / Total divided by the same-year NCVBDC population in thousands. Source persons are converted once by population_000(). It is not Census population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 45271.221k + unallocated 0k = printed state population 45271.221k (before any imputed denominator).",
+      "PDF page index 6; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Jharkhand           Total Jharkhand             45271221    5508928     1469564         0    5508928      1469564           0     6978492       6978492     9475      30545       2216           0        0   42236             0         0          0        0        0       0   9475      30545     2216           0        0   42236       77.57   15.41   0.93     0.61   0.72   0.44    42236    0     2"
+     ]
+    }
+   }
+  }
+ },
+ "Kerala": {
+  "name": "Kerala",
+  "slug": "kerala",
+  "file": "kerala-malaria-observations.geojson",
+  "features": 14,
+  "layers": {
+   "2022": {
+    "total": {
+     "field": "total_cases_2022",
+     "breaks": [
+      24,
+      34,
+      40,
+      64,
+      200
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Kerala, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 439 + unallocated 0 = printed state total 439."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2022",
+     "breaks": [
+      1,
+      4,
+      6
+     ],
+     "no_data": 0,
+     "warning": "almost all imported",
+     "notes": [
+      "Kerala, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "WARNING (almost all imported): almost all cases are imported (indigenous: 1 of 439 in the state). No malaria model is planned for Kerala.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 1 + unallocated 0 = printed state total 1."
+     ]
+    },
+    "api": {
+     "field": "api_2022",
+     "breaks": [
+      0.011,
+      0.013,
+      0.016,
+      0.023,
+      0.1718
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Kerala, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 35104k + unallocated 0k = printed state population 35104k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2023": {
+    "total": {
+     "field": "total_cases_2023",
+     "breaks": [
+      24,
+      34,
+      40,
+      64,
+      200
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Kerala, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 569 + unallocated 0 = printed state total 569."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2023",
+     "breaks": [
+      1,
+      4,
+      6
+     ],
+     "no_data": 0,
+     "warning": "almost all imported",
+     "notes": [
+      "Kerala, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "WARNING (almost all imported): almost all cases are imported (indigenous: 6 of 569 in the state). No malaria model is planned for Kerala.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 6 + unallocated 0 = printed state total 6."
+     ]
+    },
+    "api": {
+     "field": "api_2023",
+     "breaks": [
+      0.011,
+      0.013,
+      0.016,
+      0.023,
+      0.1718
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Kerala, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 35302k + unallocated 0k = printed state population 35302k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2024": {
+    "total": {
+     "field": "total_cases_2024",
+     "breaks": [
+      24,
+      34,
+      40,
+      64,
+      200
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Kerala, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 954 + unallocated 0 = printed state total 954."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2024",
+     "breaks": [
+      1,
+      4,
+      6
+     ],
+     "no_data": 0,
+     "warning": "almost all imported",
+     "notes": [
+      "Kerala, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "WARNING (almost all imported): almost all cases are imported (indigenous: 21 of 954 in the state). No malaria model is planned for Kerala.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 21 + unallocated 0 = printed state total 21."
+     ]
+    },
+    "api": {
+     "field": "api_2024",
+     "breaks": [
+      0.011,
+      0.013,
+      0.016,
+      0.023,
+      0.1718
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Kerala, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 36648k + unallocated 0k = printed state population 36648k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2025": {
+    "total": {
+     "field": "total_cases_2025",
+     "breaks": [
+      28,
+      38,
+      52,
+      66,
+      291
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Kerala, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 1144 + unallocated 0 = printed state total 1144.",
+      "PDF page index 6; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Kerala              Total Kerala                35459166    3578557      190810      3761    3567692       190810        3761     3773128       3762263          17         5           5        0        0       27      555        448         113          0        1    1117    572        453      118           0        1     1144      49.65   10.61   0.03     0.03   0.02   0.01     1125    1     1"
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2025",
+     "breaks": [
+      1,
+      2,
+      3,
+      13
+     ],
+     "no_data": 0,
+     "warning": "almost all imported",
+     "notes": [
+      "Kerala, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "WARNING (almost all imported): almost all cases are imported (indigenous: 27 of 1144 in the state). No malaria model is planned for Kerala.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 27 + unallocated 0 = printed state total 27.",
+      "PDF page index 6; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Kerala              Total Kerala                35459166    3578557      190810      3761    3567692       190810        3761     3773128       3762263          17         5           5        0        0       27      555        448         113          0        1    1117    572        453      118           0        1     1144      49.65   10.61   0.03     0.03   0.02   0.01     1125    1     1"
+     ]
+    },
+    "api": {
+     "field": "api_2025",
+     "breaks": [
+      0.011,
+      0.015,
+      0.018,
+      0.026,
+      0.27
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Kerala, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: API = Total Cases / Total divided by the same-year NCVBDC population in thousands. Source persons are converted once by population_000(). It is not Census population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 35459.166k + unallocated 0k = printed state population 35459.166k (before any imputed denominator).",
+      "PDF page index 6; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Kerala              Total Kerala                35459166    3578557      190810      3761    3567692       190810        3761     3773128       3762263          17         5           5        0        0       27      555        448         113          0        1    1117    572        453      118           0        1     1144      49.65   10.61   0.03     0.03   0.02   0.01     1125    1     1"
+     ]
+    }
+   }
+  }
+ },
+ "Karnataka": {
+  "name": "Karnataka",
+  "slug": "karnataka",
+  "file": "karnataka-malaria-observations.geojson",
+  "features": 30,
+  "layers": {
+   "2022": {
+    "total": {
+     "field": "total_cases_2022",
+     "breaks": [
+      3,
+      4,
+      6,
+      14,
+      330
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Karnataka, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: BBMP# -> Bangalore (aggregated up); Vijayanagar -> Bellary (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): A.M.U. Almatti# (0 total, 0 indigenous cases, population 118k); A.M.U. Kembhavi# (0 total, 0 indigenous cases, population 89k); Bhemarayanagudi (0 total, 0 indigenous cases, population 78k); U.K.P.N. PURA# (2 total, 2 indigenous cases, population 102k).",
+      "Check: mapped 287 + unallocated 2 = printed state total 289."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2022",
+     "breaks": [
+      1,
+      2,
+      4,
+      18,
+      170
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Karnataka, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: BBMP# -> Bangalore (aggregated up); Vijayanagar -> Bellary (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): A.M.U. Almatti# (0 total, 0 indigenous cases, population 118k); A.M.U. Kembhavi# (0 total, 0 indigenous cases, population 89k); Bhemarayanagudi (0 total, 0 indigenous cases, population 78k); U.K.P.N. PURA# (2 total, 2 indigenous cases, population 102k).",
+      "Check: mapped 204 + unallocated 2 = printed state total 206."
+     ]
+    },
+    "api": {
+     "field": "api_2022",
+     "breaks": [
+      0.0015,
+      0.0022,
+      0.0043,
+      0.0077,
+      0.1406
+     ],
+     "no_data": 1,
+     "warning": "",
+     "notes": [
+      "Karnataka, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Bangalore: rate unvalidated: population 5518k is flagged in 2 years.",
+      "Population flags follow DECISIONS.md D5. 2022 PDF p. 13 prints Bagalkote 2115, BBMP# 3846, Bengaluru Urban 1672 (the sheet has the same values); 2023 PDF p. 11 prints Bagalkote 89, BBMP# 1634, Belagavi 7859, Bengaluru Rural 5227, Bengaluru Urban 1172 (same as the sheet); 2024 PDF p. 5 prints Bagalkote 2092, Belagavi 5165, Bengaluru Rural 1162 (same as the sheet).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: BBMP# -> Bangalore (aggregated up); Vijayanagar -> Bellary (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): A.M.U. Almatti# (0 total, 0 indigenous cases, population 118k); A.M.U. Kembhavi# (0 total, 0 indigenous cases, population 89k); Bhemarayanagudi (0 total, 0 indigenous cases, population 78k); U.K.P.N. PURA# (2 total, 2 indigenous cases, population 102k).",
+      "Check: population mapped 61781k + unallocated 387k = printed state population 62168k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2023": {
+    "total": {
+     "field": "total_cases_2023",
+     "breaks": [
+      3,
+      4,
+      6,
+      14,
+      330
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Karnataka, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: BBMP# -> Bangalore (aggregated up); Vijayanagar -> Bellary (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): A.M.U. Almatti# (0 total, 0 indigenous cases, population 118k); A.M.U. Kembhavi# (0 total, 0 indigenous cases, population 79k); Bhemarayanagudi (10 total, 2 indigenous cases, population 1697k); U.K.P.N. PURA# (1 total, 1 indigenous cases, population 108k).",
+      "Check: mapped 264 + unallocated 11 = printed state total 275."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2023",
+     "breaks": [
+      1,
+      2,
+      4,
+      18,
+      170
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Karnataka, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: BBMP# -> Bangalore (aggregated up); Vijayanagar -> Bellary (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): A.M.U. Almatti# (0 total, 0 indigenous cases, population 118k); A.M.U. Kembhavi# (0 total, 0 indigenous cases, population 79k); Bhemarayanagudi (10 total, 2 indigenous cases, population 1697k); U.K.P.N. PURA# (1 total, 1 indigenous cases, population 108k).",
+      "Check: mapped 114 + unallocated 3 = printed state total 117."
+     ]
+    },
+    "api": {
+     "field": "api_2023",
+     "breaks": [
+      0.0015,
+      0.0022,
+      0.0043,
+      0.0077,
+      0.1406
+     ],
+     "no_data": 1,
+     "warning": "",
+     "notes": [
+      "Karnataka, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Bagalkot: imputed denominator: population 89k replaced by 2103.5k (mean of the other two years).",
+      "Population flag, Bangalore Rural: imputed denominator: population 5227k replaced by 1168.5k (mean of the other two years).",
+      "Population flag, Belgaum: imputed denominator: population 7859k replaced by 5177.5k (mean of the other two years).",
+      "Population flag, Bangalore: rate unvalidated: population 2806k is flagged in 2 years.",
+      "Population flags follow DECISIONS.md D5. 2022 PDF p. 13 prints Bagalkote 2115, BBMP# 3846, Bengaluru Urban 1672 (the sheet has the same values); 2023 PDF p. 11 prints Bagalkote 89, BBMP# 1634, Belagavi 7859, Bengaluru Rural 5227, Bengaluru Urban 1172 (same as the sheet); 2024 PDF p. 5 prints Bagalkote 2092, Belagavi 5165, Bengaluru Rural 1162 (same as the sheet).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: BBMP# -> Bangalore (aggregated up); Vijayanagar -> Bellary (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): A.M.U. Almatti# (0 total, 0 indigenous cases, population 118k); A.M.U. Kembhavi# (0 total, 0 indigenous cases, population 79k); Bhemarayanagudi (10 total, 2 indigenous cases, population 1697k); U.K.P.N. PURA# (1 total, 1 indigenous cases, population 108k).",
+      "Check: population mapped 64673k + unallocated 2002k = printed state population 66675k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2024": {
+    "total": {
+     "field": "total_cases_2024",
+     "breaks": [
+      3,
+      4,
+      6,
+      14,
+      330
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Karnataka, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: BBMP# -> Bangalore (aggregated up); Vijayanagara -> Bellary (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): A.M.U. Almatti# (0 total, 0 indigenous cases, population 119k); A.M.U. B. Gudi# (0 total, 0 indigenous cases, population 80k); A.M.U. (1 total, 1 indigenous cases, population 90k); U.K.P.N. PURA# (5 total, 3 indigenous cases, population 109k).",
+      "Check: mapped 734 + unallocated 6 = printed state total 740."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2024",
+     "breaks": [
+      1,
+      2,
+      4,
+      18,
+      170
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Karnataka, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: BBMP# -> Bangalore (aggregated up); Vijayanagara -> Bellary (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): A.M.U. Almatti# (0 total, 0 indigenous cases, population 119k); A.M.U. B. Gudi# (0 total, 0 indigenous cases, population 80k); A.M.U. (1 total, 1 indigenous cases, population 90k); U.K.P.N. PURA# (5 total, 3 indigenous cases, population 109k).",
+      "Check: mapped 241 + unallocated 4 = printed state total 245."
+     ]
+    },
+    "api": {
+     "field": "api_2024",
+     "breaks": [
+      0.0015,
+      0.0022,
+      0.0043,
+      0.0077,
+      0.1406
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Karnataka, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: BBMP# -> Bangalore (aggregated up); Vijayanagara -> Bellary (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): A.M.U. Almatti# (0 total, 0 indigenous cases, population 119k); A.M.U. B. Gudi# (0 total, 0 indigenous cases, population 80k); A.M.U. (1 total, 1 indigenous cases, population 90k); U.K.P.N. PURA# (5 total, 3 indigenous cases, population 109k).",
+      "Check: population mapped 66747k + unallocated 398k = printed state population 67145k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2025": {
+    "total": {
+     "field": "total_cases_2025",
+     "breaks": [
+      3,
+      4,
+      9,
+      16,
+      330
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Karnataka, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Vijayanagara -> Bellary (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 694 + unallocated 0 = printed state total 694.",
+      "PDF page index 6; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Karnataka           Total Karnataka             57935000   15407228      236433     15606   15369162       236433       15606    15659267      15621201      328        111          16          0        0      455      158            64       17          0        0     239    486        175       33           0        0      694      29.97   26.96   0.01     0.00   0.00   0.00      568    0     1",
+      "PDF page index 6, exact population source line: 291 Karnataka            Bengaluru Urban              1672000     515612       20989      1963     508187        20989        1963      538564        531139          74        42           3        0        0      119           19        24          3        0        0      46        93        66         6        0        0      165      43.64   31.77   0.10     0.03   0.04   0.01       76    0     0"
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2025",
+     "breaks": [
+      2,
+      5,
+      9,
+      17,
+      170
+     ],
+     "no_data": 0,
+     "warning": "split not reliable: district rows 450/244, printed state total 455/239",
+     "notes": [
+      "Karnataka, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "WARNING (split not reliable: district rows 450/244, printed state total 455/239): SOURCE_MISMATCH approved by the user on 14 Nov 2026. District cases stay as printed. The PDF does not identify the district. No case is moved.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Vijayanagara -> Bellary (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 450 + unallocated 0 != printed state total 455.",
+      "SOURCE_MISMATCH: the exact listed source exception; total cases still PASS.",
+      "PDF page index 6; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Karnataka           Total Karnataka             57935000   15407228      236433     15606   15369162       236433       15606    15659267      15621201      328        111          16          0        0      455      158            64       17          0        0     239    486        175       33           0        0      694      29.97   26.96   0.01     0.00   0.00   0.00      568    0     1",
+      "PDF page index 6, exact population source line: 291 Karnataka            Bengaluru Urban              1672000     515612       20989      1963     508187        20989        1963      538564        531139          74        42           3        0        0      119           19        24          3        0        0      46        93        66         6        0        0      165      43.64   31.77   0.10     0.03   0.04   0.01       76    0     0"
+     ]
+    },
+    "api": {
+     "field": "api_2025",
+     "breaks": [
+      0.0016,
+      0.0028,
+      0.0048,
+      0.0084,
+      0.1406
+     ],
+     "no_data": 1,
+     "warning": "",
+     "notes": [
+      "Karnataka, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: API = Total Cases / Total divided by the same-year NCVBDC population in thousands. Source persons are converted once by population_000(). It is not Census population.",
+      "Population flag, Mandya: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Mysore: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Chikkaballapura: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Yadgir: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Chikmagalur: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Chitradurga: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Haveri: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Dakshina Kannada: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Raichur: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Kolar: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Bijapur: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Uttara Kannada: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Davanagere: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Dharwad: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Bidar: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Chamarajanagar: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Gulbarga: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Gadag: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Udupi: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Bagalkot: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Hassan: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Shimoga: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Bellary: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Kodagu: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Bangalore Rural: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Tumkur: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Belgaum: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Koppal: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Bangalore: rate unvalidated: population 1672k is flagged in 3 years | SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flag, Ramanagara: SOURCE_MISMATCH: split not reliable: district rows 450/244, printed state total 455/239.",
+      "Population flags follow DECISIONS.md D5. Historical imputation is frozen; 2025 uses all four years.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Vijayanagara -> Bellary (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 57935k + unallocated 0k = printed state population 57935k (before any imputed denominator).",
+      "PDF page index 6; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Karnataka           Total Karnataka             57935000   15407228      236433     15606   15369162       236433       15606    15659267      15621201      328        111          16          0        0      455      158            64       17          0        0     239    486        175       33           0        0      694      29.97   26.96   0.01     0.00   0.00   0.00      568    0     1",
+      "PDF page index 6, exact population source line: 291 Karnataka            Bengaluru Urban              1672000     515612       20989      1963     508187        20989        1963      538564        531139          74        42           3        0        0      119           19        24          3        0        0      46        93        66         6        0        0      165      43.64   31.77   0.10     0.03   0.04   0.01       76    0     0"
+     ]
+    }
+   }
+  }
+ },
+ "Odisha": {
+  "name": "Odisha",
+  "slug": "odisha",
+  "file": "odisha-malaria-observations.geojson",
+  "features": 30,
+  "layers": {
+   "2022": {
+    "total": {
+     "field": "total_cases_2022",
+     "breaks": [
+      69,
+      150,
+      460,
+      1600,
+      14399
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Odisha, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 23770 + unallocated 0 = printed state total 23770."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2022",
+     "breaks": [
+      83,
+      160,
+      590,
+      2300,
+      14399
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Odisha, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 23468 + unallocated 0 = printed state total 23468."
+     ]
+    },
+    "api": {
+     "field": "api_2022",
+     "breaks": [
+      0.05,
+      0.11,
+      0.36,
+      1.1,
+      13.21
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Odisha, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 46036k + unallocated 0k = printed state population 46036k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2023": {
+    "total": {
+     "field": "total_cases_2023",
+     "breaks": [
+      69,
+      150,
+      460,
+      1600,
+      14399
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Odisha, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 41973 + unallocated 0 = printed state total 41973."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2023",
+     "breaks": [
+      83,
+      160,
+      590,
+      2300,
+      14399
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Odisha, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 41583 + unallocated 0 = printed state total 41583."
+     ]
+    },
+    "api": {
+     "field": "api_2023",
+     "breaks": [
+      0.05,
+      0.11,
+      0.36,
+      1.1,
+      13.21
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Odisha, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 46492k + unallocated 0k = printed state population 46492k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2024": {
+    "total": {
+     "field": "total_cases_2024",
+     "breaks": [
+      69,
+      150,
+      460,
+      1600,
+      14399
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Odisha, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 68693 + unallocated 0 = printed state total 68693."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2024",
+     "breaks": [
+      83,
+      160,
+      590,
+      2300,
+      14399
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Odisha, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 68570 + unallocated 0 = printed state total 68570."
+     ]
+    },
+    "api": {
+     "field": "api_2024",
+     "breaks": [
+      0.05,
+      0.11,
+      0.36,
+      1.1,
+      13.21
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Odisha, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 46559k + unallocated 0k = printed state population 46559k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2025": {
+    "total": {
+     "field": "total_cases_2025",
+     "breaks": [
+      74,
+      160,
+      550,
+      2300,
+      14399
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Odisha, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 62137 + unallocated 0 = printed state total 62137.",
+      "PDF page index 9; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Odisha               Total Odisha                  46676304   1695961    9136062           0   1695961       9136062           0    10832023      10832023 18984         43153             0        0        0   62137             0        0          0        0        0       0 18984       43153           0        0        0   62137       69.45   23.21   1.33     0.57   0.92   0.40    62137    0     6"
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2025",
+     "breaks": [
+      93,
+      210,
+      600,
+      2400,
+      14399
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Odisha, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 62137 + unallocated 0 = printed state total 62137.",
+      "PDF page index 9; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Odisha               Total Odisha                  46676304   1695961    9136062           0   1695961       9136062           0    10832023      10832023 18984         43153             0        0        0   62137             0        0          0        0        0       0 18984       43153           0        0        0   62137       69.45   23.21   1.33     0.57   0.92   0.40    62137    0     6"
+     ]
+    },
+    "api": {
+     "field": "api_2025",
+     "breaks": [
+      0.055,
+      0.13,
+      0.39,
+      1.2,
+      13.21
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Odisha, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: API = Total Cases / Total divided by the same-year NCVBDC population in thousands. Source persons are converted once by population_000(). It is not Census population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 46676.304k + unallocated 0k = printed state population 46676.304k (before any imputed denominator).",
+      "PDF page index 9; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Odisha               Total Odisha                  46676304   1695961    9136062           0   1695961       9136062           0    10832023      10832023 18984         43153             0        0        0   62137             0        0          0        0        0       0 18984       43153           0        0        0   62137       69.45   23.21   1.33     0.57   0.92   0.40    62137    0     6"
+     ]
+    }
+   }
+  }
+ },
+ "Chhattisgarh": {
+  "name": "Chhattisgarh",
+  "slug": "chhattisgarh",
+  "file": "chhattisgarh-malaria-observations.geojson",
+  "features": 26,
+  "layers": {
+   "2022": {
+    "total": {
+     "field": "total_cases_2022",
+     "breaks": [
+      44,
+      140,
+      340,
+      1900,
+      10035
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Chhattisgarh, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Baloda Bazar -> Raigarh + Baloda Bazar (union of polygons); Gaurella Pendra Marwahi -> Bilaspur (aggregated up); Raigarh -> Raigarh + Baloda Bazar (union of polygons).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 30029 + unallocated 0 = printed state total 30029."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2022",
+     "breaks": [
+      36,
+      140,
+      340,
+      1800,
+      9800
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Chhattisgarh, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Baloda Bazar -> Raigarh + Baloda Bazar (union of polygons); Gaurella Pendra Marwahi -> Bilaspur (aggregated up); Raigarh -> Raigarh + Baloda Bazar (union of polygons).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 29981 + unallocated 0 = printed state total 29981."
+     ]
+    },
+    "api": {
+     "field": "api_2022",
+     "breaks": [
+      0.032,
+      0.12,
+      0.28,
+      1.3,
+      33.45
+     ],
+     "no_data": 5,
+     "warning": "",
+     "notes": [
+      "Chhattisgarh, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Bemetra: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Bastar: rate unvalidated: population 998k is flagged in 3 years.",
+      "Population flag, Mungeli: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Gariaband: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Sukma: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Balod: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Dakshin Bastar Dantewada: rate unvalidated: population 333k is flagged in 3 years.",
+      "Population flag, Surguja: rate unvalidated: population 1006k is flagged in 3 years.",
+      "Population flag, Balrampur: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Kondagaon: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Durg: rate unvalidated: population 2000k is flagged in 3 years.",
+      "Population flag, Surajpur: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Raipur: rate unvalidated: population 2942k is flagged in 3 years.",
+      "Population flag, Raigarh + Baloda Bazar: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flags follow DECISIONS.md D5. .",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Baloda Bazar -> Raigarh + Baloda Bazar (union of polygons); Gaurella Pendra Marwahi -> Bilaspur (aggregated up); Raigarh -> Raigarh + Baloda Bazar (union of polygons).",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 32005k + unallocated 0k = printed state population 32005k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2023": {
+    "total": {
+     "field": "total_cases_2023",
+     "breaks": [
+      44,
+      140,
+      340,
+      1900,
+      10035
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Chhattisgarh, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Baloda Bazar -> Raigarh + Baloda Bazar (union of polygons); Gaurella Pendra Marwahi -> Bilaspur (aggregated up); Khairgarh Chhuikhadan Gandai -> Rajnandgaon (aggregated up); Manendragarh Chirimiri Bharatpur -> Koriya (aggregated up); Mohla Manpur Ambagarh Chouki -> Rajnandgaon (aggregated up); Raigarh -> Raigarh + Baloda Bazar (union of polygons); Sakti -> Janjgir-Champa (aggregated up); Sarangarh Bilaigarh -> Raigarh + Baloda Bazar (union of polygons).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 31706 + unallocated 0 = printed state total 31706."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2023",
+     "breaks": [
+      36,
+      140,
+      340,
+      1800,
+      9800
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Chhattisgarh, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Baloda Bazar -> Raigarh + Baloda Bazar (union of polygons); Gaurella Pendra Marwahi -> Bilaspur (aggregated up); Khairgarh Chhuikhadan Gandai -> Rajnandgaon (aggregated up); Manendragarh Chirimiri Bharatpur -> Koriya (aggregated up); Mohla Manpur Ambagarh Chouki -> Rajnandgaon (aggregated up); Raigarh -> Raigarh + Baloda Bazar (union of polygons); Sakti -> Janjgir-Champa (aggregated up); Sarangarh Bilaigarh -> Raigarh + Baloda Bazar (union of polygons).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 31577 + unallocated 0 = printed state total 31577."
+     ]
+    },
+    "api": {
+     "field": "api_2023",
+     "breaks": [
+      0.032,
+      0.12,
+      0.28,
+      1.3,
+      33.45
+     ],
+     "no_data": 5,
+     "warning": "",
+     "notes": [
+      "Chhattisgarh, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Bemetra: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Bastar: rate unvalidated: population 998k is flagged in 3 years.",
+      "Population flag, Mungeli: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Gariaband: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Sukma: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Balod: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Dakshin Bastar Dantewada: rate unvalidated: population 334k is flagged in 3 years.",
+      "Population flag, Surguja: rate unvalidated: population 1007k is flagged in 3 years.",
+      "Population flag, Balrampur: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Kondagaon: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Durg: rate unvalidated: population 2000k is flagged in 3 years.",
+      "Population flag, Surajpur: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Raipur: rate unvalidated: population 2943k is flagged in 3 years.",
+      "Population flag, Raigarh + Baloda Bazar: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flags follow DECISIONS.md D5. .",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Baloda Bazar -> Raigarh + Baloda Bazar (union of polygons); Gaurella Pendra Marwahi -> Bilaspur (aggregated up); Khairgarh Chhuikhadan Gandai -> Rajnandgaon (aggregated up); Manendragarh Chirimiri Bharatpur -> Koriya (aggregated up); Mohla Manpur Ambagarh Chouki -> Rajnandgaon (aggregated up); Raigarh -> Raigarh + Baloda Bazar (union of polygons); Sakti -> Janjgir-Champa (aggregated up); Sarangarh Bilaigarh -> Raigarh + Baloda Bazar (union of polygons).",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 32019k + unallocated 0k = printed state population 32019k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2024": {
+    "total": {
+     "field": "total_cases_2024",
+     "breaks": [
+      44,
+      140,
+      340,
+      1900,
+      10035
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Chhattisgarh, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Balodabazar- -> Raigarh + Baloda Bazar (union of polygons); Gaurela-Pendra- -> Bilaspur (aggregated up); Khairagarh-Chhuikhadan- -> Rajnandgaon (aggregated up); Manendragarh-Chirmiri- -> Koriya (aggregated up); Mohla-Manpur-Ambagarh -> Rajnandgaon (aggregated up); Raigarh -> Raigarh + Baloda Bazar (union of polygons); Sakti -> Janjgir-Champa (aggregated up); Sarangarh- -> Raigarh + Baloda Bazar (union of polygons).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 31373 + unallocated 0 = printed state total 31373."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2024",
+     "breaks": [
+      36,
+      140,
+      340,
+      1800,
+      9800
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Chhattisgarh, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Balodabazar- -> Raigarh + Baloda Bazar (union of polygons); Gaurela-Pendra- -> Bilaspur (aggregated up); Khairagarh-Chhuikhadan- -> Rajnandgaon (aggregated up); Manendragarh-Chirmiri- -> Koriya (aggregated up); Mohla-Manpur-Ambagarh -> Rajnandgaon (aggregated up); Raigarh -> Raigarh + Baloda Bazar (union of polygons); Sakti -> Janjgir-Champa (aggregated up); Sarangarh- -> Raigarh + Baloda Bazar (union of polygons).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 30774 + unallocated 0 = printed state total 30774."
+     ]
+    },
+    "api": {
+     "field": "api_2024",
+     "breaks": [
+      0.032,
+      0.12,
+      0.28,
+      1.3,
+      33.45
+     ],
+     "no_data": 5,
+     "warning": "",
+     "notes": [
+      "Chhattisgarh, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Bemetra: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Bastar: rate unvalidated: population 999k is flagged in 3 years.",
+      "Population flag, Mungeli: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Gariaband: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Sukma: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Balod: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Dakshin Bastar Dantewada: rate unvalidated: population 334k is flagged in 3 years.",
+      "Population flag, Surguja: rate unvalidated: population 1007k is flagged in 3 years.",
+      "Population flag, Balrampur: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Kondagaon: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Durg: rate unvalidated: population 2000k is flagged in 3 years.",
+      "Population flag, Surajpur: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Raipur: rate unvalidated: population 2943k is flagged in 3 years.",
+      "Population flag, Raigarh + Baloda Bazar: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flags follow DECISIONS.md D5. .",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Balodabazar- -> Raigarh + Baloda Bazar (union of polygons); Gaurela-Pendra- -> Bilaspur (aggregated up); Khairagarh-Chhuikhadan- -> Rajnandgaon (aggregated up); Manendragarh-Chirmiri- -> Koriya (aggregated up); Mohla-Manpur-Ambagarh -> Rajnandgaon (aggregated up); Raigarh -> Raigarh + Baloda Bazar (union of polygons); Sakti -> Janjgir-Champa (aggregated up); Sarangarh- -> Raigarh + Baloda Bazar (union of polygons).",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 32031k + unallocated 0k = printed state population 32031k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2025": {
+    "total": {
+     "field": "total_cases_2025",
+     "breaks": [
+      36,
+      120,
+      340,
+      1900,
+      10035
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Chhattisgarh, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Balodabazar-Bhatapara -> Raigarh + Baloda Bazar (union of polygons); Gaurela-Pendra-Marwahi -> Bilaspur (aggregated up); Khairagarh-Chhuikhadan-Gandai -> Rajnandgaon (aggregated up); Manendragarh-Chirmiri-Bharatpur(M C B) -> Koriya (aggregated up); Mohla-Manpur-Ambagarh Chouki -> Rajnandgaon (aggregated up); Raigarh -> Raigarh + Baloda Bazar (union of polygons); Sakti -> Janjgir-Champa (aggregated up); Sarangarh-Bilaigarh -> Raigarh + Baloda Bazar (union of polygons).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 28836 + unallocated 0 = printed state total 28836.",
+      "PDF page index 4; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Chhattisgarh       Total Chhattisgarh                32048192      2490672    4496970           0   2490672       4496970           0     6987642      6987642     3394      23798         860          0        0   28052       138        628          18          0        0     784   3532      24426      878           0        0   28836       87.75   21.80   0.90     0.41   0.79   0.35    28052    0    12",
+      "PDF page index 3, exact population source line: 134 Chhattisgarh          Bastar                        999832     74005        268236        0      74005       268236         0      342241        342241      251      2047           26          0        0    2324            90    463          10          0        0     563    341      2510        36           0        0     2887      88.19   34.23   2.89     0.84   2.55   0.73     2324    0     1",
+      "PDF page index 4, exact population source line: 138 Chhattisgarh        Dakshin Bastar Dantewada             334403       46847     133019           0      46847       133019           0      179866       179866      268       2938          88          0        0    3294             0         0          0        0        0       0    268       2938       88           0        0     3294      91.86   53.79   9.85     1.83   9.05   1.63     3294    0     3",
+      "PDF page index 4, exact population source line: 140 Chhattisgarh        Durg                                2000602      224666       45307          0    224666         45307           0      269973       269973          12        11           0        0        0       23            2         8          0        0        0      10        14        19         0        0        0       33      57.58   13.49   0.02     0.01   0.01   0.01       23    0     0",
+      "PDF page index 4, exact population source line: 156 Chhattisgarh        Raipur                              2943446      201308     153941           0    201308        153941           0      355249       355249           0         0           0        0        0           0         0         0          0        0        0       0         0         0         0        0        0           0    0.00   12.07   0.00     0.00   0.00   0.00        0    0     0",
+      "PDF page index 4, exact population source line: 162 Chhattisgarh        Surguja                             1007917       52289     191279           0      52289       191279           0      243568       243568           3        11           3        0        0       17            0         0          0        0        0       0         3        11         3        0        0       17      82.35   24.17   0.02     0.01   0.01   0.00       17    0     0"
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2025",
+     "breaks": [
+      36,
+      110,
+      430,
+      1900,
+      9800
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Chhattisgarh, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Balodabazar-Bhatapara -> Raigarh + Baloda Bazar (union of polygons); Gaurela-Pendra-Marwahi -> Bilaspur (aggregated up); Khairagarh-Chhuikhadan-Gandai -> Rajnandgaon (aggregated up); Manendragarh-Chirmiri-Bharatpur(M C B) -> Koriya (aggregated up); Mohla-Manpur-Ambagarh Chouki -> Rajnandgaon (aggregated up); Raigarh -> Raigarh + Baloda Bazar (union of polygons); Sakti -> Janjgir-Champa (aggregated up); Sarangarh-Bilaigarh -> Raigarh + Baloda Bazar (union of polygons).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 28052 + unallocated 0 = printed state total 28052.",
+      "PDF page index 4; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Chhattisgarh       Total Chhattisgarh                32048192      2490672    4496970           0   2490672       4496970           0     6987642      6987642     3394      23798         860          0        0   28052       138        628          18          0        0     784   3532      24426      878           0        0   28836       87.75   21.80   0.90     0.41   0.79   0.35    28052    0    12",
+      "PDF page index 3, exact population source line: 134 Chhattisgarh          Bastar                        999832     74005        268236        0      74005       268236         0      342241        342241      251      2047           26          0        0    2324            90    463          10          0        0     563    341      2510        36           0        0     2887      88.19   34.23   2.89     0.84   2.55   0.73     2324    0     1",
+      "PDF page index 4, exact population source line: 138 Chhattisgarh        Dakshin Bastar Dantewada             334403       46847     133019           0      46847       133019           0      179866       179866      268       2938          88          0        0    3294             0         0          0        0        0       0    268       2938       88           0        0     3294      91.86   53.79   9.85     1.83   9.05   1.63     3294    0     3",
+      "PDF page index 4, exact population source line: 140 Chhattisgarh        Durg                                2000602      224666       45307          0    224666         45307           0      269973       269973          12        11           0        0        0       23            2         8          0        0        0      10        14        19         0        0        0       33      57.58   13.49   0.02     0.01   0.01   0.01       23    0     0",
+      "PDF page index 4, exact population source line: 156 Chhattisgarh        Raipur                              2943446      201308     153941           0    201308        153941           0      355249       355249           0         0           0        0        0           0         0         0          0        0        0       0         0         0         0        0        0           0    0.00   12.07   0.00     0.00   0.00   0.00        0    0     0",
+      "PDF page index 4, exact population source line: 162 Chhattisgarh        Surguja                             1007917       52289     191279           0      52289       191279           0      243568       243568           3        11           3        0        0       17            0         0          0        0        0       0         3        11         3        0        0       17      82.35   24.17   0.02     0.01   0.01   0.00       17    0     0"
+     ]
+    },
+    "api": {
+     "field": "api_2025",
+     "breaks": [
+      0.03,
+      0.096,
+      0.28,
+      1.3,
+      33.45
+     ],
+     "no_data": 5,
+     "warning": "",
+     "notes": [
+      "Chhattisgarh, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: API = Total Cases / Total divided by the same-year NCVBDC population in thousands. Source persons are converted once by population_000(). It is not Census population.",
+      "Population flag, Bemetra: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Bastar: rate unvalidated: population 999.832k is flagged in 4 years.",
+      "Population flag, Mungeli: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Gariaband: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Sukma: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Balod: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Dakshin Bastar Dantewada: rate unvalidated: population 334.403k is flagged in 4 years.",
+      "Population flag, Surguja: rate unvalidated: population 1007.917k is flagged in 4 years.",
+      "Population flag, Balrampur: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Kondagaon: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Durg: rate unvalidated: population 2000.602k is flagged in 4 years.",
+      "Population flag, Surajpur: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Raipur: rate unvalidated: population 2943.446k is flagged in 4 years.",
+      "Population flag, Raigarh + Baloda Bazar: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flags follow DECISIONS.md D5. Historical imputation is frozen; 2025 uses all four years.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Balodabazar-Bhatapara -> Raigarh + Baloda Bazar (union of polygons); Gaurela-Pendra-Marwahi -> Bilaspur (aggregated up); Khairagarh-Chhuikhadan-Gandai -> Rajnandgaon (aggregated up); Manendragarh-Chirmiri-Bharatpur(M C B) -> Koriya (aggregated up); Mohla-Manpur-Ambagarh Chouki -> Rajnandgaon (aggregated up); Raigarh -> Raigarh + Baloda Bazar (union of polygons); Sakti -> Janjgir-Champa (aggregated up); Sarangarh-Bilaigarh -> Raigarh + Baloda Bazar (union of polygons).",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 32048.192k + unallocated 0k = printed state population 32048.192k (before any imputed denominator).",
+      "PDF page index 4; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Chhattisgarh       Total Chhattisgarh                32048192      2490672    4496970           0   2490672       4496970           0     6987642      6987642     3394      23798         860          0        0   28052       138        628          18          0        0     784   3532      24426      878           0        0   28836       87.75   21.80   0.90     0.41   0.79   0.35    28052    0    12",
+      "PDF page index 3, exact population source line: 134 Chhattisgarh          Bastar                        999832     74005        268236        0      74005       268236         0      342241        342241      251      2047           26          0        0    2324            90    463          10          0        0     563    341      2510        36           0        0     2887      88.19   34.23   2.89     0.84   2.55   0.73     2324    0     1",
+      "PDF page index 4, exact population source line: 138 Chhattisgarh        Dakshin Bastar Dantewada             334403       46847     133019           0      46847       133019           0      179866       179866      268       2938          88          0        0    3294             0         0          0        0        0       0    268       2938       88           0        0     3294      91.86   53.79   9.85     1.83   9.05   1.63     3294    0     3",
+      "PDF page index 4, exact population source line: 140 Chhattisgarh        Durg                                2000602      224666       45307          0    224666         45307           0      269973       269973          12        11           0        0        0       23            2         8          0        0        0      10        14        19         0        0        0       33      57.58   13.49   0.02     0.01   0.01   0.01       23    0     0",
+      "PDF page index 4, exact population source line: 156 Chhattisgarh        Raipur                              2943446      201308     153941           0    201308        153941           0      355249       355249           0         0           0        0        0           0         0         0          0        0        0       0         0         0         0        0        0           0    0.00   12.07   0.00     0.00   0.00   0.00        0    0     0",
+      "PDF page index 4, exact population source line: 162 Chhattisgarh        Surguja                             1007917       52289     191279           0      52289       191279           0      243568       243568           3        11           3        0        0       17            0         0          0        0        0       0         3        11         3        0        0       17      82.35   24.17   0.02     0.01   0.01   0.00       17    0     0"
+     ]
+    }
+   }
+  }
+ },
+ "Gujarat": {
+  "name": "Gujarat",
+  "slug": "gujarat",
+  "file": "gujarat-malaria-observations.geojson",
+  "features": 33,
+  "layers": {
+   "2022": {
+    "total": {
+     "field": "total_cases_2022",
+     "breaks": [
+      14,
+      31,
+      78,
+      150,
+      1500
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Gujarat, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Ahmadabad MC# -> Ahmadabad (aggregated up); Bhavnagar MC# -> Bhavnagar (aggregated up); Gandhinagar MC# -> Gandhinagar (aggregated up); Jamnagar MC# -> Jamnagar (aggregated up); Junagadh MC# -> Junagadh (aggregated up); Rajkot MC# -> Rajkot (aggregated up); Surat MC# -> Surat (aggregated up); Vadodara MC# -> Vadodara (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 4785 + unallocated 0 = printed state total 4785."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2022",
+     "breaks": [
+      14,
+      31,
+      69,
+      140,
+      1500
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Gujarat, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Ahmadabad MC# -> Ahmadabad (aggregated up); Bhavnagar MC# -> Bhavnagar (aggregated up); Gandhinagar MC# -> Gandhinagar (aggregated up); Jamnagar MC# -> Jamnagar (aggregated up); Junagadh MC# -> Junagadh (aggregated up); Rajkot MC# -> Rajkot (aggregated up); Surat MC# -> Surat (aggregated up); Vadodara MC# -> Vadodara (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 4706 + unallocated 0 = printed state total 4706."
+     ]
+    },
+    "api": {
+     "field": "api_2022",
+     "breaks": [
+      0.007,
+      0.017,
+      0.04,
+      0.086,
+      0.2237
+     ],
+     "no_data": 6,
+     "warning": "",
+     "notes": [
+      "Gujarat, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Sabar Kantha: rate unvalidated: population 1615k is flagged in 3 years.",
+      "Population flag, Vadodara: rate unvalidated: population 3600k is flagged in 3 years.",
+      "Population flag, Aravali: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Chhota Udaipur: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Batod: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Rajkot: rate unvalidated: population 3326k is flagged in 3 years.",
+      "Population flag, Gir Somnath: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Junagadh: rate unvalidated: population 1749k is flagged in 3 years.",
+      "Population flag, Devbhumi Dwarka: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Jamnagar: rate unvalidated: population 1599k is flagged in 3 years.",
+      "Population flag, Mahisagar: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Morbi: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Panch Mahals: rate unvalidated: population 1884k is flagged in 3 years.",
+      "Population flags follow DECISIONS.md D5. .",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Ahmadabad MC# -> Ahmadabad (aggregated up); Bhavnagar MC# -> Bhavnagar (aggregated up); Gandhinagar MC# -> Gandhinagar (aggregated up); Jamnagar MC# -> Jamnagar (aggregated up); Junagadh MC# -> Junagadh (aggregated up); Rajkot MC# -> Rajkot (aggregated up); Surat MC# -> Surat (aggregated up); Vadodara MC# -> Vadodara (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 70935k + unallocated 0k = printed state population 70935k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2023": {
+    "total": {
+     "field": "total_cases_2023",
+     "breaks": [
+      14,
+      31,
+      78,
+      150,
+      1500
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Gujarat, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Ahmadabad MC# -> Ahmadabad (aggregated up); Bhavnagar MC# -> Bhavnagar (aggregated up); Gandhinagar MC# -> Gandhinagar (aggregated up); Jamnagar MC# -> Jamnagar (aggregated up); Junagadh MC# -> Junagadh (aggregated up); Rajkot MC# -> Rajkot (aggregated up); Surat MC# -> Surat (aggregated up); Vadodara MC# -> Vadodara (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 4311 + unallocated 0 = printed state total 4311."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2023",
+     "breaks": [
+      14,
+      31,
+      69,
+      140,
+      1500
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Gujarat, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Ahmadabad MC# -> Ahmadabad (aggregated up); Bhavnagar MC# -> Bhavnagar (aggregated up); Gandhinagar MC# -> Gandhinagar (aggregated up); Jamnagar MC# -> Jamnagar (aggregated up); Junagadh MC# -> Junagadh (aggregated up); Rajkot MC# -> Rajkot (aggregated up); Surat MC# -> Surat (aggregated up); Vadodara MC# -> Vadodara (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 4276 + unallocated 0 = printed state total 4276."
+     ]
+    },
+    "api": {
+     "field": "api_2023",
+     "breaks": [
+      0.007,
+      0.017,
+      0.04,
+      0.086,
+      0.2237
+     ],
+     "no_data": 6,
+     "warning": "",
+     "notes": [
+      "Gujarat, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Sabar Kantha: rate unvalidated: population 1623k is flagged in 3 years.",
+      "Population flag, Vadodara: rate unvalidated: population 3548k is flagged in 3 years.",
+      "Population flag, Aravali: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Chhota Udaipur: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Batod: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Rajkot: rate unvalidated: population 3348k is flagged in 3 years.",
+      "Population flag, Gir Somnath: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Junagadh: rate unvalidated: population 1754k is flagged in 3 years.",
+      "Population flag, Devbhumi Dwarka: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Jamnagar: rate unvalidated: population 1623k is flagged in 3 years.",
+      "Population flag, Mahisagar: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Morbi: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Panch Mahals: rate unvalidated: population 1885k is flagged in 3 years.",
+      "Population flags follow DECISIONS.md D5. .",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Ahmadabad MC# -> Ahmadabad (aggregated up); Bhavnagar MC# -> Bhavnagar (aggregated up); Gandhinagar MC# -> Gandhinagar (aggregated up); Jamnagar MC# -> Jamnagar (aggregated up); Junagadh MC# -> Junagadh (aggregated up); Rajkot MC# -> Rajkot (aggregated up); Surat MC# -> Surat (aggregated up); Vadodara MC# -> Vadodara (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 71217k + unallocated 0k = printed state population 71217k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2024": {
+    "total": {
+     "field": "total_cases_2024",
+     "breaks": [
+      14,
+      31,
+      78,
+      150,
+      1500
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Gujarat, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Ahmadabad MC# -> Ahmadabad (aggregated up); Bhavnagar MC# -> Bhavnagar (aggregated up); Gandhinagar MC# -> Gandhinagar (aggregated up); Jamnagar MC# -> Jamnagar (aggregated up); Junagadh MC# -> Junagadh (aggregated up); Rajkot MC# -> Rajkot (aggregated up); Surat MC# -> Surat (aggregated up); Vadodara MC# -> Vadodara (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 4365 + unallocated 0 = printed state total 4365."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2024",
+     "breaks": [
+      14,
+      31,
+      69,
+      140,
+      1500
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Gujarat, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Ahmadabad MC# -> Ahmadabad (aggregated up); Bhavnagar MC# -> Bhavnagar (aggregated up); Gandhinagar MC# -> Gandhinagar (aggregated up); Jamnagar MC# -> Jamnagar (aggregated up); Junagadh MC# -> Junagadh (aggregated up); Rajkot MC# -> Rajkot (aggregated up); Surat MC# -> Surat (aggregated up); Vadodara MC# -> Vadodara (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 3785 + unallocated 0 = printed state total 3785."
+     ]
+    },
+    "api": {
+     "field": "api_2024",
+     "breaks": [
+      0.007,
+      0.017,
+      0.04,
+      0.086,
+      0.2237
+     ],
+     "no_data": 6,
+     "warning": "",
+     "notes": [
+      "Gujarat, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Sabar Kantha: rate unvalidated: population 1639k is flagged in 3 years.",
+      "Population flag, Vadodara: rate unvalidated: population 3637k is flagged in 3 years.",
+      "Population flag, Aravali: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Chhota Udaipur: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Batod: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Rajkot: rate unvalidated: population 3402k is flagged in 3 years.",
+      "Population flag, Gir Somnath: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Junagadh: rate unvalidated: population 1804k is flagged in 3 years.",
+      "Population flag, Devbhumi Dwarka: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Jamnagar: rate unvalidated: population 1682k is flagged in 3 years.",
+      "Population flag, Mahisagar: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Morbi: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Panch Mahals: rate unvalidated: population 1909k is flagged in 3 years.",
+      "Population flags follow DECISIONS.md D5. .",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Ahmadabad MC# -> Ahmadabad (aggregated up); Bhavnagar MC# -> Bhavnagar (aggregated up); Gandhinagar MC# -> Gandhinagar (aggregated up); Jamnagar MC# -> Jamnagar (aggregated up); Junagadh MC# -> Junagadh (aggregated up); Rajkot MC# -> Rajkot (aggregated up); Surat MC# -> Surat (aggregated up); Vadodara MC# -> Vadodara (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 72652k + unallocated 0k = printed state population 72652k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2025": {
+    "total": {
+     "field": "total_cases_2025",
+     "breaks": [
+      14,
+      31,
+      65,
+      140,
+      1500
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Gujarat, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Ahmedabad Mc# -> Ahmadabad (aggregated up); Bhavnagar Mc# -> Bhavnagar (aggregated up); Gandhinagar Mc# -> Gandhinagar (aggregated up); Jamnagar Mc# -> Jamnagar (aggregated up); Junagadh Mc# -> Junagadh (aggregated up); Rajkot Mc# -> Rajkot (aggregated up); Surat Mc# -> Surat (aggregated up); Vadodara Mc# -> Vadodara (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 3813 + unallocated 0 = printed state total 3813.",
+      "PDF page index 5; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Gujarat             Total Gujarat               73512986   17164918      955638          0   17164918       955638           0    18120556         18120556     2542       447           37          0        0    3026       482        281          24          0        0     787   3024       728        61           0        0     3813      20.69   24.65   0.05     0.02   0.01   0.00     3795    2     0",
+      "PDF page index 4, exact population source line: 184 Gujarat             Jamnagar                             972527      213171         817          0    213171              817        0      213988       213988          93        16           0        0        0      109            0         0          0        0        0       0        93        16         0        0        0      109      14.68   22.00   0.11     0.05   0.02   0.01      105    0     0",
+      "PDF page index 4, exact population source line: 185 Gujarat             Jamnagar Mc#                         751309      169744        5522          0    169744          5522           0      175266       175266          26         5           0        0        0       31            0         0          0        0        0       0        26         5         0        0        0       31      16.13   23.33   0.04     0.02   0.01   0.00       31    0     0",
+      "PDF page index 4, exact population source line: 186 Gujarat             Junagadh                            1425816      398182        8857          0    398182          8857           0      407039       407039          23         4           1        0        0       28            0         0          0        0        0       0        23         4         1        0        0       28      17.86   28.55   0.02     0.01   0.00   0.00       27    0     0",
+      "PDF page index 4, exact population source line: 187 Gujarat             Junagadh Mc#                         419896       87818        3579          0      87818         3579           0       91397         91397          8         1           0        0        0           9         0         0          0        0        0       0         8         1         0        0        0           9   11.11   21.77   0.02     0.01   0.00   0.00        9    0     0",
+      "PDF page index 4, exact population source line: 195 Gujarat             Panch Mahals                        1929860      452881        9396          0    452881          9396           0      462277       462277          34        14           0        0        0       48            2         1          0        0        0       3        36        15         0        0        0       51      29.41   23.95   0.03     0.01   0.01   0.00       51    0     0",
+      "PDF page index 4, exact population source line: 200 Gujarat             Sabar Kantha                        1659492      503805        3898          0    503805          3898           0      507703       507703          16        11           0        0        0       27            0         0          0        0        0       0        16        11         0        0        0       27      40.74   30.59   0.02     0.01   0.01   0.00       27    0     0",
+      "PDF page index 4, exact population source line: 205 Gujarat             Vadodara                            1528980      380576       11991          0    380576         11991           0      392567       392567          12         0           0        0        0       12            3         0          0        0        0       3        15         0         0        0        0       15       0.00   25.68   0.01     0.00   0.00   0.00       15    0     0",
+      "PDF page index 5, exact population source line: 206 Gujarat              Vadodara Mc#                 2149615     453640       32529          0     453640        32529           0      486169           486169          49        10           3        0        0       62           13         3          1        0        0      17        62        13         4        0        0       79      21.52   22.62   0.04     0.02   0.01   0.00       79    0     0"
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2025",
+     "breaks": [
+      13,
+      31,
+      60,
+      130,
+      1500
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Gujarat, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Ahmedabad Mc# -> Ahmadabad (aggregated up); Bhavnagar Mc# -> Bhavnagar (aggregated up); Gandhinagar Mc# -> Gandhinagar (aggregated up); Jamnagar Mc# -> Jamnagar (aggregated up); Junagadh Mc# -> Junagadh (aggregated up); Rajkot Mc# -> Rajkot (aggregated up); Surat Mc# -> Surat (aggregated up); Vadodara Mc# -> Vadodara (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 3026 + unallocated 0 = printed state total 3026.",
+      "PDF page index 5; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Gujarat             Total Gujarat               73512986   17164918      955638          0   17164918       955638           0    18120556         18120556     2542       447           37          0        0    3026       482        281          24          0        0     787   3024       728        61           0        0     3813      20.69   24.65   0.05     0.02   0.01   0.00     3795    2     0",
+      "PDF page index 4, exact population source line: 184 Gujarat             Jamnagar                             972527      213171         817          0    213171              817        0      213988       213988          93        16           0        0        0      109            0         0          0        0        0       0        93        16         0        0        0      109      14.68   22.00   0.11     0.05   0.02   0.01      105    0     0",
+      "PDF page index 4, exact population source line: 185 Gujarat             Jamnagar Mc#                         751309      169744        5522          0    169744          5522           0      175266       175266          26         5           0        0        0       31            0         0          0        0        0       0        26         5         0        0        0       31      16.13   23.33   0.04     0.02   0.01   0.00       31    0     0",
+      "PDF page index 4, exact population source line: 186 Gujarat             Junagadh                            1425816      398182        8857          0    398182          8857           0      407039       407039          23         4           1        0        0       28            0         0          0        0        0       0        23         4         1        0        0       28      17.86   28.55   0.02     0.01   0.00   0.00       27    0     0",
+      "PDF page index 4, exact population source line: 187 Gujarat             Junagadh Mc#                         419896       87818        3579          0      87818         3579           0       91397         91397          8         1           0        0        0           9         0         0          0        0        0       0         8         1         0        0        0           9   11.11   21.77   0.02     0.01   0.00   0.00        9    0     0",
+      "PDF page index 4, exact population source line: 195 Gujarat             Panch Mahals                        1929860      452881        9396          0    452881          9396           0      462277       462277          34        14           0        0        0       48            2         1          0        0        0       3        36        15         0        0        0       51      29.41   23.95   0.03     0.01   0.01   0.00       51    0     0",
+      "PDF page index 4, exact population source line: 200 Gujarat             Sabar Kantha                        1659492      503805        3898          0    503805          3898           0      507703       507703          16        11           0        0        0       27            0         0          0        0        0       0        16        11         0        0        0       27      40.74   30.59   0.02     0.01   0.01   0.00       27    0     0",
+      "PDF page index 4, exact population source line: 205 Gujarat             Vadodara                            1528980      380576       11991          0    380576         11991           0      392567       392567          12         0           0        0        0       12            3         0          0        0        0       3        15         0         0        0        0       15       0.00   25.68   0.01     0.00   0.00   0.00       15    0     0",
+      "PDF page index 5, exact population source line: 206 Gujarat              Vadodara Mc#                 2149615     453640       32529          0     453640        32529           0      486169           486169          49        10           3        0        0       62           13         3          1        0        0      17        62        13         4        0        0       79      21.52   22.62   0.04     0.02   0.01   0.00       79    0     0"
+     ]
+    },
+    "api": {
+     "field": "api_2025",
+     "breaks": [
+      0.007,
+      0.017,
+      0.04,
+      0.082,
+      0.2237
+     ],
+     "no_data": 5,
+     "warning": "",
+     "notes": [
+      "Gujarat, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: API = Total Cases / Total divided by the same-year NCVBDC population in thousands. Source persons are converted once by population_000(). It is not Census population.",
+      "Population flag, Sabar Kantha: rate unvalidated: population 1659.492k is flagged in 4 years.",
+      "Population flag, Vadodara: rate unvalidated: population 3678.595k is flagged in 4 years.",
+      "Population flag, Aravali: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Chhota Udaipur: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Batod: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Gir Somnath: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Junagadh: rate unvalidated: population 1845.712k is flagged in 4 years.",
+      "Population flag, Devbhumi Dwarka: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Jamnagar: rate unvalidated: population 1723.836k is flagged in 4 years.",
+      "Population flag, Mahisagar: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Morbi: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Panch Mahals: rate unvalidated: population 1929.86k is flagged in 4 years.",
+      "Population flags follow DECISIONS.md D5. Historical imputation is frozen; 2025 uses all four years.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Ahmedabad Mc# -> Ahmadabad (aggregated up); Bhavnagar Mc# -> Bhavnagar (aggregated up); Gandhinagar Mc# -> Gandhinagar (aggregated up); Jamnagar Mc# -> Jamnagar (aggregated up); Junagadh Mc# -> Junagadh (aggregated up); Rajkot Mc# -> Rajkot (aggregated up); Surat Mc# -> Surat (aggregated up); Vadodara Mc# -> Vadodara (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 73512.986k + unallocated 0k = printed state population 73512.986k (before any imputed denominator).",
+      "PDF page index 5; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Gujarat             Total Gujarat               73512986   17164918      955638          0   17164918       955638           0    18120556         18120556     2542       447           37          0        0    3026       482        281          24          0        0     787   3024       728        61           0        0     3813      20.69   24.65   0.05     0.02   0.01   0.00     3795    2     0",
+      "PDF page index 4, exact population source line: 184 Gujarat             Jamnagar                             972527      213171         817          0    213171              817        0      213988       213988          93        16           0        0        0      109            0         0          0        0        0       0        93        16         0        0        0      109      14.68   22.00   0.11     0.05   0.02   0.01      105    0     0",
+      "PDF page index 4, exact population source line: 185 Gujarat             Jamnagar Mc#                         751309      169744        5522          0    169744          5522           0      175266       175266          26         5           0        0        0       31            0         0          0        0        0       0        26         5         0        0        0       31      16.13   23.33   0.04     0.02   0.01   0.00       31    0     0",
+      "PDF page index 4, exact population source line: 186 Gujarat             Junagadh                            1425816      398182        8857          0    398182          8857           0      407039       407039          23         4           1        0        0       28            0         0          0        0        0       0        23         4         1        0        0       28      17.86   28.55   0.02     0.01   0.00   0.00       27    0     0",
+      "PDF page index 4, exact population source line: 187 Gujarat             Junagadh Mc#                         419896       87818        3579          0      87818         3579           0       91397         91397          8         1           0        0        0           9         0         0          0        0        0       0         8         1         0        0        0           9   11.11   21.77   0.02     0.01   0.00   0.00        9    0     0",
+      "PDF page index 4, exact population source line: 195 Gujarat             Panch Mahals                        1929860      452881        9396          0    452881          9396           0      462277       462277          34        14           0        0        0       48            2         1          0        0        0       3        36        15         0        0        0       51      29.41   23.95   0.03     0.01   0.01   0.00       51    0     0",
+      "PDF page index 4, exact population source line: 200 Gujarat             Sabar Kantha                        1659492      503805        3898          0    503805          3898           0      507703       507703          16        11           0        0        0       27            0         0          0        0        0       0        16        11         0        0        0       27      40.74   30.59   0.02     0.01   0.01   0.00       27    0     0",
+      "PDF page index 4, exact population source line: 205 Gujarat             Vadodara                            1528980      380576       11991          0    380576         11991           0      392567       392567          12         0           0        0        0       12            3         0          0        0        0       3        15         0         0        0        0       15       0.00   25.68   0.01     0.00   0.00   0.00       15    0     0",
+      "PDF page index 5, exact population source line: 206 Gujarat              Vadodara Mc#                 2149615     453640       32529          0     453640        32529           0      486169           486169          49        10           3        0        0       62           13         3          1        0        0      17        62        13         4        0        0       79      21.52   22.62   0.04     0.02   0.01   0.00       79    0     0"
+     ]
+    }
+   }
+  }
+ },
+ "Mizoram": {
+  "name": "Mizoram",
+  "slug": "mizoram",
+  "file": "mizoram-malaria-observations.geojson",
+  "features": 8,
+  "layers": {
+   "2022": {
+    "total": {
+     "field": "total_cases_2022",
+     "breaks": [
+      33,
+      63,
+      1600,
+      3800,
+      8100
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Mizoram, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Aizawl West# -> Aizawl (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 11156 + unallocated 0 = printed state total 11156."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2022",
+     "breaks": [
+      33,
+      63,
+      1500,
+      3700,
+      8100
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Mizoram, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Aizawl West# -> Aizawl (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 11156 + unallocated 0 = printed state total 11156."
+     ]
+    },
+    "api": {
+     "field": "api_2022",
+     "breaks": [
+      0.22,
+      0.48,
+      17,
+      32,
+      57
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Mizoram, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Aizawl West# -> Aizawl (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 1254k + unallocated 0k = printed state population 1254k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2023": {
+    "total": {
+     "field": "total_cases_2023",
+     "breaks": [
+      33,
+      63,
+      1600,
+      3800,
+      8100
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Mizoram, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Aizawl West# -> Aizawl (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 18077 + unallocated 0 = printed state total 18077."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2023",
+     "breaks": [
+      33,
+      63,
+      1500,
+      3700,
+      8100
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Mizoram, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Aizawl West# -> Aizawl (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 17761 + unallocated 0 = printed state total 17761."
+     ]
+    },
+    "api": {
+     "field": "api_2023",
+     "breaks": [
+      0.22,
+      0.48,
+      17,
+      32,
+      57
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Mizoram, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Aizawl West# -> Aizawl (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 1270k + unallocated 0k = printed state population 1270k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2024": {
+    "total": {
+     "field": "total_cases_2024",
+     "breaks": [
+      33,
+      63,
+      1600,
+      3800,
+      8100
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Mizoram, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Aizawl West# -> Aizawl (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 16899 + unallocated 0 = printed state total 16899."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2024",
+     "breaks": [
+      33,
+      63,
+      1500,
+      3700,
+      8100
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Mizoram, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Aizawl West# -> Aizawl (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 16837 + unallocated 0 = printed state total 16837."
+     ]
+    },
+    "api": {
+     "field": "api_2024",
+     "breaks": [
+      0.22,
+      0.48,
+      17,
+      32,
+      57
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Mizoram, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Aizawl West# -> Aizawl (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 1311k + unallocated 0k = printed state population 1311k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2025": {
+    "total": {
+     "field": "total_cases_2025",
+     "breaks": [
+      33,
+      63,
+      1500,
+      3300,
+      8100
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Mizoram, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Hnahthial -> Lunglei (aggregated up); Khawzawl -> Champhai (aggregated up); Saitual -> Aizawl (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 9330 + unallocated 0 = printed state total 9330.",
+      "PDF page index 8; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Mizoram             Total Mizoram                 1287346      82500       209277       18      80092       209277          18      291795        289387     3801      5291          171          0        0    9263            39        28          0        0        0      67   3840      5319       171           0        0     9330      58.84   22.48   7.25     3.22   4.26   1.84     8777    1     5"
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2025",
+     "breaks": [
+      33,
+      63,
+      1400,
+      3300,
+      8100
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Mizoram, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Hnahthial -> Lunglei (aggregated up); Khawzawl -> Champhai (aggregated up); Saitual -> Aizawl (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 9263 + unallocated 0 = printed state total 9263.",
+      "PDF page index 8; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Mizoram             Total Mizoram                 1287346      82500       209277       18      80092       209277          18      291795        289387     3801      5291          171          0        0    9263            39        28          0        0        0      67   3840      5319       171           0        0     9330      58.84   22.48   7.25     3.22   4.26   1.84     8777    1     5"
+     ]
+    },
+    "api": {
+     "field": "api_2025",
+     "breaks": [
+      0.25,
+      0.48,
+      15,
+      28,
+      57
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Mizoram, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: API = Total Cases / Total divided by the same-year NCVBDC population in thousands. Source persons are converted once by population_000(). It is not Census population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Hnahthial -> Lunglei (aggregated up); Khawzawl -> Champhai (aggregated up); Saitual -> Aizawl (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 1287.346k + unallocated 0k = printed state population 1287.346k (before any imputed denominator).",
+      "PDF page index 8; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Mizoram             Total Mizoram                 1287346      82500       209277       18      80092       209277          18      291795        289387     3801      5291          171          0        0    9263            39        28          0        0        0      67   3840      5319       171           0        0     9330      58.84   22.48   7.25     3.22   4.26   1.84     8777    1     5"
+     ]
+    }
+   }
+  }
+ },
+ "Tripura": {
+  "name": "Tripura",
+  "slug": "tripura",
+  "file": "tripura-malaria-observations.geojson",
+  "features": 8,
+  "layers": {
+   "2022": {
+    "total": {
+     "field": "total_cases_2022",
+     "breaks": [
+      68,
+      460,
+      640,
+      1400,
+      15000
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Tripura, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 12771 + unallocated 0 = printed state total 12771."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2022",
+     "breaks": [
+      52,
+      460,
+      630,
+      1400,
+      15000
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Tripura, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 12742 + unallocated 0 = printed state total 12742."
+     ]
+    },
+    "api": {
+     "field": "api_2022",
+     "breaks": [
+      0.24,
+      1.1,
+      2.0,
+      14,
+      31.19
+     ],
+     "no_data": 3,
+     "warning": "",
+     "notes": [
+      "Tripura, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Khowai: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Sipahijula: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, West Tripura: rate unvalidated: population 905k is flagged in 3 years.",
+      "Population flag, Unokoti: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, North Tripura: rate unvalidated: population 482k is flagged in 3 years.",
+      "Population flag, Gomati: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, South Tripura: rate unvalidated: population 472k is flagged in 3 years.",
+      "Population flags follow DECISIONS.md D5. .",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 3927k + unallocated 0k = printed state population 3927k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2023": {
+    "total": {
+     "field": "total_cases_2023",
+     "breaks": [
+      68,
+      460,
+      640,
+      1400,
+      15000
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Tripura, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 22412 + unallocated 0 = printed state total 22412."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2023",
+     "breaks": [
+      52,
+      460,
+      630,
+      1400,
+      15000
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Tripura, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 22314 + unallocated 0 = printed state total 22314."
+     ]
+    },
+    "api": {
+     "field": "api_2023",
+     "breaks": [
+      0.24,
+      1.1,
+      2.0,
+      14,
+      31.19
+     ],
+     "no_data": 3,
+     "warning": "",
+     "notes": [
+      "Tripura, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Khowai: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Sipahijula: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, West Tripura: rate unvalidated: population 920k is flagged in 3 years.",
+      "Population flag, Unokoti: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, North Tripura: rate unvalidated: population 482k is flagged in 3 years.",
+      "Population flag, Gomati: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, South Tripura: rate unvalidated: population 472k is flagged in 3 years.",
+      "Population flags follow DECISIONS.md D5. .",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 3941k + unallocated 0k = printed state population 3941k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2024": {
+    "total": {
+     "field": "total_cases_2024",
+     "breaks": [
+      68,
+      460,
+      640,
+      1400,
+      15000
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Tripura, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 9738 + unallocated 0 = printed state total 9738."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2024",
+     "breaks": [
+      52,
+      460,
+      630,
+      1400,
+      15000
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Tripura, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 9686 + unallocated 0 = printed state total 9686."
+     ]
+    },
+    "api": {
+     "field": "api_2024",
+     "breaks": [
+      0.24,
+      1.1,
+      2.0,
+      14,
+      31.19
+     ],
+     "no_data": 3,
+     "warning": "",
+     "notes": [
+      "Tripura, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Khowai: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Sipahijula: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, West Tripura: rate unvalidated: population 920k is flagged in 3 years.",
+      "Population flag, Unokoti: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, North Tripura: rate unvalidated: population 482k is flagged in 3 years.",
+      "Population flag, Gomati: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, South Tripura: rate unvalidated: population 472k is flagged in 3 years.",
+      "Population flags follow DECISIONS.md D5. .",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 3946k + unallocated 0k = printed state population 3946k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2025": {
+    "total": {
+     "field": "total_cases_2025",
+     "breaks": [
+      68,
+      200,
+      550,
+      1300,
+      15000
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Tripura, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 6094 + unallocated 0 = printed state total 6094.",
+      "PDF page index 11; report prints no page numbers. Printed state row (exact pdftotext -layout line): 661 Uttar Pradesh                Agra                                 5243006         145761     231067           0    145761        231067           0      376828        376828          26         1           1        0        0       28            0         0          0        0        0       0        26         1         1        0        0       28       7.14    7.19   0.01     0.01   0.00   0.00       28    0     0",
+      "PDF page index 11, exact population source line: 657 Tripura                      Sepahijala                            507000          53336       21937          0      53336        21937           0       75273          75273          2         2           0        0        0           4         0         1          1        0        0       2         2         3         1        0        0           6   66.67   14.85   0.01     0.01   0.01   0.00        6    0     0",
+      "PDF page index 11, exact population source line: 659 Tripura                      Unakoti                               293000          51865       42489          0      51838        42489           0       94354          94327         27        20           4        0        0       51            2         0          0        0        0       2        29        20         4        0        0       53      45.28   32.19   0.18     0.06   0.08   0.02       53    0     0",
+      "PDF page index 11, exact population source line:      Tripura                     Total Tripura                        3927000         415347     455262          82    409287        455262          82      870691        864631     2441      3469          172          0        0    6082             9         1          2        0        0      12   2450      3470       174           0        0     6094      59.80   22.02   1.55     0.70   0.93   0.40     6067    0     0"
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2025",
+     "breaks": [
+      51,
+      200,
+      530,
+      1300,
+      15000
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Tripura, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 6082 + unallocated 0 = printed state total 6082.",
+      "PDF page index 11; report prints no page numbers. Printed state row (exact pdftotext -layout line): 661 Uttar Pradesh                Agra                                 5243006         145761     231067           0    145761        231067           0      376828        376828          26         1           1        0        0       28            0         0          0        0        0       0        26         1         1        0        0       28       7.14    7.19   0.01     0.01   0.00   0.00       28    0     0",
+      "PDF page index 11, exact population source line: 657 Tripura                      Sepahijala                            507000          53336       21937          0      53336        21937           0       75273          75273          2         2           0        0        0           4         0         1          1        0        0       2         2         3         1        0        0           6   66.67   14.85   0.01     0.01   0.01   0.00        6    0     0",
+      "PDF page index 11, exact population source line: 659 Tripura                      Unakoti                               293000          51865       42489          0      51838        42489           0       94354          94327         27        20           4        0        0       51            2         0          0        0        0       2        29        20         4        0        0       53      45.28   32.19   0.18     0.06   0.08   0.02       53    0     0",
+      "PDF page index 11, exact population source line:      Tripura                     Total Tripura                        3927000         415347     455262          82    409287        455262          82      870691        864631     2441      3469          172          0        0    6082             9         1          2        0        0      12   2450      3470       174           0        0     6094      59.80   22.02   1.55     0.70   0.93   0.40     6067    0     0"
+     ]
+    },
+    "api": {
+     "field": "api_2025",
+     "breaks": [
+      0.23,
+      0.66,
+      1.4,
+      11,
+      31.19
+     ],
+     "no_data": 3,
+     "warning": "",
+     "notes": [
+      "Tripura, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/crosswalk/). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/malaria_ncvbdc_2025_notes.md.",
+      "Layer: API = Total Cases / Total divided by the same-year NCVBDC population in thousands. Source persons are converted once by population_000(). It is not Census population.",
+      "Population flag, Khowai: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, Sipahijula: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, West Tripura: rate unvalidated: population 905k is flagged in 4 years.",
+      "Population flag, Unokoti: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, North Tripura: rate unvalidated: population 482k is flagged in 4 years.",
+      "Population flag, Gomati: Census 2011 comparison unavailable: incomplete boundary population.",
+      "Population flag, South Tripura: rate unvalidated: population 472k is flagged in 4 years.",
+      "Population flags follow DECISIONS.md D5. Historical imputation is frozen; 2025 uses all four years.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: none.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 3927k + unallocated 0k = printed state population 3927k (before any imputed denominator).",
+      "PDF page index 11; report prints no page numbers. Printed state row (exact pdftotext -layout line): 661 Uttar Pradesh                Agra                                 5243006         145761     231067           0    145761        231067           0      376828        376828          26         1           1        0        0       28            0         0          0        0        0       0        26         1         1        0        0       28       7.14    7.19   0.01     0.01   0.00   0.00       28    0     0",
+      "PDF page index 11, exact population source line: 657 Tripura                      Sepahijala                            507000          53336       21937          0      53336        21937           0       75273          75273          2         2           0        0        0           4         0         1          1        0        0       2         2         3         1        0        0           6   66.67   14.85   0.01     0.01   0.01   0.00        6    0     0",
+      "PDF page index 11, exact population source line: 659 Tripura                      Unakoti                               293000          51865       42489          0      51838        42489           0       94354          94327         27        20           4        0        0       51            2         0          0        0        0       2        29        20         4        0        0       53      45.28   32.19   0.18     0.06   0.08   0.02       53    0     0",
+      "PDF page index 11, exact population source line:      Tripura                     Total Tripura                        3927000         415347     455262          82    409287        455262          82      870691        864631     2441      3469          172          0        0    6082             9         1          2        0        0      12   2450      3470       174           0        0     6094      59.80   22.02   1.55     0.70   0.93   0.40     6067    0     0"
+     ]
+    }
+   }
+  }
+ }
+}

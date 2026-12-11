@@ -1,0 +1,7 @@
+# Terminal statistics and map export. Install QGIS through the OS package manager.
+numpy
+pandas
+scipy
+openpyxl
+geopandas
+matplotlib

@@ -1,0 +1,65 @@
+{
+  "UttarPradesh-expected-score.tif": {
+    "sha256": "46f0b832ae74996d68a858e2b0bbbb80f2897e33561f2148de7a3d21ff066b5e"
+  },
+  "UttarPradesh-score-spread.tif": {
+    "sha256": "f6f5ccad311ea48b9105df0141d9273b1663f79ce4f71bc0c6848fb30a3d7b5f"
+  },
+  "UttarPradesh-outlook.geojson": {
+    "sha256": "edcdd729069079d187d2f58903f2ceaef775598d68509d19a3d5d1a3151f3cf7"
+  },
+  "Bihar-expected-score.tif": {
+    "sha256": "dce93a72ead7421254ecc988c30f11679cfd2880ca69b2742427c176f26418f7"
+  },
+  "Bihar-score-spread.tif": {
+    "sha256": "3f623d0d1567415b791e6b60d7f47c5d854693deb74ccb3c0fb86003d5e8d353"
+  },
+  "Bihar-outlook.geojson": {
+    "sha256": "7923c1a42e4c8d13a7c8b70cfafa157f5d473518473cf56d262e00f403f2ec8d"
+  },
+  "Rajasthan-expected-score.tif": {
+    "sha256": "95669f3ae156c8784c1df4b2e730422f24b44f65afbf9017ad9cb08b22ef132c"
+  },
+  "Rajasthan-score-spread.tif": {
+    "sha256": "e2c14c9bfbc948782962dc81ddfc4d4ea207f554deb348b36d00da187a478305"
+  },
+  "Rajasthan-outlook.geojson": {
+    "sha256": "ec5346ccd55b1b6d385978a50566de72db9bee3185721f7dfc663425adb1956a"
+  },
+  "Haryana-expected-score.tif": {
+    "sha256": "af60dc53c36ad2ab344825c06446d724e9c23b2a627cab93868592ac4eadb246"
+  },
+  "Haryana-score-spread.tif": {
+    "sha256": "69652e2f48c7af26c0680abc565843415da84a7f98656202bba71b68a16dd5cc"
+  },
+  "Haryana-outlook.geojson": {
+    "sha256": "0fd180c20a865c554717ecce2d0d14f50100013998be1a80f39e7bed60870e31"
+  },
+  "Punjab-expected-score.tif": {
+    "sha256": "4faa537a339bb22a28423812cf99a0464079994d9c8b1a81d8cad4a183a9d7e2"
+  },
+  "Punjab-score-spread.tif": {
+    "sha256": "08c6d2799099be2b867a5a46d443a49c22e3310327bbe2e2f726c6f047256d41"
+  },
+  "Punjab-outlook.geojson": {
+    "sha256": "712697cb2210428687b489acdf09bedbd4788748ae0b46d3da9256ab1c1fb7b0"
+  },
+  "HimachalPradesh-expected-score.tif": {
+    "sha256": "b53ca2f7d628747c68825292290a061419cf1c4b813cc62d9831e8f5bd9a1471"
+  },
+  "HimachalPradesh-score-spread.tif": {
+    "sha256": "f2c81077e688245388fc932148bb67e0ff51278b8d228185245703c26ea78958"
+  },
+  "HimachalPradesh-outlook.geojson": {
+    "sha256": "086c134c739ea2e49b086062afb4ad18bec74f70e8a81b2dc07d58d26f4dadb4"
+  },
+  "Uttarakhand-expected-score.tif": {
+    "sha256": "bbb2d829c1c3463dc141d8cb20ce3abdda85382f382ffead6fc077e50ee9a16c"
+  },
+  "Uttarakhand-score-spread.tif": {
+    "sha256": "59c64c37081b03231954490263fc868ee1171491c95e326e9c6703f49b9cbd33"
+  },
+  "Uttarakhand-outlook.geojson": {
+    "sha256": "9befa66db608c77791fcbfe073cce35bf7eb121b1346fd3264d8a921c9868330"
+  }
+}

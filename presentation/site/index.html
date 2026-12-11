@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>District-level malaria mapping in India (2022–2025)</title>
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8f9fa;
+      --border: #d8dee4;
+      --border-strong: #9aa5b1;
+      --ink: #1b2128;
+      --muted: #57606a;
+      --accent: #1d4ed8;
+      --accent-soft: #eff4ff;
+      --selected: #0284c7;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font);
+      font-size: 14px;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 10px 20px 44px;
+    }
+
+    header.report-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 7px;
+      margin-bottom: 9px;
+    }
+
+    header.report-header h1 {
+      margin: 0 0 3px;
+      font-size: 17.5px;
+      font-weight: 650;
+      line-height: 1.26;
+      letter-spacing: -0.01em;
+    }
+
+    header.report-header .meta {
+      margin: 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+      margin-bottom: 9px;
+      padding: 7px 11px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+    }
+
+    .controls-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .control-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .control-group[hidden] {
+      display: none;
+    }
+
+    .control-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .btn-group {
+      display: inline-flex;
+      border: 1px solid var(--border-strong);
+      border-radius: 3px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    .btn-group button {
+      border: 0;
+      border-right: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--ink);
+      padding: 4px 9px;
+      font-size: 12px;
+      font-family: var(--font);
+      cursor: pointer;
+    }
+
+    .btn-group button[hidden] {
+      display: none;
+    }
+
+    .btn-group button:last-child {
+      border-right: 0;
+    }
+
+    .btn-group button:hover {
+      background: #f1f5f9;
+    }
+
+    .btn-group button[aria-pressed="true"] {
+      background: #1e293b;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .controls-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .btn-quiet {
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--ink);
+      padding: 4px 9px;
+      font-size: 12px;
+      font-family: var(--font);
+      border-radius: 3px;
+      cursor: pointer;
+    }
+
+    .btn-quiet:hover {
+      background: #f1f5f9;
+    }
+
+    .workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 405px;
+      gap: 14px;
+      align-items: stretch;
+    }
+
+    .map-frame {
+      position: relative;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: #ffffff;
+      height: 525px;
+      overflow: hidden;
+    }
+
+    #map {
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+    }
+
+    .leaflet-container {
+      background: #ffffff;
+      font-family: var(--font);
+    }
+
+    .legend-box {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      z-index: 500;
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 8px 10px;
+      font-size: 11.5px;
+      line-height: 1.35;
+      max-width: 245px;
+      pointer-events: auto;
+    }
+
+    .legend-title {
+      font-weight: 650;
+      margin: 0 0 2px;
+      font-size: 11.5px;
+      color: var(--ink);
+    }
+
+    .legend-sub {
+      color: var(--muted);
+      font-size: 10.5px;
+      margin: 0 0 6px;
+    }
+
+    .legend-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin: 2px 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .swatch {
+      width: 14px;
+      height: 11px;
+      border: 1px solid #666666;
+      flex: 0 0 14px;
+    }
+
+    .swatch-hatch {
+      background: repeating-linear-gradient(
+        -45deg,
+        #ffffff,
+        #ffffff 2px,
+        #9a9a9a 2px,
+        #9a9a9a 3px
+      );
+    }
+
+    .ramp-bar {
+      height: 11px;
+      width: 196px;
+      border: 1px solid #666666;
+      background: linear-gradient(
+        to right,
+        rgb(255, 255, 255) 0%,
+        rgb(199, 233, 192) 25%,
+        rgb(116, 196, 118) 50%,
+        rgb(35, 139, 69) 75%,
+        rgb(0, 68, 27) 100%
+      );
+      margin-bottom: 3px;
+    }
+
+    .ramp-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-size: 10.5px;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 6px;
+    }
+
+    .v2h-caution {
+      margin-top: 8px;
+      padding: 6px 11px;
+      border: 1px solid #cbd5e1;
+      border-left: 3px solid #1e293b;
+      background: #f8fafc;
+      border-radius: 3px;
+      font-size: 12px;
+      color: var(--ink);
+    }
+
+    .v2h-caution[hidden] {
+      display: none;
+    }
+
+    .side-panel {
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: #ffffff;
+      padding: 12px 14px;
+      height: 525px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .panel-empty {
+      color: var(--muted);
+      font-size: 13px;
+      margin: auto 0;
+      padding: 10px 6px;
+    }
+
+    .panel-empty h2 {
+      font-size: 15px;
+      color: var(--ink);
+      margin: 0 0 6px;
+    }
+
+    .panel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 7px;
+    }
+
+    .panel-head h2 {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 650;
+      line-height: 1.25;
+    }
+
+    .unit-state {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .unit-actions {
+      display: flex;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      margin: 0 0 5px;
+      font-size: 11px;
+      font-weight: 650;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+    }
+
+    table.obs-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    table.obs-table th,
+    table.obs-table td {
+      padding: 4px 5px;
+      border-bottom: 1px solid var(--border);
+      text-align: right;
+    }
+
+    table.obs-table th:first-child,
+    table.obs-table td:first-child {
+      text-align: left;
+    }
+
+    table.obs-table th {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border-strong);
+    }
+
+    table.obs-table tr.year-row {
+      cursor: pointer;
+    }
+
+    table.obs-table tr.year-row:hover {
+      background: #f8fafc;
+    }
+
+    table.obs-table tr.year-row.active-year {
+      background: var(--accent-soft);
+      font-weight: 600;
+    }
+
+    .basis-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 600;
+      color: #7c2d12;
+      background: #ffedd5;
+      border: 1px solid #fed7aa;
+      border-radius: 2px;
+      padding: 0 3px;
+      margin-left: 3px;
+      vertical-align: middle;
+    }
+
+    .not-scored {
+      color: #7c2d12;
+      font-style: italic;
+    }
+
+    .chart-wrap {
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 6px 8px 4px;
+      background: #fcfcfd;
+    }
+
+    .chart-caption {
+      font-size: 11px;
+      color: var(--muted);
+      margin: 0 0 2px;
+    }
+
+    .forecast-box {
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 8px 10px;
+      background: var(--surface);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .forecast-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5px 10px;
+      margin-top: 4px;
+    }
+
+    .forecast-metric .k {
+      display: block;
+      font-size: 10.5px;
+      color: var(--muted);
+    }
+
+    .forecast-metric .v {
+      font-weight: 650;
+      font-size: 12.5px;
+    }
+
+    .forecast-sub {
+      margin: 5px 0 0;
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    .notes-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.38;
+    }
+
+    .notes-list li {
+      margin-bottom: 4px;
+      padding-left: 8px;
+      border-left: 2px solid var(--border-strong);
+    }
+
+    .results-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 9px;
+    }
+
+    .result-card {
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 7px 10px;
+      background: var(--surface);
+    }
+
+    .result-card .stat {
+      font-size: 13.5px;
+      font-weight: 650;
+      color: var(--ink);
+      margin: 0 0 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .result-card .desc {
+      font-size: 11.5px;
+      color: var(--ink);
+      margin: 0 0 3px;
+      line-height: 1.33;
+    }
+
+    .result-card .src {
+      font-family: var(--mono);
+      font-size: 10px;
+      color: var(--muted);
+      word-break: break-word;
+      margin: 0;
+    }
+
+    footer.fixed-note {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 800;
+      background: #f1f5f9;
+      border-top: 1px solid var(--border-strong);
+      padding: 6px 20px;
+      font-size: 11.5px;
+      color: var(--ink);
+      text-align: center;
+      font-weight: 500;
+    }
+
+    .leaflet-tooltip.district-tip {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid var(--border-strong);
+      border-radius: 3px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+      color: var(--ink);
+      font-family: var(--font);
+      font-size: 12px;
+      padding: 5px 8px;
+    }
+
+    @media (max-width: 1040px) {
+      .workspace {
+        grid-template-columns: 1fr;
+      }
+      .map-frame {
+        height: 460px;
+      }
+      .side-panel {
+        height: auto;
+        max-height: 520px;
+      }
+      .results-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .results-strip {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="report-header">
+      <h1>District-level malaria mapping in India: reported cases, environmental suitability and a persistence forecast, 2022 to 2025</h1>
+      <p class="meta">
+        Authors: Muskan Vikas Bhagotra (2024B1A10784P) and Aaditya R Nair (2024B1AB0755P), MSc. Biological Sciences, BITS Pilani
+        &middot; Supervisor: Prof. Vishal Saxena, BITS Pilani
+      </p>
+    </header>
+
+    <div class="controls-bar" role="region" aria-label="Map controls">
+      <div class="controls-left">
+        <div class="control-group">
+          <span class="control-label">Layer</span>
+          <div class="btn-group" id="layer-buttons" role="group" aria-label="Layer">
+            <button type="button" data-layer="obs" aria-pressed="true">Reported malaria (NCVBDC)</button>
+            <button type="button" data-layer="v2h" aria-pressed="false">Habitat suitability (V2-H)</button>
+          </div>
+        </div>
+        <div class="control-group">
+          <span class="control-label">Year</span>
+          <div class="btn-group" id="year-buttons" role="group" aria-label="Year">
+            <button type="button" data-year="2022" aria-pressed="false">2022</button>
+            <button type="button" data-year="2023" aria-pressed="false">2023</button>
+            <button type="button" data-year="2024" aria-pressed="false">2024</button>
+            <button type="button" data-year="2025" aria-pressed="true">2025</button>
+            <button type="button" data-year="outlook" aria-pressed="false" hidden>Mean 2022&ndash;2025</button>
+          </div>
+        </div>
+        <div class="control-group" id="measure-group">
+          <span class="control-label">Measure</span>
+          <div class="btn-group" id="measure-buttons" role="group" aria-label="Measure">
+            <button type="button" data-measure="api" aria-pressed="true">API per 1,000</button>
+            <button type="button" data-measure="total_cases" aria-pressed="false">Total cases</button>
+          </div>
+        </div>
+      </div>
+      <div class="controls-right">
+        <span id="layer-status">Loading 682 map units&hellip;</span>
+        <button type="button" class="btn-quiet" id="reset-view">Reset view</button>
+      </div>
+    </div>
+
+    <main class="workspace">
+      <section class="map-frame" aria-label="India district malaria map">
+        <div id="map"></div>
+        <div class="legend-box" id="legend" aria-label="Map legend"></div>
+      </section>
+
+      <aside class="side-panel" id="side-panel" aria-label="District details">
+        <div class="panel-empty" id="panel-empty">
+          <h2>District inspection panel</h2>
+          <p id="panel-empty-desc">Click any district unit on the map to view its 2022&ndash;2025 reported total cases, indigenous cases, API per 1,000, trend line, data quality flags, and 2026 persistence forecast (where covered).</p>
+          <p style="font-size:11.5px; margin-bottom:0;">Data: NCVBDC annual malaria reports (2022&ndash;2025) joined to 682 boundary map units across 36 states and union territories.</p>
+        </div>
+        <div id="panel-content" hidden></div>
+      </aside>
+    </main>
+
+    <div class="v2h-caution" id="v2h-caution" hidden>
+      Suitability shows where the environment suits the mosquito vector. It is not a case forecast. In our tests, last year's reported rate ranked districts better than this score.
+    </div>
+
+    <section class="results-strip" aria-label="Key project results">
+      <div class="result-card">
+        <p class="stat">36 states &amp; UTs, 682 map units</p>
+        <p class="desc">National district malaria observation layers from NCVBDC tables, 2022&ndash;2025.</p>
+        <p class="src">docs/planning/checks/national_fallback_2026-12-06/build_output.txt</p>
+      </div>
+      <div class="result-card">
+        <p class="stat">Last year's rate beat suitability in all 4 hold-out states</p>
+        <p class="desc">Mean Spearman rho (2024&ndash;2025): +0.598 to +0.968 vs V2-H +0.109 to +0.832.</p>
+        <p class="src">docs/report/PROJECT_REPORT.md (Abstract; Table 9)</p>
+      </div>
+      <div class="result-card">
+        <p class="stat">Pooled rho +0.84 (2024) &amp; +0.83 (2025)</p>
+        <p class="desc">Persistence forecast method backtest across 408 units in 16 states (+0.8377 and +0.8259).</p>
+        <p class="src">docs/planning/checks/b18_2026-12-09/proxy_output.txt</p>
+      </div>
+      <div class="result-card">
+        <p class="stat">408 units &middot; 184,679.0 expected cases</p>
+        <p class="desc">2026 indigenous persistence forecast in 16 states (80% range: 145,985.3 to 255,845.2).</p>
+        <p class="src">docs/predictor/FORECAST.md</p>
+      </div>
+    </section>
+  </div>
+
+  <footer class="fixed-note">
+    Reported cases, not infections. The 2026 forecast repeats the 2025 rate with an 80% range. Suitability maps are not case forecasts.
+  </footer>
+
+  <script src="vendor/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

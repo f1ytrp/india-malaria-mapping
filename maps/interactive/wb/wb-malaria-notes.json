@@ -1,0 +1,319 @@
+{
+ "WestBengal": {
+  "name": "West Bengal",
+  "slug": "west-bengal",
+  "file": "west-bengal-malaria-observations.geojson",
+  "features": 19,
+  "layers": {
+   "2022": {
+    "total": {
+     "field": "total_cases_2022",
+     "breaks": [
+      120,
+      290,
+      390,
+      1100,
+      27209
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "West Bengal, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/wb/crosswalk_wb.csv). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alipurduar -> Jalpaiguri (aggregated up); Basirhat HD# -> North Twenty Four Parganas (aggregated up); Bishnupur HD# -> Bankura (aggregated up); Diamond Harbour HD# -> South Twenty Four Parganas (aggregated up); Jhargram -> Paschim Medinipur (aggregated up); Kalimpong -> Darjiling (aggregated up); Nandigram HD# -> Purba Medinipur (aggregated up); Paschim Bardhaman -> Barddhaman (aggregated up); Purba Bardhaman -> Barddhaman (aggregated up); Rampurhat HD# -> Birbhum (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): Pvt. Hospital & Others# (2539 total, 2539 indigenous cases, population 0k).",
+      "Check: mapped 38055 + unallocated 2539 = printed state total 40594."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2022",
+     "breaks": [
+      79,
+      220,
+      350,
+      1000,
+      27209
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "West Bengal, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/wb/crosswalk_wb.csv). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alipurduar -> Jalpaiguri (aggregated up); Basirhat HD# -> North Twenty Four Parganas (aggregated up); Bishnupur HD# -> Bankura (aggregated up); Diamond Harbour HD# -> South Twenty Four Parganas (aggregated up); Jhargram -> Paschim Medinipur (aggregated up); Kalimpong -> Darjiling (aggregated up); Nandigram HD# -> Purba Medinipur (aggregated up); Paschim Bardhaman -> Barddhaman (aggregated up); Purba Bardhaman -> Barddhaman (aggregated up); Rampurhat HD# -> Birbhum (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): Pvt. Hospital & Others# (2539 total, 2539 indigenous cases, population 0k).",
+      "Check: mapped 37499 + unallocated 2539 = printed state total 40038."
+     ]
+    },
+    "api": {
+     "field": "api_2022",
+     "breaks": [
+      0.038,
+      0.055,
+      0.086,
+      0.16,
+      5.9
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "West Bengal, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/wb/crosswalk_wb.csv). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alipurduar -> Jalpaiguri (aggregated up); Basirhat HD# -> North Twenty Four Parganas (aggregated up); Bishnupur HD# -> Bankura (aggregated up); Diamond Harbour HD# -> South Twenty Four Parganas (aggregated up); Jhargram -> Paschim Medinipur (aggregated up); Kalimpong -> Darjiling (aggregated up); Nandigram HD# -> Purba Medinipur (aggregated up); Paschim Bardhaman -> Barddhaman (aggregated up); Purba Bardhaman -> Barddhaman (aggregated up); Rampurhat HD# -> Birbhum (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): Pvt. Hospital & Others# (2539 total, 2539 indigenous cases, population 0k).",
+      "Check: population mapped 100667k + unallocated 0k = printed state population 100667k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2023": {
+    "total": {
+     "field": "total_cases_2023",
+     "breaks": [
+      120,
+      290,
+      390,
+      1100,
+      27209
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "West Bengal, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/wb/crosswalk_wb.csv). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alipurduar -> Jalpaiguri (aggregated up); Basirhat HD# -> North Twenty Four Parganas (aggregated up); Bishnupur HD# -> Bankura (aggregated up); Diamond Harbour HD# -> South Twenty Four Parganas (aggregated up); Jhargram -> Paschim Medinipur (aggregated up); Kalimpong -> Darjiling (aggregated up); Nandigram HD# -> Purba Medinipur (aggregated up); Paschim Bardhaman -> Barddhaman (aggregated up); Purba Bardhaman -> Barddhaman (aggregated up); Rampurhat HD# -> Birbhum (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): Pvt. Hospital & Others# (1574 total, 1574 indigenous cases, population 0k).",
+      "Check: mapped 24919 + unallocated 1574 = printed state total 26493."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2023",
+     "breaks": [
+      79,
+      220,
+      350,
+      1000,
+      27209
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "West Bengal, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/wb/crosswalk_wb.csv). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alipurduar -> Jalpaiguri (aggregated up); Basirhat HD# -> North Twenty Four Parganas (aggregated up); Bishnupur HD# -> Bankura (aggregated up); Diamond Harbour HD# -> South Twenty Four Parganas (aggregated up); Jhargram -> Paschim Medinipur (aggregated up); Kalimpong -> Darjiling (aggregated up); Nandigram HD# -> Purba Medinipur (aggregated up); Paschim Bardhaman -> Barddhaman (aggregated up); Purba Bardhaman -> Barddhaman (aggregated up); Rampurhat HD# -> Birbhum (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): Pvt. Hospital & Others# (1574 total, 1574 indigenous cases, population 0k).",
+      "Check: mapped 22977 + unallocated 1574 = printed state total 24551."
+     ]
+    },
+    "api": {
+     "field": "api_2023",
+     "breaks": [
+      0.038,
+      0.055,
+      0.086,
+      0.16,
+      5.9
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "West Bengal, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/wb/crosswalk_wb.csv). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alipurduar -> Jalpaiguri (aggregated up); Basirhat HD# -> North Twenty Four Parganas (aggregated up); Bishnupur HD# -> Bankura (aggregated up); Diamond Harbour HD# -> South Twenty Four Parganas (aggregated up); Jhargram -> Paschim Medinipur (aggregated up); Kalimpong -> Darjiling (aggregated up); Nandigram HD# -> Purba Medinipur (aggregated up); Paschim Bardhaman -> Barddhaman (aggregated up); Purba Bardhaman -> Barddhaman (aggregated up); Rampurhat HD# -> Birbhum (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): Pvt. Hospital & Others# (1574 total, 1574 indigenous cases, population 0k).",
+      "Check: population mapped 102294k + unallocated 0k = printed state population 102294k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2024": {
+    "total": {
+     "field": "total_cases_2024",
+     "breaks": [
+      120,
+      290,
+      390,
+      1100,
+      27209
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "West Bengal, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/wb/crosswalk_wb.csv). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alipurduar -> Jalpaiguri (aggregated up); Basirhat HD# -> North Twenty Four Parganas (aggregated up); Bisnupur HD# -> Bankura (aggregated up); Dimond Harbour -> South Twenty Four Parganas (aggregated up); Jhargram -> Paschim Medinipur (aggregated up); Kalimpong -> Darjiling (aggregated up); Nandigram HD# -> Purba Medinipur (aggregated up); Paschim Bardhaman -> Barddhaman (aggregated up); Purba Bardhaman -> Barddhaman (aggregated up); Rampurhat HD# -> Birbhum (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): Pvt. Hospital & (1362 total, 1362 indigenous cases, population 0k).",
+      "Check: mapped 20440 + unallocated 1362 = printed state total 21802."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2024",
+     "breaks": [
+      79,
+      220,
+      350,
+      1000,
+      27209
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "West Bengal, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/wb/crosswalk_wb.csv). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alipurduar -> Jalpaiguri (aggregated up); Basirhat HD# -> North Twenty Four Parganas (aggregated up); Bisnupur HD# -> Bankura (aggregated up); Dimond Harbour -> South Twenty Four Parganas (aggregated up); Jhargram -> Paschim Medinipur (aggregated up); Kalimpong -> Darjiling (aggregated up); Nandigram HD# -> Purba Medinipur (aggregated up); Paschim Bardhaman -> Barddhaman (aggregated up); Purba Bardhaman -> Barddhaman (aggregated up); Rampurhat HD# -> Birbhum (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): Pvt. Hospital & (1362 total, 1362 indigenous cases, population 0k).",
+      "Check: mapped 19468 + unallocated 1362 = printed state total 20830."
+     ]
+    },
+    "api": {
+     "field": "api_2024",
+     "breaks": [
+      0.038,
+      0.055,
+      0.086,
+      0.16,
+      5.9
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "West Bengal, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/wb/crosswalk_wb.csv). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alipurduar -> Jalpaiguri (aggregated up); Basirhat HD# -> North Twenty Four Parganas (aggregated up); Bisnupur HD# -> Bankura (aggregated up); Dimond Harbour -> South Twenty Four Parganas (aggregated up); Jhargram -> Paschim Medinipur (aggregated up); Kalimpong -> Darjiling (aggregated up); Nandigram HD# -> Purba Medinipur (aggregated up); Paschim Bardhaman -> Barddhaman (aggregated up); Purba Bardhaman -> Barddhaman (aggregated up); Rampurhat HD# -> Birbhum (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units, NOT on the map (no host district is evidenced): Pvt. Hospital & (1362 total, 1362 indigenous cases, population 0k).",
+      "Check: population mapped 101077k + unallocated 0k = printed state population 101077k (before any imputed denominator)."
+     ]
+    }
+   },
+   "2025": {
+    "total": {
+     "field": "total_cases_2025",
+     "breaks": [
+      170,
+      300,
+      430,
+      1200,
+      27209
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "West Bengal, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/wb/crosswalk_wb.csv). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/wb/malaria_ncvbdc_wb_2025_notes.md.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alipurduar -> Jalpaiguri (aggregated up); Basirhat Hd# -> North Twenty Four Parganas (aggregated up); Bisnupur Hd# -> Bankura (aggregated up); Jhargram -> Paschim Medinipur (aggregated up); Kalimpong -> Darjiling (aggregated up); Nandigram Hd# -> Purba Medinipur (aggregated up); Paschim Bardhaman -> Barddhaman (aggregated up); Purba Bardhaman -> Barddhaman (aggregated up); Rampurhat Hd# -> Birbhum (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 19840 + unallocated 0 = printed state total 19840.",
+      "PDF page index 13; report prints no page numbers. Printed state row (exact pdftotext -layout line):      West Bengal          Total West Bengal           120035233   5222056    8093414       38206     5051830      8093023     38206    13353676      13183059 15851         3159          305          0        0   19315        397       118          10          0        0     525 16248       3277       315           0        0    19840      18.10   10.98   0.17     0.15   0.03   0.02    10767    0     2",
+      "PDF page index 12, exact population source line: 750 West Bengal        Bankura                      2903350    289961       392350       6309    287243         392350       6309      688620        685902      157       116           32          0        0      305            0         0          0        0        0       0    157       116        32           0        0      305      48.52   23.62   0.11     0.04   0.05   0.02      271    0     0",
+      "PDF page index 12, exact population source line: 753 West Bengal        Bisnupur Hd#                  113719       1176        1574          0       1176          1183          0         2750          2359          0         0           0        0        0           0         0         0          0        0        0       0         0         0         0        0        0           0    0.00    2.07   0.00     0.00   0.00   0.00        0    0     0",
+      "PDF page index 12, exact population source line: 752 West Bengal        Birbhum                      2228000    141786       301790       1053    140592         301790       1053      444629        443435      280           61        10          0        0      351            1         0          0        0        0       1    281           61     10           0        0      352      20.17   19.90   0.16     0.08   0.03   0.01      342    0     0",
+      "PDF page index 13, exact population source line: 773 West Bengal           Rampurhat Hd#                   63030       2407       6597          0        2407         6597         0         9004          9004          0         0           0        0        0           0         0         0          0        0        0       0         0         0         0        0        0           0    0.00   14.29   0.00     0.00   0.00   0.00        0    0     0",
+      "PDF page index 13, exact population source line: 756 West Bengal           Darjeeling                    2836525     78203     159861         181       78168       159861       181      238245        238210          42        12           7        0        0       61           14         3          1        0        0      18        56        15         8        0        0       79      29.11    8.40   0.03     0.03   0.01   0.01       75    0     0",
+      "PDF page index 13, exact population source line: 761 West Bengal           Kalimpong                      329600     21420       21048        133       18706        21048       133       42601          39887          0         3           0        0        0           3         0         0          0        0        0       0         0         3         0        0        0           3 100.00    12.10   0.01     0.01   0.01   0.01        3    0     0",
+      "PDF page index 13, exact population source line: 757 West Bengal           Hooghly                      12200534    158791     394240        4657      156548       394240      4657      557688        555445      162           88           9        0        0      259            0         0          0        0        0       0    162           88         9        0        0      259      37.45    4.55   0.02     0.05   0.01   0.02      259    0     0",
+      "PDF page index 13, exact population source line: 762 West Bengal           Kolkata                       9204785    274473        3775         10      274473         3775        10      278258        278258     7516       686              0        0        0    8202             0         0          0        0        0       0   7516       686            0        0        0     8202       8.36    3.02   0.89     2.95   0.07   0.25        0    0     0",
+      "PDF page index 13, exact population source line: 766 West Bengal           Nandigram Hd#                  110536       3309       7806          0        3309         7806         0       11115          11115          0         0           0        0        0           0         0         0          0        0        0       0         0         0         0        0        0           0    0.00   10.06   0.00     0.00   0.00   0.00        0    0     0",
+      "PDF page index 13, exact population source line: 771 West Bengal           Purba Medinipur               3991037    334031     381404         387      333407       381404       387      715822        715198      204       125           14          0        0      343            4         5          0        0        0       9    208       130        14           0        0      352      40.91   17.92   0.09     0.05   0.04   0.02      244    0     0",
+      "PDF page index 13, exact population source line: 774 West Bengal           South 24 Parganas             6913044    331725     690356        2411      327805       690356      2411     1024492       1020572      714       139           12          0        0      865       234           60          4        0        0     298    948       199        16           0        0     1163      18.49   14.76   0.17     0.11   0.03   0.02     1086    0     0",
+      "PDF page index 13, exact population source line: 775 West Bengal           Uttar Dinajpur                6842020    241437     198073         420      240517       198073       420      439930        439010      186           50           3        0        0      239            4         0          0        0        0       4    190           50         3        0        0      243      21.81    6.42   0.04     0.06   0.01   0.01      240    0     0"
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2025",
+     "breaks": [
+      130,
+      260,
+      370,
+      1000,
+      27209
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "West Bengal, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/wb/crosswalk_wb.csv). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/wb/malaria_ncvbdc_wb_2025_notes.md.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alipurduar -> Jalpaiguri (aggregated up); Basirhat Hd# -> North Twenty Four Parganas (aggregated up); Bisnupur Hd# -> Bankura (aggregated up); Jhargram -> Paschim Medinipur (aggregated up); Kalimpong -> Darjiling (aggregated up); Nandigram Hd# -> Purba Medinipur (aggregated up); Paschim Bardhaman -> Barddhaman (aggregated up); Purba Bardhaman -> Barddhaman (aggregated up); Rampurhat Hd# -> Birbhum (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: mapped 19315 + unallocated 0 = printed state total 19315.",
+      "PDF page index 13; report prints no page numbers. Printed state row (exact pdftotext -layout line):      West Bengal          Total West Bengal           120035233   5222056    8093414       38206     5051830      8093023     38206    13353676      13183059 15851         3159          305          0        0   19315        397       118          10          0        0     525 16248       3277       315           0        0    19840      18.10   10.98   0.17     0.15   0.03   0.02    10767    0     2",
+      "PDF page index 12, exact population source line: 750 West Bengal        Bankura                      2903350    289961       392350       6309    287243         392350       6309      688620        685902      157       116           32          0        0      305            0         0          0        0        0       0    157       116        32           0        0      305      48.52   23.62   0.11     0.04   0.05   0.02      271    0     0",
+      "PDF page index 12, exact population source line: 753 West Bengal        Bisnupur Hd#                  113719       1176        1574          0       1176          1183          0         2750          2359          0         0           0        0        0           0         0         0          0        0        0       0         0         0         0        0        0           0    0.00    2.07   0.00     0.00   0.00   0.00        0    0     0",
+      "PDF page index 12, exact population source line: 752 West Bengal        Birbhum                      2228000    141786       301790       1053    140592         301790       1053      444629        443435      280           61        10          0        0      351            1         0          0        0        0       1    281           61     10           0        0      352      20.17   19.90   0.16     0.08   0.03   0.01      342    0     0",
+      "PDF page index 13, exact population source line: 773 West Bengal           Rampurhat Hd#                   63030       2407       6597          0        2407         6597         0         9004          9004          0         0           0        0        0           0         0         0          0        0        0       0         0         0         0        0        0           0    0.00   14.29   0.00     0.00   0.00   0.00        0    0     0",
+      "PDF page index 13, exact population source line: 756 West Bengal           Darjeeling                    2836525     78203     159861         181       78168       159861       181      238245        238210          42        12           7        0        0       61           14         3          1        0        0      18        56        15         8        0        0       79      29.11    8.40   0.03     0.03   0.01   0.01       75    0     0",
+      "PDF page index 13, exact population source line: 761 West Bengal           Kalimpong                      329600     21420       21048        133       18706        21048       133       42601          39887          0         3           0        0        0           3         0         0          0        0        0       0         0         3         0        0        0           3 100.00    12.10   0.01     0.01   0.01   0.01        3    0     0",
+      "PDF page index 13, exact population source line: 757 West Bengal           Hooghly                      12200534    158791     394240        4657      156548       394240      4657      557688        555445      162           88           9        0        0      259            0         0          0        0        0       0    162           88         9        0        0      259      37.45    4.55   0.02     0.05   0.01   0.02      259    0     0",
+      "PDF page index 13, exact population source line: 762 West Bengal           Kolkata                       9204785    274473        3775         10      274473         3775        10      278258        278258     7516       686              0        0        0    8202             0         0          0        0        0       0   7516       686            0        0        0     8202       8.36    3.02   0.89     2.95   0.07   0.25        0    0     0",
+      "PDF page index 13, exact population source line: 766 West Bengal           Nandigram Hd#                  110536       3309       7806          0        3309         7806         0       11115          11115          0         0           0        0        0           0         0         0          0        0        0       0         0         0         0        0        0           0    0.00   10.06   0.00     0.00   0.00   0.00        0    0     0",
+      "PDF page index 13, exact population source line: 771 West Bengal           Purba Medinipur               3991037    334031     381404         387      333407       381404       387      715822        715198      204       125           14          0        0      343            4         5          0        0        0       9    208       130        14           0        0      352      40.91   17.92   0.09     0.05   0.04   0.02      244    0     0",
+      "PDF page index 13, exact population source line: 774 West Bengal           South 24 Parganas             6913044    331725     690356        2411      327805       690356      2411     1024492       1020572      714       139           12          0        0      865       234           60          4        0        0     298    948       199        16           0        0     1163      18.49   14.76   0.17     0.11   0.03   0.02     1086    0     0",
+      "PDF page index 13, exact population source line: 775 West Bengal           Uttar Dinajpur                6842020    241437     198073         420      240517       198073       420      439930        439010      186           50           3        0        0      239            4         0          0        0        0       4    190           50         3        0        0      243      21.81    6.42   0.04     0.06   0.01   0.01      240    0     0"
+     ]
+    },
+    "api": {
+     "field": "api_2025",
+     "breaks": [
+      0.039,
+      0.056,
+      0.086,
+      0.17,
+      5.9
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "West Bengal, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/wb/crosswalk_wb.csv). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/wb/malaria_ncvbdc_wb_2025_notes.md.",
+      "Layer: API = Total Cases / Total divided by the same-year NCVBDC population in thousands. Source persons are converted once by population_000(). It is not Census population.",
+      "Population flag, Bankura: rate unvalidated: population 3017.069k is flagged in 1 years.",
+      "Population flag, Hugli: rate unvalidated: population 12200.534k is flagged in 1 years.",
+      "Population flag, Kolkata: rate unvalidated: population 9204.785k is flagged in 1 years.",
+      "Population flag, South Twenty Four Parganas: rate unvalidated: population 6913.044k is flagged in 1 years.",
+      "Population flag, Darjiling: rate unvalidated: population 3166.125k is flagged in 1 years.",
+      "Population flag, Uttar Dinajpur: rate unvalidated: population 6842.02k is flagged in 1 years.",
+      "Population flag, Purba Medinipur: rate unvalidated: population 4101.573k is flagged in 1 years.",
+      "Population flag, Birbhum: rate unvalidated: population 2291.03k is flagged in 1 years.",
+      "Population flags follow DECISIONS.md D5. Historical imputation is frozen; 2025 uses all four years.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alipurduar -> Jalpaiguri (aggregated up); Basirhat Hd# -> North Twenty Four Parganas (aggregated up); Bisnupur Hd# -> Bankura (aggregated up); Jhargram -> Paschim Medinipur (aggregated up); Kalimpong -> Darjiling (aggregated up); Nandigram Hd# -> Purba Medinipur (aggregated up); Paschim Bardhaman -> Barddhaman (aggregated up); Purba Bardhaman -> Barddhaman (aggregated up); Rampurhat Hd# -> Birbhum (aggregated up).",
+      "'#' marks a non-civil reporting unit (inferred; the PDFs have no legend). '##' (Mumbai##, 2024) has an unknown meaning.",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 120035.233k + unallocated 0k = printed state population 120035.233k (before any imputed denominator).",
+      "PDF page index 13; report prints no page numbers. Printed state row (exact pdftotext -layout line):      West Bengal          Total West Bengal           120035233   5222056    8093414       38206     5051830      8093023     38206    13353676      13183059 15851         3159          305          0        0   19315        397       118          10          0        0     525 16248       3277       315           0        0    19840      18.10   10.98   0.17     0.15   0.03   0.02    10767    0     2",
+      "PDF page index 12, exact population source line: 750 West Bengal        Bankura                      2903350    289961       392350       6309    287243         392350       6309      688620        685902      157       116           32          0        0      305            0         0          0        0        0       0    157       116        32           0        0      305      48.52   23.62   0.11     0.04   0.05   0.02      271    0     0",
+      "PDF page index 12, exact population source line: 753 West Bengal        Bisnupur Hd#                  113719       1176        1574          0       1176          1183          0         2750          2359          0         0           0        0        0           0         0         0          0        0        0       0         0         0         0        0        0           0    0.00    2.07   0.00     0.00   0.00   0.00        0    0     0",
+      "PDF page index 12, exact population source line: 752 West Bengal        Birbhum                      2228000    141786       301790       1053    140592         301790       1053      444629        443435      280           61        10          0        0      351            1         0          0        0        0       1    281           61     10           0        0      352      20.17   19.90   0.16     0.08   0.03   0.01      342    0     0",
+      "PDF page index 13, exact population source line: 773 West Bengal           Rampurhat Hd#                   63030       2407       6597          0        2407         6597         0         9004          9004          0         0           0        0        0           0         0         0          0        0        0       0         0         0         0        0        0           0    0.00   14.29   0.00     0.00   0.00   0.00        0    0     0",
+      "PDF page index 13, exact population source line: 756 West Bengal           Darjeeling                    2836525     78203     159861         181       78168       159861       181      238245        238210          42        12           7        0        0       61           14         3          1        0        0      18        56        15         8        0        0       79      29.11    8.40   0.03     0.03   0.01   0.01       75    0     0",
+      "PDF page index 13, exact population source line: 761 West Bengal           Kalimpong                      329600     21420       21048        133       18706        21048       133       42601          39887          0         3           0        0        0           3         0         0          0        0        0       0         0         3         0        0        0           3 100.00    12.10   0.01     0.01   0.01   0.01        3    0     0",
+      "PDF page index 13, exact population source line: 757 West Bengal           Hooghly                      12200534    158791     394240        4657      156548       394240      4657      557688        555445      162           88           9        0        0      259            0         0          0        0        0       0    162           88         9        0        0      259      37.45    4.55   0.02     0.05   0.01   0.02      259    0     0",
+      "PDF page index 13, exact population source line: 762 West Bengal           Kolkata                       9204785    274473        3775         10      274473         3775        10      278258        278258     7516       686              0        0        0    8202             0         0          0        0        0       0   7516       686            0        0        0     8202       8.36    3.02   0.89     2.95   0.07   0.25        0    0     0",
+      "PDF page index 13, exact population source line: 766 West Bengal           Nandigram Hd#                  110536       3309       7806          0        3309         7806         0       11115          11115          0         0           0        0        0           0         0         0          0        0        0       0         0         0         0        0        0           0    0.00   10.06   0.00     0.00   0.00   0.00        0    0     0",
+      "PDF page index 13, exact population source line: 771 West Bengal           Purba Medinipur               3991037    334031     381404         387      333407       381404       387      715822        715198      204       125           14          0        0      343            4         5          0        0        0       9    208       130        14           0        0      352      40.91   17.92   0.09     0.05   0.04   0.02      244    0     0",
+      "PDF page index 13, exact population source line: 774 West Bengal           South 24 Parganas             6913044    331725     690356        2411      327805       690356      2411     1024492       1020572      714       139           12          0        0      865       234           60          4        0        0     298    948       199        16           0        0     1163      18.49   14.76   0.17     0.11   0.03   0.02     1086    0     0",
+      "PDF page index 13, exact population source line: 775 West Bengal           Uttar Dinajpur                6842020    241437     198073         420      240517       198073       420      439930        439010      186           50           3        0        0      239            4         0          0        0        0       4    190           50         3        0        0      243      21.81    6.42   0.04     0.06   0.01   0.01      240    0     0",
+      "8 map units use the Census 2011 population as the rate denominator because their NCVBDC population failed the check (field api_basis_2025; flags_2025)."
+     ]
+    }
+   }
+  }
+ }
+}
