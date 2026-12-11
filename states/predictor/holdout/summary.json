@@ -1,0 +1,24 @@
+{
+  "selected": "B0",
+  "differences_vs_B0": {
+    "B1": {
+      "mean_rho_minus_B0": -0.01583717898417105,
+      "ci95": [
+        -0.04556109891639136,
+        0.017376920106138786
+      ],
+      "resamples_used": 1996,
+      "state_steps": 8
+    },
+    "M1": {
+      "mean_rho_minus_B0": -0.06653957702818372,
+      "ci95": [
+        -0.11132016124463028,
+        -0.024212769870973126
+      ],
+      "resamples_used": 1996,
+      "state_steps": 8
+    }
+  },
+  "claim": "B0 was selected in development: the predictor makes no claim over last year's rate."
+}

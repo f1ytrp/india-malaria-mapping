@@ -1,0 +1,12 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>NDMI_fuzzy</Description>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">0.43894177675247</MDI>
+      <MDI key="STATISTICS_MAXIMUM">0.67803370952606</MDI>
+      <MDI key="STATISTICS_MEAN">0.53771691581979</MDI>
+      <MDI key="STATISTICS_STDDEV">0.035798766184667</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">40.69</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

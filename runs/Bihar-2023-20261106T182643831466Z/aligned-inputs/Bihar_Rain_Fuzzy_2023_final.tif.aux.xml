@@ -1,0 +1,12 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>Rain_fuzzy</Description>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">0.36084897534053</MDI>
+      <MDI key="STATISTICS_MAXIMUM">1</MDI>
+      <MDI key="STATISTICS_MEAN">0.61597030544793</MDI>
+      <MDI key="STATISTICS_STDDEV">0.16232775295683</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">53.22</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

@@ -1,0 +1,93 @@
+{
+  "written_utc": "2026-12-09T13:20:52Z",
+  "command": "'C:\\PROGRA~1\\QGIS34~1.15\\bin\\python3.exe' -m scripts.area --state Rajasthan --out 'C:\\Temp\\area6\\Rajasthan'",
+  "git_commit": null,
+  "git_tree_dirty": null,
+  "git_error": "[WinError 2] The system cannot find the file specified",
+  "area": {
+    "state": "Rajasthan",
+    "key": "Rajasthan",
+    "box": [
+      7730,
+      2562,
+      8720,
+      3368
+    ],
+    "district": null,
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "method_references": [
+    "docs/methods/malaria_method_v2.md",
+    "docs/predictor/FORECAST.md",
+    "docs/predictor/OUTLOOK.md"
+  ],
+  "code_sha256": {
+    "scripts\\area\\__init__.py": "dfd4f5e1501809d641f9e8f97f3b94f0bb9088a00c3586dc785e9a4e2f538a84",
+    "scripts\\area\\__main__.py": "df93936079ad3e7b66a18d56ff5be16419162ae856aa827af7348229e598f206",
+    "scripts\\area\\forecast.py": "59018337125b63d4e7db304c053a9938ce0c5f430eef4e69872e6e4dd65f23d6",
+    "scripts\\area\\gee_script.py": "5cfcff83ecedcef375ff527b5b771ce46015f88e3178196e7afbd87b1311efa3",
+    "scripts\\area\\pack.py": "dee7d5e165f0f7c35834e4abb3f64e2dc5c63a829bff7a04c268b09242e4317c",
+    "scripts\\area\\render.py": "cb9c3e62679e3b484e0645d0558ab4c661eb0febf42b3084f2e5a3993f0f0d2c",
+    "scripts\\area\\report.py": "cc124b2c0edecbb0f1c3542f984b8511e7c1d55a6188a7c4ada102c30c108e0c",
+    "scripts\\area\\resolve.py": "a22cafa90f17efe237359847dd121efa7dc6a2e41f36f10026214ff36b4ca465",
+    "scripts\\area\\score.py": "daeccb767c44ea1646d702442ad2f6db43c390f41f500c6e3f6c07b3ad38630a",
+    "scripts\\gee\\export_raw_layers.js": "139f990130e50c3705d86f21b84d662bd8a597cda0e571cf86d90b6d9dc7866b",
+    "scripts\\gee\\fuzzy.py": "de5a108a3e74d1c43da2264a2dae12161351378738939e968e65c47d56a90c4e",
+    "scripts\\pilot\\core.py": "4de8ecab00956c54ac1462837b09dd7c39038b9241417a72024f23e15a786418",
+    "scripts\\v2\\habitat.py": "94e69575eb4a663280a76322d4260fb1f214a09f18a8a7406bebc32cbbc9d2e1",
+    "scripts\\v2\\inputs.py": "5fc327688f199f76ecad3e8391652a737d83aa4901cd447cf4f0c27e926d33ce",
+    "scripts\\v2\\outlook.py": "330a52772b9e0bd69c8f694e3a48a6ed43ae923ebcd77476095a1adb7bc36362",
+    "scripts\\v2\\streams.py": "09458cc9a3775590925a5847ff283cba90d8f41cbf6d515367947130ce90a543"
+  },
+  "inputs_sha256": {
+    "data\\boundaries\\india-districts\\output.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "data\\boundaries\\india-districts\\output.dbf": "bf33bd60790c7fb2a1785bdc32f92fa06fe9478b7560eabf001fd1f459b670a0",
+    "data\\boundaries\\india-districts\\output.prj": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+    "data\\boundaries\\india-districts\\output.shp": "7e99995611861dcfef4fbb088448c3f7b89881fdb21d783895a2bfc2c6481484",
+    "data\\boundaries\\india-districts\\output.shx": "6e8eb5d5768fcd1970de5b25769ec56e1efc87209394b970e2b150b327369dc3",
+    "data\\predictor\\forecast_2026\\forecast_2026.csv": "b9337d693f77e61f627b58f3ef54b90d3c3e55de18fb66c2f1b52db3321fc82f",
+    "data\\predictor\\forecast_2026\\forecast_2026_excluded.csv": "d81817bbbf24af158b17d9e13a996d3d9dc0359ef6c9ec02cf10dfa4d05dfa9c",
+    "exports\\gee-exports\\Rajasthan\\Rajasthan_v2_hydro-0000000000-0000000000.tif": "c6796aa402b4af18b1bc4a8941d67db88e9656f30605dafa47fd91fd92d07c71",
+    "exports\\gee-exports\\Rajasthan\\Rajasthan_v2_hydro-0000000000-0000008192.tif": "29a5e6634d34b3e7763b889294b5d69c17c551ce1bf6953656a2d5e489cf20a0",
+    "exports\\gee-exports\\Rajasthan\\Rajasthan_v2_hydro-0000008192-0000000000.tif": "6a9f1701362bfa6e145d2a0681adbacef6ae6707902c517aade10b95aa926a7a",
+    "exports\\gee-exports\\Rajasthan\\Rajasthan_v2_hydro-0000008192-0000008192.tif": "d92836495fca59398130f270c7bf6a410203c61a29df5f692de20e6e7e37b838",
+    "exports\\gee-exports\\Rajasthan\\Rajasthan_v2_land.tif": "8ff65111cd398697986b727e61689f125b5ca839d1d93949a77823e5323e8fc1",
+    "exports\\gee-exports\\Rajasthan\\Rajasthan_v2_monthly_2022.tif": "cfece091592e15afdbeebba28bd88f4e9586bf91281bf09b78dfe641ef9453e3",
+    "exports\\gee-exports\\Rajasthan\\Rajasthan_v2_monthly_2023.tif": "fac3d760750c8911cf5bf3a1f84acbb3d0190878fd32e2cabde1adb88f9910d2",
+    "exports\\gee-exports\\Rajasthan\\Rajasthan_v2_monthly_2024.tif": "d261f95d47a6f0810737c179ac428b660595470440109a7e109d8f644dea014e",
+    "exports\\gee-exports\\Rajasthan\\Rajasthan_v2_monthly_2025.tif": "69bc71fa72b383bbdbed7a958b3f34475a58a4b10e1e2091041f252ec8e91470"
+  },
+  "outputs_sha256": {
+    "area_districts.csv": "64e8114f30bf971828f0d75f9917e42e45fe336aea31e47d9fc95955034238a8",
+    "map.pdf": "51e6274789480cf272162210439604fb2a026f803f48e73b25285095df2dffda",
+    "map.png": "9684d274e41ecc5532aa9b472ade20941fb753bdbc926ab65b60ba4d3f011b30",
+    "outlook\\expected-score.tif": "95669f3ae156c8784c1df4b2e730422f24b44f65afbf9017ad9cb08b22ef132c",
+    "outlook\\score-spread.tif": "e2c14c9bfbc948782962dc81ddfc4d4ea207f554deb348b36d00da187a478305",
+    "README.md": "8043ef0c02a8c204a4257c75b002087414f6bd4588706ea45f558acc0cb48c5a",
+    "scores\\2022\\checks.json": "9aebafd76d6d30b7c3ac30342beed2fc0c117cc0058681a22bc7a8325ad80c56",
+    "scores\\2022\\climate_filled_mask.tif": "3eb0a5bb0ca314e9ddb37ce969567a090a316d30b275a29c8a4d9abd902d1036",
+    "scores\\2022\\districts.csv": "482d012a829b35141b3886a6eae090d410a0f2cc3f994ebd49ad1eb6ec078d48",
+    "scores\\2022\\preview.png": "5edaa76be2f6a863801cc1533bde32faa18e721d504eb53f84e42c3102d5b33f",
+    "scores\\2022\\v2h.tif": "c3f1160d4a1624a7838988b54fd9c3cb742563a768494be0d6f6fae343d72c1c",
+    "scores\\2023\\checks.json": "d381882b3909fa6d8bf1deaf1d42a3eaa8adbc0a8e3e9bb309c549354e24debf",
+    "scores\\2023\\climate_filled_mask.tif": "3eb0a5bb0ca314e9ddb37ce969567a090a316d30b275a29c8a4d9abd902d1036",
+    "scores\\2023\\districts.csv": "6e27adc04efd38a6101b493221c76ae90d0582696d6df6592ce0df41079ad137",
+    "scores\\2023\\preview.png": "7c5c11a9cdcabadd1caa8f702a06a0db673c7c2e654a3ff0294ecbbe23a14438",
+    "scores\\2023\\v2h.tif": "89e59b79d008a59c884d437b524bb5637c05b99a2a255c02dd8a4e818aa016fc",
+    "scores\\2024\\checks.json": "d103f7dfd9d417e7f4f922d9a9dbb088d0659c06bc4b7df23058519e4baa971e",
+    "scores\\2024\\climate_filled_mask.tif": "3eb0a5bb0ca314e9ddb37ce969567a090a316d30b275a29c8a4d9abd902d1036",
+    "scores\\2024\\districts.csv": "0828056971baabc6623f024b455eec24b6cc8ee4af3609bc8ad853fdc7e09ff1",
+    "scores\\2024\\preview.png": "8fc40d6f5f393c5cf2e14a8e47e00a5064fbde0ed63b0865145a4fd55ed04db4",
+    "scores\\2024\\v2h.tif": "95c6a00d50944ce49c1c4d2f96fceb3ee97666162b8007b15890480342957df2",
+    "scores\\2025\\checks.json": "063ea9bc42d36106ebc2a85d79facf43ef13e2dd60ca90fbfb95bb950a7b5221",
+    "scores\\2025\\climate_filled_mask.tif": "3eb0a5bb0ca314e9ddb37ce969567a090a316d30b275a29c8a4d9abd902d1036",
+    "scores\\2025\\districts.csv": "e8922a0030b491dbb84454e7f6f985a964bfe849752f7490fe40b91c4deb568a",
+    "scores\\2025\\preview.png": "a0e3d0f8e35468f64555ec969b58e713773640f5267278ba7aca6bc8189b0339",
+    "scores\\2025\\v2h.tif": "fbbdf98ca28aedb2a4dc0de5d5acfb2fc8a5a62f5b5b5af180125593d1a26180"
+  }
+}

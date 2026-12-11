@@ -1,0 +1,590 @@
+{
+  "state": "Chhatisgarh",
+  "candidate": "V1 OLD",
+  "label": "Jharkhand weights, not justified for this state (version 1)",
+  "inputs": {
+    "static": {
+      "crs": "EPSG:4326",
+      "size": [
+        473,
+        715
+      ],
+      "geotransform": [
+        80.20158856619088,
+        0.008983152841195215,
+        0,
+        24.16468114281513,
+        0,
+        -0.008983152841195215
+      ],
+      "tiles": {
+        "exports\\gee-exports\\Chhattisgarh\\Chhattisgarh_raw_static.tif": [
+          0,
+          0,
+          473,
+          715
+        ]
+      },
+      "bands": {
+        "dist_occ50_m": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "dist_seas7_m": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "dist_seas1to6_m": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "frac_seas7": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "frac_seas1to6": {
+          "unit_tag": null,
+          "nodata_tag": null
+        }
+      }
+    },
+    "population": {
+      "crs": "EPSG:4326",
+      "size": [
+        4730,
+        7150
+      ],
+      "geotransform": [
+        80.20158856619088,
+        0.0008983152841195215,
+        0,
+        24.16468114281513,
+        0,
+        -0.0008983152841195215
+      ],
+      "tiles": {
+        "exports\\gee-exports\\Chhattisgarh\\Chhattisgarh_raw_population.tif": [
+          0,
+          0,
+          4730,
+          7150
+        ]
+      },
+      "bands": {
+        "pop2020_gp": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "pop_r2025a_2022": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "pop_r2025a_2023": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "pop_r2025a_2024": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "pop_r2025a_2025": {
+          "unit_tag": null,
+          "nodata_tag": null
+        }
+      }
+    },
+    "elevation": {
+      "crs": "EPSG:4326",
+      "size": [
+        15767,
+        23834
+      ],
+      "geotransform": [
+        80.20158856619089,
+        0.00026949458523585647,
+        0,
+        24.164770974343543,
+        0,
+        -0.00026949458523585647
+      ],
+      "tiles": {
+        "exports\\gee-exports\\Chhattisgarh\\Chhattisgarh_raw_elevation-0000000000-0000000000.tif": [
+          0,
+          0,
+          8192,
+          8192
+        ],
+        "exports\\gee-exports\\Chhattisgarh\\Chhattisgarh_raw_elevation-0000000000-0000008192.tif": [
+          8192,
+          0,
+          15767,
+          8192
+        ],
+        "exports\\gee-exports\\Chhattisgarh\\Chhattisgarh_raw_elevation-0000008192-0000000000.tif": [
+          0,
+          8192,
+          8192,
+          16384
+        ],
+        "exports\\gee-exports\\Chhattisgarh\\Chhattisgarh_raw_elevation-0000008192-0000008192.tif": [
+          8192,
+          8192,
+          15767,
+          16384
+        ],
+        "exports\\gee-exports\\Chhattisgarh\\Chhattisgarh_raw_elevation-0000016384-0000000000.tif": [
+          0,
+          16384,
+          8192,
+          23834
+        ],
+        "exports\\gee-exports\\Chhattisgarh\\Chhattisgarh_raw_elevation-0000016384-0000008192.tif": [
+          8192,
+          16384,
+          15767,
+          23834
+        ]
+      },
+      "bands": {
+        "elevation": {
+          "unit_tag": null,
+          "nodata_tag": null
+        }
+      }
+    },
+    "2022": {
+      "crs": "EPSG:4326",
+      "size": [
+        473,
+        715
+      ],
+      "geotransform": [
+        80.20158856619088,
+        0.008983152841195215,
+        0,
+        24.16468114281513,
+        0,
+        -0.008983152841195215
+      ],
+      "tiles": {
+        "exports\\gee-exports\\Chhattisgarh\\Chhattisgarh_raw_2022.tif": [
+          0,
+          0,
+          473,
+          715
+        ]
+      },
+      "bands": {
+        "rain_cal_mm": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "rain_jjas_mm": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstday_cal_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstday_jjas_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndvi_modis_cal": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndvi_modis_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndvi_s2_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndmi_modis_cal": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndmi_modis_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndmi_s2_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "dist_mndwi_jjas_m": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstnight_cal_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstnight_jjas_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "t2m_cal_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "t2m_jjas_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        }
+      }
+    },
+    "2023": {
+      "crs": "EPSG:4326",
+      "size": [
+        473,
+        715
+      ],
+      "geotransform": [
+        80.20158856619088,
+        0.008983152841195215,
+        0,
+        24.16468114281513,
+        0,
+        -0.008983152841195215
+      ],
+      "tiles": {
+        "exports\\gee-exports\\Chhattisgarh\\Chhattisgarh_raw_2023.tif": [
+          0,
+          0,
+          473,
+          715
+        ]
+      },
+      "bands": {
+        "rain_cal_mm": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "rain_jjas_mm": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstday_cal_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstday_jjas_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndvi_modis_cal": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndvi_modis_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndvi_s2_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndmi_modis_cal": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndmi_modis_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndmi_s2_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "dist_mndwi_jjas_m": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstnight_cal_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstnight_jjas_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "t2m_cal_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "t2m_jjas_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        }
+      }
+    },
+    "2024": {
+      "crs": "EPSG:4326",
+      "size": [
+        473,
+        715
+      ],
+      "geotransform": [
+        80.20158856619088,
+        0.008983152841195215,
+        0,
+        24.16468114281513,
+        0,
+        -0.008983152841195215
+      ],
+      "tiles": {
+        "exports\\gee-exports\\Chhattisgarh\\Chhattisgarh_raw_2024.tif": [
+          0,
+          0,
+          473,
+          715
+        ]
+      },
+      "bands": {
+        "rain_cal_mm": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "rain_jjas_mm": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstday_cal_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstday_jjas_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndvi_modis_cal": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndvi_modis_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndvi_s2_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndmi_modis_cal": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndmi_modis_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndmi_s2_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "dist_mndwi_jjas_m": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstnight_cal_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstnight_jjas_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "t2m_cal_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "t2m_jjas_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        }
+      }
+    },
+    "2025": {
+      "crs": "EPSG:4326",
+      "size": [
+        473,
+        715
+      ],
+      "geotransform": [
+        80.20158856619088,
+        0.008983152841195215,
+        0,
+        24.16468114281513,
+        0,
+        -0.008983152841195215
+      ],
+      "tiles": {
+        "exports\\gee-exports\\Chhattisgarh\\Chhattisgarh_raw_2025.tif": [
+          0,
+          0,
+          473,
+          715
+        ]
+      },
+      "bands": {
+        "rain_cal_mm": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "rain_jjas_mm": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstday_cal_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstday_jjas_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndvi_modis_cal": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndvi_modis_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndvi_s2_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndmi_modis_cal": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndmi_modis_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "ndmi_s2_jjas": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "dist_mndwi_jjas_m": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstnight_cal_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "lstnight_jjas_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "t2m_cal_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        },
+        "t2m_jjas_C": {
+          "unit_tag": null,
+          "nodata_tag": null
+        }
+      }
+    }
+  },
+  "years": {
+    "2022": {
+      "raster": "Chhattisgarh-2022-V1-OLD.tif",
+      "districts": 27,
+      "state_cells": 145791,
+      "valid_cells": 145717,
+      "districts_below_90_percent": [],
+      "input_nodata_cells_inside": {
+        "WaterDist": 0,
+        "PopDensity": 74,
+        "WaterProx_JRC": 0,
+        "Elevation": 0,
+        "SeasonalWater": 0,
+        "Rain": 0,
+        "Temperature": 0,
+        "NDVI": 0,
+        "NDMI": 0
+      },
+      "independent_sample_cells": 32,
+      "maximum_sample_error": 2.9119801014942936e-08,
+      "score_min": 0.23417212069034576,
+      "score_max": 0.7793148756027222,
+      "sha256": "d9a107d87446cf2fa384fa6b343753a04f7aa1fc3bd506ab61e79b7fe3652f4d"
+    },
+    "2023": {
+      "raster": "Chhattisgarh-2023-V1-OLD.tif",
+      "districts": 27,
+      "state_cells": 145791,
+      "valid_cells": 145717,
+      "districts_below_90_percent": [],
+      "input_nodata_cells_inside": {
+        "WaterDist": 0,
+        "PopDensity": 74,
+        "WaterProx_JRC": 0,
+        "Elevation": 0,
+        "SeasonalWater": 0,
+        "Rain": 0,
+        "Temperature": 0,
+        "NDVI": 0,
+        "NDMI": 0
+      },
+      "independent_sample_cells": 32,
+      "maximum_sample_error": 1.9956912011842576e-08,
+      "score_min": 0.24605132639408112,
+      "score_max": 0.7645884156227112,
+      "sha256": "f1de5abc424ca37f3ab75ad72a84465709143fb03d42492828413e10a1d3403c"
+    },
+    "2024": {
+      "raster": "Chhattisgarh-2024-V1-OLD.tif",
+      "districts": 27,
+      "state_cells": 145791,
+      "valid_cells": 145717,
+      "districts_below_90_percent": [],
+      "input_nodata_cells_inside": {
+        "WaterDist": 0,
+        "PopDensity": 74,
+        "WaterProx_JRC": 0,
+        "Elevation": 0,
+        "SeasonalWater": 0,
+        "Rain": 0,
+        "Temperature": 0,
+        "NDVI": 0,
+        "NDMI": 0
+      },
+      "independent_sample_cells": 32,
+      "maximum_sample_error": 2.9796711542573462e-08,
+      "score_min": 0.294952392578125,
+      "score_max": 0.7920461297035217,
+      "sha256": "4b85ab96702d114d068a8b178e810dfbca1f044a62f716a4668b273548b7dd83"
+    },
+    "2025": {
+      "raster": "Chhattisgarh-2025-V1-OLD.tif",
+      "districts": 27,
+      "state_cells": 145791,
+      "valid_cells": 145717,
+      "districts_below_90_percent": [],
+      "input_nodata_cells_inside": {
+        "WaterDist": 0,
+        "PopDensity": 74,
+        "WaterProx_JRC": 0,
+        "Elevation": 0,
+        "SeasonalWater": 0,
+        "Rain": 0,
+        "Temperature": 0,
+        "NDVI": 0,
+        "NDMI": 0
+      },
+      "independent_sample_cells": 32,
+      "maximum_sample_error": 2.905409213216359e-08,
+      "score_min": 0.3692522644996643,
+      "score_max": 0.7900903224945068,
+      "sha256": "3349f200d63414f12ae21d51f7015dea2802b8243d4014a86f7b7d4320c6dd55"
+    }
+  }
+}

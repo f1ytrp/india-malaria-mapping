@@ -1,0 +1,260 @@
+{
+  "slice": "JH-MODEL",
+  "state": "Jharkhand",
+  "disease": "malaria",
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "status": "built (scores only; no case data read)",
+  "built_utc": "2026-11-14T19:06:06Z",
+  "method_file": {
+    "path": "docs/methods/jharkhand_malaria_method.md",
+    "sha256": "50ceb6426cb581d28d1cfbf17dc52425efe2b7476094cef1c4c0821a7a969fca"
+  },
+  "git_head": "2870e7d8a1069c7d56e4ae5780d1be4f4c6e0776",
+  "software": {
+    "python": "3.14.8",
+    "gdal": "3130300",
+    "numpy": "2.5.4"
+  },
+  "grid": {
+    "crs": "EPSG:4326",
+    "width": 529,
+    "height": 386,
+    "geotransform": [
+      83.28280999072084,
+      0.008983152841195215,
+      0.0,
+      25.38638992921768,
+      0.0,
+      -0.008983152841195215
+    ]
+  },
+  "criteria": [
+    "Rain",
+    "WaterDist",
+    "Temperature",
+    "NDVI",
+    "NDMI",
+    "PopDensity",
+    "WaterProx_JRC",
+    "Elevation",
+    "SeasonalWater"
+  ],
+  "weights_4_decimals": {
+    "Rain": 0.1032,
+    "WaterDist": 0.0865,
+    "Temperature": 0.1509,
+    "NDVI": 0.162,
+    "NDMI": 0.162,
+    "PopDensity": 0.049,
+    "WaterProx_JRC": 0.0865,
+    "Elevation": 0.1509,
+    "SeasonalWater": 0.049
+  },
+  "ahp_consistency_ratio": 0.006637632302591883,
+  "candidates": {
+    "OLD": {
+      "Rain": [
+        "yearly",
+        "rain_jjas_mm",
+        "rain: linear 0-1500 mm"
+      ],
+      "WaterDist": [
+        "static",
+        "dist_occ50_m",
+        "distance: 1 - d / 4903 m"
+      ],
+      "Temperature": [
+        "yearly",
+        "lstday_cal_C",
+        "day LST: trapezoid 18/22/30/35 C"
+      ],
+      "NDVI": [
+        "yearly",
+        "ndvi_modis_cal",
+        "NDVI: linear 0.1-0.7"
+      ],
+      "NDMI": [
+        "yearly",
+        "ndmi_modis_cal",
+        "NDMI: linear -1 to 1"
+      ],
+      "PopDensity": [
+        "population",
+        "pop2020_gp",
+        "population: persons per cell / 2000"
+      ],
+      "WaterProx_JRC": [
+        "static",
+        "dist_occ50_m",
+        "distance: 1 - d / 5000 m"
+      ],
+      "Elevation": [
+        "elevation",
+        "elevation",
+        "elevation: 1 at <=100 m, 0 at >=800 m"
+      ],
+      "SeasonalWater": [
+        "static",
+        "frac_seas1to6",
+        "identity"
+      ]
+    },
+    "C+": {
+      "Rain": [
+        "yearly",
+        "rain_jjas_mm",
+        "rain: linear 0-1500 mm"
+      ],
+      "WaterDist": [
+        "static",
+        "dist_occ50_m",
+        "distance: 1 - d / 4903 m"
+      ],
+      "Temperature": [
+        "yearly",
+        "t2m_jjas_C",
+        "air temperature: trapezoid 18/24/28/32 C"
+      ],
+      "NDVI": [
+        "yearly",
+        "ndvi_modis_cal",
+        "NDVI: linear 0.1-0.7"
+      ],
+      "NDMI": [
+        "yearly",
+        "ndmi_modis_cal",
+        "NDMI: linear -1 to 1"
+      ],
+      "PopDensity": [
+        "population",
+        "pop_r2025a_{year}",
+        "population: persons per cell / 2000"
+      ],
+      "WaterProx_JRC": [
+        "static",
+        "dist_occ50_m",
+        "distance: 1 - d / 5000 m"
+      ],
+      "Elevation": [
+        "elevation",
+        "elevation",
+        "elevation: 1 at <=100 m, 0 at >=800 m"
+      ],
+      "SeasonalWater": [
+        "static",
+        "frac_seas1to6",
+        "identity"
+      ]
+    },
+    "C-": {
+      "Rain": [
+        "yearly",
+        "rain_jjas_mm",
+        "rain: linear 0-1500 mm"
+      ],
+      "WaterDist": [
+        "static",
+        "dist_occ50_m",
+        "distance: 1 - d / 4903 m"
+      ],
+      "Temperature": [
+        "yearly",
+        "t2m_jjas_C",
+        "air temperature: trapezoid 18/24/28/32 C"
+      ],
+      "NDVI": [
+        "yearly",
+        "ndvi_modis_cal",
+        "NDVI: linear 0.1-0.7"
+      ],
+      "NDMI": [
+        "yearly",
+        "ndmi_modis_cal",
+        "NDMI: linear -1 to 1"
+      ],
+      "PopDensity": [
+        "population",
+        "pop_r2025a_{year}",
+        "population reversed: 1 - persons per cell / 2000"
+      ],
+      "WaterProx_JRC": [
+        "static",
+        "dist_occ50_m",
+        "distance: 1 - d / 5000 m"
+      ],
+      "Elevation": [
+        "elevation",
+        "elevation",
+        "elevation: 1 at <=100 m, 0 at >=800 m"
+      ],
+      "SeasonalWater": [
+        "static",
+        "frac_seas1to6",
+        "identity"
+      ]
+    }
+  },
+  "grid_rules": {
+    "primary": {
+      "alignment": "block_mean",
+      "population_nan": "stays NaN"
+    },
+    "nearest": {
+      "alignment": "nearest",
+      "population_nan": "stays NaN"
+    },
+    "zero_fill": {
+      "alignment": "block_mean",
+      "population_nan": "0 persons where pop2020_gp has a value"
+    }
+  },
+  "primary_grid_rule": "primary",
+  "nodata_policy": "A cell needs a valid value in all nine criteria. NaN stays NaN. Cells outside the 24 Jharkhand polygons (cell-centre rule) are NoData.",
+  "zonal_method": "cell centres; district mean of valid cell scores; coverage = valid / inside",
+  "coverage_flag_below": 0.9,
+  "districts": 24,
+  "cells_inside_state": 87591,
+  "inputs": {
+    "exports/gee-exports/Jharkhand/Jharkhand_raw_2022.tif": "751c14a84e9beacf3fa8b1142fa74c4cdcc7d88603d8692ca6956eaf05dd7dee",
+    "exports/gee-exports/Jharkhand/Jharkhand_raw_2023.tif": "9602c33c682aff49e81112372d871ebb575a3d2e64ee4e2b4f92e64a44148db0",
+    "exports/gee-exports/Jharkhand/Jharkhand_raw_2024.tif": "c517c24feb9115ab360c60d4bedf569f51f46882bdca7ec80395d6740a1dbe2d",
+    "exports/gee-exports/Jharkhand/Jharkhand_raw_2025.tif": "45c1493c0c61c828d70f22c3b6235589c9936cf55712db2ed372fcab08baa7f1",
+    "exports/gee-exports/Jharkhand/Jharkhand_raw_elevation.tif": "0974d75e14c191e5a39823ea61dca8133f6274f506ea46c4e603de22c3960b06",
+    "exports/gee-exports/Jharkhand/Jharkhand_raw_population.tif": "bec1a0796ec292c4afcb40c75037147b7ae911a35138f6cb9a137ae4e9068a9b",
+    "exports/gee-exports/Jharkhand/Jharkhand_raw_static.tif": "1e6bb7486db16e89079d0ae80c7e3f9b35b6bf6d726c2d4f78b264de9509a4a8"
+  },
+  "boundary": {
+    "path": "data/boundaries/india-districts/output.shp",
+    "sha256": "7e99995611861dcfef4fbb088448c3f7b89881fdb21d783895a2bfc2c6481484"
+  },
+  "code": {
+    "scripts/pilot/jharkhand.py": "f78b8cccc3392b8731bada28ed4ff2b4aba307d56d1e71e9de2430022b8d1f18",
+    "scripts/pilot/core.py": "77ea9e80b4eeb2dfc307242c597ff6206f8691359b185718ff5e77928cf73f9f",
+    "scripts/gee/fuzzy.py": "ab9eb29c45691c60519560694927186c2c7eaff7b983be84e110175adfeb9de5",
+    "scripts/state_registry.py": "b0ab7e158da48a1330f5da1ec052345f6a552330cee3d60019fe5508c87363d7"
+  },
+  "outputs": {
+    "district_scores.csv": "370cc44d7273f5b3a55780ad854c611f3f46b1d1d2de0036c0640af4effd19f7",
+    "per_layer_district_means.csv": "8dc5fe96460fb25346c2cc87eabe84c1a5b696f51414fba11aeec78577d2c473",
+    "scores/Jharkhand_pilot_cminus_2022.tif": "543685ffb134919b63ff496854269d1dacd722ebff94ed73a7e96dc5e4ee0863",
+    "scores/Jharkhand_pilot_cminus_2023.tif": "ed8b91d79aad497698d520d6efae7c3ba07a94f21cbdbba64d522a80ba256a29",
+    "scores/Jharkhand_pilot_cminus_2024.tif": "edf300ed0c27f84bc8b9ae2c6e341a1ea59c5ed913075cee4a5345e41d522be9",
+    "scores/Jharkhand_pilot_cminus_2025.tif": "4c00693b73cbc29deb49b82557d85822d137a69fa018a07db1455368059bb808",
+    "scores/Jharkhand_pilot_cplus_2022.tif": "c816f47f51943e7452db9ae94b57a0573d52ad902973a238b0b3398fa6539c05",
+    "scores/Jharkhand_pilot_cplus_2023.tif": "efe211e34e3c2f917b1ea9ddac26a9de5fbc873c91fae355b88bdb88daad269c",
+    "scores/Jharkhand_pilot_cplus_2024.tif": "00df7942315ba8ed087f292773b700eee2ddd998df24bf4dca139594438dad52",
+    "scores/Jharkhand_pilot_cplus_2025.tif": "9cb7ce1951fed427053b153f994739e67316c957fbf9fea25d3be4bb2b1c5aa7",
+    "scores/Jharkhand_pilot_old_2022.tif": "abe84157f3162e2ff98fc70592ef4c7cc96ba507f9ff1c0bab8f6f5f5abc609b",
+    "scores/Jharkhand_pilot_old_2023.tif": "f0f22a1bf5fff26e9a7c6beb579bef83fc4caa941f83b60427f344361b31ca94",
+    "scores/Jharkhand_pilot_old_2024.tif": "51e3fa44a161b48aec5f35e2f5d512eb5a194647cacad96ee93296d231a14fce",
+    "scores/Jharkhand_pilot_old_2025.tif": "a2af2e99ff370159467e0a00047d77a68164ed908daa66ad42d6a9be6119e7c1",
+    "sensitivity/district_scores_nearest.csv": "651879ab4c7eb23274b616525cfecc2c175c56d49dd7b5459a99c0507975f61d",
+    "sensitivity/district_scores_zero_fill.csv": "acdca9578aadfd8667079925f4fdaa790f58788eb2889abb855cff541c7b45bb"
+  },
+  "limitation": "Relative environmental suitability. Not a case forecast. Not validated by this step."
+}

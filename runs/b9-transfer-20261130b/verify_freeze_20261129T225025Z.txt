@@ -1,0 +1,80 @@
+150 of 180 files checked (30 not present on this machine); selected V2-H; PASS
+45 text files match only after CRLF -> LF (Windows Git checkout); listed below
+export list of MadhyaPradesh taken from the record (no V2 export files on this machine)
+export list of Jharkhand taken from the record (no V2 export files on this machine)
+export list of Maharashtra taken from the record (no V2 export files on this machine)
+matches after CRLF -> LF: docs/methods/malaria_method_v2.md
+matches after CRLF -> LF: scripts/v2/select.py
+matches after CRLF -> LF: scripts/v2/habitat.py
+matches after CRLF -> LF: scripts/v2/streams.py
+matches after CRLF -> LF: scripts/v2/inputs.py
+matches after CRLF -> LF: scripts/pilot/evaluate.py
+matches after CRLF -> LF: maps/interactive/jharkhand-malaria-observations.geojson
+matches after CRLF -> LF: maps/interactive/madhya-pradesh-malaria-observations.geojson
+matches after CRLF -> LF: docs/planning/V2_PREFREEZE_DECISIONS.md
+matches after CRLF -> LF: scripts/v2/reference.py
+matches after CRLF -> LF: scripts/v2/publish_v2h.py
+matches after CRLF -> LF: scripts/v2/publish_reference.py
+matches after CRLF -> LF: maps/interactive/maharashtra-malaria-observations.geojson
+matches after CRLF -> LF: maps/interactive/karnataka-malaria-observations.geojson
+matches after CRLF -> LF: maps/interactive/kerala-malaria-observations.geojson
+matches after CRLF -> LF: maps/interactive/odisha-malaria-observations.geojson
+matches after CRLF -> LF: maps/interactive/chhattisgarh-malaria-observations.geojson
+matches after CRLF -> LF: runs/v2h-2026-11-29/MadhyaPradesh-2022/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/MadhyaPradesh-2023/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/MadhyaPradesh-2024/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/MadhyaPradesh-2025/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Jharkhand-2022/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Jharkhand-2023/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Jharkhand-2024/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Jharkhand-2025/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Maharashtra-2022/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Maharashtra-2023/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Maharashtra-2024/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Maharashtra-2025/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Karnataka-2022/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Karnataka-2023/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Karnataka-2024/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Karnataka-2025/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Kerala-2022/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Kerala-2023/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Kerala-2024/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Kerala-2025/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Odisha-2022/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Odisha-2023/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Odisha-2024/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Odisha-2025/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Chhattisgarh-2022/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Chhattisgarh-2023/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Chhattisgarh-2024/checks.json
+matches after CRLF -> LF: runs/v2h-2026-11-29/Chhattisgarh-2025/checks.json
+not present: runs/Jharkhand-malaria-pilot-20261114T190523456091Z/scores/Jharkhand_pilot_old_2022.tif
+not present: runs/Jharkhand-malaria-pilot-20261114T190523456091Z/scores/Jharkhand_pilot_old_2023.tif
+not present: runs/MadhyaPradesh-malaria-pilot-20261115T095405089855Z/scores/MadhyaPradesh_pilot_old_2022.tif
+not present: runs/MadhyaPradesh-malaria-pilot-20261115T095405089855Z/scores/MadhyaPradesh_pilot_old_2023.tif
+not present: exports/gee-exports/MadhyaPradesh/MadhyaPradesh_v2_extra.tif
+not present: exports/gee-exports/MadhyaPradesh/MadhyaPradesh_v2_hydro-0000000000-0000000000.tif
+not present: exports/gee-exports/MadhyaPradesh/MadhyaPradesh_v2_hydro-0000000000-0000008192.tif
+not present: exports/gee-exports/MadhyaPradesh/MadhyaPradesh_v2_land.tif
+not present: exports/gee-exports/MadhyaPradesh/MadhyaPradesh_v2_monthly_2022.tif
+not present: exports/gee-exports/MadhyaPradesh/MadhyaPradesh_v2_monthly_2023.tif
+not present: exports/gee-exports/MadhyaPradesh/MadhyaPradesh_v2_monthly_2024.tif
+not present: exports/gee-exports/MadhyaPradesh/MadhyaPradesh_v2_monthly_2025.tif
+not present: exports/gee-exports/MadhyaPradesh/MadhyaPradesh_v2_soil.tif
+not present: exports/gee-exports/Jharkhand/Jharkhand_v2_extra.tif
+not present: exports/gee-exports/Jharkhand/Jharkhand_v2_hydro.tif
+not present: exports/gee-exports/Jharkhand/Jharkhand_v2_land.tif
+not present: exports/gee-exports/Jharkhand/Jharkhand_v2_monthly_2022.tif
+not present: exports/gee-exports/Jharkhand/Jharkhand_v2_monthly_2023.tif
+not present: exports/gee-exports/Jharkhand/Jharkhand_v2_monthly_2024.tif
+not present: exports/gee-exports/Jharkhand/Jharkhand_v2_monthly_2025.tif
+not present: exports/gee-exports/Maharashtra/Maharashtra_v2_extra.tif
+not present: exports/gee-exports/Maharashtra/Maharashtra_v2_hydro-0000000000-0000000000.tif
+not present: exports/gee-exports/Maharashtra/Maharashtra_v2_hydro-0000000000-0000008192.tif
+not present: exports/gee-exports/Maharashtra/Maharashtra_v2_hydro-0000008192-0000000000.tif
+not present: exports/gee-exports/Maharashtra/Maharashtra_v2_hydro-0000008192-0000008192.tif
+not present: exports/gee-exports/Maharashtra/Maharashtra_v2_land.tif
+not present: exports/gee-exports/Maharashtra/Maharashtra_v2_monthly_2022.tif
+not present: exports/gee-exports/Maharashtra/Maharashtra_v2_monthly_2023.tif
+not present: exports/gee-exports/Maharashtra/Maharashtra_v2_monthly_2024.tif
+not present: exports/gee-exports/Maharashtra/Maharashtra_v2_monthly_2025.tif

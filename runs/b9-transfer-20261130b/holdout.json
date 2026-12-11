@@ -1,0 +1,491 @@
+{
+  "written_utc": "2026-11-29T22:50:25Z",
+  "protocol_written_utc": "2026-11-29T22:50:09Z",
+  "protocol_sha256": "ee1c067ad0a9c72017cac48d445e1ba1407c2308a126599b7fabb9ed29ae68ba",
+  "freeze_check": "150 of 180 files checked (30 not present on this machine); selected V2-H; PASS",
+  "plan": [
+    "Candidates: V1 (frozen Jharkhand OLD, scripts/v2/reference.py unchanged) and V2-H (selected in the V2 freeze record, scores of runs/v2h-2026-11-29 built under rule N1). No change to criteria, functions or weights.",
+    "District value: area-weighted (cos latitude) mean of each score on the common mask (cells where V1 and V2-H both have a value), as in scripts/v2/select.py. A district with less than 90% of its area in the common mask is left out and named. Map unit = one feature of the checked observation layer: a union map unit (crosswalk rule union_polygons; Chhattisgarh Raigarh + Baloda Bazar, user decision 22 November 2026) is one unit with one score over both polygons; its block is the 1 degree square of the union centroid.",
+    "Outcome: indigenous API = indigenous cases / population (thousands) used by the checked observation layer (D5 rules). A missing case count, a missing or unvalidated population, or a polygon without an observation feature gives no value: the district is left out and named, never set to 0. Also reported: total-case API.",
+    "Years: 2024 and 2025 are the transfer check. 2023 is context only (its values were seen before the freeze). Baseline: the previous year's indigenous API (2023 for 2024, 2024 for 2025, 2022 for 2023).",
+    "District set per state-year: districts with both scores, the outcome and the baseline. All statistics of that state-year use this one set.",
+    "Statistics per state-year: Spearman rho with a 95% percentile district bootstrap interval; partial rank correlation after the baseline; mean API of the top and bottom quarter of districts by score. A constant column gives \"not defined\", never 0.",
+    "Per state, over 2024 and 2025: mean rho of each score; differences \"V2-H minus V1\" and \"V2-H minus baseline\" (mean over the two years). 95% interval: paired block bootstrap, block = the 1 x 1 degree square that holds the district centroid, blocks resampled inside the state, a district keeps its two years together, 2000 resamples, seed 20261116. The plain district bootstrap is also reported.",
+    "Reading (method file 9.5, applied per state): \"better than V1 shown\" only if the mean difference is above 0 and its block interval is fully above 0; the same rule against the baseline. If a year has no rho, the mean is incomplete and no claim is made. All results are reported, weak or negative.",
+    "Exposure: the 2024 and 2025 values of both states were opened in the predictor hold-out run of 25 November 2026 (freeze record exposure statement), and 2022-2023 maps were seen in QGIS. This is a test fixed before it is run, with that exposure disclosed, not a blind test."
+  ],
+  "states": {
+    "Odisha": {
+      "years": {
+        "2023": {
+          "n": 29,
+          "V1": {
+            "rho": -0.6907254640396101,
+            "ci95": [
+              -0.8752855812817895,
+              -0.4239911815435698
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 0.11865862457862986,
+            "bottom_quarter_mean_api": 3.8465257130711232,
+            "quarter_size": 7,
+            "partial_given_baseline": {
+              "rho": -0.3872951351961253,
+              "ci95": [
+                -0.7258576322289179,
+                0.17493169915887463
+              ],
+              "resamples_used": 2000
+            }
+          },
+          "V2-H": {
+            "rho": 0.30668801809176705,
+            "ci95": [
+              -0.05742755252830714,
+              0.5819768963611184
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 2.450494250054072,
+            "bottom_quarter_mean_api": 0.1754499705541715,
+            "quarter_size": 7,
+            "partial_given_baseline": {
+              "rho": 0.46613987962936515,
+              "ci95": [
+                0.11584840511193598,
+                0.708542589717188
+              ],
+              "resamples_used": 2000
+            }
+          },
+          "baseline": {
+            "rho": 0.9382173740142781,
+            "ci95": [
+              0.8203227936937216,
+              0.9836602298782522
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 4.491515430970408,
+            "bottom_quarter_mean_api": 0.02122550787126046,
+            "quarter_size": 7
+          },
+          "total_case_api": {
+            "n": 29,
+            "V1": -0.6773399014778324,
+            "V2-H": 0.27586206896551724
+          },
+          "left_out": {
+            "Puri": "below 90% of its area in the common mask"
+          },
+          "no_observation_feature": [],
+          "role": "context (seen before the freeze)"
+        },
+        "2024": {
+          "n": 29,
+          "V1": {
+            "rho": -0.6825963840419971,
+            "ci95": [
+              -0.8646915435782601,
+              -0.3987602823368973
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 0.21640344839145226,
+            "bottom_quarter_mean_api": 5.702657117813871,
+            "quarter_size": 7,
+            "partial_given_baseline": {
+              "rho": 0.1894679853841588,
+              "ci95": [
+                -0.38665766135851876,
+                0.5575424115718847
+              ],
+              "resamples_used": 2000
+            }
+          },
+          "V2-H": {
+            "rho": 0.5076979962145636,
+            "ci95": [
+              0.15123746669428306,
+              0.7500680601246194
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 4.878013340561488,
+            "bottom_quarter_mean_api": 0.26333184482070743,
+            "quarter_size": 7,
+            "partial_given_baseline": {
+              "rho": -0.32280708157293536,
+              "ci95": [
+                -0.5931720171664757,
+                0.15938397062628876
+              ],
+              "resamples_used": 2000
+            }
+          },
+          "baseline": {
+            "rho": 0.9600886917960089,
+            "ci95": [
+              0.8757387248947941,
+              0.983679626090752
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 7.605679665581917,
+            "bottom_quarter_mean_api": 0.05005691619129189,
+            "quarter_size": 7
+          },
+          "total_case_api": {
+            "n": 29,
+            "V1": -0.6615763546798028,
+            "V2-H": 0.49655172413793097
+          },
+          "left_out": {
+            "Puri": "below 90% of its area in the common mask"
+          },
+          "no_observation_feature": [],
+          "role": "transfer check"
+        },
+        "2025": {
+          "n": 29,
+          "V1": {
+            "rho": -0.6724137931034482,
+            "ci95": [
+              -0.8561683549262532,
+              -0.371617448403909
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 0.15471470176784957,
+            "bottom_quarter_mean_api": 5.045230079846704,
+            "quarter_size": 7,
+            "partial_given_baseline": {
+              "rho": -0.25187284534852244,
+              "ci95": [
+                -0.6434407040746206,
+                0.2924607080059591
+              ],
+              "resamples_used": 2000
+            }
+          },
+          "V2-H": {
+            "rho": 0.2492610837438423,
+            "ci95": [
+              -0.06854655690553886,
+              0.5268569835763351
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 3.092789000152871,
+            "bottom_quarter_mean_api": 0.939112896930627,
+            "quarter_size": 7,
+            "partial_given_baseline": {
+              "rho": 0.33043500399102055,
+              "ci95": [
+                -0.11266172869731,
+                0.611513097910155
+              ],
+              "resamples_used": 2000
+            }
+          },
+          "baseline": {
+            "rho": 0.9478999948731881,
+            "ci95": [
+              0.841475720981782,
+              0.9849977430154577
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 6.553550877610944,
+            "bottom_quarter_mean_api": 0.07968051549785712,
+            "quarter_size": 7
+          },
+          "total_case_api": {
+            "n": 29,
+            "V1": -0.6724137931034482,
+            "V2-H": 0.2492610837438423
+          },
+          "left_out": {
+            "Puri": "below 90% of its area in the common mask"
+          },
+          "no_observation_feature": [],
+          "role": "transfer check"
+        }
+      },
+      "transfer": {
+        "mean_rho": {
+          "V1": -0.6775050885727226,
+          "V2-H": 0.3784795399792029,
+          "baseline": 0.9539943433345985
+        },
+        "complete": true,
+        "v2h_minus_v1": 1.0559846285519257,
+        "v2h_minus_baseline": -0.5755148033553956,
+        "blocks": {
+          "count": 15,
+          "districts": 29
+        },
+        "block_bootstrap": {
+          "resamples_used": 2000,
+          "resamples_dropped": 0,
+          "v2h_minus_v1_ci95": [
+            0.6635900857524518,
+            1.3421810806136423
+          ],
+          "v2h_minus_baseline_ci95": [
+            -0.9455391706438847,
+            -0.27295835545763436
+          ]
+        },
+        "district_bootstrap": {
+          "resamples_used": 2000,
+          "resamples_dropped": 0,
+          "v2h_minus_v1_ci95": [
+            0.6480810684876036,
+            1.3664519764964893
+          ],
+          "v2h_minus_baseline_ci95": [
+            -0.8676261219623672,
+            -0.3170895650496244
+          ]
+        },
+        "better_than_v1": "shown (mean above 0 and block interval fully above 0)",
+        "better_than_baseline": "not shown"
+      }
+    },
+    "Chhattisgarh": {
+      "years": {
+        "2023": {
+          "n": 21,
+          "V1": {
+            "rho": 0.17272727272727273,
+            "ci95": [
+              -0.2556800283390141,
+              0.5756534847983815
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 7.719175025401897,
+            "bottom_quarter_mean_api": 0.14004317068259647,
+            "quarter_size": 5,
+            "partial_given_baseline": {
+              "rho": 0.1273587428726639,
+              "ci95": [
+                -0.3819644040705357,
+                0.5771238147897625
+              ],
+              "resamples_used": 1992
+            }
+          },
+          "V2-H": {
+            "rho": 0.8441558441558441,
+            "ci95": [
+              0.5539168141926248,
+              0.9581171630751594
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 10.540692669690742,
+            "bottom_quarter_mean_api": 0.07446961598104311,
+            "quarter_size": 5,
+            "partial_given_baseline": {
+              "rho": 0.45397467102137207,
+              "ci95": [
+                -0.0431220066646205,
+                0.800794205876715
+              ],
+              "resamples_used": 1992
+            }
+          },
+          "baseline": {
+            "rho": 0.974025974025974,
+            "ci95": [
+              0.8980392156862746,
+              0.9960475608487623
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 10.856740310309542,
+            "bottom_quarter_mean_api": 0.018317540277249602,
+            "quarter_size": 5
+          },
+          "total_case_api": {
+            "n": 21,
+            "V1": 0.1922077922077922,
+            "V2-H": 0.8402597402597403
+          },
+          "left_out": {
+            "Bastar": "no outcome value (missing count, or missing or unvalidated population)",
+            "Dakshin Bastar Dantewada": "no outcome value (missing count, or missing or unvalidated population)",
+            "Surguja": "no outcome value (missing count, or missing or unvalidated population)",
+            "Durg": "no outcome value (missing count, or missing or unvalidated population)",
+            "Raipur": "no outcome value (missing count, or missing or unvalidated population)"
+          },
+          "no_observation_feature": [],
+          "role": "context (seen before the freeze)"
+        },
+        "2024": {
+          "n": 21,
+          "V1": {
+            "rho": -0.025974025974025972,
+            "ci95": [
+              -0.513623998790993,
+              0.4577603143418467
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 6.727322432042074,
+            "bottom_quarter_mean_api": 5.102288203481455,
+            "quarter_size": 5,
+            "partial_given_baseline": {
+              "rho": 0.27220089841525197,
+              "ci95": [
+                -0.3933439479158698,
+                0.687227734087586
+              ],
+              "resamples_used": 1990
+            }
+          },
+          "V2-H": {
+            "rho": 0.8766233766233766,
+            "ci95": [
+              0.6858535815498207,
+              0.9500081699346407
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 13.076368971058264,
+            "bottom_quarter_mean_api": 0.06571109859718915,
+            "quarter_size": 5,
+            "partial_given_baseline": {
+              "rho": 0.19939578455438078,
+              "ci95": [
+                -0.3991660760960396,
+                0.6645775418043967
+              ],
+              "resamples_used": 1989
+            }
+          },
+          "baseline": {
+            "rho": 0.9532467532467532,
+            "ci95": [
+              0.8413826998689385,
+              0.9935166295216868
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 13.357576803000589,
+            "bottom_quarter_mean_api": 0.04247618270795792,
+            "quarter_size": 5
+          },
+          "total_case_api": {
+            "n": 21,
+            "V1": -0.01818181818181818,
+            "V2-H": 0.8701298701298701
+          },
+          "left_out": {
+            "Bastar": "no outcome value (missing count, or missing or unvalidated population)",
+            "Dakshin Bastar Dantewada": "no outcome value (missing count, or missing or unvalidated population)",
+            "Surguja": "no outcome value (missing count, or missing or unvalidated population)",
+            "Durg": "no outcome value (missing count, or missing or unvalidated population)",
+            "Raipur": "no outcome value (missing count, or missing or unvalidated population)"
+          },
+          "no_observation_feature": [],
+          "role": "transfer check"
+        },
+        "2025": {
+          "n": 21,
+          "V1": {
+            "rho": -0.2961038961038961,
+            "ci95": [
+              -0.6629670623209324,
+              0.1852718746700068
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 0.0953709768730219,
+            "bottom_quarter_mean_api": 4.887888263865209,
+            "quarter_size": 5,
+            "partial_given_baseline": {
+              "rho": -0.24488751776526313,
+              "ci95": [
+                -0.717135041802067,
+                0.3397062694465837
+              ],
+              "resamples_used": 1953
+            }
+          },
+          "V2-H": {
+            "rho": 0.7870129870129869,
+            "ci95": [
+              0.47056023328569785,
+              0.9240862505560689
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 13.494977300048154,
+            "bottom_quarter_mean_api": 0.017867484576356767,
+            "quarter_size": 5,
+            "partial_given_baseline": {
+              "rho": -0.05420717776226453,
+              "ci95": [
+                -0.43059819935430127,
+                0.5952543840638275
+              ],
+              "resamples_used": 1953
+            }
+          },
+          "baseline": {
+            "rho": 0.9831168831168832,
+            "ci95": [
+              0.9190045362913992,
+              0.9986945169712793
+            ],
+            "resamples_used": 2000,
+            "top_quarter_mean_api": 13.880636131024357,
+            "bottom_quarter_mean_api": 0.012801870142888156,
+            "quarter_size": 5
+          },
+          "total_case_api": {
+            "n": 21,
+            "V1": -0.23896103896103899,
+            "V2-H": 0.7766233766233767
+          },
+          "left_out": {
+            "Bastar": "no outcome value (missing count, or missing or unvalidated population)",
+            "Dakshin Bastar Dantewada": "no outcome value (missing count, or missing or unvalidated population)",
+            "Surguja": "no outcome value (missing count, or missing or unvalidated population)",
+            "Durg": "no outcome value (missing count, or missing or unvalidated population)",
+            "Raipur": "no outcome value (missing count, or missing or unvalidated population)"
+          },
+          "no_observation_feature": [],
+          "role": "transfer check"
+        }
+      },
+      "transfer": {
+        "mean_rho": {
+          "V1": -0.16103896103896104,
+          "V2-H": 0.8318181818181818,
+          "baseline": 0.9681818181818183
+        },
+        "complete": true,
+        "v2h_minus_v1": 0.9928571428571429,
+        "v2h_minus_baseline": -0.1363636363636364,
+        "blocks": {
+          "count": 13,
+          "districts": 21
+        },
+        "block_bootstrap": {
+          "resamples_used": 2000,
+          "resamples_dropped": 0,
+          "v2h_minus_v1_ci95": [
+            0.32062201752962183,
+            1.4836336327814825
+          ],
+          "v2h_minus_baseline_ci95": [
+            -0.30211908386609915,
+            -0.05026316663345945
+          ]
+        },
+        "district_bootstrap": {
+          "resamples_used": 2000,
+          "resamples_dropped": 0,
+          "v2h_minus_v1_ci95": [
+            0.4627702908836999,
+            1.43705627452509
+          ],
+          "v2h_minus_baseline_ci95": [
+            -0.33402759896592393,
+            -0.046495637426840694
+          ]
+        },
+        "better_than_v1": "shown (mean above 0 and block interval fully above 0)",
+        "better_than_baseline": "not shown"
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "written_utc": "2026-11-29T22:46:25Z",
+  "statement": "Written before any case value of Odisha or Chhattisgarh was read in this slice. This stage uses environmental rasters and boundaries only.",
+  "freeze_record": "docs/planning/checks/v2-freeze-2026-11-29/selection.json",
+  "freeze_check": "150 of 180 files checked (30 not present on this machine); selected V2-H; PASS",
+  "plan": [
+    "Candidates: V1 (frozen Jharkhand OLD, scripts/v2/reference.py unchanged) and V2-H (selected in the V2 freeze record, scores of runs/v2h-2026-11-29 built under rule N1). No change to criteria, functions or weights.",
+    "District value: area-weighted (cos latitude) mean of each score on the common mask (cells where V1 and V2-H both have a value), as in scripts/v2/select.py. A district with less than 90% of its area in the common mask is left out and named.",
+    "Outcome: indigenous API = indigenous cases / population (thousands) used by the checked observation layer (D5 rules). A missing case count, a missing or unvalidated population, or a polygon without an observation feature gives no value: the district is left out and named, never set to 0. Also reported: total-case API.",
+    "Years: 2024 and 2025 are the transfer check. 2023 is context only (its values were seen before the freeze). Baseline: the previous year's indigenous API (2023 for 2024, 2024 for 2025, 2022 for 2023).",
+    "District set per state-year: districts with both scores, the outcome and the baseline. All statistics of that state-year use this one set.",
+    "Statistics per state-year: Spearman rho with a 95% percentile district bootstrap interval; partial rank correlation after the baseline; mean API of the top and bottom quarter of districts by score. A constant column gives \"not defined\", never 0.",
+    "Per state, over 2024 and 2025: mean rho of each score; differences \"V2-H minus V1\" and \"V2-H minus baseline\" (mean over the two years). 95% interval: paired block bootstrap, block = the 1 x 1 degree square that holds the district centroid, blocks resampled inside the state, a district keeps its two years together, 2000 resamples, seed 20261116. The plain district bootstrap is also reported.",
+    "Reading (method file 9.5, applied per state): \"better than V1 shown\" only if the mean difference is above 0 and its block interval is fully above 0; the same rule against the baseline. If a year has no rho, the mean is incomplete and no claim is made. All results are reported, weak or negative.",
+    "Exposure: the 2024 and 2025 values of both states were opened in the predictor hold-out run of 25 November 2026 (freeze record exposure statement), and 2022-2023 maps were seen in QGIS. This is a test fixed before it is run, with that exposure disclosed, not a blind test."
+  ],
+  "candidates": [
+    "V1",
+    "V2-H"
+  ],
+  "selected": "V2-H",
+  "transfer_years": [
+    2024,
+    2025
+  ],
+  "context_years": [
+    2023
+  ],
+  "coverage_rule": 0.9,
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20261116,
+    "interval": "95% percentile"
+  },
+  "sha256": {
+    "runs/b9-v1-20261130/Odisha/Odisha-2023-V1-OLD.tif": "929f1dc288963daea92497882b25f5b23f4971dea32efae6114da574b8cd04d3",
+    "runs/v2h-2026-11-29/Odisha-2023/v2h.tif": "683e250d0a0bb27964ddfe9e2329a2604f750cf2c8d07e230d393ebbbfc32a90",
+    "runs/b9-v1-20261130/Odisha/Odisha-2024-V1-OLD.tif": "c5d0f920fdbafdd68938176480b7401e7d99180405a7e3bb63edef965ece3233",
+    "runs/v2h-2026-11-29/Odisha-2024/v2h.tif": "3dace2907826615a6b3b15ad6e0de37e59ece7d4a1c216a4962d8e25fd369bbb",
+    "runs/b9-v1-20261130/Odisha/Odisha-2025-V1-OLD.tif": "649fd0371e7458e67068c8a99eae48da661f3286a2f0fd0b8727c31145848dfd",
+    "runs/v2h-2026-11-29/Odisha-2025/v2h.tif": "d5fd77f2f23c1e185acf5ad9630eb9e5e10693f73ad0303346b386fc17bb585c",
+    "runs/b9-v1-20261130/Odisha/checks.json": "979081da889ec42584c81833156329b7999969cea1b571284567d077d4eb4bea",
+    "maps/interactive/odisha-malaria-observations.geojson": "1db90561a3329f9483cfc31a01eaf91892078fab21936a4e5a887853821405bd",
+    "runs/b9-v1-20261130/Chhattisgarh/Chhattisgarh-2023-V1-OLD.tif": "f1de5abc424ca37f3ab75ad72a84465709143fb03d42492828413e10a1d3403c",
+    "runs/v2h-2026-11-29/Chhattisgarh-2023/v2h.tif": "a460fe715dce1c97553ae93dbd687c6beee405a39f48536bdecdf2d08c143348",
+    "runs/b9-v1-20261130/Chhattisgarh/Chhattisgarh-2024-V1-OLD.tif": "4b85ab96702d114d068a8b178e810dfbca1f044a62f716a4668b273548b7dd83",
+    "runs/v2h-2026-11-29/Chhattisgarh-2024/v2h.tif": "3ab42a1eaf624726bf8ea82e77a63534ae0db33f61c54ffe68aab6621fb3f71f",
+    "runs/b9-v1-20261130/Chhattisgarh/Chhattisgarh-2025-V1-OLD.tif": "3349f200d63414f12ae21d51f7015dea2802b8243d4014a86f7b7d4320c6dd55",
+    "runs/v2h-2026-11-29/Chhattisgarh-2025/v2h.tif": "c68e30d28feeeb95de8654ac21142526531fded5e91fb9f7f409573ef2734f1f",
+    "runs/b9-v1-20261130/Chhattisgarh/checks.json": "2ef88f06c3246d4af7180aea4b4b391c060cdc9c68f10aefb8a47c0db133cc75",
+    "maps/interactive/chhattisgarh-malaria-observations.geojson": "b10af85a97cf4a2f60be858258c0c109d77d90fc2124f7391f6f339604d1fd91",
+    "district_values.csv (this folder)": "79f2e83c89d14616de435c297324e8d68c06b6ed9c06ad0df4a9882cadcc083d",
+    "blocks.csv (this folder)": "28c5679ffe67b3a295ec886f9257014e30de6e38e804d4dbeabc1218ce6e3222",
+    "scripts/v2/transfer.py": "234e3c84b285656007e9c6b048e8c4c1159c40ca7aeba0bb6007b2d9ae02331a",
+    "scripts/v2/transfer_reference.py": "ba0f4a90b67972089ba0ac61bb5a95d111b2e4bfb021c0df5863e9122b1ff81f",
+    "scripts/v2/reference.py": "89985897f55a48fcec1010c279acdecc66947af4bf93d9e3bed4dd8dc7be97aa",
+    "scripts/pilot/stats.py": "fc00bba4ddf97266138857ea581606e486de69681e99ecc147ce2e764697f761",
+    "scripts/pilot/core.py": "4de8ecab00956c54ac1462837b09dd7c39038b9241417a72024f23e15a786418",
+    "scripts/v2/select.py": "8a13c54887ff5a92205bc7d3e3034e16c6c216b5e3dc947faec26fc858bf8897",
+    "scripts/v2/verify_freeze.py": "243c83b5309d7e3dd652154986f10a97a28ea8b5e4f13abca74a9fe26255578d",
+    "data/boundaries/india-districts/output.shp": "7e99995611861dcfef4fbb088448c3f7b89881fdb21d783895a2bfc2c6481484",
+    "docs/planning/checks/v2-freeze-2026-11-29/selection.json": "6af25c3284ecbb33ae823f360997e7c65df50459c30adf692aef63634298909f"
+  }
+}

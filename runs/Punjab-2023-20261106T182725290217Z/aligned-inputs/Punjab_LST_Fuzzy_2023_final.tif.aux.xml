@@ -1,0 +1,12 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>LST_fuzzy</Description>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">0.55545454545454</MDI>
+      <MDI key="STATISTICS_MAXIMUM">1</MDI>
+      <MDI key="STATISTICS_MEAN">0.99933689671477</MDI>
+      <MDI key="STATISTICS_STDDEV">0.010845312332046</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">52.47</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

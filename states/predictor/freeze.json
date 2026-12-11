@@ -1,0 +1,64 @@
+{
+  "written_utc": "2026-11-25T22:25:28Z",
+  "selected": "B0",
+  "selection_written_utc": "2026-11-25T22:17:13Z",
+  "bootstrap": {
+    "seed": 20261126,
+    "resamples": 2000,
+    "blocks": "1 degree x 1 degree, resampled inside each state"
+  },
+  "holdout": {
+    "primary_states": [
+      "Maharashtra",
+      "Karnataka",
+      "Odisha",
+      "Chhattisgarh"
+    ],
+    "descriptive_states": [
+      "Kerala",
+      "Gujarat",
+      "Mizoram",
+      "Tripura"
+    ],
+    "steps": [
+      "2023->2024",
+      "2024->2025"
+    ]
+  },
+  "success_rule": "Selected candidate beats B0: mean over the primary state-steps of rho(selected) - rho(B0) is above 0 and its 95% paired block-bootstrap interval is fully above 0. If B0 is selected, no claim is made. All candidates and all negative results are reported.",
+  "hash_rule": "SHA-256 after replacing CRLF by LF",
+  "district_list_sha256": "a33187952d2de3b298a1079deed53d03b300010f22ac4e68e6226ea29289c5ac",
+  "files": {
+    "docs/planning/predictor/PREDICTOR_PLAN.md": "6d083b17824ac7fb20aa94760f55595c0fd81fa203c85168d86e33f0a7b710b6",
+    "docs/planning/predictor/P4_PROTOCOL.md": "c95a840ef14d80470c316a0b6b29be4ade0022fd374d8f88457943abf782a34d",
+    "docs/planning/predictor/DECISION_REQUEST.md": "451137669f95f6db268010e5fb700977221c15dc49fe6ed059d51bb3b87f4d0c",
+    "scripts/predictor/parse_older_states.py": "0a659049377dd81994f6ba1d8e0f7a30368a859b031c146c7fcf5a5edbd0e1e4",
+    "scripts/predictor/crosswalk_older.py": "c94271088741c0561b49b09ecc4f879a8bff9414b5599d9453d66e4bb06097c3",
+    "scripts/predictor/build_panel.py": "655ff0c3032d95357f913de4c51d8bbe9bc605ec9e072785e12fb19f6190c005",
+    "scripts/predictor/env_features.py": "46156294c2e590cc615d3f6fb54c1048f4f9ee100d84a630330668b45f00031c",
+    "scripts/predictor/metrics.py": "e26d058f215981142d41550193ffbd24c2f061415f6e60d1be41b2942dccda39",
+    "scripts/predictor/baselines.py": "d084ca4eab64d0c256e64e1d206500e6f56af78b6605d64ba508cbcedb970b2f",
+    "scripts/predictor/models.py": "22704563455833974c10856f0367cef7e47a1dac669b7cbc1344576502159b39",
+    "scripts/predictor/evaluate.py": "1f713a3628cf1279e11caa0b8750065c8cf76828975a49a7ba7d533b2f7c2041",
+    "scripts/predictor/freeze.py": "220b1eabcc530c413fc5fb52c88497271902e305450771cb4543330641e5f0ca",
+    "scripts/pilot/stats.py": "a6a6827827bc886625516c1e6f897e4e39a08d1a802d5f8a4dc376247ab12172",
+    "states/predictor/dev/penalty.json": "41a4e3e1938ee19540ef2ff2b661088e43421bd0bd9fc84160647bd15c44dd1c",
+    "states/predictor/dev/selection.json": "71f01d7b1a6a57e3c6954ce532a7041c307e1a22b804ca571f6b9640bf79d2e5",
+    "states/predictor/dev/results.csv": "bc0c4e02674ef675f3034c4639dacf8c3857a504c525d461e09c1031a48b4983",
+    "data/predictor/malaria_older_states.csv": "0d30f6f1690b7ea70a8eeb1e85014c0218b05bc02527491c947d34cbea99923f",
+    "data/predictor/crosswalk_older.csv": "ef8c33382b1a6d659d1c62550f2aef3acfd482d63118352467aae6d4af28e9eb",
+    "data/predictor/panel_dev.csv": "c2b662bbcc35dc40b7dca4a73d00e8fe16cf2c2693032038e45a0ec6dfffca2f",
+    "data/predictor/panel_exclusions.csv": "c4656f95edbc2d515a31d603be9938019e31420583e8d0d46ac7c03c21a8f1ee",
+    "data/predictor/env_features.csv": "44011a02cc4b3d562023ee67127302b9f12fbf71f26ad0a7e5bb4fa41f9b2a8b",
+    "data/boundaries/india-districts/output.shp": "1d5e5165552c995ed2b493f0077b9e5426d5f16dff9714fe6d8270625475f68c",
+    "data/boundaries/india-districts/output.dbf": "bf33bd60790c7fb2a1785bdc32f92fa06fe9478b7560eabf001fd1f459b670a0",
+    "data/observations/malaria_ncvbdc_2022_2024.csv": "e0c7041772f78f47a75189e353f3c740dece291974a2446e0b8699055fea7506",
+    "data/observations/malaria_ncvbdc_2025.csv": "fc47124c3e0eb8957c9c747ea72f1c080092bf9fcc4f90df18504c9a617d14fc",
+    "data/observations/crosswalk/crosswalk.csv": "6763ecd917bfb9e5d364ca5cced6ae90c72f19273495fba1d8fc2a2642951cdf",
+    "data/observations/crosswalk/population_check.csv": "135654ff8b91a8bf849238dfa488df997f405bc3ad7e094d2a39081c88250552"
+  },
+  "notes": [
+    "M2 and M3 need OLD scores of a hold-out state; where none exist they are not computed and the report says so.",
+    "The hold-out panel is built by a new script (not in this list) whose hash is written in the P6 run record."
+  ]
+}

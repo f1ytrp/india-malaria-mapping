@@ -1,0 +1,30 @@
+import pandas as pd
+from scipy.stats import spearmanr
+
+# load files
+suit = pd.read_csv(r"C:\Users\Samarth Lonar\Downloads\bio 4-2\Bio SOP v2\processed\results\UP_Suitability_ByDistrict.csv")
+mal  = pd.read_excel(r"C:\Users\Samarth Lonar\Downloads\bio 4-2\UP_Malaria_Consolidated.csv.xlsx")
+
+# clean names
+suit["District"] = suit["District"].astype(str).str.strip()
+mal["District"]  = mal["District"].astype(str).str.strip()
+
+# fix Kushinagar mismatch
+suit["District"] = suit["District"].replace("Kushi Nagar", "Kushinagar")
+
+# merge
+df = pd.merge(suit, mal, on="District", how="inner")
+print("Merged:", len(df))   # should be 75
+
+# compute correlations
+for year in [2022, 2023, 2024]:
+    s = df[f"Mean_Suitability_{year}"]
+    ir = df[f"IR_{year}"]
+    api = df[f"API_{year}"]
+
+    rho_ir, p_ir = spearmanr(s, ir)
+    rho_api, p_api = spearmanr(s, api)
+
+    print(f"\n{year}")
+    print(f"IR :  rho={rho_ir:.4f}, p={p_ir:.4f}")
+    print(f"API: rho={rho_api:.4f}, p={p_api:.4f}")

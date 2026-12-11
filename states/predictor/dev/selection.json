@@ -1,0 +1,19 @@
+{
+  "written_utc": "2026-11-25T22:17:13Z",
+  "protocol": "docs/planning/predictor/P4_PROTOCOL.md",
+  "penalty": {
+    "M1": 10.0,
+    "M2": 0.1,
+    "M3": 10.0
+  },
+  "common_state_steps": 8,
+  "mean_rho_common_leave_one_year_step_out": {
+    "B0": 0.6076667296492595,
+    "B1": 0.6371532876490369,
+    "M1": 0.5807924587107292,
+    "M2": 0.5773787216569042,
+    "M3": 0.5420955573934962
+  },
+  "chosen": "B0",
+  "rule": "highest mean rho; if the two best are within 0.05 the simpler wins (B0, B1, M1, M2, M3)"
+}

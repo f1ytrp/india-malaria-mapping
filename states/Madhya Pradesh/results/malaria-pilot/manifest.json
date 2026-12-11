@@ -1,0 +1,226 @@
+{
+  "slice": "MP-MODEL",
+  "state": "MadhyaPradesh",
+  "disease": "malaria",
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "version_note": "Jharkhand weights, not justified for Madhya Pradesh (version 1)",
+  "status": "built (scores only; no case data read)",
+  "built_utc": "2026-11-15T09:55:36Z",
+  "method_file": {
+    "path": "docs/methods/jharkhand_malaria_method.md",
+    "sha256": "50ceb6426cb581d28d1cfbf17dc52425efe2b7476094cef1c4c0821a7a969fca"
+  },
+  "git_head": "8661c8a132bb9af403932df24d23802d4850705f",
+  "software": {
+    "python": "3.14.8",
+    "gdal": "3130300",
+    "numpy": "2.5.4"
+  },
+  "grid": {
+    "crs": "EPSG:4326",
+    "width": 989,
+    "height": 658,
+    "geotransform": [
+      73.9852468000838,
+      0.008983152841195215,
+      0.0,
+      26.931492217903255,
+      0.0,
+      -0.008983152841195215
+    ]
+  },
+  "criteria": [
+    "Rain",
+    "WaterDist",
+    "Temperature",
+    "NDVI",
+    "NDMI",
+    "PopDensity",
+    "WaterProx_JRC",
+    "Elevation",
+    "SeasonalWater"
+  ],
+  "weights_4_decimals": {
+    "Rain": 0.1032,
+    "WaterDist": 0.0865,
+    "Temperature": 0.1509,
+    "NDVI": 0.162,
+    "NDMI": 0.162,
+    "PopDensity": 0.049,
+    "WaterProx_JRC": 0.0865,
+    "Elevation": 0.1509,
+    "SeasonalWater": 0.049
+  },
+  "ahp_consistency_ratio": 0.006637632302591883,
+  "candidates": {
+    "OLD": {
+      "Rain": [
+        "yearly",
+        "rain_jjas_mm",
+        "rain: linear 0-1500 mm"
+      ],
+      "WaterDist": [
+        "static",
+        "dist_occ50_m",
+        "distance: 1 - d / 4903 m"
+      ],
+      "Temperature": [
+        "yearly",
+        "lstday_cal_C",
+        "day LST: trapezoid 18/22/30/35 C"
+      ],
+      "NDVI": [
+        "yearly",
+        "ndvi_modis_cal",
+        "NDVI: linear 0.1-0.7"
+      ],
+      "NDMI": [
+        "yearly",
+        "ndmi_modis_cal",
+        "NDMI: linear -1 to 1"
+      ],
+      "PopDensity": [
+        "population",
+        "pop2020_gp",
+        "population: persons per cell / 2000"
+      ],
+      "WaterProx_JRC": [
+        "static",
+        "dist_occ50_m",
+        "distance: 1 - d / 5000 m"
+      ],
+      "Elevation": [
+        "elevation",
+        "elevation",
+        "elevation: 1 at <=100 m, 0 at >=800 m"
+      ],
+      "SeasonalWater": [
+        "static",
+        "frac_seas1to6",
+        "identity"
+      ]
+    },
+    "C+": {
+      "Rain": [
+        "yearly",
+        "rain_jjas_mm",
+        "rain: linear 0-1500 mm"
+      ],
+      "WaterDist": [
+        "static",
+        "dist_occ50_m",
+        "distance: 1 - d / 4903 m"
+      ],
+      "Temperature": [
+        "yearly",
+        "t2m_jjas_C",
+        "air temperature: trapezoid 18/24/28/32 C"
+      ],
+      "NDVI": [
+        "yearly",
+        "ndvi_modis_cal",
+        "NDVI: linear 0.1-0.7"
+      ],
+      "NDMI": [
+        "yearly",
+        "ndmi_modis_cal",
+        "NDMI: linear -1 to 1"
+      ],
+      "PopDensity": [
+        "population",
+        "pop_r2025a_{year}",
+        "population: persons per cell / 2000"
+      ],
+      "WaterProx_JRC": [
+        "static",
+        "dist_occ50_m",
+        "distance: 1 - d / 5000 m"
+      ],
+      "Elevation": [
+        "elevation",
+        "elevation",
+        "elevation: 1 at <=100 m, 0 at >=800 m"
+      ],
+      "SeasonalWater": [
+        "static",
+        "frac_seas1to6",
+        "identity"
+      ]
+    }
+  },
+  "grid_rules": {
+    "primary": {
+      "alignment": "block_mean",
+      "population_nan": "stays NaN"
+    },
+    "nearest": {
+      "alignment": "nearest",
+      "population_nan": "stays NaN"
+    },
+    "zero_fill": {
+      "alignment": "block_mean",
+      "population_nan": "0 persons where pop2020_gp has a value"
+    }
+  },
+  "primary_grid_rule": "primary",
+  "nodata_policy": "A cell needs a valid value in all nine criteria. NaN stays NaN. Cells outside the 50 Madhya Pradesh polygons (cell-centre rule) are NoData.",
+  "zonal_method": "cell centres; district mean of valid cell scores; coverage = valid / inside",
+  "coverage_flag_below": 0.9,
+  "districts": 50,
+  "cells_inside_state": 337839,
+  "inputs": {
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_2022.tif": "271d55698df27e4dd9650dca38f4b7eabdc6c81d7d064b473570d25501014550",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_2023.tif": "2615d87f39cd8d7adc95a2d051c46da8e327df8146d8e2f63d12a0994dd959e2",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_2024.tif": "c33bd9126e6c8b43d2d15d8cf6b0ea050256b3593ec7836eb73767524897a197",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_2025.tif": "420d38eae50aad1ffba0d4ef0fe695047db25ddfdd3dfa41bf0d967a2ea710c9",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000000000-0000000000.tif": "42b95191fff2880172a6b672a51308ff21a8d9857231a4219373d9fe29156f95",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000000000-0000008192.tif": "ed8eae13eb4c34a7c3bf0eac1473e615b734f87ba584b9a0fcf55a7bacb68886",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000000000-0000016384.tif": "364dfdd4b5f9535573ec16ebecca7887fa55d3556666ce2e28df379cafbad9ea",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000000000-0000024576.tif": "518aefcf773ea6118863ac85ce578a0b72294fa60ccb8bc3ac195e7d156dd3af",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000000000-0000032768.tif": "abe54545243a9cff9d415b0af696bb7d7c257cc30c7bea7346cf1e816f9f4ea0",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000008192-0000000000.tif": "7baf812ae7b39b0eaf1fc8b68426acad0840306dbe300f9cd477edcf8c185f70",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000008192-0000008192.tif": "c55514fabf8e74ca2741b81f213dc67327fd44c163693b026574e3a62dcca86e",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000008192-0000016384.tif": "f4ca4b953dd4b2644699eb7301f06b05f5db9bab7a8dbebac48c4ea96f0c70a2",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000008192-0000024576.tif": "46dccb8f1a01865da76b04cb2290284799c48957a36f5c2cd0c2649800564c4f",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000008192-0000032768.tif": "6abff8f6d337b96b545e8174ed4d5d6015720b4c59b8500bb29dac2a05612481",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000016384-0000000000.tif": "a87f0c663c39e4587816282e5dab0ac018986d097232edb320fb747c5148beb7",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000016384-0000008192.tif": "9325e471064cac6e1b4b5f51c84469e0e3c2a2e1ea6ec7c13a268a55e767eb53",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000016384-0000016384.tif": "8aac7531d7a9d3b23452fd406c37ac83f50cff4c3677c4107376c9ef2dcf8b13",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000016384-0000024576.tif": "32669b04da79ed08dac069a5641120d77eadd07705350285010eb7cc49f62edf",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_elevation-0000016384-0000032768.tif": "65dccdf89de3137f6716f830b54c0075e6fd094e001f5f79f1cb0eca74e808bc",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_population-0000000000-0000000000.tif": "179ec81a4759c329de28d1e75850b32f9aa7fba4c1181f38986e0af61dd8a806",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_population-0000000000-0000008192.tif": "09c33b3cda92aa978a5d76c448ce69048d4196b2119331334668983166169eb1",
+    "exports/gee-exports/MadhyaPradesh/MadhyaPradesh_raw_static.tif": "73da80a4154700d5ab8ecb49c09d44c71af973d9d6e1f41cc0c7cdb6b78069a9"
+  },
+  "boundary": {
+    "path": "data/boundaries/india-districts/output.shp",
+    "sha256": "7e99995611861dcfef4fbb088448c3f7b89881fdb21d783895a2bfc2c6481484"
+  },
+  "code": {
+    "scripts/pilot/jharkhand.py": "cc0ee92c135ead821b09c99eda820352c25de12d10822cefbb8feef72bd481a0",
+    "scripts/pilot/core.py": "5fc5b1b916c670df24174534a890e42d966566294627bc0b1147b72e81c2fef0",
+    "scripts/gee/fuzzy.py": "ab9eb29c45691c60519560694927186c2c7eaff7b983be84e110175adfeb9de5",
+    "scripts/state_registry.py": "4fe6737512dad9c7e061138afab2036f5da5e5dcabf7c3b17895764580c0a2d9",
+    "scripts/pilot/madhya_pradesh.py": "d6ca0f7b8de1a0e3788368289d2031715cd2fe6b3044d83c4aa34d020a2c805c"
+  },
+  "outputs": {
+    "district_scores.csv": "ae1d76e9b9f5727d3d3b489819bc345b6021e9b4d520d21374d9ec157e5c6aa8",
+    "per_layer_district_means.csv": "2d4a5daadbfff6770172b843a5edbdb11fff81effcb80531fb918486fe4c7d0c",
+    "scores/MadhyaPradesh_pilot_cplus_2022.tif": "8d6f410cb3cd22fc6f3d0bae964a31398cae70715c58ba4d4be6078aa64f036e",
+    "scores/MadhyaPradesh_pilot_cplus_2023.tif": "6916ca29f45c9e51262ad7d3f7bcbba27e7573fe8b98e23f7d3007983ce28302",
+    "scores/MadhyaPradesh_pilot_cplus_2024.tif": "96d8c05ac5180328ecd6a827bd14852b62c6ec07c915c19e6b27f3d4412e020c",
+    "scores/MadhyaPradesh_pilot_cplus_2025.tif": "5cf28cc2651a2fa7338bb5fa98b85027d52954de79531bae09d568192edaffcc",
+    "scores/MadhyaPradesh_pilot_old_2022.tif": "a2a71a24ea3bc859b6e9a01c4d29af79f069e42643d341eeabbe8d1e0672ae6a",
+    "scores/MadhyaPradesh_pilot_old_2023.tif": "17ede51d2c2b7720ec2a11b3014715cdcc220ba6cabce36c746184ad1fc496df",
+    "scores/MadhyaPradesh_pilot_old_2024.tif": "58db01524786a0da61fb7812a6f92e4d594d75f57116518e4e03a9d57a2b9fbd",
+    "scores/MadhyaPradesh_pilot_old_2025.tif": "4d93956e91033b51acafc227d5db04515aaee46434e7b66f9211eb22b88e41dc",
+    "sensitivity/district_scores_nearest.csv": "5be92e4a38006a1100514837618d65b3ef88566fba19021d8cfa02e52724faf5",
+    "sensitivity/district_scores_zero_fill.csv": "a4df51c67bac53da0373b4ad9ec90d6ed629651afe2e5ab34f8da7bab519c5d6"
+  },
+  "limitation": "Relative environmental suitability. Not a case forecast. Not validated by this step."
+}

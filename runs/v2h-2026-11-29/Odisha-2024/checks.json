@@ -1,0 +1,935 @@
+{
+  "started_utc": "2026-11-29T15:53:38.250427+00:00",
+  "state": "Odisha",
+  "year": 2024,
+  "method": "V2-H",
+  "method_history": "Environmental habitat prototype",
+  "stream_spacing": "WGS84 centre-to-centre spacing at each latitude-band centre",
+  "units_source": "scripts/gee/export_raw_layers.js",
+  "inputs": {
+    "land": {
+      "crs": "EPSG:4326",
+      "size": [
+        690,
+        542
+      ],
+      "geotransform": [
+        81.34244897702267,
+        0.008983152841195215,
+        0,
+        22.628562006970746,
+        0,
+        -0.008983152841195215
+      ],
+      "tiles": {
+        "exports/gee-exports/Odisha/Odisha_v2_land.tif": [
+          0,
+          0,
+          690,
+          542
+        ]
+      },
+      "bands": {
+        "frac_tree": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 0,
+          "cells_inside": 166872,
+          "missing_in_box": 70974,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "frac_cropland": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 0,
+          "cells_inside": 166872,
+          "missing_in_box": 70974,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "frac_builtup": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 0,
+          "cells_inside": 166872,
+          "missing_in_box": 70974,
+          "min": 0.0,
+          "max": 0.9836817979812622
+        },
+        "frac_water": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 0,
+          "cells_inside": 166872,
+          "missing_in_box": 70974,
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    },
+    "hydro": {
+      "crs": "EPSG:4326",
+      "size": [
+        8280,
+        6504
+      ],
+      "geotransform": [
+        81.34244897702267,
+        0.0007485960700996013,
+        0,
+        22.628562006970746,
+        0,
+        -0.0007485960700996013
+      ],
+      "tiles": {
+        "exports/gee-exports/Odisha/Odisha_v2_hydro-0000000000-0000000000.tif": [
+          0,
+          0,
+          8192,
+          6504
+        ],
+        "exports/gee-exports/Odisha/Odisha_v2_hydro-0000000000-0000008192.tif": [
+          8192,
+          0,
+          8280,
+          6504
+        ]
+      },
+      "bands": {
+        "upstream_area_km2": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 23727,
+          "cells_inside": 24029568,
+          "missing_in_box": 13557048,
+          "min": 0.007901581935584545,
+          "max": 135598.515625
+        }
+      }
+    },
+    "monthly": {
+      "crs": "EPSG:4326",
+      "size": [
+        690,
+        542
+      ],
+      "geotransform": [
+        81.34244897702267,
+        0.008983152841195215,
+        0,
+        22.628562006970746,
+        0,
+        -0.008983152841195215
+      ],
+      "tiles": {
+        "exports/gee-exports/Odisha/Odisha_v2_monthly_2024.tif": [
+          0,
+          0,
+          690,
+          542
+        ]
+      },
+      "bands": {
+        "rain_mm_01": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 55,
+          "cells_inside": 166872,
+          "missing_in_box": 91538,
+          "min": 0.0,
+          "max": 30.29373550415039,
+          "filled_inside": 55,
+          "missing_after_fill_inside": 0,
+          "state_area_weighted_mean_mm": 12.010378912979405
+        },
+        "t2m_C_01": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 16.225967407226562,
+          "max": 24.81033706665039,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rh_pct_01": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 56.89313507080078,
+          "max": 80.9210433959961,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rain_mm_02": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 55,
+          "cells_inside": 166872,
+          "missing_in_box": 91538,
+          "min": 0.0,
+          "max": 82.3903579711914,
+          "filled_inside": 55,
+          "missing_after_fill_inside": 0,
+          "state_area_weighted_mean_mm": 22.210465814309366
+        },
+        "t2m_C_02": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 19.2733097076416,
+          "max": 27.740198135375977,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rh_pct_02": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 45.5147590637207,
+          "max": 81.2914810180664,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rain_mm_03": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 55,
+          "cells_inside": 166872,
+          "missing_in_box": 91538,
+          "min": 5.493847846984863,
+          "max": 123.41146850585938,
+          "filled_inside": 55,
+          "missing_after_fill_inside": 0,
+          "state_area_weighted_mean_mm": 41.04882996688202
+        },
+        "t2m_C_03": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 22.379905700683594,
+          "max": 30.38994026184082,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rh_pct_03": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 38.44570541381836,
+          "max": 80.87833404541016,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rain_mm_04": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 55,
+          "cells_inside": 166872,
+          "missing_in_box": 91538,
+          "min": 2.9277234077453613,
+          "max": 53.92816925048828,
+          "filled_inside": 55,
+          "missing_after_fill_inside": 0,
+          "state_area_weighted_mean_mm": 21.974143207536084
+        },
+        "t2m_C_04": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 25.989452362060547,
+          "max": 33.91025924682617,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rh_pct_04": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 30.330249786376953,
+          "max": 79.97340393066406,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rain_mm_05": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 55,
+          "cells_inside": 166872,
+          "missing_in_box": 91538,
+          "min": 4.656954288482666,
+          "max": 244.99061584472656,
+          "filled_inside": 55,
+          "missing_after_fill_inside": 0,
+          "state_area_weighted_mean_mm": 75.24057042886338
+        },
+        "t2m_C_05": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 25.015108108520508,
+          "max": 34.84531021118164,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rh_pct_05": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 31.745452880859375,
+          "max": 82.83589172363281,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rain_mm_06": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 55,
+          "cells_inside": 166872,
+          "missing_in_box": 91538,
+          "min": 74.78170013427734,
+          "max": 325.39776611328125,
+          "filled_inside": 55,
+          "missing_after_fill_inside": 0,
+          "state_area_weighted_mean_mm": 173.4977774967879
+        },
+        "t2m_C_06": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 23.497432708740234,
+          "max": 32.79931640625,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rh_pct_06": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 53.848384857177734,
+          "max": 84.51911926269531,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rain_mm_07": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 55,
+          "cells_inside": 166872,
+          "missing_in_box": 91538,
+          "min": 162.2546844482422,
+          "max": 614.5272827148438,
+          "filled_inside": 55,
+          "missing_after_fill_inside": 0,
+          "state_area_weighted_mean_mm": 282.24827580536794
+        },
+        "t2m_C_07": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 21.61565399169922,
+          "max": 28.98396873474121,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rh_pct_07": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 81.51455688476562,
+          "max": 93.9525146484375,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rain_mm_08": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 55,
+          "cells_inside": 166872,
+          "missing_in_box": 91538,
+          "min": 186.8499755859375,
+          "max": 906.595947265625,
+          "filled_inside": 55,
+          "missing_after_fill_inside": 0,
+          "state_area_weighted_mean_mm": 417.1837341125474
+        },
+        "t2m_C_08": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 22.026941299438477,
+          "max": 28.594030380249023,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rh_pct_08": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 80.1379623413086,
+          "max": 91.73700714111328,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rain_mm_09": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 55,
+          "cells_inside": 166872,
+          "missing_in_box": 91538,
+          "min": 142.95570373535156,
+          "max": 478.55023193359375,
+          "filled_inside": 55,
+          "missing_after_fill_inside": 0,
+          "state_area_weighted_mean_mm": 230.37429522301866
+        },
+        "t2m_C_09": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 21.622013092041016,
+          "max": 28.703256607055664,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rh_pct_09": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 80.18474578857422,
+          "max": 90.45853424072266,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rain_mm_10": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 55,
+          "cells_inside": 166872,
+          "missing_in_box": 91538,
+          "min": 8.12814998626709,
+          "max": 302.5030212402344,
+          "filled_inside": 55,
+          "missing_after_fill_inside": 0,
+          "state_area_weighted_mean_mm": 65.44966637418324
+        },
+        "t2m_C_10": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 21.489534378051758,
+          "max": 28.64744758605957,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rh_pct_10": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 74.05913543701172,
+          "max": 87.96441650390625,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rain_mm_11": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 55,
+          "cells_inside": 166872,
+          "missing_in_box": 91538,
+          "min": 0.0,
+          "max": 42.686622619628906,
+          "filled_inside": 55,
+          "missing_after_fill_inside": 0,
+          "state_area_weighted_mean_mm": 9.728598940018058
+        },
+        "t2m_C_11": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 18.493446350097656,
+          "max": 26.40907859802246,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rh_pct_11": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 55.805335998535156,
+          "max": 77.01345825195312,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rain_mm_12": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 55,
+          "cells_inside": 166872,
+          "missing_in_box": 91538,
+          "min": 0.0,
+          "max": 54.371883392333984,
+          "filled_inside": 55,
+          "missing_after_fill_inside": 0,
+          "state_area_weighted_mean_mm": 7.9432606935858345
+        },
+        "t2m_C_12": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 17.15900421142578,
+          "max": 25.219188690185547,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        },
+        "rh_pct_12": {
+          "unit_tag": null,
+          "nodata_tag": null,
+          "missing_inside": 2011,
+          "cells_inside": 166872,
+          "missing_in_box": 95902,
+          "min": 58.6610221862793,
+          "max": 82.2814712524414,
+          "filled_inside": 2011,
+          "missing_after_fill_inside": 0
+        }
+      }
+    }
+  },
+  "input_coverage_only": {
+    "boundary": "data/boundaries/india-districts/output.shp",
+    "cells_inside": 166872,
+    "cells_with_all_v2h_inputs": 166389,
+    "climate_filled_cells": 2011,
+    "required_hydro_subcells_per_cell": 144,
+    "districts": [
+      {
+        "objectid": 464,
+        "district": "Subarnapur",
+        "cells_inside": 2525,
+        "valid_cells": 2525,
+        "area_weight_inside": 2358.351761111664,
+        "valid_area_weight": 2358.351761111664,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 465,
+        "district": "Puri",
+        "cells_inside": 3812,
+        "valid_cells": 3657,
+        "area_weight_inside": 3584.950207525941,
+        "valid_area_weight": 3439.0472509071587,
+        "area_coverage": 0.9593012599414948,
+        "climate_filled_cells": 1111
+      },
+      {
+        "objectid": 466,
+        "district": "Anugul",
+        "cells_inside": 6936,
+        "valid_cells": 6936,
+        "area_weight_inside": 6475.899925468864,
+        "valid_area_weight": 6475.899925468864,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 467,
+        "district": "Debagarh",
+        "cells_inside": 3247,
+        "valid_cells": 3247,
+        "area_weight_inside": 3021.813958975148,
+        "valid_area_weight": 3021.813958975148,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 468,
+        "district": "Koraput",
+        "cells_inside": 8973,
+        "valid_cells": 8973,
+        "area_weight_inside": 8493.464935384294,
+        "valid_area_weight": 8493.464935384294,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 471,
+        "district": "Nabarangapur",
+        "cells_inside": 5762,
+        "valid_cells": 5762,
+        "area_weight_inside": 5428.724293738609,
+        "valid_area_weight": 5428.724293738609,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 472,
+        "district": "Bargarh",
+        "cells_inside": 6243,
+        "valid_cells": 6243,
+        "area_weight_inside": 5819.636221324859,
+        "valid_area_weight": 5819.636221324859,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 473,
+        "district": "Jagatsinghapur",
+        "cells_inside": 1865,
+        "valid_cells": 1800,
+        "area_weight_inside": 1750.0697784751683,
+        "valid_area_weight": 1689.0292837169777,
+        "area_coverage": 0.965121108021547,
+        "climate_filled_cells": 132
+      },
+      {
+        "objectid": 474,
+        "district": "Kandhamal",
+        "cells_inside": 8658,
+        "valid_cells": 8658,
+        "area_weight_inside": 8129.146251824051,
+        "valid_area_weight": 8129.146251824051,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 475,
+        "district": "Khordha",
+        "cells_inside": 3016,
+        "valid_cells": 3016,
+        "area_weight_inside": 2832.346438283613,
+        "valid_area_weight": 2832.346438283613,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 121
+      },
+      {
+        "objectid": 476,
+        "district": "Mayurbhanj",
+        "cells_inside": 11311,
+        "valid_cells": 11311,
+        "area_weight_inside": 10495.00149457705,
+        "valid_area_weight": 10495.00149457705,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 477,
+        "district": "Malkangiri",
+        "cells_inside": 6158,
+        "valid_cells": 6158,
+        "area_weight_inside": 5847.915534918317,
+        "valid_area_weight": 5847.915534918317,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 478,
+        "district": "Baleshwar",
+        "cells_inside": 3967,
+        "valid_cells": 3893,
+        "area_weight_inside": 3691.021412614272,
+        "valid_area_weight": 3622.166002885128,
+        "area_coverage": 0.9813451611269913,
+        "climate_filled_cells": 160
+      },
+      {
+        "objectid": 479,
+        "district": "Sambalpur",
+        "cells_inside": 7048,
+        "valid_cells": 7048,
+        "area_weight_inside": 6559.584883801112,
+        "valid_area_weight": 6559.584883801112,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 480,
+        "district": "Gajapati",
+        "cells_inside": 4332,
+        "valid_cells": 4332,
+        "area_weight_inside": 4091.6344553921754,
+        "valid_area_weight": 4091.6344553921754,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 481,
+        "district": "Dhenkanal",
+        "cells_inside": 4718,
+        "valid_cells": 4718,
+        "area_weight_inside": 4409.691347233707,
+        "valid_area_weight": 4409.691347233707,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 482,
+        "district": "Nayagarh",
+        "cells_inside": 4226,
+        "valid_cells": 4226,
+        "area_weight_inside": 3965.6333982867322,
+        "valid_area_weight": 3965.6333982867322,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 483,
+        "district": "Cuttack",
+        "cells_inside": 4021,
+        "valid_cells": 4021,
+        "area_weight_inside": 3767.5474066794877,
+        "valid_area_weight": 3767.5474066794877,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 484,
+        "district": "Jajapur",
+        "cells_inside": 3177,
+        "valid_cells": 3177,
+        "area_weight_inside": 2968.9179252188906,
+        "valid_area_weight": 2968.9179252188906,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 485,
+        "district": "Kalahandi",
+        "cells_inside": 8454,
+        "valid_cells": 8454,
+        "area_weight_inside": 7950.701991184365,
+        "valid_area_weight": 7950.701991184365,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 486,
+        "district": "Baudh",
+        "cells_inside": 3338,
+        "valid_cells": 3338,
+        "area_weight_inside": 3123.5803130735276,
+        "valid_area_weight": 3123.5803130735276,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 487,
+        "district": "Kendrapara",
+        "cells_inside": 2624,
+        "valid_cells": 2526,
+        "area_weight_inside": 2456.9561658681173,
+        "valid_area_weight": 2365.2327226046696,
+        "area_coverage": 0.9626678552358141,
+        "climate_filled_cells": 273
+      },
+      {
+        "objectid": 488,
+        "district": "Kendujhar",
+        "cells_inside": 8973,
+        "valid_cells": 8973,
+        "area_weight_inside": 8346.38795364484,
+        "valid_area_weight": 8346.38795364484,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 489,
+        "district": "Ganjam",
+        "cells_inside": 8968,
+        "valid_cells": 8932,
+        "area_weight_inside": 8446.811280862097,
+        "valid_area_weight": 8412.833951368775,
+        "area_coverage": 0.9959774963162366,
+        "climate_filled_cells": 187
+      },
+      {
+        "objectid": 490,
+        "district": "Sundargarh",
+        "cells_inside": 10535,
+        "valid_cells": 10535,
+        "area_weight_inside": 9762.266704465703,
+        "valid_area_weight": 9762.266704465703,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 491,
+        "district": "Bhadrak",
+        "cells_inside": 2643,
+        "valid_cells": 2588,
+        "area_weight_inside": 2467.670465662978,
+        "valid_area_weight": 2416.2869489062027,
+        "area_coverage": 0.9791773182555109,
+        "climate_filled_cells": 27
+      },
+      {
+        "objectid": 492,
+        "district": "Nuapada",
+        "cells_inside": 4142,
+        "valid_cells": 4142,
+        "area_weight_inside": 3880.484318089993,
+        "valid_area_weight": 3880.484318089993,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 493,
+        "district": "Rayagada",
+        "cells_inside": 7856,
+        "valid_cells": 7856,
+        "area_weight_inside": 7411.5945667455235,
+        "valid_area_weight": 7411.5945667455235,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 494,
+        "district": "Balangir",
+        "cells_inside": 7054,
+        "valid_cells": 7054,
+        "area_weight_inside": 6603.310722135387,
+        "valid_area_weight": 6603.310722135387,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      },
+      {
+        "objectid": 495,
+        "district": "Jharsuguda",
+        "cells_inside": 2290,
+        "valid_cells": 2290,
+        "area_weight_inside": 2126.1308199626174,
+        "valid_area_weight": 2126.1308199626174,
+        "area_coverage": 1.0,
+        "climate_filled_cells": 0
+      }
+    ]
+  },
+  "input_checks": "pass",
+  "climate_fill": {
+    "rule": "N1",
+    "cap_cells": 20,
+    "cells_filled_any_band": 2011,
+    "values_filled_temperature_bands": 24132,
+    "values_filled_humidity_bands": 24132,
+    "values_filled_rain_bands": 660,
+    "values_left_missing_rain_bands": 0,
+    "cells_left_missing_inside": 0
+  },
+  "stream_distance_geodesic": {
+    "10": {
+      "random_fine_cells": 1000,
+      "seed": 20261116,
+      "reference_within_1000m": 463,
+      "max_error_within_1000m": 0.6032464890329265,
+      "max_error_after_capping_at_1000m": 0.6032464890329265,
+      "cells_over_tolerance": 0,
+      "worst_cell": {
+        "row": 1137,
+        "column": 5038,
+        "latitude": 21.77703397723245,
+        "longitude": 85.11425027621951,
+        "edt_m": 985.858851531158,
+        "geodesic_m": 986.462098020191
+      },
+      "tolerance_m": 5,
+      "pass": true
+    },
+    "1": {
+      "random_fine_cells": 1000,
+      "seed": 20261116,
+      "reference_within_1000m": 957,
+      "max_error_within_1000m": 0.6110800307988029,
+      "max_error_after_capping_at_1000m": 0.6110800307988029,
+      "cells_over_tolerance": 0,
+      "worst_cell": {
+        "row": 4838,
+        "column": 1550,
+        "latitude": 19.006479921793826,
+        "longitude": 82.5031471837121,
+        "edt_m": 870.3373061272592,
+        "geodesic_m": 870.948386158058
+      },
+      "tolerance_m": 5,
+      "pass": true
+    }
+  },
+  "raster_check": {
+    "combined": {
+      "min": 0.0,
+      "max": 0.6262279748916626
+    },
+    "rural": {
+      "min": 0.0,
+      "max": 0.6262279748916626
+    },
+    "urban": {
+      "min": 0.0,
+      "max": 0.6208375096321106
+    }
+  },
+  "sample_score_check": {
+    "cells": 32,
+    "cells_with_climate_fill": 1,
+    "absolute_tolerance": 1e-06,
+    "errors": {
+      "combined": 1.4595266828454356e-08,
+      "rural": 1.4595266828454356e-08,
+      "urban": 3.601631701211083e-10,
+      "sensitivity_1km2": 1.5414336473895673e-12
+    },
+    "pass_check": true
+  },
+  "district_check": {
+    "districts": 30,
+    "maximum_mean_difference": 2.171484103641319e-10,
+    "below_90_percent": []
+  },
+  "status": "pass"
+}

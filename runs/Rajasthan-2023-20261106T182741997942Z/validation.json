@@ -1,0 +1,22 @@
+{
+  "state": "Rajasthan",
+  "year": 2023,
+  "matched_districts": 33,
+  "ir": {
+    "n": 33,
+    "rho": -0.4242728421681435,
+    "p": 0.01386318641325629
+  },
+  "api": {
+    "n": 33,
+    "rho": -0.40755602411581315,
+    "p": 0.018562576890193975
+  },
+  "aber_adjusted": {
+    "n": 33,
+    "rho": -0.43114973262032086,
+    "p": 0.01224372623560109
+  },
+  "excluded_ir_districts": [],
+  "limitation": "Associations with the supplied records; not independent predictive validation."
+}

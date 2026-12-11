@@ -1,0 +1,28 @@
+{
+  "state": "Punjab",
+  "year": 2023,
+  "disease": "malaria",
+  "backend": "QGIS",
+  "python": "3.14.8 (main, Oct  2 2026, 10:23:31) [GCC 16.2.1 20260810]",
+  "inputs": [
+    "states/Punjab/Punjab_Rain_Fuzzy_2023_final.tif",
+    "states/Punjab/Punjab_WaterDist_Fuzzy_2023_final.tif",
+    "states/Punjab/Punjab_LST_Fuzzy_2023_final.tif",
+    "states/Punjab/Punjab_NDVI_Fuzzy_2023_final.tif",
+    "states/Punjab/Punjab_NDMI_Fuzzy_2023_final.tif",
+    "states/Punjab/Punjab_PopDensity_Fuzzy_final.tif",
+    "states/Punjab/Punjab_WaterProx_JRC_Fuzzy_final.tif",
+    "states/Punjab/Punjab_Elevation_Fuzzy_final.tif",
+    "states/Punjab/Punjab_SeasonalWater_Fuzzy_final.tif",
+    "states/Punjab/PUNJAB_DISTRICTS.geojson"
+  ],
+  "government_workbook": "Punjab_gov.xlsx",
+  "grid_reference": "LST input extent, CRS, width and height",
+  "weight_precision": "4 decimal places, as in the existing raster formula",
+  "resampling": "exact nearest neighbor onto the LST grid; source overviews disabled",
+  "nodata_policy": "Every criterion must have a finite, valid input value",
+  "status": "completed",
+  "district_rows": 22,
+  "unmatched_districts": [],
+  "limitation": "A completed run is not independent scientific validation."
+}

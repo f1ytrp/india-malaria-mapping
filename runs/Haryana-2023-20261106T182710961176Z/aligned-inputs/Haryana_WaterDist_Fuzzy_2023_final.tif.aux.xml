@@ -1,0 +1,12 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>WaterDist_fuzzy</Description>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_MAXIMUM">1</MDI>
+      <MDI key="STATISTICS_MEAN">0.0045707128478677</MDI>
+      <MDI key="STATISTICS_STDDEV">0.051276003572256</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">40.69</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

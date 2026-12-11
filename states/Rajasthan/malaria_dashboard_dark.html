@@ -1,0 +1,234 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+.d{background:#0f1117;color:#e2e8f0;font-family:var(--font-sans);padding:1.25rem;border-radius:12px}
+.label{font-size:11px;color:#64748b;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}
+.mc{background:#1a1f2e;border-radius:8px;padding:12px 14px;border:0.5px solid #2d3748}
+.mv{font-size:22px;font-weight:500;color:#f1f5f9}
+.ms{font-size:11px;color:#475569;margin-top:3px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.card{background:#1a1f2e;border:0.5px solid #2d3748;border-radius:10px;padding:14px}
+.ctitle{font-size:12px;font-weight:500;color:#94a3b8;margin-bottom:10px}
+.leg{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px;font-size:11px;color:#64748b}
+.leg span{display:flex;align-items:center;gap:4px}
+.ld{width:9px;height:9px;border-radius:2px;flex-shrink:0}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{font-size:11px;font-weight:500;color:#64748b;text-align:left;padding:6px 8px;border-bottom:0.5px solid #2d3748}
+td{padding:7px 8px;border-bottom:0.5px solid #1e2536;color:#cbd5e1}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#1e2536}
+.badge{display:inline-block;padding:2px 7px;border-radius:99px;font-size:10px;font-weight:500}
+.bsig{background:#14532d;color:#86efac}
+.bns{background:#1e293b;color:#64748b}
+.bneg{background:#450a0a;color:#fca5a5}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tab{padding:4px 11px;border-radius:99px;font-size:11px;cursor:pointer;border:0.5px solid #2d3748;background:#1a1f2e;color:#64748b}
+.tab.active{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
+.wgrid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.wr{display:flex;align-items:center;gap:7px;font-size:11px}
+.wn{width:105px;color:#64748b;flex-shrink:0}
+.wbg{flex:1;height:5px;background:#2d3748;border-radius:3px;overflow:hidden}
+.wfill{height:100%;border-radius:3px}
+.wv{width:36px;text-align:right;color:#94a3b8;font-weight:500;flex-shrink:0}
+.scatter-wrap{position:relative;height:200px}
+.tcard{background:#1a1f2e;border:0.5px solid #2d3748;border-radius:10px;padding:14px;margin-bottom:14px}
+</style>
+
+<div class="d">
+
+<div style="margin-bottom:16px">
+  <div style="font-size:15px;font-weight:500;color:#f1f5f9;margin-bottom:2px">Malaria ecological suitability — North India</div>
+  <div style="font-size:11px;color:#475569">AHP-MCE validation results · 2023 · 5 states completed</div>
+</div>
+
+<div class="metrics">
+  <div class="mc"><div class="label">States done</div><div class="mv">5 <span style="font-size:13px;color:#475569">/ 8</span></div><div class="ms">planned</div></div>
+  <div class="mc"><div class="label">Best ρ (AHP)</div><div class="mv" style="color:#4ade80">+0.597</div><div class="ms">Uttarakhand *</div></div>
+  <div class="mc"><div class="label">Significant</div><div class="mv">2 <span style="font-size:13px;color:#475569">/ 5</span></div><div class="ms">p &lt; 0.05</div></div>
+  <div class="mc"><div class="label">Cases covered</div><div class="mv">11.3k</div><div class="ms">5 states, 2023</div></div>
+</div>
+
+<div class="grid2">
+  <div class="card">
+    <div class="ctitle">Spearman ρ — AHP vs optimised</div>
+    <div class="leg">
+      <span><span class="ld" style="background:#3b82f6"></span>AHP primary</span>
+      <span><span class="ld" style="background:#34d399"></span>Optimised</span>
+      <span><span class="ld" style="background:#f87171"></span>Negative</span>
+    </div>
+    <div style="position:relative;height:190px"><canvas id="rhoC" role="img" aria-label="Spearman rho comparison by state">UK 0.597/0.819, UP 0.289/0.385, BR 0.228/0.346, PB -0.243/0.252, HR -0.358/0.114</canvas></div>
+  </div>
+  <div class="card">
+    <div class="ctitle">p-value by state (AHP)</div>
+    <div class="leg">
+      <span><span class="ld" style="background:#22c55e"></span>p &lt; 0.05</span>
+      <span><span class="ld" style="background:#f59e0b"></span>p &lt; 0.10</span>
+      <span><span class="ld" style="background:#475569"></span>ns</span>
+    </div>
+    <div style="position:relative;height:190px"><canvas id="pC" role="img" aria-label="p-values by state">UK 0.031, UP 0.012, BR 0.169, PB 0.274, HR 0.097</canvas></div>
+  </div>
+</div>
+
+<div class="grid2">
+  <div class="card">
+    <div class="ctitle">Suitability score vs incidence rate (scatter)</div>
+    <div class="leg">
+      <span><span class="ld" style="background:#60a5fa"></span>Significant state</span>
+      <span><span class="ld" style="background:#94a3b8"></span>Non-significant</span>
+    </div>
+    <div style="position:relative;height:190px"><canvas id="scatterC" role="img" aria-label="Scatter plot of suitability vs incidence rate">Each point is a district coloured by state significance</canvas></div>
+  </div>
+  <div class="card">
+    <div class="ctitle">Cases in top quartile (Q4) vs total</div>
+    <div class="leg">
+      <span><span class="ld" style="background:#3b82f6"></span>In Q4</span>
+      <span><span class="ld" style="background:#334155"></span>Outside Q4</span>
+    </div>
+    <div style="position:relative;height:190px"><canvas id="q4C" role="img" aria-label="Cases in top suitability quartile">UK 91.7%, BR 36%, PB 20.5%, HR 10.6%</canvas></div>
+  </div>
+</div>
+
+<div class="tcard">
+  <div class="ctitle" style="margin-bottom:12px">Results summary</div>
+  <table>
+    <thead><tr>
+      <th>State</th><th>n</th><th>Cases</th>
+      <th>ρ AHP</th><th>p-value</th><th>Sig</th>
+      <th>ρ Opt</th><th>Q4 %</th><th>Profile</th>
+    </tr></thead>
+    <tbody>
+      <tr><td>Uttarakhand</td><td>13</td><td>24</td><td style="color:#4ade80">+0.597</td><td>0.031</td><td><span class="badge bsig">*</span></td><td>+0.819</td><td>91.7%</td><td>Mountain / elevation</td></tr>
+      <tr><td>UP (v2)</td><td>75</td><td>9,918</td><td style="color:#4ade80">+0.289</td><td>0.012</td><td><span class="badge bsig">*</span></td><td>+0.385</td><td>~60%</td><td>Plains / NDVI-Pop</td></tr>
+      <tr><td>Bihar</td><td>38</td><td>1,234</td><td style="color:#94a3b8">+0.228</td><td>0.169</td><td><span class="badge bns">ns</span></td><td>+0.346</td><td>36.0%</td><td>Bimodal plains/forest</td></tr>
+      <tr><td>Punjab</td><td>22</td><td>44</td><td style="color:#f87171">-0.243</td><td>0.274</td><td><span class="badge bneg">ns −</span></td><td>+0.252</td><td>20.5%</td><td>Near-elimination</td></tr>
+      <tr><td>Haryana</td><td>22</td><td>85</td><td style="color:#f87171">-0.358</td><td>0.097</td><td><span class="badge bneg">ns −</span></td><td>+0.114</td><td>10.6%</td><td>Near-elimination</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="tcard" style="margin-bottom:0">
+  <div class="ctitle" style="margin-bottom:10px">AHP weights by state</div>
+  <div class="tabs" id="tabs"></div>
+  <div class="wgrid" id="wg"></div>
+</div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+const GRID="#2d3748", TEXT="#64748b", TXTL="#94a3b8";
+const states=["UK","UP","Bihar","Punjab","Haryana"];
+const rhoA=[0.597,0.289,0.228,-0.243,-0.358];
+const rhoO=[0.819,0.385,0.346,0.252,0.114];
+const pv=[0.031,0.012,0.169,0.274,0.097];
+
+new Chart(document.getElementById("rhoC"),{
+  type:"bar",
+  data:{labels:states,datasets:[
+    {label:"AHP",data:rhoA,backgroundColor:rhoA.map(v=>v>=0?"#3b82f6":"#f87171")},
+    {label:"Opt",data:rhoO,backgroundColor:rhoO.map(v=>v>=0?"#34d399":"#fb923c")}
+  ]},
+  options:{responsive:true,maintainAspectRatio:false,
+    plugins:{legend:{display:false}},
+    scales:{
+      x:{ticks:{color:TEXT,font:{size:10}},grid:{color:GRID}},
+      y:{min:-0.5,max:0.9,ticks:{color:TEXT,font:{size:10},callback:v=>v.toFixed(1)},
+         grid:{color:GRID},title:{display:true,text:"Spearman ρ",color:TEXT,font:{size:10}}}
+    }}
+});
+
+new Chart(document.getElementById("pC"),{
+  type:"bar",
+  data:{labels:states,datasets:[{data:pv,
+    backgroundColor:pv.map(p=>p<0.05?"#22c55e":p<0.10?"#f59e0b":"#475569")}]},
+  options:{responsive:true,maintainAspectRatio:false,
+    plugins:{legend:{display:false}},
+    scales:{
+      x:{ticks:{color:TEXT,font:{size:10}},grid:{color:GRID}},
+      y:{min:0,max:0.32,ticks:{color:TEXT,font:{size:10},callback:v=>v.toFixed(2)},
+         grid:{color:GRID},
+         title:{display:true,text:"p-value",color:TEXT,font:{size:10}}}
+    }}
+});
+
+const scatterData=[
+  {x:0.565,y:0.26,state:"UK",sig:true,label:"Haridwar"},{x:0.532,y:0.06,state:"UK",sig:true,label:"Nainital"},
+  {x:0.514,y:0.02,state:"UK",sig:true,label:"Dehradun"},{x:0.363,y:0.0,state:"UK",sig:true,label:"Rudra Prayag"},
+  {x:0.301,y:0.0,state:"UK",sig:true,label:"Chamoli"},
+  {x:0.419,y:17.87,state:"BR",sig:false,label:"Bhagalpur"},{x:0.405,y:10.21,state:"BR",sig:false,label:"Kishanganj"},
+  {x:0.415,y:16.61,state:"BR",sig:false,label:"Vaishali"},{x:0.261,y:3.91,state:"BR",sig:false,label:"Aurangabad"},
+  {x:0.276,y:3.63,state:"BR",sig:false,label:"Gaya"},{x:0.317,y:8.5,state:"BR",sig:false,label:"Nawada"},
+  {x:0.306,y:0.0,state:"PB",sig:false,label:"Rupnagar"},{x:0.274,y:0.04,state:"PB",sig:false,label:"Hoshiarpur"},
+  {x:0.253,y:0.07,state:"PB",sig:false,label:"Ludhiana"},{x:0.198,y:0.02,state:"PB",sig:false,label:"Fazilka"},
+  {x:0.203,y:0.06,state:"PB",sig:false,label:"Mansa"},
+  {x:0.285,y:0.08,state:"HR",sig:false,label:"Panchkula"},{x:0.206,y:0.06,state:"HR",sig:false,label:"Hisar"},
+  {x:0.237,y:0.05,state:"HR",sig:false,label:"Sonipat"},{x:0.194,y:0.07,state:"HR",sig:false,label:"Rewari"},
+  {x:0.198,y:0.08,state:"HR",sig:false,label:"Charki Dadri"},
+];
+
+new Chart(document.getElementById("scatterC"),{
+  type:"scatter",
+  data:{datasets:[
+    {label:"Sig",data:scatterData.filter(d=>d.sig),backgroundColor:"#60a5fa",pointRadius:5,pointHoverRadius:7},
+    {label:"NS",data:scatterData.filter(d=>!d.sig),backgroundColor:"#475569",pointRadius:4,pointHoverRadius:6},
+  ]},
+  options:{responsive:true,maintainAspectRatio:false,
+    plugins:{legend:{display:false},
+      tooltip:{callbacks:{label:d=>`${d.raw.label}: suit=${d.raw.x.toFixed(3)}, IR=${d.raw.y.toFixed(2)}`}}},
+    scales:{
+      x:{min:0.15,max:0.65,ticks:{color:TEXT,font:{size:10},callback:v=>v.toFixed(2)},grid:{color:GRID},
+         title:{display:true,text:"Suitability score",color:TEXT,font:{size:10}}},
+      y:{min:-2,max:20,ticks:{color:TEXT,font:{size:10}},grid:{color:GRID},
+         title:{display:true,text:"IR (cases/1000 tested)",color:TEXT,font:{size:10}}}
+    }}
+});
+
+const q4s=["UK","Bihar","Punjab","Haryana"];
+const q4p=[91.7,36.0,20.5,10.6];
+const tots=[24,1234,44,85];
+const q4c=q4p.map((p,i)=>Math.round(tots[i]*p/100));
+const rem=q4c.map((q,i)=>tots[i]-q);
+new Chart(document.getElementById("q4C"),{
+  type:"bar",
+  data:{labels:q4s,datasets:[
+    {label:"In Q4",data:q4c,backgroundColor:"#3b82f6"},
+    {label:"Rest",data:rem,backgroundColor:"#334155"}
+  ]},
+  options:{responsive:true,maintainAspectRatio:false,
+    plugins:{legend:{display:false}},
+    scales:{
+      x:{stacked:true,ticks:{color:TEXT,font:{size:10}},grid:{display:false}},
+      y:{stacked:true,ticks:{color:TEXT,font:{size:10},callback:v=>v.toLocaleString()},grid:{color:GRID}}
+    }}
+});
+
+const WTS={
+  "Uttarakhand":{Rain:4.9,WaterDist:9.1,LST:4.9,NDVI:15.2,NDMI:15.2,PopDensity:9.1,WaterProx:5.5,Elevation:27.1,SeasonalWater:9.1},
+  "UP":{Rain:6.5,WaterDist:11.2,LST:6.5,NDVI:18.8,NDMI:18.8,PopDensity:18.8,WaterProx:6.5,Elevation:1.9,SeasonalWater:11.2},
+  "Bihar":{Rain:4.9,WaterDist:4.9,LST:4.3,NDVI:16.5,NDMI:16.5,PopDensity:18.6,WaterProx:16.5,Elevation:9.0,SeasonalWater:8.8},
+  "Punjab":{Rain:7.4,WaterDist:21.5,LST:7.4,NDVI:7.4,NDMI:7.4,PopDensity:12.7,WaterProx:12.7,Elevation:2.1,SeasonalWater:21.5},
+  "Haryana":{Rain:7.8,WaterDist:14.4,LST:7.8,NDVI:7.8,NDMI:7.8,PopDensity:14.4,WaterProx:14.4,Elevation:2.0,SeasonalWater:23.8},
+};
+const WCOLS={Rain:"#60a5fa",WaterDist:"#34d399",LST:"#f87171",NDVI:"#86efac",NDMI:"#4ade80",
+  PopDensity:"#a78bfa",WaterProx:"#fbbf24",Elevation:"#f97316",SeasonalWater:"#22d3ee"};
+
+let activeW="Uttarakhand";
+function renderW(s){
+  const w=WTS[s];
+  const sorted=Object.entries(w).sort((a,b)=>b[1]-a[1]);
+  document.getElementById("wg").innerHTML=sorted.map(([k,v])=>`
+    <div class="wr">
+      <span class="wn">${k}</span>
+      <div class="wbg"><div class="wfill" style="width:${v/30*100}%;background:${WCOLS[k]||'#64748b'}"></div></div>
+      <span class="wv">${v.toFixed(1)}%</span>
+    </div>`).join('');
+}
+function renderTabs(){
+  document.getElementById("tabs").innerHTML=Object.keys(WTS).map(s=>
+    `<div class="tab${s===activeW?' active':''}" onclick="setW('${s}')">${s}</div>`
+  ).join('');
+}
+window.setW=function(s){activeW=s;renderTabs();renderW(s);}
+renderTabs();renderW(activeW);
+</script>

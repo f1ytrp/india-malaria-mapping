@@ -1,0 +1,22 @@
+{
+  "state": "Punjab",
+  "year": 2023,
+  "matched_districts": 22,
+  "ir": {
+    "n": 22,
+    "rho": -0.22877122736625297,
+    "p": 0.3058072010932673
+  },
+  "api": {
+    "n": 22,
+    "rho": -0.2509700526632479,
+    "p": 0.2599159811692274
+  },
+  "aber_adjusted": {
+    "n": 22,
+    "rho": -0.2659514398644834,
+    "p": 0.23157881527331275
+  },
+  "excluded_ir_districts": [],
+  "limitation": "Associations with the supplied records; not independent predictive validation."
+}

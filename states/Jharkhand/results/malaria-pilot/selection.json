@@ -1,0 +1,129 @@
+{
+  "written_utc": "2026-11-14T19:08:45Z",
+  "statement": "This file was written before any 2024 or 2025 outcome value was read. The loader refuses those years until this file exists.",
+  "rule": "Method file 5.3: Spearman rho of the district score with the 2022 API and with the 2023 API; highest mean of the two; if the two best are within 0.05, the one that changes least (OLD, then C+, then C-).",
+  "outcome": "indigenous API, cases per 1,000 population (NCVBDC population, D5 rules)",
+  "years": [
+    2022,
+    2023
+  ],
+  "rho": {
+    "OLD": {
+      "2022": {
+        "rho": -0.03739130434782608,
+        "ci95": [
+          -0.4323825334946971,
+          0.37334201458051103
+        ],
+        "n": 24,
+        "resamples_used": 2000,
+        "left_out": []
+      },
+      "2023": {
+        "rho": 0.18347826086956517,
+        "ci95": [
+          -0.2821536918544378,
+          0.5192473764757324
+        ],
+        "n": 24,
+        "resamples_used": 2000,
+        "left_out": []
+      }
+    },
+    "C+": {
+      "2022": {
+        "rho": -0.10521739130434782,
+        "ci95": [
+          -0.5088954597687022,
+          0.30886918758789184
+        ],
+        "n": 24,
+        "resamples_used": 2000,
+        "left_out": []
+      },
+      "2023": {
+        "rho": 0.13304347826086957,
+        "ci95": [
+          -0.3319815870232354,
+          0.48080862118566
+        ],
+        "n": 24,
+        "resamples_used": 2000,
+        "left_out": []
+      }
+    },
+    "C-": {
+      "2022": {
+        "rho": -0.10521739130434782,
+        "ci95": [
+          -0.5088954597687022,
+          0.30886918758789184
+        ],
+        "n": 24,
+        "resamples_used": 2000,
+        "left_out": []
+      },
+      "2023": {
+        "rho": 0.13304347826086957,
+        "ci95": [
+          -0.3319815870232354,
+          0.48080862118566
+        ],
+        "n": 24,
+        "resamples_used": 2000,
+        "left_out": []
+      }
+    }
+  },
+  "mean_rho": {
+    "OLD": 0.07304347826086954,
+    "C+": 0.013913043478260875,
+    "C-": 0.013913043478260875
+  },
+  "selected": "OLD",
+  "reason": "OLD has the highest mean (0.0730); the next (C+ 0.0139) is more than 0.05 lower",
+  "selected_corrected": "C+",
+  "selected_corrected_reason": "the two best (C+ 0.0139, C- 0.0139) are within 0.05; C+ changes least from the old method",
+  "wider_reading_for_information": "OLD",
+  "context_baseline_2023": {
+    "rho": 0.9434782608695651,
+    "ci95": [
+      0.8315659805033924,
+      0.9755458515283841
+    ],
+    "n": 24,
+    "resamples_used": 2000,
+    "left_out": []
+  },
+  "sensitivity_for_information": {
+    "nearest": {
+      "mean_rho": {
+        "OLD": 0.07608695652173914,
+        "C+": 0.013478260869565217,
+        "C-": 0.013478260869565217
+      },
+      "rule_would_select": "OLD",
+      "rule_would_select_corrected": "C+"
+    },
+    "zero_fill": {
+      "mean_rho": {
+        "OLD": 0.07304347826086954,
+        "C+": 0.011739130434782613,
+        "C-": 0.011739130434782613
+      },
+      "rule_would_select": "OLD",
+      "rule_would_select_corrected": "C+"
+    }
+  },
+  "district_scores_sha256": "370cc44d7273f5b3a55780ad854c611f3f46b1d1d2de0036c0640af4effd19f7",
+  "manifest_sha256": "280a1be4d91655b5b889c64ecf5eb2412e6640607f3b0c2a054ca05bb39601a8",
+  "code": {
+    "evaluate.py": "572ab49b1bf830fb48d681b668ee98428c4942aee138ee28437267e975298ac3",
+    "stats.py": "a6a6827827bc886625516c1e6f897e4e39a08d1a802d5f8a4dc376247ab12172"
+  },
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20261114,
+    "interval": "95% percentile"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "state": "Bihar",
+  "year": 2023,
+  "matched_districts": 38,
+  "ir": {
+    "n": 38,
+    "rho": 0.2279396006063484,
+    "p": 0.16870607872229162
+  },
+  "api": {
+    "n": 38,
+    "rho": -0.27370269044950574,
+    "p": 0.09635699659945897
+  },
+  "aber_adjusted": {
+    "n": 38,
+    "rho": 0.14520188204398732,
+    "p": 0.38440592000277174
+  },
+  "excluded_ir_districts": [],
+  "limitation": "Associations with the supplied records; not independent predictive validation."
+}

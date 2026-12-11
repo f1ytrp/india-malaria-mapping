@@ -1,0 +1,410 @@
+{
+  "written_utc": "2026-11-14T19:06:07Z",
+  "districts": {
+    "count": 24,
+    "cells_inside_state": 87591,
+    "cells_claimed_by_two_districts": 0,
+    "area_km2_of_cells_inside": 80044.2,
+    "official_area_km2": 79716,
+    "smallest_district_cells": [
+      "Ramgarh",
+      1397
+    ],
+    "largest_district_cells": [
+      "Pashchimi Singhbhum",
+      7836
+    ]
+  },
+  "grid": {
+    "pop2020_gp": {
+      "sum_of_100m_cells": 103128140.00303847,
+      "sum_after_block_mean": 103128140.00303847,
+      "valid_100m_cells": 19992745,
+      "all_100m_cells": 20419400
+    },
+    "pop_r2025a_2022": {
+      "sum_of_100m_cells": 103511832.71887508,
+      "sum_after_block_mean": 103511832.71887507,
+      "valid_100m_cells": 7587408,
+      "all_100m_cells": 20419400
+    },
+    "pop_r2025a_2023": {
+      "sum_of_100m_cells": 104516336.84473902,
+      "sum_after_block_mean": 104516336.84473902,
+      "valid_100m_cells": 7639142,
+      "all_100m_cells": 20419400
+    },
+    "pop_r2025a_2024": {
+      "sum_of_100m_cells": 105536865.43658853,
+      "sum_after_block_mean": 105536865.43658853,
+      "valid_100m_cells": 7680761,
+      "all_100m_cells": 20419400
+    },
+    "pop_r2025a_2025": {
+      "sum_of_100m_cells": 106583631.43246752,
+      "sum_after_block_mean": 106583631.43246752,
+      "valid_100m_cells": 7717794,
+      "all_100m_cells": 20419400
+    },
+    "elevation": {
+      "fine_cells_per_1km_cell": [
+        1089,
+        1122,
+        1156
+      ],
+      "mean_of_block_mean_minus_nearest_m": 0.0068239458796121415,
+      "mean_absolute_difference_m": 5.32545487992226,
+      "correlation_block_mean_with_nearest_by_shift_in_cells": {
+        "dx=-1,dy=-1": 0.9866919940698786,
+        "dx=0,dy=-1": 0.9896263931767356,
+        "dx=1,dy=-1": 0.9861892628314906,
+        "dx=-1,dy=0": 0.9922624912392535,
+        "dx=0,dy=0": 0.9989100937069063,
+        "dx=1,dy=0": 0.9922226062894712,
+        "dx=-1,dy=1": 0.9860039793029081,
+        "dx=0,dy=1": 0.9895057115737046,
+        "dx=1,dy=1": 0.9865670803420554
+      },
+      "highest_correlation_at": "dx=0,dy=0"
+    }
+  },
+  "nodata": {
+    "OLD 2022": {
+      "valid_cells": 87480,
+      "nodata_cells_inside_state": 111,
+      "cells_with_a_missing_input_inside_state": {
+        "pop2020_gp": 111
+      },
+      "score_min": 0.29939454793930054,
+      "score_max": 0.7711465954780579
+    },
+    "OLD 2023": {
+      "valid_cells": 87480,
+      "nodata_cells_inside_state": 111,
+      "cells_with_a_missing_input_inside_state": {
+        "pop2020_gp": 111
+      },
+      "score_min": 0.2869405448436737,
+      "score_max": 0.7873305678367615
+    },
+    "OLD 2024": {
+      "valid_cells": 87480,
+      "nodata_cells_inside_state": 111,
+      "cells_with_a_missing_input_inside_state": {
+        "pop2020_gp": 111
+      },
+      "score_min": 0.3588239848613739,
+      "score_max": 0.7849054932594299
+    },
+    "OLD 2025": {
+      "valid_cells": 87480,
+      "nodata_cells_inside_state": 111,
+      "cells_with_a_missing_input_inside_state": {
+        "pop2020_gp": 111
+      },
+      "score_min": 0.3956793546676636,
+      "score_max": 0.7998000979423523
+    },
+    "C+ 2022": {
+      "valid_cells": 76251,
+      "nodata_cells_inside_state": 11340,
+      "cells_with_a_missing_input_inside_state": {
+        "pop_r2025a_2022": 11340
+      },
+      "score_min": 0.35797426104545593,
+      "score_max": 0.7595826387405396
+    },
+    "C+ 2023": {
+      "valid_cells": 76272,
+      "nodata_cells_inside_state": 11319,
+      "cells_with_a_missing_input_inside_state": {
+        "pop_r2025a_2023": 11319
+      },
+      "score_min": 0.34493035078048706,
+      "score_max": 0.7259364724159241
+    },
+    "C+ 2024": {
+      "valid_cells": 76290,
+      "nodata_cells_inside_state": 11301,
+      "cells_with_a_missing_input_inside_state": {
+        "pop_r2025a_2024": 11301
+      },
+      "score_min": 0.3790516257286072,
+      "score_max": 0.771761953830719
+    },
+    "C+ 2025": {
+      "valid_cells": 76335,
+      "nodata_cells_inside_state": 11256,
+      "cells_with_a_missing_input_inside_state": {
+        "pop_r2025a_2025": 11256
+      },
+      "score_min": 0.39577892422676086,
+      "score_max": 0.7998142242431641
+    },
+    "C- 2022": {
+      "valid_cells": 76251,
+      "nodata_cells_inside_state": 11340,
+      "cells_with_a_missing_input_inside_state": {
+        "pop_r2025a_2022": 11340
+      },
+      "score_min": 0.40674078464508057,
+      "score_max": 0.807971179485321
+    },
+    "C- 2023": {
+      "valid_cells": 76272,
+      "nodata_cells_inside_state": 11319,
+      "cells_with_a_missing_input_inside_state": {
+        "pop_r2025a_2023": 11319
+      },
+      "score_min": 0.3936938941478729,
+      "score_max": 0.7745479941368103
+    },
+    "C- 2024": {
+      "valid_cells": 76290,
+      "nodata_cells_inside_state": 11301,
+      "cells_with_a_missing_input_inside_state": {
+        "pop_r2025a_2024": 11301
+      },
+      "score_min": 0.4278123080730438,
+      "score_max": 0.8206033706665039
+    },
+    "C- 2025": {
+      "valid_cells": 76335,
+      "nodata_cells_inside_state": 11256,
+      "cells_with_a_missing_input_inside_state": {
+        "pop_r2025a_2025": 11256
+      },
+      "score_min": 0.44453680515289307,
+      "score_max": 0.8484382033348083
+    }
+  },
+  "spot_check": {
+    "rasters": 12,
+    "cells_per_raster": 25,
+    "largest_difference": 2.973825485863557e-08,
+    "detail": {
+      "OLD 2022": {
+        "cells": 25,
+        "largest_difference": 2.698737588957556e-08
+      },
+      "OLD 2023": {
+        "cells": 25,
+        "largest_difference": 2.67007053134094e-08
+      },
+      "OLD 2024": {
+        "cells": 25,
+        "largest_difference": 2.5242766876765188e-08
+      },
+      "OLD 2025": {
+        "cells": 25,
+        "largest_difference": 2.8855404954342134e-08
+      },
+      "C+ 2022": {
+        "cells": 25,
+        "largest_difference": 2.893963058081539e-08
+      },
+      "C+ 2023": {
+        "cells": 25,
+        "largest_difference": 2.5612735932156738e-08
+      },
+      "C+ 2024": {
+        "cells": 25,
+        "largest_difference": 2.7402095925666003e-08
+      },
+      "C+ 2025": {
+        "cells": 25,
+        "largest_difference": 2.8105521021615232e-08
+      },
+      "C- 2022": {
+        "cells": 25,
+        "largest_difference": 2.4650248064972402e-08
+      },
+      "C- 2023": {
+        "cells": 25,
+        "largest_difference": 2.8832305321024876e-08
+      },
+      "C- 2024": {
+        "cells": 25,
+        "largest_difference": 2.973825485863557e-08
+      },
+      "C- 2025": {
+        "cells": 25,
+        "largest_difference": 2.8748490032981522e-08
+      }
+    }
+  },
+  "rule_effect_on_district_scores": {
+    "nearest": {
+      "OLD 2022": {
+        "largest_difference_of_district_mean": 0.004118999999999984,
+        "mean_absolute_difference": 0.0008498333333333321,
+        "spearman_with_primary_district_scores": 0.9991304347826085,
+        "lowest_district_coverage": 0.936224,
+        "districts_under_90_percent": 0
+      },
+      "OLD 2023": {
+        "largest_difference_of_district_mean": 0.005588000000000037,
+        "mean_absolute_difference": 0.0010987500000000025,
+        "spearman_with_primary_district_scores": 0.9991304347826085,
+        "lowest_district_coverage": 0.936224,
+        "districts_under_90_percent": 0
+      },
+      "OLD 2024": {
+        "largest_difference_of_district_mean": 0.003886999999999974,
+        "mean_absolute_difference": 0.0008401250000000063,
+        "spearman_with_primary_district_scores": 0.9965217391304346,
+        "lowest_district_coverage": 0.936224,
+        "districts_under_90_percent": 0
+      },
+      "OLD 2025": {
+        "largest_difference_of_district_mean": 0.003774000000000055,
+        "mean_absolute_difference": 0.0007852500000000012,
+        "spearman_with_primary_district_scores": 0.9991304347826085,
+        "lowest_district_coverage": 0.936224,
+        "districts_under_90_percent": 0
+      },
+      "C+ 2022": {
+        "largest_difference_of_district_mean": 0.005227000000000037,
+        "mean_absolute_difference": 0.0023797083333333344,
+        "spearman_with_primary_district_scores": 0.994782608695652,
+        "lowest_district_coverage": 0.280453,
+        "districts_under_90_percent": 24
+      },
+      "C+ 2023": {
+        "largest_difference_of_district_mean": 0.00506899999999999,
+        "mean_absolute_difference": 0.002199875000000004,
+        "spearman_with_primary_district_scores": 0.9956521739130434,
+        "lowest_district_coverage": 0.28134,
+        "districts_under_90_percent": 24
+      },
+      "C+ 2024": {
+        "largest_difference_of_district_mean": 0.00499000000000005,
+        "mean_absolute_difference": 0.00234141666666667,
+        "spearman_with_primary_district_scores": 0.9878260869565217,
+        "lowest_district_coverage": 0.283115,
+        "districts_under_90_percent": 24
+      },
+      "C+ 2025": {
+        "largest_difference_of_district_mean": 0.005284999999999984,
+        "mean_absolute_difference": 0.002407958333333335,
+        "spearman_with_primary_district_scores": 0.9904347826086956,
+        "lowest_district_coverage": 0.284003,
+        "districts_under_90_percent": 24
+      },
+      "C- 2022": {
+        "largest_difference_of_district_mean": 0.00528800000000007,
+        "mean_absolute_difference": 0.002362458333333345,
+        "spearman_with_primary_district_scores": 0.994782608695652,
+        "lowest_district_coverage": 0.280453,
+        "districts_under_90_percent": 24
+      },
+      "C- 2023": {
+        "largest_difference_of_district_mean": 0.005131999999999914,
+        "mean_absolute_difference": 0.0021763333333333357,
+        "spearman_with_primary_district_scores": 0.9956521739130434,
+        "lowest_district_coverage": 0.28134,
+        "districts_under_90_percent": 24
+      },
+      "C- 2024": {
+        "largest_difference_of_district_mean": 0.005055000000000032,
+        "mean_absolute_difference": 0.002317416666666655,
+        "spearman_with_primary_district_scores": 0.9878260869565217,
+        "lowest_district_coverage": 0.283115,
+        "districts_under_90_percent": 24
+      },
+      "C- 2025": {
+        "largest_difference_of_district_mean": 0.005472000000000032,
+        "mean_absolute_difference": 0.0023837500000000087,
+        "spearman_with_primary_district_scores": 0.9904347826086956,
+        "lowest_district_coverage": 0.284003,
+        "districts_under_90_percent": 24
+      }
+    },
+    "zero_fill": {
+      "OLD 2022": {
+        "largest_difference_of_district_mean": 0.0,
+        "mean_absolute_difference": 0.0,
+        "spearman_with_primary_district_scores": 0.9999999999999999,
+        "lowest_district_coverage": 0.987245,
+        "districts_under_90_percent": 0
+      },
+      "OLD 2023": {
+        "largest_difference_of_district_mean": 0.0,
+        "mean_absolute_difference": 0.0,
+        "spearman_with_primary_district_scores": 0.9999999999999999,
+        "lowest_district_coverage": 0.987245,
+        "districts_under_90_percent": 0
+      },
+      "OLD 2024": {
+        "largest_difference_of_district_mean": 0.0,
+        "mean_absolute_difference": 0.0,
+        "spearman_with_primary_district_scores": 0.9999999999999999,
+        "lowest_district_coverage": 0.987245,
+        "districts_under_90_percent": 0
+      },
+      "OLD 2025": {
+        "largest_difference_of_district_mean": 0.0,
+        "mean_absolute_difference": 0.0,
+        "spearman_with_primary_district_scores": 0.9999999999999999,
+        "lowest_district_coverage": 0.987245,
+        "districts_under_90_percent": 0
+      },
+      "C+ 2022": {
+        "largest_difference_of_district_mean": 0.0046459999999999835,
+        "mean_absolute_difference": 0.0016091666666666823,
+        "spearman_with_primary_district_scores": 0.9991304347826085,
+        "lowest_district_coverage": 0.988946,
+        "districts_under_90_percent": 0
+      },
+      "C+ 2023": {
+        "largest_difference_of_district_mean": 0.004478999999999955,
+        "mean_absolute_difference": 0.0014781666666666808,
+        "spearman_with_primary_district_scores": 0.9956521739130434,
+        "lowest_district_coverage": 0.988946,
+        "districts_under_90_percent": 0
+      },
+      "C+ 2024": {
+        "largest_difference_of_district_mean": 0.004825999999999997,
+        "mean_absolute_difference": 0.0014929999999999989,
+        "spearman_with_primary_district_scores": 0.9956521739130434,
+        "lowest_district_coverage": 0.988946,
+        "districts_under_90_percent": 0
+      },
+      "C+ 2025": {
+        "largest_difference_of_district_mean": 0.004287000000000041,
+        "mean_absolute_difference": 0.0014269583333333298,
+        "spearman_with_primary_district_scores": 0.9956521739130434,
+        "lowest_district_coverage": 0.988946,
+        "districts_under_90_percent": 0
+      },
+      "C- 2022": {
+        "largest_difference_of_district_mean": 0.0048080000000000345,
+        "mean_absolute_difference": 0.0016534166666666388,
+        "spearman_with_primary_district_scores": 0.9991304347826085,
+        "lowest_district_coverage": 0.988946,
+        "districts_under_90_percent": 0
+      },
+      "C- 2023": {
+        "largest_difference_of_district_mean": 0.004616999999999982,
+        "mean_absolute_difference": 0.0015210833333333441,
+        "spearman_with_primary_district_scores": 0.9956521739130434,
+        "lowest_district_coverage": 0.988946,
+        "districts_under_90_percent": 0
+      },
+      "C- 2024": {
+        "largest_difference_of_district_mean": 0.004965000000000108,
+        "mean_absolute_difference": 0.0015358333333333474,
+        "spearman_with_primary_district_scores": 0.9939130434782607,
+        "lowest_district_coverage": 0.988946,
+        "districts_under_90_percent": 0
+      },
+      "C- 2025": {
+        "largest_difference_of_district_mean": 0.004450000000000065,
+        "mean_absolute_difference": 0.0014507916666666777,
+        "spearman_with_primary_district_scores": 0.9956521739130434,
+        "lowest_district_coverage": 0.988946,
+        "districts_under_90_percent": 0
+      }
+    }
+  }
+}

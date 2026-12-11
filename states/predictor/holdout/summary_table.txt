@@ -1,0 +1,33 @@
+Hold-out, frozen run. Spearman rho of forecast with actual API (n units); primary rows first
+P Chhattisgarh   2024 indigenous n= 21 | B0 +0.953  B1 +0.949  M1 +0.960 | MAE(log) B0 0.298 M1 0.308
+P Chhattisgarh   2025 indigenous n= 21 | B0 +0.983  B1 +0.991  M1 +0.983 | MAE(log) B0 0.285 M1 0.296
+P Karnataka      2024 indigenous n= 29 | B0 +0.663  B1 +0.572  M1 +0.464 | MAE(log) B0 0.021 M1 0.051
+P Karnataka      2025 indigenous n= 29 | B0 +0.534  B1 +0.484  M1 +0.187 | MAE(log) B0 0.050 M1 0.043
+P Maharashtra    2024 total      n= 35 | B0 +0.907  B1 +0.909  M1 +0.915 | MAE(log) B0 0.110 M1 0.114
+P Maharashtra    2025 indigenous n= 35 | B0 +0.812  B1 +0.841  M1 +0.815 | MAE(log) B0 0.114 M1 0.120
+P Odisha         2024 indigenous n= 30 | B0 +0.962  B1 +0.943  M1 +0.957 | MAE(log) B0 0.444 M1 0.448
+P Odisha         2025 indigenous n= 30 | B0 +0.949  B1 +0.947  M1 +0.950 | MAE(log) B0 0.294 M1 0.277
+d Chhattisgarh   2024 total      n= 21 | B0 +0.944  B1 +0.952  M1 +0.951 | MAE(log) B0 0.303 M1 0.312
+d Chhattisgarh   2025 total      n= 21 | B0 +0.982  B1 +0.983  M1 +0.982 | MAE(log) B0 0.273 M1 0.278
+d Gujarat        2024 indigenous n= 27 | B0 +0.949  B1 +0.902  M1 +0.945 | MAE(log) B0 0.092 M1 0.103
+d Gujarat        2024 total      n= 27 | B0 +0.926  B1 +0.874  M1 +0.924 | MAE(log) B0 0.106 M1 0.114
+d Gujarat        2025 indigenous n= 27 | B0 +0.948  B1 +0.928  M1 +0.947 | MAE(log) B0 0.073 M1 0.091
+d Gujarat        2025 total      n= 27 | B0 +0.889  B1 +0.870  M1 +0.888 | MAE(log) B0 0.105 M1 0.114
+d Karnataka      2024 total      n= 29 | B0 +0.553  B1 +0.564  M1 +0.517 | MAE(log) B0 0.058 M1 0.066
+d Karnataka      2025 total      n= 29 | B0 +0.671  B1 +0.693  M1 +0.683 | MAE(log) B0 0.033 M1 0.049
+d Kerala         2024 indigenous n= 14 | B0 +0.529  B1 +0.529  M1 +0.789 | MAE(log) B0 0.004 M1 0.028
+d Kerala         2024 total      n= 14 | B0 +0.837  B1 +0.890  M1 +0.864 | MAE(log) B0 0.089 M1 0.067
+d Kerala         2025 indigenous n= 14 | B0 +0.366  B1 +0.298  M1 +0.349 | MAE(log) B0 0.008 M1 0.031
+d Kerala         2025 total      n= 14 | B0 +0.842  B1 +0.890  M1 +0.833 | MAE(log) B0 0.060 M1 0.057
+d Maharashtra    2024 indigenous n= 35 | B0 +0.296  B1 +0.306  M1 +0.241 | MAE(log) B0 0.286 M1 0.309
+d Maharashtra    2025 total      n= 35 | B0 +0.937  B1 +0.950  M1 +0.950 | MAE(log) B0 0.101 M1 0.087
+d Mizoram        2024 indigenous n=  8 | B0 +0.952  B1 +0.976  M1 +0.952 | MAE(log) B0 0.169 M1 0.186
+d Mizoram        2024 total      n=  8 | B0 +0.952  B1 +0.976  M1 +0.952 | MAE(log) B0 0.194 M1 0.199
+d Mizoram        2025 indigenous n=  8 | B0 +0.857  B1 +0.833  M1 +0.857 | MAE(log) B0 0.424 M1 0.365
+d Mizoram        2025 total      n=  8 | B0 +0.833  B1 +0.810  M1 +0.833 | MAE(log) B0 0.470 M1 0.410
+d Odisha         2024 total      n= 30 | B0 +0.960  B1 +0.944  M1 +0.957 | MAE(log) B0 0.415 M1 0.419
+d Odisha         2025 total      n= 30 | B0 +0.945  B1 +0.942  M1 +0.946 | MAE(log) B0 0.277 M1 0.262
+not scored: [('Tripura', '2024', 'indigenous', '5'), ('Tripura', '2024', 'total', '5'), ('Tripura', '2025', 'indigenous', '5'), ('Tripura', '2025', 'total', '5')]
+mean rho primary state-steps B0: +0.845 over 8 steps
+mean rho primary state-steps B1: +0.830 over 8 steps
+mean rho primary state-steps M1: +0.779 over 8 steps

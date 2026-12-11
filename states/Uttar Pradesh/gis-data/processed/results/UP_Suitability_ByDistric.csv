@@ -1,0 +1,76 @@
+District,Mean_Suitability_2022,Mean_Suitability_2023,Mean_Suitability_2024,Risk_Category_2022,Risk_Category_2023,Risk_Category_2024
+Agra,0.1957,0.2921,0.3949,Low,Medium,Medium
+Aligarh,0.2263,0.4298,0.4555,Low,Medium,Medium
+Ambedkar Nagar,0.4559,0.3673,0.4498,Medium,Medium,Medium
+Amethi,0.4329,0.3612,0.4388,Medium,Medium,Medium
+Amroha,0.3715,0.6179,0.4929,Medium,High,Medium
+Auraiya,0.2614,0.4629,0.4245,Medium,Medium,Medium
+Ayodhya,0.4714,0.4209,0.4489,Medium,Medium,Medium
+Azamgarh,0.4344,0.3267,0.4066,Medium,Medium,Medium
+Baghpat,0.374,0.4196,0.3802,Medium,Medium,Medium
+Bahraich,0.4273,0.4354,0.4528,Medium,Medium,Medium
+Ballia,0.4036,0.3577,0.3,Medium,Medium,Medium
+Balrampur,0.5737,0.4833,0.5101,High,Medium,High
+Banda,0.2956,0.1872,0.4396,Medium,Low,Medium
+Barabanki,0.456,0.372,0.4774,Medium,Medium,Medium
+Bareilly,0.3731,0.5577,0.4433,Medium,High,Medium
+Basti,0.4804,0.4344,0.4845,Medium,Medium,Medium
+Bhadohi,0.3562,0.2988,0.4586,Medium,Medium,Medium
+Bijnor,0.5094,0.6542,0.5027,High,High,High
+Budaun,0.2424,0.4945,0.4416,Low,Medium,Medium
+Bulandshahr,0.2867,0.4976,0.455,Medium,Medium,Medium
+Chandauli,0.3783,0.3027,0.4698,Medium,Medium,Medium
+Chitrakoot,0.3427,0.2164,0.379,Medium,Low,Medium
+Deoria,0.5427,0.4452,0.4675,High,Medium,Medium
+Etah,0.2519,0.4423,0.4505,Medium,Medium,Medium
+Etawah,0.2421,0.4981,0.4414,Low,Medium,Medium
+Farrukhabad,0.2638,0.5078,0.4651,Medium,High,Medium
+Fatehpur,0.2984,0.2604,0.4205,Medium,Medium,Medium
+Firozabad,0.2024,0.3885,0.4301,Low,Medium,Medium
+Gautam Buddha Nagar,0.2916,0.3627,0.3885,Medium,Medium,Medium
+Ghaziabad,0.2854,0.4278,0.4126,Medium,Medium,Medium
+Ghazipur,0.3575,0.3082,0.3832,Medium,Medium,Medium
+Gonda,0.5178,0.4584,0.4797,High,Medium,Medium
+Gorakhpur,0.5564,0.4186,0.492,High,Medium,Medium
+Hamirpur,0.351,0.2989,0.4216,Medium,Medium,Medium
+Hapur,0.3166,0.5396,0.471,Medium,High,Medium
+Hardoi,0.2575,0.4725,0.4278,Medium,Medium,Medium
+Hathras,0.2154,0.3988,0.4519,Low,Medium,Medium
+Jalaun,0.3067,0.4047,0.4022,Medium,Medium,Medium
+Jaunpur,0.4157,0.3076,0.4125,Medium,Medium,Medium
+Jhansi,0.3678,0.3963,0.4011,Medium,Medium,Medium
+Kannauj,0.2675,0.431,0.4298,Medium,Medium,Medium
+Kanpur Dehat,0.239,0.3623,0.4153,Low,Medium,Medium
+Kanpur Nagar,0.276,0.2434,0.3979,Medium,Low,Medium
+Kasganj,0.2449,0.4737,0.4531,Low,Medium,Medium
+Kaushambi,0.3981,0.2455,0.4125,Medium,Low,Medium
+Kheri,0.4795,0.6034,0.5002,Medium,High,High
+Kushi Nagar,0.6403,0.5189,0.5225,High,High,High
+Lalitpur,0.5367,0.4285,0.4273,High,Medium,Medium
+Lucknow,0.3938,0.3886,0.4322,Medium,Medium,Medium
+Maharajganj,0.6214,0.534,0.545,High,High,High
+Mahoba,0.4114,0.3293,0.4097,Medium,Medium,Medium
+Mainpuri,0.2535,0.4504,0.4632,Medium,Medium,Medium
+Mathura,0.2432,0.2858,0.4123,Low,Medium,Medium
+Mau,0.425,0.3405,0.4363,Medium,Medium,Medium
+Meerut,0.4105,0.564,0.4478,Medium,High,Medium
+Mirzapur,0.3375,0.2383,0.4376,Medium,Low,Medium
+Moradabad,0.3817,0.6129,0.461,Medium,High,Medium
+Muzaffarnagar,0.524,0.6477,0.492,High,High,Medium
+Pilibhit,0.4827,0.6031,0.4938,Medium,High,Medium
+Pratapgarh,0.423,0.3205,0.4537,Medium,Medium,Medium
+Prayagraj,0.4098,0.2978,0.4248,Medium,Medium,Medium
+Rae Bareli,0.3863,0.3624,0.4519,Medium,Medium,Medium
+Rampur,0.464,0.6242,0.4458,Medium,High,Medium
+Saharanpur,0.5679,0.6517,0.4864,High,High,Medium
+Sambhal,0.3337,0.5591,0.4631,Medium,High,Medium
+Sant Kabeer Nagar,0.5178,0.4267,0.4791,High,Medium,Medium
+Shahjahanpur,0.2945,0.5168,0.4415,Medium,High,Medium
+Shamli,0.4967,0.5707,0.4279,Medium,High,Medium
+Shravasti,0.451,0.4059,0.5005,Medium,Medium,High
+Siddharth Nagar,0.5968,0.4715,0.5193,High,Medium,High
+Sitapur,0.3514,0.4797,0.4501,Medium,Medium,Medium
+Sonbhadra,0.3957,0.2925,0.4745,Medium,Medium,Medium
+Sultanpur,0.4462,0.3367,0.4192,Medium,Medium,Medium
+Unnao,0.3308,0.3275,0.4283,Medium,Medium,Medium
+Varanasi,0.2968,0.2497,0.4305,Medium,Low,Medium

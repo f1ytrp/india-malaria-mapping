@@ -1,0 +1,22 @@
+{
+  "state": "Haryana",
+  "year": 2023,
+  "matched_districts": 22,
+  "ir": {
+    "n": 22,
+    "rho": -0.35131490131760434,
+    "p": 0.10888738842869396
+  },
+  "api": {
+    "n": 22,
+    "rho": -0.37298692445083315,
+    "p": 0.08732655375752547
+  },
+  "aber_adjusted": {
+    "n": 22,
+    "rho": -0.27611518915866745,
+    "p": 0.2135538738968803
+  },
+  "excluded_ir_districts": [],
+  "limitation": "Associations with the supplied records; not independent predictive validation."
+}

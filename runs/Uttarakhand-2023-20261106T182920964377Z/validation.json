@@ -1,0 +1,22 @@
+{
+  "state": "Uttarakhand",
+  "year": 2023,
+  "matched_districts": 13,
+  "ir": {
+    "n": 13,
+    "rho": 0.5972750829980367,
+    "p": 0.03112783210745769
+  },
+  "api": {
+    "n": 13,
+    "rho": 0.5972750829980367,
+    "p": 0.03112783210745769
+  },
+  "aber_adjusted": {
+    "n": 13,
+    "rho": 0.5439560439560439,
+    "p": 0.05464653454086549
+  },
+  "excluded_ir_districts": [],
+  "limitation": "Associations with the supplied records; not independent predictive validation."
+}

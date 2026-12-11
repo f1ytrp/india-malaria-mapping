@@ -1,0 +1,13 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>WaterProx_JRC_fuzzy</Description>
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_MAXIMUM">1</MDI>
+      <MDI key="STATISTICS_MEAN">0.052412968716452</MDI>
+      <MDI key="STATISTICS_STDDEV">0.16979835126088</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">48.98</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

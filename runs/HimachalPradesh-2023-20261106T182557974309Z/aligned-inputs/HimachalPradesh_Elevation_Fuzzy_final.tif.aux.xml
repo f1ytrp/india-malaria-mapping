@@ -1,0 +1,12 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>Elev_fuzzy</Description>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_MAXIMUM">1</MDI>
+      <MDI key="STATISTICS_MEAN">0.27572655574839</MDI>
+      <MDI key="STATISTICS_STDDEV">0.37354433600338</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">54.46</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

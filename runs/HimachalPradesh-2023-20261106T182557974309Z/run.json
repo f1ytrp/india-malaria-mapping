@@ -1,0 +1,25 @@
+{
+  "state": "HimachalPradesh",
+  "year": 2023,
+  "disease": "malaria",
+  "python": "3.14.8 (main, Oct  2 2026, 10:23:31) [GCC 16.2.1 20260810]",
+  "inputs": [
+    "states/Himachal Pradesh/HimachalPradesh_Rain_Fuzzy_2023_final.tif",
+    "states/Himachal Pradesh/HimachalPradesh_WaterDist_Fuzzy_2023_final.tif",
+    "states/Himachal Pradesh/HimachalPradesh_LST_Fuzzy_2023_final.tif",
+    "states/Himachal Pradesh/HimachalPradesh_NDVI_Fuzzy_2023_final.tif",
+    "states/Himachal Pradesh/HimachalPradesh_NDMI_Fuzzy_2023_final.tif",
+    "states/Himachal Pradesh/HimachalPradesh_PopDensity_Fuzzy_final.tif",
+    "states/Himachal Pradesh/HimachalPradesh_WaterProx_JRC_Fuzzy_final.tif",
+    "states/Himachal Pradesh/HimachalPradesh_Elevation_Fuzzy_final.tif",
+    "states/Himachal Pradesh/HimachalPradesh_SeasonalWater_Fuzzy_final.tif",
+    "states/Himachal Pradesh/HIMACHAL PRADESH_DISTRICTS.geojson"
+  ],
+  "government_workbook": "HimachalPradesh_gov.xlsx",
+  "grid_reference": "LST input extent, CRS, width and height",
+  "weight_precision": "4 decimal places, as in the existing raster formula",
+  "status": "completed",
+  "district_rows": 12,
+  "unmatched_districts": [],
+  "limitation": "A completed run is not independent scientific validation."
+}

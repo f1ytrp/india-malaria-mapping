@@ -1,0 +1,12 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>WaterProx_JRCseasonal_fuzzy</Description>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_MAXIMUM">1</MDI>
+      <MDI key="STATISTICS_MEAN">0.34090977857568</MDI>
+      <MDI key="STATISTICS_STDDEV">0.35826732482839</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">53.22</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>
