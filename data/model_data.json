@@ -1,0 +1,314 @@
+{
+  "schema": 1,
+  "repository": "f1ytrp/india-mosquito-mapping",
+  "release_tag": "model-inputs-v1",
+  "year": 2023,
+  "states": {
+    "HimachalPradesh": {
+      "asset": "HimachalPradesh-2023-6dd18d6350c2.tar.gz",
+      "size_bytes": 93374492,
+      "sha256": "cecb50bc3971487fd047ad5d450e7c9dbc8217b958f3bcb62d7253de972be147",
+      "files": {
+        "states/Himachal Pradesh/HimachalPradesh_Rain_Fuzzy_2023_final.tif": {
+          "size_bytes": 185250,
+          "sha256": "6a77098c859f223ce1c50fc150eb5d60a9bc6268445da2ebbee823e3d43f7d29"
+        },
+        "states/Himachal Pradesh/HimachalPradesh_WaterDist_Fuzzy_2023_final.tif": {
+          "size_bytes": 152416,
+          "sha256": "5c5f5d21dbaff9797f47a3e5edeb85af8997f63f775e8af1d03af54b1945a762"
+        },
+        "states/Himachal Pradesh/HimachalPradesh_LST_Fuzzy_2023_final.tif": {
+          "size_bytes": 96146,
+          "sha256": "dcd1cb0404ab9b77d93ab3ccb7e3e2a6f69859372bb78e4da7a8aa25b2eb8296"
+        },
+        "states/Himachal Pradesh/HimachalPradesh_NDVI_Fuzzy_2023_final.tif": {
+          "size_bytes": 382803,
+          "sha256": "2670552ae904a291c182020989afd0d953d17819247054cc65a7ff86722200af"
+        },
+        "states/Himachal Pradesh/HimachalPradesh_NDMI_Fuzzy_2023_final.tif": {
+          "size_bytes": 291648,
+          "sha256": "c49408050e2201e5dff7c185a2befaf138c17dde82704417ed6321b85c80a0f9"
+        },
+        "states/Himachal Pradesh/HimachalPradesh_PopDensity_Fuzzy_final.tif": {
+          "size_bytes": 28921624,
+          "sha256": "7c0ab6db62e1fed1e86b54c508fbf8ab2cc281ac59ac23816a1bdb057be4ece6"
+        },
+        "states/Himachal Pradesh/HimachalPradesh_WaterProx_JRC_Fuzzy_final.tif": {
+          "size_bytes": 195182,
+          "sha256": "ce1c1f489a03d6eea7e53ad9ff0640e70a331b835aa4bef74f5032c95ddd139a"
+        },
+        "states/Himachal Pradesh/HimachalPradesh_Elevation_Fuzzy_final.tif": {
+          "size_bytes": 65086005,
+          "sha256": "ca90114f026fb3a72d0e4314686cec0388a09b9ff0866054540fae9798449275"
+        },
+        "states/Himachal Pradesh/HimachalPradesh_SeasonalWater_Fuzzy_final.tif": {
+          "size_bytes": 117521,
+          "sha256": "f2a1d13812a1bedf992cf7d51c41dbe51e24b7a41514b45af56abbd84d210ed4"
+        },
+        "states/Himachal Pradesh/HIMACHAL PRADESH_DISTRICTS.geojson": {
+          "size_bytes": 2648395,
+          "sha256": "98b748729ba1f052ee5365a6f6efcb2bb7a95033d941797e5a03fa7e551b0dd0"
+        },
+        "states/Himachal Pradesh/HimachalPradesh_gov.xlsx": {
+          "size_bytes": 12642,
+          "sha256": "1901b275de794340e0e7b9148b9b6e173b753fb765b918f54e2992ed73d86289"
+        }
+      }
+    },
+    "Bihar": {
+      "asset": "Bihar-2023-b46abcfc6999.tar.gz",
+      "size_bytes": 71039210,
+      "sha256": "7e2081e07761bb7f81d348fc69b1db3faf502a2b2fec27dc29c1f49ebe472751",
+      "files": {
+        "states/Bihar/Bihar_Rain_Fuzzy_2023_final.tif": {
+          "size_bytes": 347797,
+          "sha256": "56b81cb1b624022316f38c7baa8d0db0b474750c34ba263cf29b331b50f21ecc"
+        },
+        "states/Bihar/Bihar_WaterDist_Fuzzy_2023_final.tif": {
+          "size_bytes": 102367,
+          "sha256": "bc6c92e5c436efaa31a19375c9d8ffebe216a9b522acd972058a07a139c908c6"
+        },
+        "states/Bihar/Bihar_LST_Fuzzy_2023_final.tif": {
+          "size_bytes": 581506,
+          "sha256": "93ce75442a4f3e02933e4e8c02aac6cd95dc626a462865d72490d5d20045d654"
+        },
+        "states/Bihar/Bihar_NDVI_Fuzzy_2023_final.tif": {
+          "size_bytes": 1073034,
+          "sha256": "7476413d309898117dff2e67ddc8eda02df3df225056a19c7096c2afa81b105a"
+        },
+        "states/Bihar/Bihar_NDMI_Fuzzy_2023_final.tif": {
+          "size_bytes": 460021,
+          "sha256": "783df2d2ee31b6bc846029b2ac8162483c349c5b41003e2ef52819f30b74ec0d"
+        },
+        "states/Bihar/Bihar_PopDensity_Fuzzy_final.tif": {
+          "size_bytes": 44151287,
+          "sha256": "62d8a90c42d43f5b0bc7b91bfdcad9977be2e0c8b81ef5434c7f695934939bb1"
+        },
+        "states/Bihar/Bihar_WaterProx_JRC_Fuzzy_final.tif": {
+          "size_bytes": 162870,
+          "sha256": "44a235b587ea17ca4f7b0a5cbbbf2dd658debe2aee520f2bc775c31cc9dfbd7f"
+        },
+        "states/Bihar/Bihar_Elevation_Fuzzy_final.tif": {
+          "size_bytes": 28764077,
+          "sha256": "24090d2667b129752747de9f079f45d1728e88968a1b2d5769660c9ed600e3d3"
+        },
+        "states/Bihar/Bihar_SeasonalWater_Fuzzy_final.tif": {
+          "size_bytes": 295077,
+          "sha256": "d792689a1e33ddbf56af7f369004d5b9f045886740914e30d01d2a256b2f630d"
+        },
+        "states/Bihar/BIHAR_DISTRICTS.geojson": {
+          "size_bytes": 4535548,
+          "sha256": "3a2f9eadb4ea1ff33f834e7d710d20b4c83f27cfb45000b8861c9080f7bc5c76"
+        },
+        "states/Bihar/Bihar_gov.xlsx": {
+          "size_bytes": 17046,
+          "sha256": "2bb4f282c3cfface9a1fe7793d2d9000c9bc7ea3adfd9b10078ff5cfbbba4c2a"
+        }
+      }
+    },
+    "Haryana": {
+      "asset": "Haryana-2023-96081e798c68.tar.gz",
+      "size_bytes": 64262518,
+      "sha256": "0b10166c1ab02259ec526d629e8766af6c9774dbf9894af913ca1046b739b87a",
+      "files": {
+        "states/Haryana/Haryana_Rain_Fuzzy_2023_final.tif": {
+          "size_bytes": 147981,
+          "sha256": "e61d8fb3be744522a3fa44fde0f9038af8fa02a8aa776aa27e697f0ba2ecd492"
+        },
+        "states/Haryana/Haryana_WaterDist_Fuzzy_2023_final.tif": {
+          "size_bytes": 23728,
+          "sha256": "f8dc5281922b423140066c5896574f9e4cff2eede2473aaac798820ae882e1f4"
+        },
+        "states/Haryana/Haryana_LST_Fuzzy_2023_final.tif": {
+          "size_bytes": 171080,
+          "sha256": "6026f678b73d012481442b8b2393693bb317fdeaaaeeca4c61ca0f09a8f2e345"
+        },
+        "states/Haryana/Haryana_NDVI_Fuzzy_2023_final.tif": {
+          "size_bytes": 549085,
+          "sha256": "e98578ebd241815acb105603644ad4d65d1345609c5a1943e5243a555c6ad812"
+        },
+        "states/Haryana/Haryana_NDMI_Fuzzy_2023_final.tif": {
+          "size_bytes": 232293,
+          "sha256": "bf8c12dab461f8dee74d1ac7bf7f0ca00ea9f6113b8c2e9d7f91b49518460c03"
+        },
+        "states/Haryana/Haryana_PopDensity_Fuzzy_final.tif": {
+          "size_bytes": 22768022,
+          "sha256": "c54293aef381d414daa182ac34f55f8188517f009facab7acc0c51fbe78118b6"
+        },
+        "states/Haryana/Haryana_WaterProx_JRC_Fuzzy_final.tif": {
+          "size_bytes": 34078,
+          "sha256": "2975b339e05d23cb02deac7adcff3ace45026550c66758c05ad3078edeed88c1"
+        },
+        "states/Haryana/Haryana_Elevation_Fuzzy_final.tif": {
+          "size_bytes": 41973430,
+          "sha256": "da3e0e2b9bae0613be0c8ee042ecac6e37e90aebc7fb393f70706571935ba0cb"
+        },
+        "states/Haryana/Haryana_SeasonalWater_Fuzzy_final.tif": {
+          "size_bytes": 94092,
+          "sha256": "15e2d413ea30be94040c2944934b405ec373cd5efc89200594a8d212b1cf510d"
+        },
+        "states/Haryana/HARYANA_DISTRICTS.geojson": {
+          "size_bytes": 3243134,
+          "sha256": "cd33177bf29ae99d03b9ee4127c8f961754f0293b2a7b93b31bb925bd929b792"
+        },
+        "states/Haryana/Haryana_gov.xlsx": {
+          "size_bytes": 14209,
+          "sha256": "0cf60f255f1a4563147191d91d0ff1b263e80433c343f75c54c5be2ef97d0e66"
+        }
+      }
+    },
+    "Punjab": {
+      "asset": "Punjab-2023-cb86ddc0dcd8.tar.gz",
+      "size_bytes": 73972612,
+      "sha256": "2ba7d52457d829def338b020c875148d3056477c570de0b259fa5d2adce7a45b",
+      "files": {
+        "states/Punjab/Punjab_Rain_Fuzzy_2023_final.tif": {
+          "size_bytes": 171693,
+          "sha256": "0298f9b8ad6dcd7869d6e4964b9863941124970a5c676a0218e3cd951277f301"
+        },
+        "states/Punjab/Punjab_WaterDist_Fuzzy_2023_final.tif": {
+          "size_bytes": 31641,
+          "sha256": "b8bde2c019345cd61ac240f45fcf302a8e1f9eaafbf1c15fabaf87f5ed8f1f2c"
+        },
+        "states/Punjab/Punjab_LST_Fuzzy_2023_final.tif": {
+          "size_bytes": 26660,
+          "sha256": "ae7190beecbec984141aea790352b2440f5834c6b956d8549f872f59be9f00ec"
+        },
+        "states/Punjab/Punjab_NDVI_Fuzzy_2023_final.tif": {
+          "size_bytes": 607035,
+          "sha256": "d706fb4acda17f2390a1dd9e39e2a0f41a261719d6dc9737aef00290ebf5db09"
+        },
+        "states/Punjab/Punjab_NDMI_Fuzzy_2023_final.tif": {
+          "size_bytes": 256685,
+          "sha256": "2e777b004c34f94eb495095070982fec8cd0ce4d4747945f72481364f797475e"
+        },
+        "states/Punjab/Punjab_PopDensity_Fuzzy_final.tif": {
+          "size_bytes": 25865433,
+          "sha256": "87ec4c564f755a418bd3d26f217261a0f2bc040e70c807b5858185bfc67c2698"
+        },
+        "states/Punjab/Punjab_WaterProx_JRC_Fuzzy_final.tif": {
+          "size_bytes": 63694,
+          "sha256": "c9d1c4f4bdbdaf492cd34403e8742bd9400aacd9857b0416a5f3c897edd817c6"
+        },
+        "states/Punjab/Punjab_Elevation_Fuzzy_final.tif": {
+          "size_bytes": 47674020,
+          "sha256": "8bb670bb9462aa1a234d7bb6f601f54e7472842e15e539aec6b8fcfdb68b96ec"
+        },
+        "states/Punjab/Punjab_SeasonalWater_Fuzzy_final.tif": {
+          "size_bytes": 83519,
+          "sha256": "e1bd63d53752c650a1339c0f237af25977cd42b49e511af96a757a0eb737c155"
+        },
+        "states/Punjab/PUNJAB_DISTRICTS.geojson": {
+          "size_bytes": 4606985,
+          "sha256": "7bda5921242a0feab33e680793f84de8d026122c2202c8cd098737036135f8e6"
+        },
+        "states/Punjab/Punjab_gov.xlsx": {
+          "size_bytes": 14639,
+          "sha256": "24b393cd8dffacd147807edededc89ed2180a02741ce249cfb26831f1f4adffb"
+        }
+      }
+    },
+    "Rajasthan": {
+      "asset": "Rajasthan-2023-17188e2d5353.tar.gz",
+      "size_bytes": 547531454,
+      "sha256": "b7a9ff84b6ec58ff168e613cc2f95f1ea92833000bab6db1abdb20b3072484e6",
+      "files": {
+        "states/Rajasthan/Rajasthan_Rain_Fuzzy_2023_final.tif": {
+          "size_bytes": 1020239,
+          "sha256": "8310df825dfa687e757767633a918042b63057aea65950231ff2ad1d006723f2"
+        },
+        "states/Rajasthan/Rajasthan_WaterDist_Fuzzy_2023_final.tif": {
+          "size_bytes": 135227,
+          "sha256": "ed770d9a5e245dfb2bb74a6870689735037526b9046012bad81988227efefc69"
+        },
+        "states/Rajasthan/Rajasthan_LST_Fuzzy_2023_final.tif": {
+          "size_bytes": 1938742,
+          "sha256": "02772f23162302f8d63fd40dd1a619d7a8899b21a4a67a7af2db04a2cc69ecc8"
+        },
+        "states/Rajasthan/Rajasthan_NDVI_Fuzzy_2023_final.tif": {
+          "size_bytes": 3721411,
+          "sha256": "6cbd641f3e8d6a7df4a2a2df15f227dcef5d9356b5a5a55384882829cc418ce8"
+        },
+        "states/Rajasthan/Rajasthan_NDMI_Fuzzy_2023_final.tif": {
+          "size_bytes": 1653870,
+          "sha256": "f81e1e3e74271b7c5e8b5009cb199e263e9e061a01a473fcac60b4909139e3bc"
+        },
+        "states/Rajasthan/Rajasthan_PopDensity_Fuzzy_final.tif": {
+          "size_bytes": 167102470,
+          "sha256": "13fb8d7a96828c79caf03df6e971d111006264131a9aed2b41a4793acf777b47"
+        },
+        "states/Rajasthan/Rajasthan_WaterProx_JRC_Fuzzy_final.tif": {
+          "size_bytes": 389055,
+          "sha256": "73091bfdadbf28f6d750ae1d979b62b5ebe4e6eba072c779c22dc23a0b068223"
+        },
+        "states/Rajasthan/Rajasthan_Elevation_Fuzzy_final.tif": {
+          "size_bytes": 386939906,
+          "sha256": "c237c179141f6edf2e064f0a9f1c6eca856adc5dbe8e74caef1df8d7182a788c"
+        },
+        "states/Rajasthan/Rajasthan_SeasonalWater_Fuzzy_final.tif": {
+          "size_bytes": 520484,
+          "sha256": "197dd5c1c3dc8da14d35a60077f749637b64289e1c9679248b1e21f28b6eb7c2"
+        },
+        "states/Rajasthan/RAJASTHAN_DISTRICTS.geojson": {
+          "size_bytes": 8414909,
+          "sha256": "5cd59bc84b3c930715370b860c01a6374e7a7876f094eed8045ec38793bd619f"
+        },
+        "states/Rajasthan/Rajasthan_gov.xlsx": {
+          "size_bytes": 16060,
+          "sha256": "e0ef843a85b17dbb57e7844df3fc6bc357b570280d29668f0a125c2badffcc4a"
+        }
+      }
+    },
+    "Uttarakhand": {
+      "asset": "Uttarakhand-2023-876017d3d051.tar.gz",
+      "size_bytes": 114225494,
+      "sha256": "f8ff42ae3074be28e97249b8698afc84993c3fc4d818e5b0b43e959dfd462ca3",
+      "files": {
+        "states/Uttarakhand/Uttarakhand_Rain_Fuzzy_2023_final.tif": {
+          "size_bytes": 191065,
+          "sha256": "ff92fd9a51e8a052760872422186c7b03d7a95b2438c86d4720100ad5d02cc87"
+        },
+        "states/Uttarakhand/Uttarakhand_WaterDist_Fuzzy_2023_final.tif": {
+          "size_bytes": 133395,
+          "sha256": "0c514c5973629edfeb5f52078e335f9ff96167482f70dd2ed2f3b4f8e16b7973"
+        },
+        "states/Uttarakhand/Uttarakhand_LST_Fuzzy_2023_final.tif": {
+          "size_bytes": 133553,
+          "sha256": "1652342a533cdcc737a70735f4a0676db6a3ee3e02bab0930a8d9cbf603e1a83"
+        },
+        "states/Uttarakhand/Uttarakhand_NDVI_Fuzzy_2023_final.tif": {
+          "size_bytes": 479594,
+          "sha256": "7c67eb4cff5eb240b80f79c9c2b7e07e1f7adf63dea92062edb1440e2a0e19f1"
+        },
+        "states/Uttarakhand/Uttarakhand_NDMI_Fuzzy_2023_final.tif": {
+          "size_bytes": 271532,
+          "sha256": "21fdffbcd2d8ddae3351008662ebce9e7074ae340822ee5e0d4eb309a853220c"
+        },
+        "states/Uttarakhand/Uttarakhand_PopDensity_Fuzzy_final.tif": {
+          "size_bytes": 27173611,
+          "sha256": "81f7f9140d107268c0227dbf01a551c31ae10d8f0a2514c24bc19d98a9909c0a"
+        },
+        "states/Uttarakhand/Uttarakhand_WaterProx_JRC_Fuzzy_final.tif": {
+          "size_bytes": 152753,
+          "sha256": "1396402f0620650c8e6bac0b2d2dc14038ed595a88bf6cd0935ad1307fefb7a5"
+        },
+        "states/Uttarakhand/Uttarakhand_Elevation_Fuzzy_final.tif": {
+          "size_bytes": 87539084,
+          "sha256": "2532c37c7104656c08d7b2d3891673b367aac5a8ec830e3e55a3f826d7b5f0d1"
+        },
+        "states/Uttarakhand/Uttarakhand_SeasonalWater_Fuzzy_final.tif": {
+          "size_bytes": 99093,
+          "sha256": "75ec8887d8a18edef5ede6898ad78819f12602c851d9627fb57d713cfaa032d4"
+        },
+        "states/Uttarakhand/UTTARAKHAND_DISTRICTS.geojson": {
+          "size_bytes": 2763287,
+          "sha256": "d142c4d39a44f8ec8f1b2b17ac111c331287ba4a2ce330a428ed3a8cfb5f2c8e"
+        },
+        "states/Uttarakhand/Uttarakhand_gov.xlsx": {
+          "size_bytes": 12766,
+          "sha256": "9cd70bd5b84db5d6b334e42f0ed239fe23f158569287218b5ac9b9faf7e46fe0"
+        }
+      }
+    }
+  }
+}

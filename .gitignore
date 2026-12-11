@@ -1,0 +1,91 @@
+# Large GIS inputs and generated data; document their external location instead.
+*.tif
+*.tiff
+*.gpkg
+*.qgz
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.geojson
+!presentation/site/data/districts.geojson
+*.tif.aux.xml
+
+# Research papers, office documents and spreadsheet data: review rights and size first.
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+
+# Full redundant download and local caches.
+/new/
+__pycache__/
+*.py[cod]
+~$*
+
+# Local software and regenerated runs.
+/.venv/
+/.cache/
+/runs/*
+# The V2-H scores built under rule N1 (V2 freeze record, 29 November 2026) are shared with Lane B.
+!/runs/v2h-2026-11-29/
+/runs/v2h-2026-11-29/*/preview.png
+!/runs/v2h-2026-11-29/*/v2h.tif
+!/runs/v2h-2026-11-29/*/climate_filled_mask.tif
+!/data/suitability_outlook/*.tif
+!/maps/interactive/malaria-v2h/*-V2H.tif
+!/maps/interactive/malaria-v2h/*-district-suitability.geojson
+!/maps/interactive/malaria-v2h-more/*-V2H.tif
+!/maps/interactive/malaria-v2h-more/*-district-suitability.geojson
+!/maps/interactive/suitability-outlook-more/*.tif
+!/maps/interactive/suitability-outlook-more/*.geojson
+!/maps/interactive/suitability-outlook/*.geojson
+!/maps/interactive/forecast-2026/*.geojson
+
+# Machine settings, credentials, and local export bundles.
+/.aws/
+/.ssh/
+.env
+.env.*
+!.env.example
+/exports/
+*.log
+*.fix
+
+# Small portable QGIS atlas outputs; source rasters remain in release archives.
+!/maps/interactive/india-mosquito-atlas.qgz
+!/maps/interactive/india-reported-cases.geojson
+!/maps/interactive/himachal-pradesh-districts.geojson
+!/maps/interactive/himachal-pradesh-malaria-2023.tif
+!/maps/interactive/bihar-districts.geojson
+!/maps/interactive/bihar-malaria-2023.tif
+!/maps/interactive/haryana-districts.geojson
+!/maps/interactive/haryana-malaria-2023.tif
+!/maps/interactive/punjab-districts.geojson
+!/maps/interactive/punjab-malaria-2023.tif
+!/maps/interactive/rajasthan-districts.geojson
+!/maps/interactive/rajasthan-malaria-2023.tif
+!/maps/interactive/uttarakhand-districts.geojson
+!/maps/interactive/uttarakhand-malaria-2023.tif
+!/maps/interactive/maharashtra-malaria-observations.geojson
+!/maps/interactive/madhya-pradesh-malaria-observations.geojson
+!/maps/interactive/jharkhand-malaria-observations.geojson
+!/maps/interactive/kerala-malaria-observations.geojson
+!/maps/interactive/karnataka-malaria-observations.geojson
+!/maps/interactive/jharkhand-pilot-districts.geojson
+!/maps/interactive/jharkhand-pilot-malaria-*.tif
+!/maps/interactive/madhya-pradesh-pilot-districts.geojson
+!/maps/interactive/madhya-pradesh-pilot-malaria-*.tif
+!/maps/interactive/malaria-v1-reference/*-V1-OLD.tif
+!/maps/interactive/malaria-v1-reference/*-district-suitability.geojson
+
+# Source documents and boundaries. Publisher copies of papers and the
+# Maharashtra state document (internal circulation) are not in this repository.
+!/data/disease-reports/**
+!/data/boundaries/india-districts/**
+!/data/boundaries/source-shapefiles/**
+!/papers/**
+!/docs/reports/**
+/docs/reports/additional-copies/
+~$*

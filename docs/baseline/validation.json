@@ -1,0 +1,24 @@
+{
+  "state": "HimachalPradesh",
+  "year": 2023,
+  "matched_districts": 12,
+  "ir": {
+    "n": 11,
+    "rho": 0.4000000000000001,
+    "p": 0.22286835013352
+  },
+  "api": {
+    "n": 12,
+    "rho": 0.3930418320670321,
+    "p": 0.2062557566199836
+  },
+  "aber_adjusted": {
+    "n": 11,
+    "rho": 0.19090909090909092,
+    "p": 0.5739131682855213
+  },
+  "excluded_ir_districts": [
+    "Lahul & Spiti"
+  ],
+  "limitation": "Associations with the supplied records; not independent predictive validation."
+}

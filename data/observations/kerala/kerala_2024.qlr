@@ -1,0 +1,2923 @@
+<!DOCTYPE qgis-layer-definition>
+<qlr>
+  <layer-tree-group checked="Qt::Checked" expanded="1" groupLayer="" name="" wms-group-request-mode="Normal">
+    <customproperties>
+      <Option/>
+    </customproperties>
+    <layer-tree-group checked="Qt::Unchecked" expanded="1" groupLayer="" mutually-exclusive="1" mutually-exclusive-child="0" name="Kerala - DHS observations 2024 (choose one layer)" wms-group-request-mode="Normal">
+      <customproperties>
+        <Option/>
+      </customproperties>
+      <layer-tree-layer checked="Qt::Checked" expanded="1" id="Kerala___Dengue_confirmed___2024___reported_cases__DHS__8eca3400_d7f2_4fc7_a406_a0164e8a224a" legend_exp="" legend_split_behavior="0" name="Kerala | Dengue confirmed | 2024 | reported cases (DHS)" patch_size="-1,-1" providerKey="ogr" source="./districts_2024.json">
+        <customproperties>
+          <Option/>
+        </customproperties>
+      </layer-tree-layer>
+      <layer-tree-layer checked="Qt::Unchecked" expanded="1" id="Kerala___Chikungunya___2024___reported_cases__DHS__3086839a_e3ed_4c37_a51e_1cb44c18b477" legend_exp="" legend_split_behavior="0" name="Kerala | Chikungunya | 2024 | reported cases (DHS)" patch_size="-1,-1" providerKey="ogr" source="./districts_2024.json">
+        <customproperties>
+          <Option/>
+        </customproperties>
+      </layer-tree-layer>
+      <layer-tree-layer checked="Qt::Unchecked" expanded="1" id="Kerala___Dengue_confirmed___2024___cases_per_100_000__NCVBDC_population__e73e5db7_80c3_4acc_802f_467805cc6fc5" legend_exp="" legend_split_behavior="0" name="Kerala | Dengue confirmed | 2024 | cases per 100,000 (NCVBDC population)" patch_size="-1,-1" providerKey="ogr" source="./districts_2024.json">
+        <customproperties>
+          <Option/>
+        </customproperties>
+      </layer-tree-layer>
+      <layer-tree-layer checked="Qt::Unchecked" expanded="1" id="Kerala___Chikungunya___2024___cases_per_100_000__NCVBDC_population__664eecc5_3228_4038_8a10_984de176312d" legend_exp="" legend_split_behavior="0" name="Kerala | Chikungunya | 2024 | cases per 100,000 (NCVBDC population)" patch_size="-1,-1" providerKey="ogr" source="./districts_2024.json">
+        <customproperties>
+          <Option/>
+        </customproperties>
+      </layer-tree-layer>
+    </layer-tree-group>
+  </layer-tree-group>
+  <maplayers>
+    <maplayer autoRefreshMode="Disabled" autoRefreshTime="0" geometry="Polygon" hasScaleBasedVisibilityFlag="0" labelsEnabled="0" layerType="Vector" legendPlaceholderImage="" maxScale="0" minScale="100000000" readOnly="0" refreshOnNotifyEnabled="0" refreshOnNotifyMessage="" simplifyAlgorithm="0" simplifyDrawingHints="1" simplifyDrawingTol="1" simplifyLocal="1" simplifyMaxScale="1" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" type="vector" wkbType="Polygon">
+      <extent>
+        <xmin>74.86805000013164602</xmin>
+        <ymin>8.29053999987695356</ymin>
+        <xmax>77.41331999984961953</xmax>
+        <ymax>12.79620000002870661</ymax>
+      </extent>
+      <wgs84extent>
+        <xmin>74.86805000013164602</xmin>
+        <ymin>8.29053999987695356</ymin>
+        <xmax>77.41331999984961953</xmax>
+        <ymax>12.79620000002870661</ymax>
+      </wgs84extent>
+      <id>Kerala___Dengue_confirmed___2024___reported_cases__DHS__8eca3400_d7f2_4fc7_a406_a0164e8a224a</id>
+      <datasource>./districts_2024.json</datasource>
+      <layername>Kerala | Dengue confirmed | 2024 | reported cases (DHS)</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+          <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+          <srsid>3452</srsid>
+          <srid>4326</srid>
+          <authid>EPSG:4326</authid>
+          <description>WGS 84</description>
+          <projectionacronym>longlat</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>true</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier></identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title>Kerala | Dengue confirmed | 2024 | reported cases (DHS)</title>
+        <abstract>Annual district observations for January-December 2024. Each district matches one local polygon. Dengue uses confirmed cases only. Probable cases stay separate in observations_2024.csv. The chikungunya district category is reported as Chikungunya; the monthly header is Con:CG. No test method is stated. Denominator: NCVBDC malaria report 2024 district population, checked against PDF page index 5; thousands converted to persons. Same 14 district polygons. This is not a DHS population estimate. Rate = reported cases / population in persons * 100,000. Rates are not suitability scores. Grey = missing; white = reported zero. Class limits are fixed per measure, not comparable between diseases. Boundary vintage is mixed. Kerala has 14 matching districts. Census 2011 population fields are not used. Source difference unresolved: DHS annual/district total 952; NCVBDC annual total 954; DHS monthly table total 948. Keep each printed value. The reason is not established. Use the existing NCVBDC malaria layers from MAL-MAP; this QLR adds no malaria layer. In the atlas this group sits below Kerala malaria. It is off by default; choose one layer.</abstract>
+        <links/>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+            <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+            <srsid>3452</srsid>
+            <srid>4326</srid>
+            <authid>EPSG:4326</authid>
+            <description>WGS 84</description>
+            <projectionacronym>longlat</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>true</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent/>
+      </resourceMetadata>
+      <provider encoding="UTF-8">ogr</provider>
+      <vectorjoins/>
+      <layerDependencies/>
+      <dataDependencies/>
+      <expressionfields/>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <auxiliaryLayer/>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal accumulate="0" durationField="" durationUnit="min" enabled="0" endExpression="" endField="period_end" fixedDuration="0" limitMode="0" mode="2" startExpression="" startField="period_start">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation binding="Centroid" clamping="Terrain" customToleranceEnabled="1" extrusion="0" extrusionEnabled="0" respectLayerSymbol="1" showMarkerSymbolInSurfacePlots="0" symbology="Line" type="IndividualFeatures" zoffset="0" zscale="1">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="line">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleLine" enabled="1" id="{dadc5925-abb8-49f7-ba5f-e9c2da811e54}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="align_dash_pattern" type="QString" value="0"/>
+                <Option name="capstyle" type="QString" value="square"/>
+                <Option name="customdash" type="QString" value="5;2"/>
+                <Option name="customdash_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="customdash_unit" type="QString" value="MM"/>
+                <Option name="dash_pattern_offset" type="QString" value="0"/>
+                <Option name="dash_pattern_offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="dash_pattern_offset_unit" type="QString" value="MM"/>
+                <Option name="draw_inside_polygon" type="QString" value="0"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="line_color" type="QString" value="196,60,57,255,rgb:0.7686275,0.2352941,0.2235294,1"/>
+                <Option name="line_style" type="QString" value="solid"/>
+                <Option name="line_width" type="QString" value="0.6"/>
+                <Option name="line_width_unit" type="QString" value="MM"/>
+                <Option name="offset" type="QString" value="0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="ring_filter" type="QString" value="0"/>
+                <Option name="trim_distance_end" type="QString" value="0"/>
+                <Option name="trim_distance_end_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="trim_distance_end_unit" type="QString" value="MM"/>
+                <Option name="trim_distance_start" type="QString" value="0"/>
+                <Option name="trim_distance_start_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="trim_distance_start_unit" type="QString" value="MM"/>
+                <Option name="tweak_dash_pattern_on_corners" type="QString" value="0"/>
+                <Option name="use_custom_dash" type="QString" value="0"/>
+                <Option name="width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{db4cfeb2-4f48-4647-8d76-5732e4ccb0f3}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="196,60,57,255,rgb:0.7686275,0.2352941,0.2235294,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="140,43,41,255,rgb:0.5490196,0.1680323,0.1596704,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.2"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+        <profileMarkerSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="marker">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleMarker" enabled="1" id="{a2b1f728-4ee5-4e3d-9dae-190560f1f79c}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="angle" type="QString" value="0"/>
+                <Option name="cap_style" type="QString" value="square"/>
+                <Option name="color" type="QString" value="196,60,57,255,rgb:0.7686275,0.2352941,0.2235294,1"/>
+                <Option name="horizontal_anchor_point" type="QString" value="1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="name" type="QString" value="diamond"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="140,43,41,255,rgb:0.5490196,0.1680323,0.1596704,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.2"/>
+                <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="scale_method" type="QString" value="diameter"/>
+                <Option name="size" type="QString" value="3"/>
+                <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="size_unit" type="QString" value="MM"/>
+                <Option name="vertical_anchor_point" type="QString" value="1"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileMarkerSymbol>
+      </elevation>
+      <userNotes value="&lt;p>Annual district observations for January-December 2024. Each district matches one local polygon.&lt;/p>&lt;p>Dengue uses confirmed cases only. Probable cases stay separate in observations_2024.csv.&lt;/p>&lt;p>The chikungunya district category is reported as Chikungunya; the monthly header is Con:CG. No test method is stated.&lt;/p>&lt;p>Denominator: NCVBDC malaria report 2024 district population, checked against PDF page index 5; thousands converted to persons. Same 14 district polygons. This is not a DHS population estimate.&lt;/p>&lt;p>Rate = reported cases / population in persons * 100,000. Rates are not suitability scores.&lt;/p>&lt;p>Grey = missing; white = reported zero. Class limits are fixed per measure, not comparable between diseases.&lt;/p>&lt;p>Boundary vintage is mixed. Kerala has 14 matching districts. Census 2011 population fields are not used.&lt;/p>&lt;p>Source difference unresolved: DHS annual/district total 952; NCVBDC annual total 954; DHS monthly table total 948. Keep each printed value. The reason is not established. Use the existing NCVBDC malaria layers from MAL-MAP; this QLR adds no malaria layer.&lt;/p>&lt;p>In the atlas this group sits below Kerala malaria. It is off by default; choose one layer.&lt;/p>"/>
+      <renderer-v2 enableorderby="0" forceraster="0" referencescale="-1" symbollevels="0" type="RuleRenderer">
+        <rules key="{ffefa68f-92ad-4d0a-96e6-445b848f67b4}">
+          <rule filter="&quot;dengue_confirmed_cases_2024&quot; IS NULL" key="{15ab98df-cbfd-429a-9413-81757798cbcd}" label="No data (missing)" symbol="0"/>
+          <rule filter="&quot;dengue_confirmed_cases_2024&quot; = 0" key="{22417310-8264-4c80-9cba-3e4304a10f20}" label="0 (reported zero)" symbol="1"/>
+          <rule filter="&quot;dengue_confirmed_cases_2024&quot; > 0 AND &quot;dengue_confirmed_cases_2024&quot; &lt;= 500" key="{c3762daf-55cc-4470-8672-6762b35b7233}" label="above 0 to 500" symbol="2"/>
+          <rule filter="&quot;dengue_confirmed_cases_2024&quot; > 500 AND &quot;dengue_confirmed_cases_2024&quot; &lt;= 1000" key="{a1a48e7d-6231-4b0a-b1b8-58d67b3ed688}" label="above 500 to 1000" symbol="3"/>
+          <rule filter="&quot;dengue_confirmed_cases_2024&quot; > 1000 AND &quot;dengue_confirmed_cases_2024&quot; &lt;= 2500" key="{d846a1ab-d6fa-4995-8830-a78b03cf43d9}" label="above 1000 to 2500" symbol="4"/>
+          <rule filter="&quot;dengue_confirmed_cases_2024&quot; > 2500 AND &quot;dengue_confirmed_cases_2024&quot; &lt;= 5000" key="{10007ba5-045d-4bab-b58f-4093ddaf1926}" label="above 2500 to 5000" symbol="5"/>
+        </rules>
+        <symbols>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="0" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{913889a5-0e61-431e-bebb-6c0a41c1dd87}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="1" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{142143a1-cf32-4898-9963-18523ab7e0e3}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="255,255,255,255,rgb:1,1,1,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="2" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{1c2da507-e245-4305-89b7-91ef42b5734f}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="255,255,178,255,rgb:1,1,0.6980392,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="3" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{b946a7a9-0bc4-460e-876c-40a3c6a42853}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="254,204,92,255,rgb:0.9960784,0.8,0.3607843,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="4" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{e0335b52-5d08-4f9e-b343-8c8b817a397a}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="253,141,60,255,rgb:0.9921569,0.5529412,0.2352941,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="5" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{8018313b-9286-4de3-aa76-ec49a365304b}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="189,0,38,255,rgb:0.7411765,0,0.1490196,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <data-defined-properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data-defined-properties>
+      </renderer-v2>
+      <selection mode="Default">
+        <selectionColor invalid="1"/>
+      </selection>
+      <customproperties>
+        <Option type="Map">
+          <Option name="userNotes" type="QString" value="&lt;p>Annual district observations for January-December 2024. Each district matches one local polygon.&lt;/p>&lt;p>Dengue uses confirmed cases only. Probable cases stay separate in observations_2024.csv.&lt;/p>&lt;p>The chikungunya district category is reported as Chikungunya; the monthly header is Con:CG. No test method is stated.&lt;/p>&lt;p>Denominator: NCVBDC malaria report 2024 district population, checked against PDF page index 5; thousands converted to persons. Same 14 district polygons. This is not a DHS population estimate.&lt;/p>&lt;p>Rate = reported cases / population in persons * 100,000. Rates are not suitability scores.&lt;/p>&lt;p>Grey = missing; white = reported zero. Class limits are fixed per measure, not comparable between diseases.&lt;/p>&lt;p>Boundary vintage is mixed. Kerala has 14 matching districts. Census 2011 population fields are not used.&lt;/p>&lt;p>Source difference unresolved: DHS annual/district total 952; NCVBDC annual total 954; DHS monthly table total 948. Keep each printed value. The reason is not established. Use the existing NCVBDC malaria layers from MAL-MAP; this QLR adds no malaria layer.&lt;/p>&lt;p>In the atlas this group sits below Kerala malaria. It is off by default; choose one layer.&lt;/p>"/>
+        </Option>
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option type="QString" value=""/>
+        </activeChecks>
+        <checkConfiguration/>
+      </geometryOptions>
+      <legend showLabelLegend="0" type="default-vector"/>
+      <referencedLayers/>
+      <referencingLayers/>
+      <fieldConfiguration>
+        <field configurationFlags="0" name="id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="boundary_unit_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="district">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_district">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="year">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="period_start">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="period_end">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_file">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_page">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_sha256">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_persons_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_file">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_pdf_page">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_sha256">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="notes">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="dengue_confirmed_cases_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="dengue_confirmed_deaths_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="dengue_confirmed_per_100000_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="chikungunya_cases_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="chikungunya_deaths_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="chikungunya_per_100000_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias field="id" index="0" name=""/>
+        <alias field="boundary_unit_id" index="1" name=""/>
+        <alias field="district" index="2" name=""/>
+        <alias field="source_district" index="3" name=""/>
+        <alias field="year" index="4" name=""/>
+        <alias field="period_start" index="5" name=""/>
+        <alias field="period_end" index="6" name=""/>
+        <alias field="source_id" index="7" name=""/>
+        <alias field="source_file" index="8" name=""/>
+        <alias field="source_page" index="9" name=""/>
+        <alias field="source_sha256" index="10" name=""/>
+        <alias field="population_persons_2024" index="11" name=""/>
+        <alias field="population_source_id" index="12" name=""/>
+        <alias field="population_source_file" index="13" name=""/>
+        <alias field="population_source_pdf_page" index="14" name=""/>
+        <alias field="population_source_sha256" index="15" name=""/>
+        <alias field="notes" index="16" name=""/>
+        <alias field="dengue_confirmed_cases_2024" index="17" name=""/>
+        <alias field="dengue_confirmed_deaths_2024" index="18" name=""/>
+        <alias field="dengue_confirmed_per_100000_2024" index="19" name=""/>
+        <alias field="chikungunya_cases_2024" index="20" name=""/>
+        <alias field="chikungunya_deaths_2024" index="21" name=""/>
+        <alias field="chikungunya_per_100000_2024" index="22" name=""/>
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id"/>
+        <default applyOnUpdate="0" expression="" field="boundary_unit_id"/>
+        <default applyOnUpdate="0" expression="" field="district"/>
+        <default applyOnUpdate="0" expression="" field="source_district"/>
+        <default applyOnUpdate="0" expression="" field="year"/>
+        <default applyOnUpdate="0" expression="" field="period_start"/>
+        <default applyOnUpdate="0" expression="" field="period_end"/>
+        <default applyOnUpdate="0" expression="" field="source_id"/>
+        <default applyOnUpdate="0" expression="" field="source_file"/>
+        <default applyOnUpdate="0" expression="" field="source_page"/>
+        <default applyOnUpdate="0" expression="" field="source_sha256"/>
+        <default applyOnUpdate="0" expression="" field="population_persons_2024"/>
+        <default applyOnUpdate="0" expression="" field="population_source_id"/>
+        <default applyOnUpdate="0" expression="" field="population_source_file"/>
+        <default applyOnUpdate="0" expression="" field="population_source_pdf_page"/>
+        <default applyOnUpdate="0" expression="" field="population_source_sha256"/>
+        <default applyOnUpdate="0" expression="" field="notes"/>
+        <default applyOnUpdate="0" expression="" field="dengue_confirmed_cases_2024"/>
+        <default applyOnUpdate="0" expression="" field="dengue_confirmed_deaths_2024"/>
+        <default applyOnUpdate="0" expression="" field="dengue_confirmed_per_100000_2024"/>
+        <default applyOnUpdate="0" expression="" field="chikungunya_cases_2024"/>
+        <default applyOnUpdate="0" expression="" field="chikungunya_deaths_2024"/>
+        <default applyOnUpdate="0" expression="" field="chikungunya_per_100000_2024"/>
+      </defaults>
+      <constraints>
+        <constraint constraints="0" exp_strength="0" field="id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="boundary_unit_id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="district" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_district" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="year" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="period_start" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="period_end" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_file" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_page" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_sha256" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_persons_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_file" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_pdf_page" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_sha256" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="notes" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="dengue_confirmed_cases_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="dengue_confirmed_deaths_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="dengue_confirmed_per_100000_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="chikungunya_cases_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="chikungunya_deaths_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="chikungunya_per_100000_2024" notnull_strength="0" unique_strength="0"/>
+      </constraints>
+      <constraintExpressions>
+        <constraint desc="" exp="" field="id"/>
+        <constraint desc="" exp="" field="boundary_unit_id"/>
+        <constraint desc="" exp="" field="district"/>
+        <constraint desc="" exp="" field="source_district"/>
+        <constraint desc="" exp="" field="year"/>
+        <constraint desc="" exp="" field="period_start"/>
+        <constraint desc="" exp="" field="period_end"/>
+        <constraint desc="" exp="" field="source_id"/>
+        <constraint desc="" exp="" field="source_file"/>
+        <constraint desc="" exp="" field="source_page"/>
+        <constraint desc="" exp="" field="source_sha256"/>
+        <constraint desc="" exp="" field="population_persons_2024"/>
+        <constraint desc="" exp="" field="population_source_id"/>
+        <constraint desc="" exp="" field="population_source_file"/>
+        <constraint desc="" exp="" field="population_source_pdf_page"/>
+        <constraint desc="" exp="" field="population_source_sha256"/>
+        <constraint desc="" exp="" field="notes"/>
+        <constraint desc="" exp="" field="dengue_confirmed_cases_2024"/>
+        <constraint desc="" exp="" field="dengue_confirmed_deaths_2024"/>
+        <constraint desc="" exp="" field="dengue_confirmed_per_100000_2024"/>
+        <constraint desc="" exp="" field="chikungunya_cases_2024"/>
+        <constraint desc="" exp="" field="chikungunya_deaths_2024"/>
+        <constraint desc="" exp="" field="chikungunya_per_100000_2024"/>
+      </constraintExpressions>
+      <expressionfields/>
+      <attributeactions/>
+      <attributetableconfig actionWidgetStyle="dropDown" sortExpression="" sortOrder="0">
+        <columns/>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles/>
+        <fieldstyles/>
+      </conditionalstyles>
+      <storedexpressions/>
+      <editform tolerant="1"></editform>
+      <editforminit/>
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath></editforminitfilepath>
+      <editforminitcode><![CDATA[]]></editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable/>
+      <labelOnTop/>
+      <reuseLastValuePolicy/>
+      <dataDefinedFieldProperties/>
+      <widgets/>
+      <previewExpression>"district"</previewExpression>
+      <mapTip enabled="1">&lt;b>[% "district" %]&lt;/b> - Kerala, DHS 2024&lt;br>Kerala | Dengue confirmed | 2024 | reported cases (DHS): [% coalesce("dengue_confirmed_cases_2024", 'no data') %]&lt;br>Reported cases: [% coalesce("dengue_confirmed_cases_2024", 'no data') %]&lt;br>Population, NCVBDC 2024 (persons): [% coalesce("population_persons_2024", 'no data') %]&lt;br>DHS printed page: [% "source_page" %]; NCVBDC PDF page index 5.&lt;br>Confirmed dengue only; probable dengue is separate.</mapTip>
+    </maplayer>
+    <maplayer autoRefreshMode="Disabled" autoRefreshTime="0" geometry="Polygon" hasScaleBasedVisibilityFlag="0" labelsEnabled="0" layerType="Vector" legendPlaceholderImage="" maxScale="0" minScale="100000000" readOnly="0" refreshOnNotifyEnabled="0" refreshOnNotifyMessage="" simplifyAlgorithm="0" simplifyDrawingHints="1" simplifyDrawingTol="1" simplifyLocal="1" simplifyMaxScale="1" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" type="vector" wkbType="Polygon">
+      <extent>
+        <xmin>74.86805000013164602</xmin>
+        <ymin>8.29053999987695356</ymin>
+        <xmax>77.41331999984961953</xmax>
+        <ymax>12.79620000002870661</ymax>
+      </extent>
+      <wgs84extent>
+        <xmin>74.86805000013164602</xmin>
+        <ymin>8.29053999987695356</ymin>
+        <xmax>77.41331999984961953</xmax>
+        <ymax>12.79620000002870661</ymax>
+      </wgs84extent>
+      <id>Kerala___Chikungunya___2024___reported_cases__DHS__3086839a_e3ed_4c37_a51e_1cb44c18b477</id>
+      <datasource>./districts_2024.json</datasource>
+      <layername>Kerala | Chikungunya | 2024 | reported cases (DHS)</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+          <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+          <srsid>3452</srsid>
+          <srid>4326</srid>
+          <authid>EPSG:4326</authid>
+          <description>WGS 84</description>
+          <projectionacronym>longlat</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>true</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier></identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title>Kerala | Chikungunya | 2024 | reported cases (DHS)</title>
+        <abstract>Annual district observations for January-December 2024. Each district matches one local polygon. Dengue uses confirmed cases only. Probable cases stay separate in observations_2024.csv. The chikungunya district category is reported as Chikungunya; the monthly header is Con:CG. No test method is stated. Denominator: NCVBDC malaria report 2024 district population, checked against PDF page index 5; thousands converted to persons. Same 14 district polygons. This is not a DHS population estimate. Rate = reported cases / population in persons * 100,000. Rates are not suitability scores. Grey = missing; white = reported zero. Class limits are fixed per measure, not comparable between diseases. Boundary vintage is mixed. Kerala has 14 matching districts. Census 2011 population fields are not used. Source difference unresolved: DHS annual/district total 952; NCVBDC annual total 954; DHS monthly table total 948. Keep each printed value. The reason is not established. Use the existing NCVBDC malaria layers from MAL-MAP; this QLR adds no malaria layer. In the atlas this group sits below Kerala malaria. It is off by default; choose one layer.</abstract>
+        <links/>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+            <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+            <srsid>3452</srsid>
+            <srid>4326</srid>
+            <authid>EPSG:4326</authid>
+            <description>WGS 84</description>
+            <projectionacronym>longlat</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>true</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent/>
+      </resourceMetadata>
+      <provider encoding="UTF-8">ogr</provider>
+      <vectorjoins/>
+      <layerDependencies/>
+      <dataDependencies/>
+      <expressionfields/>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <auxiliaryLayer/>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal accumulate="0" durationField="" durationUnit="min" enabled="0" endExpression="" endField="period_end" fixedDuration="0" limitMode="0" mode="2" startExpression="" startField="period_start">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation binding="Centroid" clamping="Terrain" customToleranceEnabled="1" extrusion="0" extrusionEnabled="0" respectLayerSymbol="1" showMarkerSymbolInSurfacePlots="0" symbology="Line" type="IndividualFeatures" zoffset="0" zscale="1">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="line">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleLine" enabled="1" id="{efe17425-12fe-4479-ba83-ecccebbb9551}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="align_dash_pattern" type="QString" value="0"/>
+                <Option name="capstyle" type="QString" value="square"/>
+                <Option name="customdash" type="QString" value="5;2"/>
+                <Option name="customdash_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="customdash_unit" type="QString" value="MM"/>
+                <Option name="dash_pattern_offset" type="QString" value="0"/>
+                <Option name="dash_pattern_offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="dash_pattern_offset_unit" type="QString" value="MM"/>
+                <Option name="draw_inside_polygon" type="QString" value="0"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="line_color" type="QString" value="145,82,45,255,rgb:0.5686275,0.3215686,0.1764706,1"/>
+                <Option name="line_style" type="QString" value="solid"/>
+                <Option name="line_width" type="QString" value="0.6"/>
+                <Option name="line_width_unit" type="QString" value="MM"/>
+                <Option name="offset" type="QString" value="0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="ring_filter" type="QString" value="0"/>
+                <Option name="trim_distance_end" type="QString" value="0"/>
+                <Option name="trim_distance_end_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="trim_distance_end_unit" type="QString" value="MM"/>
+                <Option name="trim_distance_start" type="QString" value="0"/>
+                <Option name="trim_distance_start_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="trim_distance_start_unit" type="QString" value="MM"/>
+                <Option name="tweak_dash_pattern_on_corners" type="QString" value="0"/>
+                <Option name="use_custom_dash" type="QString" value="0"/>
+                <Option name="width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{0949d73a-15b4-4a92-8c8c-3c197e1e65d4}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="145,82,45,255,rgb:0.5686275,0.3215686,0.1764706,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="104,59,32,255,rgb:0.4061494,0.2296788,0.1260395,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.2"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+        <profileMarkerSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="marker">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleMarker" enabled="1" id="{f37d7590-e359-47cf-b9fe-c1e8988f41e5}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="angle" type="QString" value="0"/>
+                <Option name="cap_style" type="QString" value="square"/>
+                <Option name="color" type="QString" value="145,82,45,255,rgb:0.5686275,0.3215686,0.1764706,1"/>
+                <Option name="horizontal_anchor_point" type="QString" value="1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="name" type="QString" value="diamond"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="104,59,32,255,rgb:0.4061494,0.2296788,0.1260395,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.2"/>
+                <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="scale_method" type="QString" value="diameter"/>
+                <Option name="size" type="QString" value="3"/>
+                <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="size_unit" type="QString" value="MM"/>
+                <Option name="vertical_anchor_point" type="QString" value="1"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileMarkerSymbol>
+      </elevation>
+      <userNotes value="&lt;p>Annual district observations for January-December 2024. Each district matches one local polygon.&lt;/p>&lt;p>Dengue uses confirmed cases only. Probable cases stay separate in observations_2024.csv.&lt;/p>&lt;p>The chikungunya district category is reported as Chikungunya; the monthly header is Con:CG. No test method is stated.&lt;/p>&lt;p>Denominator: NCVBDC malaria report 2024 district population, checked against PDF page index 5; thousands converted to persons. Same 14 district polygons. This is not a DHS population estimate.&lt;/p>&lt;p>Rate = reported cases / population in persons * 100,000. Rates are not suitability scores.&lt;/p>&lt;p>Grey = missing; white = reported zero. Class limits are fixed per measure, not comparable between diseases.&lt;/p>&lt;p>Boundary vintage is mixed. Kerala has 14 matching districts. Census 2011 population fields are not used.&lt;/p>&lt;p>Source difference unresolved: DHS annual/district total 952; NCVBDC annual total 954; DHS monthly table total 948. Keep each printed value. The reason is not established. Use the existing NCVBDC malaria layers from MAL-MAP; this QLR adds no malaria layer.&lt;/p>&lt;p>In the atlas this group sits below Kerala malaria. It is off by default; choose one layer.&lt;/p>"/>
+      <renderer-v2 enableorderby="0" forceraster="0" referencescale="-1" symbollevels="0" type="RuleRenderer">
+        <rules key="{3d71c793-da6a-4750-ad03-1a8a0ea60150}">
+          <rule filter="&quot;chikungunya_cases_2024&quot; IS NULL" key="{adabfd6f-c5dc-4c94-8948-33ff4dfade0c}" label="No data (missing)" symbol="0"/>
+          <rule filter="&quot;chikungunya_cases_2024&quot; = 0" key="{4190d6f2-4ba7-4687-a402-e7976013152d}" label="0 (reported zero)" symbol="1"/>
+          <rule filter="&quot;chikungunya_cases_2024&quot; > 0 AND &quot;chikungunya_cases_2024&quot; &lt;= 1" key="{23ba3a8d-dda6-4df5-b55d-b6a89ab96a95}" label="above 0 to 1" symbol="2"/>
+          <rule filter="&quot;chikungunya_cases_2024&quot; > 1 AND &quot;chikungunya_cases_2024&quot; &lt;= 3" key="{aebf7aba-2063-4447-bc84-4aac2d83fe99}" label="above 1 to 3" symbol="3"/>
+          <rule filter="&quot;chikungunya_cases_2024&quot; > 3 AND &quot;chikungunya_cases_2024&quot; &lt;= 5" key="{c9fe6d03-7ffd-4ea1-9e42-05da2ce92fa3}" label="above 3 to 5" symbol="4"/>
+          <rule filter="&quot;chikungunya_cases_2024&quot; > 5 AND &quot;chikungunya_cases_2024&quot; &lt;= 15" key="{0330acb8-88b8-40df-bc69-cd22ce92da44}" label="above 5 to 15" symbol="5"/>
+        </rules>
+        <symbols>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="0" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{4495c2f8-69c6-465b-80ae-b0bf869258d5}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="1" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{e48ad3dd-f5d7-4a02-bebc-848a7a17360b}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="255,255,255,255,rgb:1,1,1,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="2" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{9cd50411-e6d8-453d-9ffa-7d94f55efae2}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="255,255,178,255,rgb:1,1,0.6980392,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="3" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{f48d69cd-bd4e-4127-b1df-de610ffa6f31}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="254,204,92,255,rgb:0.9960784,0.8,0.3607843,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="4" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{7cb22d40-1e87-471d-893b-d4f453737a3a}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="253,141,60,255,rgb:0.9921569,0.5529412,0.2352941,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="5" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{15e239ea-61a3-480a-859b-bc6150a40b76}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="189,0,38,255,rgb:0.7411765,0,0.1490196,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <data-defined-properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data-defined-properties>
+      </renderer-v2>
+      <selection mode="Default">
+        <selectionColor invalid="1"/>
+      </selection>
+      <customproperties>
+        <Option type="Map">
+          <Option name="userNotes" type="QString" value="&lt;p>Annual district observations for January-December 2024. Each district matches one local polygon.&lt;/p>&lt;p>Dengue uses confirmed cases only. Probable cases stay separate in observations_2024.csv.&lt;/p>&lt;p>The chikungunya district category is reported as Chikungunya; the monthly header is Con:CG. No test method is stated.&lt;/p>&lt;p>Denominator: NCVBDC malaria report 2024 district population, checked against PDF page index 5; thousands converted to persons. Same 14 district polygons. This is not a DHS population estimate.&lt;/p>&lt;p>Rate = reported cases / population in persons * 100,000. Rates are not suitability scores.&lt;/p>&lt;p>Grey = missing; white = reported zero. Class limits are fixed per measure, not comparable between diseases.&lt;/p>&lt;p>Boundary vintage is mixed. Kerala has 14 matching districts. Census 2011 population fields are not used.&lt;/p>&lt;p>Source difference unresolved: DHS annual/district total 952; NCVBDC annual total 954; DHS monthly table total 948. Keep each printed value. The reason is not established. Use the existing NCVBDC malaria layers from MAL-MAP; this QLR adds no malaria layer.&lt;/p>&lt;p>In the atlas this group sits below Kerala malaria. It is off by default; choose one layer.&lt;/p>"/>
+        </Option>
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option type="QString" value=""/>
+        </activeChecks>
+        <checkConfiguration/>
+      </geometryOptions>
+      <legend showLabelLegend="0" type="default-vector"/>
+      <referencedLayers/>
+      <referencingLayers/>
+      <fieldConfiguration>
+        <field configurationFlags="0" name="id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="boundary_unit_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="district">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_district">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="year">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="period_start">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="period_end">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_file">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_page">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_sha256">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_persons_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_file">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_pdf_page">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_sha256">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="notes">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="dengue_confirmed_cases_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="dengue_confirmed_deaths_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="dengue_confirmed_per_100000_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="chikungunya_cases_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="chikungunya_deaths_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="chikungunya_per_100000_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias field="id" index="0" name=""/>
+        <alias field="boundary_unit_id" index="1" name=""/>
+        <alias field="district" index="2" name=""/>
+        <alias field="source_district" index="3" name=""/>
+        <alias field="year" index="4" name=""/>
+        <alias field="period_start" index="5" name=""/>
+        <alias field="period_end" index="6" name=""/>
+        <alias field="source_id" index="7" name=""/>
+        <alias field="source_file" index="8" name=""/>
+        <alias field="source_page" index="9" name=""/>
+        <alias field="source_sha256" index="10" name=""/>
+        <alias field="population_persons_2024" index="11" name=""/>
+        <alias field="population_source_id" index="12" name=""/>
+        <alias field="population_source_file" index="13" name=""/>
+        <alias field="population_source_pdf_page" index="14" name=""/>
+        <alias field="population_source_sha256" index="15" name=""/>
+        <alias field="notes" index="16" name=""/>
+        <alias field="dengue_confirmed_cases_2024" index="17" name=""/>
+        <alias field="dengue_confirmed_deaths_2024" index="18" name=""/>
+        <alias field="dengue_confirmed_per_100000_2024" index="19" name=""/>
+        <alias field="chikungunya_cases_2024" index="20" name=""/>
+        <alias field="chikungunya_deaths_2024" index="21" name=""/>
+        <alias field="chikungunya_per_100000_2024" index="22" name=""/>
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id"/>
+        <default applyOnUpdate="0" expression="" field="boundary_unit_id"/>
+        <default applyOnUpdate="0" expression="" field="district"/>
+        <default applyOnUpdate="0" expression="" field="source_district"/>
+        <default applyOnUpdate="0" expression="" field="year"/>
+        <default applyOnUpdate="0" expression="" field="period_start"/>
+        <default applyOnUpdate="0" expression="" field="period_end"/>
+        <default applyOnUpdate="0" expression="" field="source_id"/>
+        <default applyOnUpdate="0" expression="" field="source_file"/>
+        <default applyOnUpdate="0" expression="" field="source_page"/>
+        <default applyOnUpdate="0" expression="" field="source_sha256"/>
+        <default applyOnUpdate="0" expression="" field="population_persons_2024"/>
+        <default applyOnUpdate="0" expression="" field="population_source_id"/>
+        <default applyOnUpdate="0" expression="" field="population_source_file"/>
+        <default applyOnUpdate="0" expression="" field="population_source_pdf_page"/>
+        <default applyOnUpdate="0" expression="" field="population_source_sha256"/>
+        <default applyOnUpdate="0" expression="" field="notes"/>
+        <default applyOnUpdate="0" expression="" field="dengue_confirmed_cases_2024"/>
+        <default applyOnUpdate="0" expression="" field="dengue_confirmed_deaths_2024"/>
+        <default applyOnUpdate="0" expression="" field="dengue_confirmed_per_100000_2024"/>
+        <default applyOnUpdate="0" expression="" field="chikungunya_cases_2024"/>
+        <default applyOnUpdate="0" expression="" field="chikungunya_deaths_2024"/>
+        <default applyOnUpdate="0" expression="" field="chikungunya_per_100000_2024"/>
+      </defaults>
+      <constraints>
+        <constraint constraints="0" exp_strength="0" field="id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="boundary_unit_id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="district" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_district" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="year" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="period_start" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="period_end" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_file" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_page" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_sha256" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_persons_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_file" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_pdf_page" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_sha256" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="notes" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="dengue_confirmed_cases_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="dengue_confirmed_deaths_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="dengue_confirmed_per_100000_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="chikungunya_cases_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="chikungunya_deaths_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="chikungunya_per_100000_2024" notnull_strength="0" unique_strength="0"/>
+      </constraints>
+      <constraintExpressions>
+        <constraint desc="" exp="" field="id"/>
+        <constraint desc="" exp="" field="boundary_unit_id"/>
+        <constraint desc="" exp="" field="district"/>
+        <constraint desc="" exp="" field="source_district"/>
+        <constraint desc="" exp="" field="year"/>
+        <constraint desc="" exp="" field="period_start"/>
+        <constraint desc="" exp="" field="period_end"/>
+        <constraint desc="" exp="" field="source_id"/>
+        <constraint desc="" exp="" field="source_file"/>
+        <constraint desc="" exp="" field="source_page"/>
+        <constraint desc="" exp="" field="source_sha256"/>
+        <constraint desc="" exp="" field="population_persons_2024"/>
+        <constraint desc="" exp="" field="population_source_id"/>
+        <constraint desc="" exp="" field="population_source_file"/>
+        <constraint desc="" exp="" field="population_source_pdf_page"/>
+        <constraint desc="" exp="" field="population_source_sha256"/>
+        <constraint desc="" exp="" field="notes"/>
+        <constraint desc="" exp="" field="dengue_confirmed_cases_2024"/>
+        <constraint desc="" exp="" field="dengue_confirmed_deaths_2024"/>
+        <constraint desc="" exp="" field="dengue_confirmed_per_100000_2024"/>
+        <constraint desc="" exp="" field="chikungunya_cases_2024"/>
+        <constraint desc="" exp="" field="chikungunya_deaths_2024"/>
+        <constraint desc="" exp="" field="chikungunya_per_100000_2024"/>
+      </constraintExpressions>
+      <expressionfields/>
+      <attributeactions/>
+      <attributetableconfig actionWidgetStyle="dropDown" sortExpression="" sortOrder="0">
+        <columns/>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles/>
+        <fieldstyles/>
+      </conditionalstyles>
+      <storedexpressions/>
+      <editform tolerant="1"></editform>
+      <editforminit/>
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath></editforminitfilepath>
+      <editforminitcode><![CDATA[]]></editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable/>
+      <labelOnTop/>
+      <reuseLastValuePolicy/>
+      <dataDefinedFieldProperties/>
+      <widgets/>
+      <previewExpression>"district"</previewExpression>
+      <mapTip enabled="1">&lt;b>[% "district" %]&lt;/b> - Kerala, DHS 2024&lt;br>Kerala | Chikungunya | 2024 | reported cases (DHS): [% coalesce("chikungunya_cases_2024", 'no data') %]&lt;br>Reported cases: [% coalesce("chikungunya_cases_2024", 'no data') %]&lt;br>Population, NCVBDC 2024 (persons): [% coalesce("population_persons_2024", 'no data') %]&lt;br>DHS printed page: [% "source_page" %]; NCVBDC PDF page index 5.&lt;br>Confirmed dengue only; probable dengue is separate.</mapTip>
+    </maplayer>
+    <maplayer autoRefreshMode="Disabled" autoRefreshTime="0" geometry="Polygon" hasScaleBasedVisibilityFlag="0" labelsEnabled="0" layerType="Vector" legendPlaceholderImage="" maxScale="0" minScale="100000000" readOnly="0" refreshOnNotifyEnabled="0" refreshOnNotifyMessage="" simplifyAlgorithm="0" simplifyDrawingHints="1" simplifyDrawingTol="1" simplifyLocal="1" simplifyMaxScale="1" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" type="vector" wkbType="Polygon">
+      <extent>
+        <xmin>74.86805000013164602</xmin>
+        <ymin>8.29053999987695356</ymin>
+        <xmax>77.41331999984961953</xmax>
+        <ymax>12.79620000002870661</ymax>
+      </extent>
+      <wgs84extent>
+        <xmin>74.86805000013164602</xmin>
+        <ymin>8.29053999987695356</ymin>
+        <xmax>77.41331999984961953</xmax>
+        <ymax>12.79620000002870661</ymax>
+      </wgs84extent>
+      <id>Kerala___Dengue_confirmed___2024___cases_per_100_000__NCVBDC_population__e73e5db7_80c3_4acc_802f_467805cc6fc5</id>
+      <datasource>./districts_2024.json</datasource>
+      <layername>Kerala | Dengue confirmed | 2024 | cases per 100,000 (NCVBDC population)</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+          <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+          <srsid>3452</srsid>
+          <srid>4326</srid>
+          <authid>EPSG:4326</authid>
+          <description>WGS 84</description>
+          <projectionacronym>longlat</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>true</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier></identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title>Kerala | Dengue confirmed | 2024 | cases per 100,000 (NCVBDC population)</title>
+        <abstract>Annual district observations for January-December 2024. Each district matches one local polygon. Dengue uses confirmed cases only. Probable cases stay separate in observations_2024.csv. The chikungunya district category is reported as Chikungunya; the monthly header is Con:CG. No test method is stated. Denominator: NCVBDC malaria report 2024 district population, checked against PDF page index 5; thousands converted to persons. Same 14 district polygons. This is not a DHS population estimate. Rate = reported cases / population in persons * 100,000. Rates are not suitability scores. Grey = missing; white = reported zero. Class limits are fixed per measure, not comparable between diseases. Boundary vintage is mixed. Kerala has 14 matching districts. Census 2011 population fields are not used. Source difference unresolved: DHS annual/district total 952; NCVBDC annual total 954; DHS monthly table total 948. Keep each printed value. The reason is not established. Use the existing NCVBDC malaria layers from MAL-MAP; this QLR adds no malaria layer. In the atlas this group sits below Kerala malaria. It is off by default; choose one layer.</abstract>
+        <links/>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+            <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+            <srsid>3452</srsid>
+            <srid>4326</srid>
+            <authid>EPSG:4326</authid>
+            <description>WGS 84</description>
+            <projectionacronym>longlat</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>true</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent/>
+      </resourceMetadata>
+      <provider encoding="UTF-8">ogr</provider>
+      <vectorjoins/>
+      <layerDependencies/>
+      <dataDependencies/>
+      <expressionfields/>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <auxiliaryLayer/>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal accumulate="0" durationField="" durationUnit="min" enabled="0" endExpression="" endField="period_end" fixedDuration="0" limitMode="0" mode="2" startExpression="" startField="period_start">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation binding="Centroid" clamping="Terrain" customToleranceEnabled="1" extrusion="0" extrusionEnabled="0" respectLayerSymbol="1" showMarkerSymbolInSurfacePlots="0" symbology="Line" type="IndividualFeatures" zoffset="0" zscale="1">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="line">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleLine" enabled="1" id="{81c4cc98-715a-430d-adc9-4007cb642d4e}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="align_dash_pattern" type="QString" value="0"/>
+                <Option name="capstyle" type="QString" value="square"/>
+                <Option name="customdash" type="QString" value="5;2"/>
+                <Option name="customdash_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="customdash_unit" type="QString" value="MM"/>
+                <Option name="dash_pattern_offset" type="QString" value="0"/>
+                <Option name="dash_pattern_offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="dash_pattern_offset_unit" type="QString" value="MM"/>
+                <Option name="draw_inside_polygon" type="QString" value="0"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="line_color" type="QString" value="133,182,111,255,rgb:0.5215687,0.7137255,0.4352941,1"/>
+                <Option name="line_style" type="QString" value="solid"/>
+                <Option name="line_width" type="QString" value="0.6"/>
+                <Option name="line_width_unit" type="QString" value="MM"/>
+                <Option name="offset" type="QString" value="0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="ring_filter" type="QString" value="0"/>
+                <Option name="trim_distance_end" type="QString" value="0"/>
+                <Option name="trim_distance_end_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="trim_distance_end_unit" type="QString" value="MM"/>
+                <Option name="trim_distance_start" type="QString" value="0"/>
+                <Option name="trim_distance_start_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="trim_distance_start_unit" type="QString" value="MM"/>
+                <Option name="tweak_dash_pattern_on_corners" type="QString" value="0"/>
+                <Option name="use_custom_dash" type="QString" value="0"/>
+                <Option name="width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{d2d933a0-be12-4e4e-a603-1dec463ba04a}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="133,182,111,255,rgb:0.5215687,0.7137255,0.4352941,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="95,130,79,255,rgb:0.372549,0.509804,0.3109178,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.2"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+        <profileMarkerSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="marker">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleMarker" enabled="1" id="{1cb3579a-9da1-41e0-be97-cbc75a4f3784}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="angle" type="QString" value="0"/>
+                <Option name="cap_style" type="QString" value="square"/>
+                <Option name="color" type="QString" value="133,182,111,255,rgb:0.5215687,0.7137255,0.4352941,1"/>
+                <Option name="horizontal_anchor_point" type="QString" value="1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="name" type="QString" value="diamond"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="95,130,79,255,rgb:0.372549,0.509804,0.3109178,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.2"/>
+                <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="scale_method" type="QString" value="diameter"/>
+                <Option name="size" type="QString" value="3"/>
+                <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="size_unit" type="QString" value="MM"/>
+                <Option name="vertical_anchor_point" type="QString" value="1"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileMarkerSymbol>
+      </elevation>
+      <userNotes value="&lt;p>Annual district observations for January-December 2024. Each district matches one local polygon.&lt;/p>&lt;p>Dengue uses confirmed cases only. Probable cases stay separate in observations_2024.csv.&lt;/p>&lt;p>The chikungunya district category is reported as Chikungunya; the monthly header is Con:CG. No test method is stated.&lt;/p>&lt;p>Denominator: NCVBDC malaria report 2024 district population, checked against PDF page index 5; thousands converted to persons. Same 14 district polygons. This is not a DHS population estimate.&lt;/p>&lt;p>Rate = reported cases / population in persons * 100,000. Rates are not suitability scores.&lt;/p>&lt;p>Grey = missing; white = reported zero. Class limits are fixed per measure, not comparable between diseases.&lt;/p>&lt;p>Boundary vintage is mixed. Kerala has 14 matching districts. Census 2011 population fields are not used.&lt;/p>&lt;p>Source difference unresolved: DHS annual/district total 952; NCVBDC annual total 954; DHS monthly table total 948. Keep each printed value. The reason is not established. Use the existing NCVBDC malaria layers from MAL-MAP; this QLR adds no malaria layer.&lt;/p>&lt;p>In the atlas this group sits below Kerala malaria. It is off by default; choose one layer.&lt;/p>"/>
+      <renderer-v2 enableorderby="0" forceraster="0" referencescale="-1" symbollevels="0" type="RuleRenderer">
+        <rules key="{b0d15091-ec72-436e-bfc0-61b881a6b4db}">
+          <rule filter="&quot;dengue_confirmed_per_100000_2024&quot; IS NULL" key="{2dbe55f4-0d37-4834-9acc-aeeb0e2e4605}" label="No data (missing)" symbol="0"/>
+          <rule filter="&quot;dengue_confirmed_per_100000_2024&quot; = 0" key="{83a2bb2f-b41a-470e-b0a6-8a6f622b47b3}" label="0 (reported zero)" symbol="1"/>
+          <rule filter="&quot;dengue_confirmed_per_100000_2024&quot; > 0 AND &quot;dengue_confirmed_per_100000_2024&quot; &lt;= 20" key="{c94604cc-1480-4b11-995d-aa976a23f7f0}" label="above 0 to 20" symbol="2"/>
+          <rule filter="&quot;dengue_confirmed_per_100000_2024&quot; > 20 AND &quot;dengue_confirmed_per_100000_2024&quot; &lt;= 40" key="{4eaa395b-b758-436c-b96a-e6d04a6ce449}" label="above 20 to 40" symbol="3"/>
+          <rule filter="&quot;dengue_confirmed_per_100000_2024&quot; > 40 AND &quot;dengue_confirmed_per_100000_2024&quot; &lt;= 80" key="{46e74de1-2bd8-4cab-bea3-06d2824ee059}" label="above 40 to 80" symbol="4"/>
+          <rule filter="&quot;dengue_confirmed_per_100000_2024&quot; > 80 AND &quot;dengue_confirmed_per_100000_2024&quot; &lt;= 160" key="{d0793a3c-1fad-4e43-b9d1-d003adc0051a}" label="above 80 to 160" symbol="5"/>
+        </rules>
+        <symbols>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="0" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{baab76d1-7e4a-467f-80ad-be28252c06ac}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="1" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{aec4ac60-f217-4178-be66-74f6c69bdb56}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="255,255,255,255,rgb:1,1,1,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="2" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{e5fee19e-b102-4f31-848c-fa16868c1f02}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="255,255,178,255,rgb:1,1,0.6980392,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="3" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{d0581aa8-f4ab-492e-8e4a-89ed7f81df83}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="254,204,92,255,rgb:0.9960784,0.8,0.3607843,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="4" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{7cda3cbb-eba6-48e2-a8d8-891d78602bbc}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="253,141,60,255,rgb:0.9921569,0.5529412,0.2352941,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="5" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{e9124999-04da-44ed-9956-c8a6dc624b01}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="189,0,38,255,rgb:0.7411765,0,0.1490196,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <data-defined-properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data-defined-properties>
+      </renderer-v2>
+      <selection mode="Default">
+        <selectionColor invalid="1"/>
+      </selection>
+      <customproperties>
+        <Option type="Map">
+          <Option name="userNotes" type="QString" value="&lt;p>Annual district observations for January-December 2024. Each district matches one local polygon.&lt;/p>&lt;p>Dengue uses confirmed cases only. Probable cases stay separate in observations_2024.csv.&lt;/p>&lt;p>The chikungunya district category is reported as Chikungunya; the monthly header is Con:CG. No test method is stated.&lt;/p>&lt;p>Denominator: NCVBDC malaria report 2024 district population, checked against PDF page index 5; thousands converted to persons. Same 14 district polygons. This is not a DHS population estimate.&lt;/p>&lt;p>Rate = reported cases / population in persons * 100,000. Rates are not suitability scores.&lt;/p>&lt;p>Grey = missing; white = reported zero. Class limits are fixed per measure, not comparable between diseases.&lt;/p>&lt;p>Boundary vintage is mixed. Kerala has 14 matching districts. Census 2011 population fields are not used.&lt;/p>&lt;p>Source difference unresolved: DHS annual/district total 952; NCVBDC annual total 954; DHS monthly table total 948. Keep each printed value. The reason is not established. Use the existing NCVBDC malaria layers from MAL-MAP; this QLR adds no malaria layer.&lt;/p>&lt;p>In the atlas this group sits below Kerala malaria. It is off by default; choose one layer.&lt;/p>"/>
+        </Option>
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option type="QString" value=""/>
+        </activeChecks>
+        <checkConfiguration/>
+      </geometryOptions>
+      <legend showLabelLegend="0" type="default-vector"/>
+      <referencedLayers/>
+      <referencingLayers/>
+      <fieldConfiguration>
+        <field configurationFlags="0" name="id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="boundary_unit_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="district">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_district">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="year">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="period_start">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="period_end">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_file">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_page">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_sha256">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_persons_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_file">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_pdf_page">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_sha256">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="notes">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="dengue_confirmed_cases_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="dengue_confirmed_deaths_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="dengue_confirmed_per_100000_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="chikungunya_cases_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="chikungunya_deaths_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="chikungunya_per_100000_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias field="id" index="0" name=""/>
+        <alias field="boundary_unit_id" index="1" name=""/>
+        <alias field="district" index="2" name=""/>
+        <alias field="source_district" index="3" name=""/>
+        <alias field="year" index="4" name=""/>
+        <alias field="period_start" index="5" name=""/>
+        <alias field="period_end" index="6" name=""/>
+        <alias field="source_id" index="7" name=""/>
+        <alias field="source_file" index="8" name=""/>
+        <alias field="source_page" index="9" name=""/>
+        <alias field="source_sha256" index="10" name=""/>
+        <alias field="population_persons_2024" index="11" name=""/>
+        <alias field="population_source_id" index="12" name=""/>
+        <alias field="population_source_file" index="13" name=""/>
+        <alias field="population_source_pdf_page" index="14" name=""/>
+        <alias field="population_source_sha256" index="15" name=""/>
+        <alias field="notes" index="16" name=""/>
+        <alias field="dengue_confirmed_cases_2024" index="17" name=""/>
+        <alias field="dengue_confirmed_deaths_2024" index="18" name=""/>
+        <alias field="dengue_confirmed_per_100000_2024" index="19" name=""/>
+        <alias field="chikungunya_cases_2024" index="20" name=""/>
+        <alias field="chikungunya_deaths_2024" index="21" name=""/>
+        <alias field="chikungunya_per_100000_2024" index="22" name=""/>
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id"/>
+        <default applyOnUpdate="0" expression="" field="boundary_unit_id"/>
+        <default applyOnUpdate="0" expression="" field="district"/>
+        <default applyOnUpdate="0" expression="" field="source_district"/>
+        <default applyOnUpdate="0" expression="" field="year"/>
+        <default applyOnUpdate="0" expression="" field="period_start"/>
+        <default applyOnUpdate="0" expression="" field="period_end"/>
+        <default applyOnUpdate="0" expression="" field="source_id"/>
+        <default applyOnUpdate="0" expression="" field="source_file"/>
+        <default applyOnUpdate="0" expression="" field="source_page"/>
+        <default applyOnUpdate="0" expression="" field="source_sha256"/>
+        <default applyOnUpdate="0" expression="" field="population_persons_2024"/>
+        <default applyOnUpdate="0" expression="" field="population_source_id"/>
+        <default applyOnUpdate="0" expression="" field="population_source_file"/>
+        <default applyOnUpdate="0" expression="" field="population_source_pdf_page"/>
+        <default applyOnUpdate="0" expression="" field="population_source_sha256"/>
+        <default applyOnUpdate="0" expression="" field="notes"/>
+        <default applyOnUpdate="0" expression="" field="dengue_confirmed_cases_2024"/>
+        <default applyOnUpdate="0" expression="" field="dengue_confirmed_deaths_2024"/>
+        <default applyOnUpdate="0" expression="" field="dengue_confirmed_per_100000_2024"/>
+        <default applyOnUpdate="0" expression="" field="chikungunya_cases_2024"/>
+        <default applyOnUpdate="0" expression="" field="chikungunya_deaths_2024"/>
+        <default applyOnUpdate="0" expression="" field="chikungunya_per_100000_2024"/>
+      </defaults>
+      <constraints>
+        <constraint constraints="0" exp_strength="0" field="id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="boundary_unit_id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="district" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_district" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="year" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="period_start" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="period_end" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_file" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_page" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_sha256" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_persons_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_file" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_pdf_page" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_sha256" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="notes" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="dengue_confirmed_cases_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="dengue_confirmed_deaths_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="dengue_confirmed_per_100000_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="chikungunya_cases_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="chikungunya_deaths_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="chikungunya_per_100000_2024" notnull_strength="0" unique_strength="0"/>
+      </constraints>
+      <constraintExpressions>
+        <constraint desc="" exp="" field="id"/>
+        <constraint desc="" exp="" field="boundary_unit_id"/>
+        <constraint desc="" exp="" field="district"/>
+        <constraint desc="" exp="" field="source_district"/>
+        <constraint desc="" exp="" field="year"/>
+        <constraint desc="" exp="" field="period_start"/>
+        <constraint desc="" exp="" field="period_end"/>
+        <constraint desc="" exp="" field="source_id"/>
+        <constraint desc="" exp="" field="source_file"/>
+        <constraint desc="" exp="" field="source_page"/>
+        <constraint desc="" exp="" field="source_sha256"/>
+        <constraint desc="" exp="" field="population_persons_2024"/>
+        <constraint desc="" exp="" field="population_source_id"/>
+        <constraint desc="" exp="" field="population_source_file"/>
+        <constraint desc="" exp="" field="population_source_pdf_page"/>
+        <constraint desc="" exp="" field="population_source_sha256"/>
+        <constraint desc="" exp="" field="notes"/>
+        <constraint desc="" exp="" field="dengue_confirmed_cases_2024"/>
+        <constraint desc="" exp="" field="dengue_confirmed_deaths_2024"/>
+        <constraint desc="" exp="" field="dengue_confirmed_per_100000_2024"/>
+        <constraint desc="" exp="" field="chikungunya_cases_2024"/>
+        <constraint desc="" exp="" field="chikungunya_deaths_2024"/>
+        <constraint desc="" exp="" field="chikungunya_per_100000_2024"/>
+      </constraintExpressions>
+      <expressionfields/>
+      <attributeactions/>
+      <attributetableconfig actionWidgetStyle="dropDown" sortExpression="" sortOrder="0">
+        <columns/>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles/>
+        <fieldstyles/>
+      </conditionalstyles>
+      <storedexpressions/>
+      <editform tolerant="1"></editform>
+      <editforminit/>
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath></editforminitfilepath>
+      <editforminitcode><![CDATA[]]></editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable/>
+      <labelOnTop/>
+      <reuseLastValuePolicy/>
+      <dataDefinedFieldProperties/>
+      <widgets/>
+      <previewExpression>"district"</previewExpression>
+      <mapTip enabled="1">&lt;b>[% "district" %]&lt;/b> - Kerala, DHS 2024&lt;br>Kerala | Dengue confirmed | 2024 | cases per 100,000 (NCVBDC population): [% coalesce("dengue_confirmed_per_100000_2024", 'no data') %]&lt;br>Reported cases: [% coalesce("dengue_confirmed_cases_2024", 'no data') %]&lt;br>Population, NCVBDC 2024 (persons): [% coalesce("population_persons_2024", 'no data') %]&lt;br>DHS printed page: [% "source_page" %]; NCVBDC PDF page index 5.&lt;br>Confirmed dengue only; probable dengue is separate.</mapTip>
+    </maplayer>
+    <maplayer autoRefreshMode="Disabled" autoRefreshTime="0" geometry="Polygon" hasScaleBasedVisibilityFlag="0" labelsEnabled="0" layerType="Vector" legendPlaceholderImage="" maxScale="0" minScale="100000000" readOnly="0" refreshOnNotifyEnabled="0" refreshOnNotifyMessage="" simplifyAlgorithm="0" simplifyDrawingHints="1" simplifyDrawingTol="1" simplifyLocal="1" simplifyMaxScale="1" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" type="vector" wkbType="Polygon">
+      <extent>
+        <xmin>74.86805000013164602</xmin>
+        <ymin>8.29053999987695356</ymin>
+        <xmax>77.41331999984961953</xmax>
+        <ymax>12.79620000002870661</ymax>
+      </extent>
+      <wgs84extent>
+        <xmin>74.86805000013164602</xmin>
+        <ymin>8.29053999987695356</ymin>
+        <xmax>77.41331999984961953</xmax>
+        <ymax>12.79620000002870661</ymax>
+      </wgs84extent>
+      <id>Kerala___Chikungunya___2024___cases_per_100_000__NCVBDC_population__664eecc5_3228_4038_8a10_984de176312d</id>
+      <datasource>./districts_2024.json</datasource>
+      <layername>Kerala | Chikungunya | 2024 | cases per 100,000 (NCVBDC population)</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+          <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+          <srsid>3452</srsid>
+          <srid>4326</srid>
+          <authid>EPSG:4326</authid>
+          <description>WGS 84</description>
+          <projectionacronym>longlat</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>true</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier></identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title>Kerala | Chikungunya | 2024 | cases per 100,000 (NCVBDC population)</title>
+        <abstract>Annual district observations for January-December 2024. Each district matches one local polygon. Dengue uses confirmed cases only. Probable cases stay separate in observations_2024.csv. The chikungunya district category is reported as Chikungunya; the monthly header is Con:CG. No test method is stated. Denominator: NCVBDC malaria report 2024 district population, checked against PDF page index 5; thousands converted to persons. Same 14 district polygons. This is not a DHS population estimate. Rate = reported cases / population in persons * 100,000. Rates are not suitability scores. Grey = missing; white = reported zero. Class limits are fixed per measure, not comparable between diseases. Boundary vintage is mixed. Kerala has 14 matching districts. Census 2011 population fields are not used. Source difference unresolved: DHS annual/district total 952; NCVBDC annual total 954; DHS monthly table total 948. Keep each printed value. The reason is not established. Use the existing NCVBDC malaria layers from MAL-MAP; this QLR adds no malaria layer. In the atlas this group sits below Kerala malaria. It is off by default; choose one layer.</abstract>
+        <links/>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+            <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+            <srsid>3452</srsid>
+            <srid>4326</srid>
+            <authid>EPSG:4326</authid>
+            <description>WGS 84</description>
+            <projectionacronym>longlat</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>true</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent/>
+      </resourceMetadata>
+      <provider encoding="UTF-8">ogr</provider>
+      <vectorjoins/>
+      <layerDependencies/>
+      <dataDependencies/>
+      <expressionfields/>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <auxiliaryLayer/>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal accumulate="0" durationField="" durationUnit="min" enabled="0" endExpression="" endField="period_end" fixedDuration="0" limitMode="0" mode="2" startExpression="" startField="period_start">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation binding="Centroid" clamping="Terrain" customToleranceEnabled="1" extrusion="0" extrusionEnabled="0" respectLayerSymbol="1" showMarkerSymbolInSurfacePlots="0" symbology="Line" type="IndividualFeatures" zoffset="0" zscale="1">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="line">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleLine" enabled="1" id="{77dc618f-6c82-4a1b-813e-c49f9d23f3fb}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="align_dash_pattern" type="QString" value="0"/>
+                <Option name="capstyle" type="QString" value="square"/>
+                <Option name="customdash" type="QString" value="5;2"/>
+                <Option name="customdash_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="customdash_unit" type="QString" value="MM"/>
+                <Option name="dash_pattern_offset" type="QString" value="0"/>
+                <Option name="dash_pattern_offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="dash_pattern_offset_unit" type="QString" value="MM"/>
+                <Option name="draw_inside_polygon" type="QString" value="0"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="line_color" type="QString" value="213,180,60,255,rgb:0.8352941,0.7058824,0.2352941,1"/>
+                <Option name="line_style" type="QString" value="solid"/>
+                <Option name="line_width" type="QString" value="0.6"/>
+                <Option name="line_width_unit" type="QString" value="MM"/>
+                <Option name="offset" type="QString" value="0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="ring_filter" type="QString" value="0"/>
+                <Option name="trim_distance_end" type="QString" value="0"/>
+                <Option name="trim_distance_end_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="trim_distance_end_unit" type="QString" value="MM"/>
+                <Option name="trim_distance_start" type="QString" value="0"/>
+                <Option name="trim_distance_start_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="trim_distance_start_unit" type="QString" value="MM"/>
+                <Option name="tweak_dash_pattern_on_corners" type="QString" value="0"/>
+                <Option name="use_custom_dash" type="QString" value="0"/>
+                <Option name="width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{7a132dde-e00c-4d70-aded-8e51cc9a70a8}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="213,180,60,255,rgb:0.8352941,0.7058824,0.2352941,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="152,129,43,255,rgb:0.5966278,0.5042039,0.1680629,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.2"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+        <profileMarkerSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="marker">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleMarker" enabled="1" id="{02546f1d-f4a7-478e-bba5-8b604279dd1d}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="angle" type="QString" value="0"/>
+                <Option name="cap_style" type="QString" value="square"/>
+                <Option name="color" type="QString" value="213,180,60,255,rgb:0.8352941,0.7058824,0.2352941,1"/>
+                <Option name="horizontal_anchor_point" type="QString" value="1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="name" type="QString" value="diamond"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="152,129,43,255,rgb:0.5966278,0.5042039,0.1680629,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.2"/>
+                <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="scale_method" type="QString" value="diameter"/>
+                <Option name="size" type="QString" value="3"/>
+                <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="size_unit" type="QString" value="MM"/>
+                <Option name="vertical_anchor_point" type="QString" value="1"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileMarkerSymbol>
+      </elevation>
+      <userNotes value="&lt;p>Annual district observations for January-December 2024. Each district matches one local polygon.&lt;/p>&lt;p>Dengue uses confirmed cases only. Probable cases stay separate in observations_2024.csv.&lt;/p>&lt;p>The chikungunya district category is reported as Chikungunya; the monthly header is Con:CG. No test method is stated.&lt;/p>&lt;p>Denominator: NCVBDC malaria report 2024 district population, checked against PDF page index 5; thousands converted to persons. Same 14 district polygons. This is not a DHS population estimate.&lt;/p>&lt;p>Rate = reported cases / population in persons * 100,000. Rates are not suitability scores.&lt;/p>&lt;p>Grey = missing; white = reported zero. Class limits are fixed per measure, not comparable between diseases.&lt;/p>&lt;p>Boundary vintage is mixed. Kerala has 14 matching districts. Census 2011 population fields are not used.&lt;/p>&lt;p>Source difference unresolved: DHS annual/district total 952; NCVBDC annual total 954; DHS monthly table total 948. Keep each printed value. The reason is not established. Use the existing NCVBDC malaria layers from MAL-MAP; this QLR adds no malaria layer.&lt;/p>&lt;p>In the atlas this group sits below Kerala malaria. It is off by default; choose one layer.&lt;/p>"/>
+      <renderer-v2 enableorderby="0" forceraster="0" referencescale="-1" symbollevels="0" type="RuleRenderer">
+        <rules key="{9c1efc25-85a8-4fb5-aa20-9f557a797760}">
+          <rule filter="&quot;chikungunya_per_100000_2024&quot; IS NULL" key="{bf0467d9-1403-4c1a-ac90-8ce6f40de1c4}" label="No data (missing)" symbol="0"/>
+          <rule filter="&quot;chikungunya_per_100000_2024&quot; = 0" key="{c383eda9-fbbb-4cfc-8836-969afd50a4dd}" label="0 (reported zero)" symbol="1"/>
+          <rule filter="&quot;chikungunya_per_100000_2024&quot; > 0 AND &quot;chikungunya_per_100000_2024&quot; &lt;= 0.05" key="{77cc74f2-5782-4272-aae8-f31d16ecba38}" label="above 0 to 0.05" symbol="2"/>
+          <rule filter="&quot;chikungunya_per_100000_2024&quot; > 0.05 AND &quot;chikungunya_per_100000_2024&quot; &lt;= 0.1" key="{a3953e33-2861-41e3-8960-19fe8771f991}" label="above 0.05 to 0.1" symbol="3"/>
+          <rule filter="&quot;chikungunya_per_100000_2024&quot; > 0.1 AND &quot;chikungunya_per_100000_2024&quot; &lt;= 0.2" key="{364dd03a-849a-4635-bd64-fa9dc207ec87}" label="above 0.1 to 0.2" symbol="4"/>
+          <rule filter="&quot;chikungunya_per_100000_2024&quot; > 0.2 AND &quot;chikungunya_per_100000_2024&quot; &lt;= 0.5" key="{f38cf15e-08e1-4239-8071-00335ef9e930}" label="above 0.2 to 0.5" symbol="5"/>
+        </rules>
+        <symbols>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="0" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{c2afab8d-aa71-4a47-ae30-8408ff1999d1}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="1" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{47790939-0f79-4b21-a889-ba19cf99ce50}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="255,255,255,255,rgb:1,1,1,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="2" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{21cc7f67-70b0-4698-9444-f278c7879f39}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="255,255,178,255,rgb:1,1,0.6980392,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="3" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{eb7d59a0-dfb5-4aa3-affb-4afc0d2bde1a}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="254,204,92,255,rgb:0.9960784,0.8,0.3607843,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="4" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{56df86ca-a62d-477c-88fe-b43ff12545f8}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="253,141,60,255,rgb:0.9921569,0.5529412,0.2352941,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="5" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{315d5c4a-4608-406c-93fb-4f3e39ec2da5}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="189,0,38,255,rgb:0.7411765,0,0.1490196,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="102,102,102,255,rgb:0.4,0.4,0.4,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.18"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <data-defined-properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data-defined-properties>
+      </renderer-v2>
+      <selection mode="Default">
+        <selectionColor invalid="1"/>
+      </selection>
+      <customproperties>
+        <Option type="Map">
+          <Option name="userNotes" type="QString" value="&lt;p>Annual district observations for January-December 2024. Each district matches one local polygon.&lt;/p>&lt;p>Dengue uses confirmed cases only. Probable cases stay separate in observations_2024.csv.&lt;/p>&lt;p>The chikungunya district category is reported as Chikungunya; the monthly header is Con:CG. No test method is stated.&lt;/p>&lt;p>Denominator: NCVBDC malaria report 2024 district population, checked against PDF page index 5; thousands converted to persons. Same 14 district polygons. This is not a DHS population estimate.&lt;/p>&lt;p>Rate = reported cases / population in persons * 100,000. Rates are not suitability scores.&lt;/p>&lt;p>Grey = missing; white = reported zero. Class limits are fixed per measure, not comparable between diseases.&lt;/p>&lt;p>Boundary vintage is mixed. Kerala has 14 matching districts. Census 2011 population fields are not used.&lt;/p>&lt;p>Source difference unresolved: DHS annual/district total 952; NCVBDC annual total 954; DHS monthly table total 948. Keep each printed value. The reason is not established. Use the existing NCVBDC malaria layers from MAL-MAP; this QLR adds no malaria layer.&lt;/p>&lt;p>In the atlas this group sits below Kerala malaria. It is off by default; choose one layer.&lt;/p>"/>
+        </Option>
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option type="QString" value=""/>
+        </activeChecks>
+        <checkConfiguration/>
+      </geometryOptions>
+      <legend showLabelLegend="0" type="default-vector"/>
+      <referencedLayers/>
+      <referencingLayers/>
+      <fieldConfiguration>
+        <field configurationFlags="0" name="id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="boundary_unit_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="district">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_district">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="year">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="period_start">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="period_end">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_file">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_page">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="source_sha256">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_persons_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_file">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_pdf_page">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="population_source_sha256">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="notes">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="dengue_confirmed_cases_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="dengue_confirmed_deaths_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="dengue_confirmed_per_100000_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="chikungunya_cases_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="chikungunya_deaths_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="chikungunya_per_100000_2024">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias field="id" index="0" name=""/>
+        <alias field="boundary_unit_id" index="1" name=""/>
+        <alias field="district" index="2" name=""/>
+        <alias field="source_district" index="3" name=""/>
+        <alias field="year" index="4" name=""/>
+        <alias field="period_start" index="5" name=""/>
+        <alias field="period_end" index="6" name=""/>
+        <alias field="source_id" index="7" name=""/>
+        <alias field="source_file" index="8" name=""/>
+        <alias field="source_page" index="9" name=""/>
+        <alias field="source_sha256" index="10" name=""/>
+        <alias field="population_persons_2024" index="11" name=""/>
+        <alias field="population_source_id" index="12" name=""/>
+        <alias field="population_source_file" index="13" name=""/>
+        <alias field="population_source_pdf_page" index="14" name=""/>
+        <alias field="population_source_sha256" index="15" name=""/>
+        <alias field="notes" index="16" name=""/>
+        <alias field="dengue_confirmed_cases_2024" index="17" name=""/>
+        <alias field="dengue_confirmed_deaths_2024" index="18" name=""/>
+        <alias field="dengue_confirmed_per_100000_2024" index="19" name=""/>
+        <alias field="chikungunya_cases_2024" index="20" name=""/>
+        <alias field="chikungunya_deaths_2024" index="21" name=""/>
+        <alias field="chikungunya_per_100000_2024" index="22" name=""/>
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id"/>
+        <default applyOnUpdate="0" expression="" field="boundary_unit_id"/>
+        <default applyOnUpdate="0" expression="" field="district"/>
+        <default applyOnUpdate="0" expression="" field="source_district"/>
+        <default applyOnUpdate="0" expression="" field="year"/>
+        <default applyOnUpdate="0" expression="" field="period_start"/>
+        <default applyOnUpdate="0" expression="" field="period_end"/>
+        <default applyOnUpdate="0" expression="" field="source_id"/>
+        <default applyOnUpdate="0" expression="" field="source_file"/>
+        <default applyOnUpdate="0" expression="" field="source_page"/>
+        <default applyOnUpdate="0" expression="" field="source_sha256"/>
+        <default applyOnUpdate="0" expression="" field="population_persons_2024"/>
+        <default applyOnUpdate="0" expression="" field="population_source_id"/>
+        <default applyOnUpdate="0" expression="" field="population_source_file"/>
+        <default applyOnUpdate="0" expression="" field="population_source_pdf_page"/>
+        <default applyOnUpdate="0" expression="" field="population_source_sha256"/>
+        <default applyOnUpdate="0" expression="" field="notes"/>
+        <default applyOnUpdate="0" expression="" field="dengue_confirmed_cases_2024"/>
+        <default applyOnUpdate="0" expression="" field="dengue_confirmed_deaths_2024"/>
+        <default applyOnUpdate="0" expression="" field="dengue_confirmed_per_100000_2024"/>
+        <default applyOnUpdate="0" expression="" field="chikungunya_cases_2024"/>
+        <default applyOnUpdate="0" expression="" field="chikungunya_deaths_2024"/>
+        <default applyOnUpdate="0" expression="" field="chikungunya_per_100000_2024"/>
+      </defaults>
+      <constraints>
+        <constraint constraints="0" exp_strength="0" field="id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="boundary_unit_id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="district" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_district" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="year" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="period_start" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="period_end" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_file" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_page" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="source_sha256" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_persons_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_file" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_pdf_page" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="population_source_sha256" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="notes" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="dengue_confirmed_cases_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="dengue_confirmed_deaths_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="dengue_confirmed_per_100000_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="chikungunya_cases_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="chikungunya_deaths_2024" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="chikungunya_per_100000_2024" notnull_strength="0" unique_strength="0"/>
+      </constraints>
+      <constraintExpressions>
+        <constraint desc="" exp="" field="id"/>
+        <constraint desc="" exp="" field="boundary_unit_id"/>
+        <constraint desc="" exp="" field="district"/>
+        <constraint desc="" exp="" field="source_district"/>
+        <constraint desc="" exp="" field="year"/>
+        <constraint desc="" exp="" field="period_start"/>
+        <constraint desc="" exp="" field="period_end"/>
+        <constraint desc="" exp="" field="source_id"/>
+        <constraint desc="" exp="" field="source_file"/>
+        <constraint desc="" exp="" field="source_page"/>
+        <constraint desc="" exp="" field="source_sha256"/>
+        <constraint desc="" exp="" field="population_persons_2024"/>
+        <constraint desc="" exp="" field="population_source_id"/>
+        <constraint desc="" exp="" field="population_source_file"/>
+        <constraint desc="" exp="" field="population_source_pdf_page"/>
+        <constraint desc="" exp="" field="population_source_sha256"/>
+        <constraint desc="" exp="" field="notes"/>
+        <constraint desc="" exp="" field="dengue_confirmed_cases_2024"/>
+        <constraint desc="" exp="" field="dengue_confirmed_deaths_2024"/>
+        <constraint desc="" exp="" field="dengue_confirmed_per_100000_2024"/>
+        <constraint desc="" exp="" field="chikungunya_cases_2024"/>
+        <constraint desc="" exp="" field="chikungunya_deaths_2024"/>
+        <constraint desc="" exp="" field="chikungunya_per_100000_2024"/>
+      </constraintExpressions>
+      <expressionfields/>
+      <attributeactions/>
+      <attributetableconfig actionWidgetStyle="dropDown" sortExpression="" sortOrder="0">
+        <columns/>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles/>
+        <fieldstyles/>
+      </conditionalstyles>
+      <storedexpressions/>
+      <editform tolerant="1"></editform>
+      <editforminit/>
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath></editforminitfilepath>
+      <editforminitcode><![CDATA[]]></editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable/>
+      <labelOnTop/>
+      <reuseLastValuePolicy/>
+      <dataDefinedFieldProperties/>
+      <widgets/>
+      <previewExpression>"district"</previewExpression>
+      <mapTip enabled="1">&lt;b>[% "district" %]&lt;/b> - Kerala, DHS 2024&lt;br>Kerala | Chikungunya | 2024 | cases per 100,000 (NCVBDC population): [% coalesce("chikungunya_per_100000_2024", 'no data') %]&lt;br>Reported cases: [% coalesce("chikungunya_cases_2024", 'no data') %]&lt;br>Population, NCVBDC 2024 (persons): [% coalesce("population_persons_2024", 'no data') %]&lt;br>DHS printed page: [% "source_page" %]; NCVBDC PDF page index 5.&lt;br>Confirmed dengue only; probable dengue is separate.</mapTip>
+    </maplayer>
+  </maplayers>
+</qlr>

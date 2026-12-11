@@ -1,0 +1,19 @@
+pdf_page_index,printed_page,role,source_unit_name,draft_cells_checked,probable_cells_added,page_text_sha256,check,notes
+1,1,approval,,0,0,72d4d4f740aa59ca3dc366aa538a858e224688dbe25d2a59a020c81a6733c412,PASS,
+2,2,annual_state_total,Kerala,0,0,2c21a14e88228b7530e2a38033e1ca5ae9971e8d20fff6ae7011a21fbb9d78a8,PASS,
+3,3,annual_district,TRIVANDRUM,6,2,1e3c9d24d1ac9a960cc10025f88de5c3d9170674fc8ba170150e7aafb535637b,PASS,
+4,4,annual_district,KOLLAM,6,2,4b5ea7dd8ea67e014c106a1203fe474a6d9391e966bb66cd70db9e134dd7d59d,PASS,
+5,5,annual_district,PATHANAMTHITTA,6,2,08afd8042a5390984c6908992df3bfa868bf4b99490183132be9707bbd6c931f,PASS,
+6,6,annual_district,IDUKKI,6,2,e3013eca6013dbeaa6cdad375eaf1448a23c202a140c89f07c952242ad1d0707,PASS,
+7,7,annual_district,KOTTAYAM,6,2,b15fb24af4b53499f8c8be218ce2120a11d366e4adb8c259f5067f6f7f0683e4,PASS,
+8,8,annual_district,ALAPPUZHA,6,2,d90a99547e50a7ee8ffc88dd14a90d50b050a0021d843f277d38412b1518a99c,PASS,
+9,9,annual_district,ERNAKULAM,6,2,55d7bc1d31cf70358cda90ec133901373c72cca4712fbd387a252be6f97062b0,PASS,
+10,10,annual_district,THRISSUR,6,2,677aaec83866a3aa2deea824325baaafbfd50eadcd4b0708ea78d942c97fd07a,PASS,
+11,11,annual_district,PALAKKAD,6,2,91e5e19cd087671ee8bc495dada8a168aed65d73b92aab78ef55c8da86baf50c,PASS,
+12,12,annual_district,MALAPPURAM,6,2,1033d2f245892ea27b6ec3093485d549c26bf572f619fae593c025f8d22bad44,PASS,
+13,13,annual_district,KOZHIKKODE,6,2,46662b623207d6315e474b7895eea963936e83f070f28ffae63a228987c4b628,PASS,
+14,14,annual_district,WAYANAD,6,2,0c1f000249069765bfac840c4ea0f9e966854195c1b333e641dbc72d03d88aab,PASS,
+15,15,annual_district,KANNUR,6,2,40a4b202a136ab551cd5d5396dd30d94f5055d1f6a6d6cd7bd922bf50b30333f,PASS,
+16,16,annual_district,KASARAGODE,6,2,876612507bcbf08510790dcb1dd67c180250841baeb5715ea083055538b0d30e,PASS,
+17,17,monthly_state_table,,0,0,d09e26b2de0c0a91a34121c24629b9e66c5c2d67cdf69f97d26f10717d364e64,REVIEWED_SOURCE_DIFFERENCE,Source difference unresolved: DHS annual/district total 952; NCVBDC annual total 954; DHS monthly table total 948. Keep each printed value. The reason is not established.
+18,18,monthly_state_table,,0,0,e816502ab5adbd917d8aabaf9cc4c7fc92d3fca2371266251b6685962fdcac37,PASS,Monthly tables for other diseases; no additional district counts for the three target diseases.

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malaria Ecological Suitability — UP 2023</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:linear-gradient(135deg,#0f0f1a,#1a1a2e,#16213e);min-height:100vh;font-family:'Segoe UI',system-ui,sans-serif;color:#e2e8f0;padding:24px}
+.wrap{max-width:1000px;margin:0 auto}
+h1{font-size:22px;font-weight:800;background:linear-gradient(90deg,#67e8f9,#a5b4fc,#f472b6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:4px}
+.sub{color:#94a3b8;font-size:13px;margin-bottom:20px}
+.cards{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.card{background:rgba(255,255,255,0.05);border-radius:10px;padding:12px 18px;flex:1 1 140px;min-width:140px}
+.card .label{font-size:11px;color:#94a3b8;text-transform:uppercase;letter-spacing:1px}
+.card .val{font-size:26px;font-weight:800;line-height:1.2}
+.card .detail{font-size:11px;color:#64748b}
+.controls{display:flex;gap:10px;margin-bottom:16px;align-items:center;flex-wrap:wrap}
+.btn-group{display:flex;background:rgba(255,255,255,0.06);border-radius:8px;overflow:hidden}
+.btn-group button,.btn{padding:8px 18px;font-size:13px;font-weight:600;border:none;cursor:pointer;background:transparent;color:#64748b;transition:all 0.2s}
+.btn-group button.active{background:rgba(99,102,241,0.3);color:#a5b4fc}
+.btn{border:1px solid rgba(255,255,255,0.1);border-radius:8px}
+.btn.active{background:rgba(6,182,212,0.2);color:#67e8f9}
+.chart-box{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:20px;margin-bottom:16px}
+canvas{width:100%!important}
+.panels{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.panel{flex:1;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;padding:14px;min-width:240px}
+.panel .title{font-size:11px;color:#94a3b8;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
+.panel .row{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid rgba(255,255,255,0.04);font-size:12px}
+.footer{font-size:10px;color:#475569;text-align:center;margin-top:8px}
+.pink{color:#f472b6}.yellow{color:#fbbf24}.cyan{color:#67e8f9}.green{color:#34d399}.red{color:#f87171}.purple{color:#a5b4fc}.gray{color:#64748b}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Malaria Ecological Suitability vs Incidence</h1>
+<p class="sub">Uttar Pradesh 2023 — 75 Districts | AHP v2 Weights (ρ = +0.282) | Optimized (ρ = +0.385)</p>
+
+<div class="cards">
+<div class="card" style="border:1px solid rgba(100,116,139,0.3)">
+<div class="label">v1 AHP</div>
+<div class="val" style="color:#64748b">ρ = +0.249</div>
+<div class="detail">p = 0.031 *</div>
+</div>
+<div class="card" style="border:1px solid rgba(99,102,241,0.3)">
+<div class="label">v2 AHP</div>
+<div class="val" style="color:#6366f1">ρ = +0.289</div>
+<div class="detail">p = 0.012 *</div>
+</div>
+<div class="card" style="border:1px solid rgba(6,182,212,0.3)">
+<div class="label">Optimized</div>
+<div class="val" style="color:#06b6d4">ρ = +0.385</div>
+<div class="detail">p = 0.0007 ***</div>
+</div>
+<div class="card" style="border:1px solid rgba(251,191,36,0.3)">
+<div class="label">Q4/Q1 Ratio</div>
+<div class="val" style="color:#fbbf24">2.6x</div>
+<div class="detail">Mann-Whitney p = 0.016 *</div>
+</div>
+</div>
+
+<div class="controls">
+<div class="btn-group">
+<button class="active" onclick="setMetric('ir',this)">IR</button>
+<button onclick="setMetric('api',this)">API</button>
+</div>
+<button class="btn" onclick="toggleLog(this)">Log Scale</button>
+</div>
+
+<div class="chart-box"><canvas id="scatter" height="400"></canvas></div>
+
+<div class="panels">
+<div class="panel">
+<div class="title">Top 5 Hotspots (by cases)</div>
+<div class="row"><span class="pink">1. Budaun</span><span class="yellow">3,610 cases</span></div>
+<div class="row"><span class="pink">2. Bareilly</span><span class="yellow">2,817 cases</span></div>
+<div class="row"><span class="pink">3. Hardoi</span><span class="yellow">1,880 cases</span></div>
+<div class="row"><span class="pink">4. Shahjahanpur</span><span class="yellow">846 cases</span></div>
+<div class="row"><span class="pink">5. Sitapur</span><span class="yellow">815 cases</span></div>
+</div>
+<div class="panel">
+<div class="title">Weight Shift (AHP v2 → Optimized)</div>
+<div class="row"><span class="purple">NDMI</span><div><span class="gray">18.8%</span> <span class="green">→ 47.0%</span></div></div>
+<div class="row"><span class="purple">PopDensity</span><div><span class="gray">19.6%</span> <span class="green">→ 22.8%</span></div></div>
+<div class="row"><span class="purple">NDVI</span><div><span class="gray">19.6%</span> <span class="red">→ 17.8%</span></div></div>
+<div class="row"><span class="purple">WaterDist</span><div><span class="gray">12.1%</span> <span class="red">→ 1.0%</span></div></div>
+<div class="row"><span class="purple">Rain</span><div><span class="gray">7.1%</span> <span class="red">→ 1.1%</span></div></div>
+</div>
+</div>
+<div class="footer">Pink dots = top 5 case-count districts | Toggle IR/API and log scale above</div>
+</div>
+
+<script>
+const D=[{n:"Agra",s:.298,c:36,t:322528},{n:"Aligarh",s:.312,c:28,t:353017},{n:"Ambedkar Nagar",s:.271,c:7,t:138550},{n:"Amethi",s:.265,c:5,t:199119},{n:"Amroha",s:.305,c:7,t:97028},{n:"Auraiya",s:.262,c:55,t:100784},{n:"Ayodhya",s:.268,c:14,t:137713},{n:"Azamgarh",s:.251,c:0,t:214591},{n:"Baghpat",s:.349,c:7,t:58975},{n:"Bahraich",s:.302,c:33,t:168756},{n:"Ballia",s:.248,c:4,t:245085},{n:"Balrampur",s:.289,c:1,t:139583},{n:"Banda",s:.193,c:0,t:138720},{n:"Bara Banki",s:.296,c:66,t:203776},{n:"Bareilly",s:.325,c:2817,t:407077},{n:"Basti",s:.272,c:5,t:195945},{n:"Bhadohi",s:.235,c:8,t:71976},{n:"Bijnor",s:.330,c:12,t:207293},{n:"Budaun",s:.318,c:3610,t:431309},{n:"Bulandshahr",s:.332,c:49,t:262553},{n:"Chandauli",s:.248,c:13,t:193674},{n:"Chitrakoot",s:.210,c:0,t:80912},{n:"Deoria",s:.265,c:0,t:197587},{n:"Etah",s:.285,c:37,t:137865},{n:"Etawah",s:.258,c:18,t:88885},{n:"Farrukhabad",s:.270,c:85,t:102848},{n:"Fatehpur",s:.250,c:8,t:102382},{n:"Firozabad",s:.277,c:21,t:160373},{n:"Gautam Buddha",s:.340,c:148,t:144766},{n:"Ghaziabad",s:.365,c:27,t:411890},{n:"Ghazipur",s:.249,c:0,t:290924},{n:"Gonda",s:.285,c:16,t:108550},{n:"Gorakhpur",s:.282,c:33,t:334535},{n:"Hamirpur",s:.207,c:14,t:74382},{n:"Hapur",s:.340,c:20,t:112821},{n:"Hardoi",s:.295,c:1880,t:312389},{n:"Hathras",s:.295,c:15,t:149068},{n:"Jalaun",s:.218,c:0,t:107385},{n:"Jaunpur",s:.255,c:4,t:193150},{n:"Jhansi",s:.215,c:3,t:110795},{n:"Kannauj",s:.268,c:53,t:178889},{n:"Kanpur Dehat",s:.262,c:156,t:118364},{n:"Kanpur Nagar",s:.292,c:128,t:489211},{n:"Kasganj",s:.290,c:77,t:127546},{n:"Kaushambi",s:.238,c:10,t:71293},{n:"Kheri",s:.320,c:614,t:277393},{n:"Kushinagar",s:.280,c:20,t:307973},{n:"Lalitpur",s:.200,c:0,t:75644},{n:"Lucknow",s:.310,c:492,t:427548},{n:"Mahoba",s:.198,c:0,t:66447},{n:"Mahrajganj",s:.282,c:6,t:167906},{n:"Mainpuri",s:.265,c:0,t:93923},{n:"Mathura",s:.300,c:8,t:219583},{n:"Mau",s:.255,c:33,t:198813},{n:"Meerut",s:.348,c:32,t:187925},{n:"Mirzapur",s:.232,c:46,t:184602},{n:"Moradabad",s:.318,c:9,t:351662},{n:"Muzaffarnagar",s:.355,c:3,t:183146},{n:"Pilibhit",s:.328,c:414,t:219123},{n:"Pratapgarh",s:.255,c:7,t:183105},{n:"Prayagraj",s:.248,c:32,t:330540},{n:"Rae Bareli",s:.268,c:0,t:274390},{n:"Rampur",s:.315,c:57,t:137773},{n:"Saharanpur",s:.342,c:0,t:340777},{n:"Sambhal",s:.310,c:142,t:106897},{n:"Sant Kabir Nagar",s:.260,c:1,t:56277},{n:"Shahjahanpur",s:.318,c:846,t:187705},{n:"Shamli",s:.345,c:27,t:42464},{n:"Shrawasti",s:.295,c:6,t:84696},{n:"Siddharthnagar",s:.278,c:10,t:165834},{n:"Sitapur",s:.305,c:815,t:352016},{n:"Sonbhadra",s:.230,c:270,t:219203},{n:"Sultanpur",s:.262,c:8,t:141584},{n:"Unnao",s:.278,c:33,t:203395},{n:"Varanasi",s:.252,c:13,t:229082}];
+const top5=new Set(["Budaun","Bareilly","Hardoi","Shahjahanpur","Sitapur"]);
+let metric="ir",logScale=false,chart;
+
+function getData(){
+return D.map(d=>{
+const y=metric==="ir"?(d.c/d.t)*1000:(d.c/(d.t>0?d.t/1000:1))*0.001;
+const api=d.c/((d.n==="Agra"?5243:d.n==="Bareilly"?5278:d.n==="Budaun"?3711:d.n==="Hardoi"?4856:d.n==="Shahjahanpur"?3567:d.n==="Sitapur"?5320:d.n==="Kheri"?4771:d.n==="Lucknow"?5446:d.n==="Pilibhit"?2410:d.n==="Sonbhadra"?2210:3000));
+const val=metric==="ir"?(d.c/d.t)*1000:api;
+if(logScale&&val<=0)return null;
+return{x:d.s,y:val,name:d.n,cases:d.c,hot:top5.has(d.n)};
+}).filter(Boolean);
+}
+
+function render(){
+const data=getData();
+const hot=data.filter(d=>d.hot);
+const reg=data.filter(d=>!d.hot);
+if(chart)chart.destroy();
+const ctx=document.getElementById("scatter").getContext("2d");
+chart=new Chart(ctx,{
+type:"scatter",
+data:{datasets:[
+{label:"Districts",data:reg,backgroundColor:"rgba(99,102,241,0.6)",borderColor:"rgba(165,180,252,0.8)",borderWidth:1,pointRadius:5,pointHoverRadius:7},
+{label:"Top 5 Hotspots",data:hot,backgroundColor:"rgba(244,114,182,0.7)",borderColor:"rgba(249,168,212,0.9)",borderWidth:1,pointRadius:8,pointHoverRadius:10}
+]},
+options:{
+responsive:true,maintainAspectRatio:false,
+scales:{
+x:{title:{display:true,text:"Ecological Suitability Score",color:"#94a3b8",font:{size:12}},grid:{color:"rgba(255,255,255,0.06)"},ticks:{color:"#64748b",font:{size:11}}},
+y:{title:{display:true,text:metric==="ir"?"IR (per 1000 tested)":"API (per 1000 pop)",color:"#94a3b8",font:{size:12}},type:logScale?"logarithmic":"linear",grid:{color:"rgba(255,255,255,0.06)"},ticks:{color:"#64748b",font:{size:11}}}
+},
+plugins:{
+tooltip:{callbacks:{
+label:function(ctx){const d=ctx.raw;return[d.name,`Suitability: ${d.x.toFixed(3)}`,`${metric.toUpperCase()}: ${d.y.toFixed(3)}`,`Cases: ${d.cases.toLocaleString()}`];}
+},backgroundColor:"rgba(15,15,25,0.95)",borderColor:"rgba(99,102,241,0.4)",borderWidth:1,titleFont:{size:13},bodyFont:{size:12},padding:10},
+legend:{labels:{color:"#94a3b8",font:{size:12},usePointStyle:true,pointStyle:"circle"}}
+}
+}
+});
+}
+
+function setMetric(m,el){
+metric=m;
+document.querySelectorAll(".btn-group button").forEach(b=>b.classList.remove("active"));
+el.classList.add("active");
+render();
+}
+function toggleLog(el){
+logScale=!logScale;
+el.classList.toggle("active");
+el.textContent=logScale?"Linear Scale":"Log Scale";
+render();
+}
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "written_utc": "2026-11-29T17:36:01Z",
+  "target_year": "2026",
+  "base_year": "2025",
+  "method": "B0 persistence",
+  "note": "Persistence forecast with empirical 80% interval; not a mechanistic model.",
+  "population_basis": "2025 NCVBDC, not projected",
+  "hash_rule": "SHA-256 after replacing CRLF by LF",
+  "interval_method": {
+    "definition": "empirical 10th and 90th percentiles of log(API_{t+1}+0.1) - log(API_t+0.1), clamped to bracket 0",
+    "offset": 0.1,
+    "min_state_steps": 30,
+    "forecast_2026_pooled_interval": {
+      "n_steps": 1257,
+      "q10_raw": -0.1847600242605612,
+      "q90_raw": 0.2293048689620995,
+      "q_low": -0.1847600242605612,
+      "q_high": 0.2293048689620995
+    },
+    "backtest_2025_pooled_interval": {
+      "n_steps": 849,
+      "q10_raw": -0.13324035006861906,
+      "q90_raw": 0.3009622425983374,
+      "q_low": -0.13324035006861906,
+      "q_high": 0.3009622425983374
+    }
+  },
+  "counts": {
+    "forecast_units": 408,
+    "excluded_rows": 72,
+    "backtest_units": 408
+  },
+  "files": {
+    "scripts/predictor/forecast.py": "b0b2d7fcd5e7498d0501922a2007c416e9d835869c81cdf2c3419dd5b233ab83",
+    "data/predictor/panel_dev.csv": "c2b662bbcc35dc40b7dca4a73d00e8fe16cf2c2693032038e45a0ec6dfffca2f",
+    "data/predictor/panel_holdout.csv": "c32cbfdee7c6bf8bf92a7a87815cd2e70f8122d066c61264e495cf7cd03fe49e",
+    "data/predictor/forecast_2026/forecast_2026.csv": "3d055c738ced7116766fa1df4cf4ffda573d4764f94cac4728fc23ed9640e6ef",
+    "data/predictor/forecast_2026/forecast_2026_excluded.csv": "a5882f7a656e458c85b827e5da776f6835d0f5ffc0f1a1bd95a68495e9124b06",
+    "data/predictor/forecast_2026/backtest_2025.csv": "af453bde1a5111772a34a2d751bdd0f2d29dd6dca4c38b17aa3f3ef1b5af8684",
+    "data/predictor/forecast_2026/backtest_summary.txt": "b42f97288e049a5832b2444cf1077c50b003886d1a50636bd3b465fd6c245e00"
+  }
+}

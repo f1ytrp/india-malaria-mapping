@@ -1,0 +1,278 @@
+relative_path,size_bytes,sha256,status
+states/Bihar/BIHAR_DISTRICTS.geojson,4535548,,inventory_only
+states/Bihar/Bihar.qgz,15425,,inventory_only
+states/Bihar/Bihar_Elevation_Fuzzy_final.tif,28764077,,inventory_only
+states/Bihar/Bihar_LST_Fuzzy_2023_final.tif,581506,,inventory_only
+states/Bihar/Bihar_NDMI_Fuzzy_2023_final.tif,460021,,inventory_only
+states/Bihar/Bihar_NDVI_Fuzzy_2023_final.tif,1073034,,inventory_only
+states/Bihar/Bihar_PopDensity_Fuzzy_final.tif,44151287,,inventory_only
+states/Bihar/Bihar_Rain_Fuzzy_2023_final.tif,347797,,inventory_only
+states/Bihar/Bihar_SeasonalWater_Fuzzy_final.tif,295077,,inventory_only
+states/Bihar/Bihar_WaterDist_Fuzzy_2023_final.tif,102367,,inventory_only
+states/Bihar/Bihar_WaterProx_JRC_Fuzzy_final.tif,162870,,inventory_only
+states/Bihar/Bihar_gov.xlsx,17046,,inventory_only
+states/Bihar/results/Bihar_Suitability_AHP_2023.tif,890635765,,inventory_only
+states/Bihar/results/zonal_Elevation.gpkg,1949696,,inventory_only
+states/Bihar/results/zonal_LST_2023.gpkg,1949696,,inventory_only
+states/Bihar/results/zonal_NDMI_2023.gpkg,1949696,,inventory_only
+states/Bihar/results/zonal_NDVI_2023.gpkg,1949696,,inventory_only
+states/Bihar/results/zonal_PopDensity.gpkg,1949696,,inventory_only
+states/Bihar/results/zonal_Rain_2023.gpkg,1949696,,inventory_only
+states/Bihar/results/zonal_SeasonalWater.gpkg,1949696,,inventory_only
+states/Bihar/results/zonal_WaterDist_2023.gpkg,1949696,,inventory_only
+states/Bihar/results/zonal_WaterProx_JRC.gpkg,1949696,,inventory_only
+states/Bihar/results/zonal_suit_2023.gpkg,1949696,,inventory_only
+states/Delhi/Delhi_gov.xlsx,10808,,inventory_only
+states/Haryana/HARYANA_DISTRICTS.geojson,3243134,,inventory_only
+states/Haryana/Haryana.qgz,15154,,inventory_only
+states/Haryana/Haryana_Elevation_Fuzzy_final.tif,41973430,,inventory_only
+states/Haryana/Haryana_LST_Fuzzy_2023_final.tif,171080,,inventory_only
+states/Haryana/Haryana_NDMI_Fuzzy_2023_final.tif,232293,,inventory_only
+states/Haryana/Haryana_NDVI_Fuzzy_2023_final.tif,549085,,inventory_only
+states/Haryana/Haryana_NDWI_Fuzzy_2023_final.tif,516730,,inventory_only
+states/Haryana/Haryana_PopDensity_Fuzzy_final.tif,22768022,,inventory_only
+states/Haryana/Haryana_Rain_Fuzzy_2023_final.tif,147981,,inventory_only
+states/Haryana/Haryana_SeasonalWater_Fuzzy_final.tif,94092,,inventory_only
+states/Haryana/Haryana_WaterDist_Fuzzy_2023_final.tif,23728,,inventory_only
+states/Haryana/Haryana_WaterProx_JRC_Fuzzy_final.tif,34078,,inventory_only
+states/Haryana/Haryana_gov.xlsx,14209,,inventory_only
+states/Haryana/results/Haryana_Suitability_AHP_2023.tif,567838037,,inventory_only
+states/Haryana/results/zonal_Elevation.gpkg,1421312,,inventory_only
+states/Haryana/results/zonal_LST_2023.gpkg,1421312,,inventory_only
+states/Haryana/results/zonal_NDMI_2023.gpkg,1421312,,inventory_only
+states/Haryana/results/zonal_NDVI_2023.gpkg,1421312,,inventory_only
+states/Haryana/results/zonal_PopDensity.gpkg,1421312,,inventory_only
+states/Haryana/results/zonal_Rain_2023.gpkg,1421312,,inventory_only
+states/Haryana/results/zonal_SeasonalWater.gpkg,1421312,,inventory_only
+states/Haryana/results/zonal_WaterDist_2023.gpkg,1421312,,inventory_only
+states/Haryana/results/zonal_WaterProx_JRC.gpkg,1421312,,inventory_only
+states/Haryana/results/zonal_suit_2023.gpkg,1421312,,inventory_only
+states/Himachal Pradesh/HIMACHAL PRADESH_DISTRICTS.geojson,2648395,98b748729ba1f052ee5365a6f6efcb2bb7a95033d941797e5a03fa7e551b0dd0,checked_baseline_input
+states/Himachal Pradesh/HimachalPradesh_Elevation_Fuzzy_final.tif,65086005,ca90114f026fb3a72d0e4314686cec0388a09b9ff0866054540fae9798449275,checked_baseline_input
+states/Himachal Pradesh/HimachalPradesh_LST_Fuzzy_2023_final.tif,96146,dcd1cb0404ab9b77d93ab3ccb7e3e2a6f69859372bb78e4da7a8aa25b2eb8296,checked_baseline_input
+states/Himachal Pradesh/HimachalPradesh_NDMI_Fuzzy_2023_final.tif,291648,c49408050e2201e5dff7c185a2befaf138c17dde82704417ed6321b85c80a0f9,checked_baseline_input
+states/Himachal Pradesh/HimachalPradesh_NDVI_Fuzzy_2023_final.tif,382803,2670552ae904a291c182020989afd0d953d17819247054cc65a7ff86722200af,checked_baseline_input
+states/Himachal Pradesh/HimachalPradesh_PopDensity_Fuzzy_final.tif,28921624,7c0ab6db62e1fed1e86b54c508fbf8ab2cc281ac59ac23816a1bdb057be4ece6,checked_baseline_input
+states/Himachal Pradesh/HimachalPradesh_Rain_Fuzzy_2023_final.tif,185250,6a77098c859f223ce1c50fc150eb5d60a9bc6268445da2ebbee823e3d43f7d29,checked_baseline_input
+states/Himachal Pradesh/HimachalPradesh_SeasonalWater_Fuzzy_final.tif,117521,f2a1d13812a1bedf992cf7d51c41dbe51e24b7a41514b45af56abbd84d210ed4,checked_baseline_input
+states/Himachal Pradesh/HimachalPradesh_WaterDist_Fuzzy_2023_final.tif,152416,5c5f5d21dbaff9797f47a3e5edeb85af8997f63f775e8af1d03af54b1945a762,checked_baseline_input
+states/Himachal Pradesh/HimachalPradesh_WaterProx_JRC_Fuzzy_final.tif,195182,ce1c1f489a03d6eea7e53ad9ff0640e70a331b835aa4bef74f5032c95ddd139a,checked_baseline_input
+states/Himachal Pradesh/HimachalPradesh_gov.xlsx,12642,1901b275de794340e0e7b9148b9b6e173b753fb765b918f54e2992ed73d86289,checked_baseline_input
+states/Himachal Pradesh/results/HimachalPradesh_Suitability_AHP_2023.tif,526769240,,inventory_only
+states/Himachal Pradesh/results/zonal_Elevation.gpkg,1171456,,inventory_only
+states/Himachal Pradesh/results/zonal_LST_2023.gpkg,1171456,,inventory_only
+states/Himachal Pradesh/results/zonal_NDMI_2023.gpkg,1171456,,inventory_only
+states/Himachal Pradesh/results/zonal_NDVI_2023.gpkg,1171456,,inventory_only
+states/Himachal Pradesh/results/zonal_PopDensity.gpkg,1171456,,inventory_only
+states/Himachal Pradesh/results/zonal_Rain_2023.gpkg,1171456,,inventory_only
+states/Himachal Pradesh/results/zonal_SeasonalWater.gpkg,1171456,,inventory_only
+states/Himachal Pradesh/results/zonal_WaterDist_2023.gpkg,1171456,,inventory_only
+states/Himachal Pradesh/results/zonal_WaterProx_JRC.gpkg,1171456,,inventory_only
+states/Himachal Pradesh/results/zonal_suit_2023.gpkg,1171456,,inventory_only
+states/Punjab/PUNJAB_DISTRICTS.geojson,4606985,,inventory_only
+states/Punjab/Punjab.qgz,13302,,inventory_only
+states/Punjab/Punjab_Elevation_Fuzzy_final.tif,47674020,,inventory_only
+states/Punjab/Punjab_LST_Fuzzy_2023_final.tif,26660,,inventory_only
+states/Punjab/Punjab_NDMI_Fuzzy_2023_final.tif,256685,,inventory_only
+states/Punjab/Punjab_NDVI_Fuzzy_2023_final.tif,607035,,inventory_only
+states/Punjab/Punjab_NDWI_Fuzzy_2023_final.tif,455487,,inventory_only
+states/Punjab/Punjab_PopDensity_Fuzzy_final.tif,25865433,,inventory_only
+states/Punjab/Punjab_Rain_Fuzzy_2023_final.tif,171693,,inventory_only
+states/Punjab/Punjab_SeasonalWater_Fuzzy_final.tif,83519,,inventory_only
+states/Punjab/Punjab_WaterDist_Fuzzy_2023_final.tif,31641,,inventory_only
+states/Punjab/Punjab_WaterProx_JRC_Fuzzy_final.tif,63694,,inventory_only
+states/Punjab/Punjab_gov.xlsx,14639,,inventory_only
+states/Punjab/results/Punjab_Suitability_AHP_2023.tif,503328397,,inventory_only
+states/Punjab/results/zonal_Elevation.gpkg,1802240,,inventory_only
+states/Punjab/results/zonal_LST_2023.gpkg,1802240,,inventory_only
+states/Punjab/results/zonal_NDMI_2023.gpkg,1802240,,inventory_only
+states/Punjab/results/zonal_NDVI_2023.gpkg,1802240,,inventory_only
+states/Punjab/results/zonal_PopDensity.gpkg,1802240,,inventory_only
+states/Punjab/results/zonal_Rain_2023.gpkg,1802240,,inventory_only
+states/Punjab/results/zonal_SeasonalWater.gpkg,1802240,,inventory_only
+states/Punjab/results/zonal_WaterDist_2023.gpkg,1802240,,inventory_only
+states/Punjab/results/zonal_WaterProx_JRC.gpkg,1802240,,inventory_only
+states/Punjab/results/zonal_suit_2023.gpkg,1802240,,inventory_only
+states/Rajasthan/Himachal.qgz,12572,,inventory_only
+states/Rajasthan/RAJASTHAN_DISTRICTS.geojson,8414909,,inventory_only
+states/Rajasthan/Rajastan.qgz,12383,,inventory_only
+states/Rajasthan/Rajasthan_Elevation_Fuzzy_final.tif,386939906,,inventory_only
+states/Rajasthan/Rajasthan_LST_Fuzzy_2023_final.tif,1938742,,inventory_only
+states/Rajasthan/Rajasthan_NDMI_Fuzzy_2023_final.tif,1653870,,inventory_only
+states/Rajasthan/Rajasthan_NDVI_Fuzzy_2023_final.tif,3721411,,inventory_only
+states/Rajasthan/Rajasthan_PopDensity_Fuzzy_final.tif,167102470,,inventory_only
+states/Rajasthan/Rajasthan_Rain_Fuzzy_2023_final.tif,1020239,,inventory_only
+states/Rajasthan/Rajasthan_SeasonalWater_Fuzzy_final.tif,520484,,inventory_only
+states/Rajasthan/Rajasthan_WaterDist_Fuzzy_2023_final.tif,135227,,inventory_only
+states/Rajasthan/Rajasthan_WaterProx_JRC_Fuzzy_final.tif,389055,,inventory_only
+states/Rajasthan/Rajasthan_gov.xlsx,16060,,inventory_only
+states/Rajasthan/results/Rajasthan_Suitability_AHP_2023-004.tif,3459523238,,inventory_only
+states/Rajasthan/results/zonal_Elevation.gpkg,3514368,,inventory_only
+states/Rajasthan/results/zonal_LST_2023.gpkg,3514368,,inventory_only
+states/Rajasthan/results/zonal_NDMI_2023.gpkg,3514368,,inventory_only
+states/Rajasthan/results/zonal_NDVI_2023.gpkg,3514368,,inventory_only
+states/Rajasthan/results/zonal_PopDensity.gpkg,3514368,,inventory_only
+states/Rajasthan/results/zonal_Rain_2023.gpkg,3514368,,inventory_only
+states/Rajasthan/results/zonal_SeasonalWater.gpkg,3514368,,inventory_only
+states/Rajasthan/results/zonal_WaterDist_2023.gpkg,3514368,,inventory_only
+states/Rajasthan/results/zonal_WaterProx_JRC.gpkg,3514368,,inventory_only
+states/Rajasthan/results/zonal_suit_2023.gpkg,3514368,,inventory_only
+states/Uttar Pradesh/boundaries/up_state.cpg,5,,inventory_only
+states/Uttar Pradesh/boundaries/up_state.dbf,571474,,inventory_only
+states/Uttar Pradesh/boundaries/up_state.prj,145,,inventory_only
+states/Uttar Pradesh/boundaries/up_state.shp,616076,,inventory_only
+states/Uttar Pradesh/boundaries/up_state.shx,700,,inventory_only
+states/Uttar Pradesh/gis-data/UP_Boundary.cpg,5,,inventory_only
+states/Uttar Pradesh/gis-data/UP_Boundary.dbf,170,,inventory_only
+states/Uttar Pradesh/gis-data/UP_Boundary.prj,335,,inventory_only
+states/Uttar Pradesh/gis-data/UP_Boundary.shp,121572,,inventory_only
+states/Uttar Pradesh/gis-data/UP_Boundary.shx,108,,inventory_only
+states/Uttar Pradesh/gis-data/UP_Elevation_Fuzzy.tif,178855233,,inventory_only
+states/Uttar Pradesh/gis-data/UP_LST_Fuzzy_2022.tif,1355460,,inventory_only
+states/Uttar Pradesh/gis-data/UP_LST_Fuzzy_2023.tif,1561168,,inventory_only
+states/Uttar Pradesh/gis-data/UP_LST_Fuzzy_2024.tif,1750506,,inventory_only
+states/Uttar Pradesh/gis-data/UP_NDMI_Fuzzy_2022.tif,1175162,,inventory_only
+states/Uttar Pradesh/gis-data/UP_NDMI_Fuzzy_2023.tif,1177744,,inventory_only
+states/Uttar Pradesh/gis-data/UP_NDMI_Fuzzy_2024.tif,1192435,,inventory_only
+states/Uttar Pradesh/gis-data/UP_NDVI_Fuzzy_2022.tif,2507567,,inventory_only
+states/Uttar Pradesh/gis-data/UP_NDVI_Fuzzy_2023.tif,2440377,,inventory_only
+states/Uttar Pradesh/gis-data/UP_NDVI_Fuzzy_2024.tif,2748212,,inventory_only
+states/Uttar Pradesh/gis-data/UP_NDWI_Fuzzy_2022.tif,1948008,,inventory_only
+states/Uttar Pradesh/gis-data/UP_NDWI_Fuzzy_2023.tif,1771791,,inventory_only
+states/Uttar Pradesh/gis-data/UP_NDWI_Fuzzy_2024.tif,2188292,,inventory_only
+states/Uttar Pradesh/gis-data/UP_PopDensity_Fuzzy.tif,118326761,,inventory_only
+states/Uttar Pradesh/gis-data/UP_Rain_Fuzzy_2022.tif,376634,,inventory_only
+states/Uttar Pradesh/gis-data/UP_Rain_Fuzzy_2023.tif,369261,,inventory_only
+states/Uttar Pradesh/gis-data/UP_Rain_Fuzzy_2024.tif,162743,,inventory_only
+states/Uttar Pradesh/gis-data/UP_WaterBodies_2022.tif,30766,,inventory_only
+states/Uttar Pradesh/gis-data/UP_WaterBodies_2023.tif,31746,,inventory_only
+states/Uttar Pradesh/gis-data/UP_WaterBodies_2024.tif,9141,,inventory_only
+states/Uttar Pradesh/gis-data/UP_WaterDist_Fuzzy_2022.tif,816463,,inventory_only
+states/Uttar Pradesh/gis-data/UP_WaterDist_Fuzzy_2023.tif,691386,,inventory_only
+states/Uttar Pradesh/gis-data/UP_WaterDist_Fuzzy_2024.tif,400259,,inventory_only
+states/Uttar Pradesh/gis-data/UP_WaterProx_JRC_Fuzzy.tif,355677,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_Elevation_Fuzzy_final.tif,873804,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_LST_Fuzzy_2022_final.tif,1094445,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_LST_Fuzzy_2023_final.tif,1120801,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_LST_Fuzzy_2024_final.tif,1116245,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_NDMI_Fuzzy_2022_final.tif,1004561,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_NDMI_Fuzzy_2023_final.tif,1009321,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_NDMI_Fuzzy_2024_final.tif,1016511,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_NDVI_Fuzzy_2022_final.tif,1135380,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_NDVI_Fuzzy_2023_final.tif,1144302,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_NDVI_Fuzzy_2024_final.tif,1098977,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_NDWI_Fuzzy_2022_final.tif,1164089,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_NDWI_Fuzzy_2023_final.tif,1174616,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_NDWI_Fuzzy_2024_final.tif,1148760,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_PopDensity_Fuzzy_final.tif,1000940,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_Rain_Fuzzy_2022_final.tif,541394,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_Rain_Fuzzy_2023_final.tif,535577,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_Rain_Fuzzy_2024_final.tif,280506,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_Suitability_2022.tif,2172121,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_Suitability_2023.tif,2172119,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_Suitability_2024.tif,2172120,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_Suitability_AHP_2022.tif,2172120,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_Suitability_AHP_2023.tif,2172121,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_Suitability_AHP_2024.tif,2172121,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_WaterBodies_2022_final.tif,1065032,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_WaterBodies_2023_final.tif,1041812,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_WaterBodies_2024_final.tif,281772,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_WaterDist_Fuzzy_2022_final.tif,1073413,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_WaterDist_Fuzzy_2023_final.tif,1017529,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_WaterDist_Fuzzy_2024_final.tif,544927,,inventory_only
+states/Uttar Pradesh/gis-data/processed/UP_WaterProx_JRC_Fuzzy_final.tif,227935,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/UP_Districts_Stats_2022.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/UP_Districts_Stats_2023.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/UP_Districts_Stats_2024.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/UP_RiskZones_2022.tif,1085746,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/UP_RiskZones_2023.tif,1085746,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/UP_RiskZones_2024.tif,1085746,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_Elevation.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_LST_2022.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_LST_2023.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_LST_2024.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_NDMI_2022.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_NDMI_2023.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_NDMI_2024.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_NDVI_2022.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_NDVI_2023.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_NDVI_2024.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_NDWI_2022.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_NDWI_2023.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_NDWI_2024.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_PopDensity.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_Rain_2022.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_Rain_2023.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_Rain_2024.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_WaterDist_2022.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_WaterDist_2023.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_WaterDist_2024.gpkg,790528,,inventory_only
+states/Uttar Pradesh/gis-data/processed/results/zonal_WaterProx_JRC.gpkg,790528,,inventory_only
+states/Uttar Pradesh/qgis-projects/final maps UP.qgz,43096,,inventory_only
+states/Uttar Pradesh/qgis-projects/mal.qgz,105791,,inventory_only
+states/Uttar Pradesh/qgis-projects/up map gis copy.qgz,25173,,inventory_only
+states/Uttar Pradesh/qgis-projects/up map gis.qgz,24894,,inventory_only
+states/Uttar Pradesh/tables/UP_Malaria_Consolidated.csv.xlsx,17924,,inventory_only
+states/Uttarakhand/UTTARAKHAND_DISTRICTS.geojson,2763287,,inventory_only
+states/Uttarakhand/Uttarakhand.qgz,16110,,inventory_only
+states/Uttarakhand/Uttarakhand_Elevation_Fuzzy_final.tif,87539084,,inventory_only
+states/Uttarakhand/Uttarakhand_LST_Fuzzy_2023_final.tif,133553,,inventory_only
+states/Uttarakhand/Uttarakhand_NDMI_Fuzzy_2023_final.tif,271532,,inventory_only
+states/Uttarakhand/Uttarakhand_NDVI_Fuzzy_2023_final.tif,479594,,inventory_only
+states/Uttarakhand/Uttarakhand_NDWI_Fuzzy_2023_final.tif,302032,,inventory_only
+states/Uttarakhand/Uttarakhand_PopDensity_Fuzzy_final.tif,27173611,,inventory_only
+states/Uttarakhand/Uttarakhand_Rain_Fuzzy_2023_final.tif,191065,,inventory_only
+states/Uttarakhand/Uttarakhand_SeasonalWater_Fuzzy_final.tif,99093,,inventory_only
+states/Uttarakhand/Uttarakhand_WaterBodies_2023_final.tif,5369,,inventory_only
+states/Uttarakhand/Uttarakhand_WaterDist_Fuzzy_2023_final.tif,133395,,inventory_only
+states/Uttarakhand/Uttarakhand_WaterProx_JRC_Fuzzy_final.tif,152753,,inventory_only
+states/Uttarakhand/Uttarakhand_gov.xlsx,12766,,inventory_only
+states/Uttarakhand/results/Uttarakhand_Suitability_AHP_2023.tif,496743636,,inventory_only
+data/boundaries/india-districts/output.cpg,5,,inventory_only
+data/boundaries/india-districts/output.dbf,111329,,inventory_only
+data/boundaries/india-districts/output.prj,143,,inventory_only
+data/boundaries/india-districts/output.shp,31602708,,inventory_only
+data/boundaries/india-districts/output.shx,5644,,inventory_only
+data/boundaries/other/NorthIndia_Boundary_2024.shp,205720,,inventory_only
+data/boundaries/other/output.cpg,5,,inventory_only
+data/boundaries/other/output.dbf,111329,,inventory_only
+data/boundaries/other/output.prj,143,,inventory_only
+data/boundaries/other/output.shp,31602708,,inventory_only
+data/boundaries/other/output.shx,5644,,inventory_only
+data/boundaries/source-shapefiles/ar.dbf,164,,inventory_only
+data/boundaries/source-shapefiles/ar.prj,132,,inventory_only
+data/boundaries/source-shapefiles/ar.shp,74968,,inventory_only
+data/boundaries/source-shapefiles/ar.shx,108,,inventory_only
+data/boundaries/source-shapefiles/bo.dbf,162,,inventory_only
+data/boundaries/source-shapefiles/bo.prj,132,,inventory_only
+data/boundaries/source-shapefiles/bo.shp,24012,,inventory_only
+data/boundaries/source-shapefiles/bo.shx,108,,inventory_only
+data/boundaries/source-shapefiles/cl.dbf,160,,inventory_only
+data/boundaries/source-shapefiles/cl.prj,132,,inventory_only
+data/boundaries/source-shapefiles/cl.shp,274268,,inventory_only
+data/boundaries/source-shapefiles/cl.shx,108,,inventory_only
+data/boundaries/source-shapefiles/in.dbf,2614,,inventory_only
+data/boundaries/source-shapefiles/in.prj,132,,inventory_only
+data/boundaries/source-shapefiles/in.shp,482408,,inventory_only
+data/boundaries/source-shapefiles/in.shx,388,,inventory_only
+data/boundaries/source-shapefiles/my.dbf,163,,inventory_only
+data/boundaries/source-shapefiles/my.prj,132,,inventory_only
+data/boundaries/source-shapefiles/my.shp,41020,,inventory_only
+data/boundaries/source-shapefiles/my.shx,108,,inventory_only
+data/boundaries/source-shapefiles/pe.dbf,159,,inventory_only
+data/boundaries/source-shapefiles/pe.prj,132,,inventory_only
+data/boundaries/source-shapefiles/pe.shp,38908,,inventory_only
+data/boundaries/source-shapefiles/pe.shx,108,,inventory_only
+data/boundaries/source-shapefiles/uy.dbf,162,,inventory_only
+data/boundaries/source-shapefiles/uy.prj,132,,inventory_only
+data/boundaries/source-shapefiles/uy.shp,9500,,inventory_only
+data/boundaries/source-shapefiles/uy.shx,108,,inventory_only
+data/disease-reports/12145485381746781807.xlsx,15168,,inventory_only
+data/disease-reports/All Diseases.xlsx,17919,,inventory_only
+data/disease-reports/Malaria-Annual-Report-2024 (1).xlsx,157688,,inventory_only
+data/disease-reports/Malaria-Annual-Report-2024.xlsx,165689,,inventory_only
+data/disease-reports/Malaria-AnnualReport-2022.xlsx,184932,,inventory_only
+data/disease-reports/Malaria-AnnualReport-2023.xlsx,187234,,inventory_only
+data/disease-reports/dengue.xlsx,11031,,inventory_only
+data/disease-reports/malaria.xlsx,16141,,inventory_only
+data/disease-reports/up_malaria_govt data USE THIS.xlsx,52955,,inventory_only

@@ -1,0 +1,5 @@
+state,year,field,features,mapped_cases,printed_cases,unallocated_cases,missing_polygons,population_persons,rate_scale,check
+Kerala,2024,dengue_confirmed_cases_2024,14,20674,20674,0,0,36648000,,PASS
+Kerala,2024,chikungunya_cases_2024,14,29,29,0,0,36648000,,PASS
+Kerala,2024,dengue_confirmed_per_100000_2024,14,20674,20674,0,0,36648000,100000,PASS
+Kerala,2024,chikungunya_per_100000_2024,14,29,29,0,0,36648000,100000,PASS

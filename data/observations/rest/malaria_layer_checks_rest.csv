@@ -1,0 +1,145 @@
+state,year,layer,mapped_sum,unallocated,mapped_plus_unallocated,printed_state_total,no_data_polygons,check
+Andaman And Nicobar Islands,2022,total,50,0,50,50,0,PASS
+Andaman And Nicobar Islands,2022,indigenous,50,0,50,50,0,PASS
+Andaman And Nicobar Islands,2022,api,465,0,465,465,0,PASS
+Andaman And Nicobar Islands,2023,total,42,0,42,42,0,PASS
+Andaman And Nicobar Islands,2023,indigenous,40,0,40,40,0,PASS
+Andaman And Nicobar Islands,2023,api,397,0,397,398,0,FAIL
+Andaman And Nicobar Islands,2024,total,96,0,96,96,0,PASS
+Andaman And Nicobar Islands,2024,indigenous,96,0,96,96,0,PASS
+Andaman And Nicobar Islands,2024,api,397,0,397,397,0,PASS
+Chandigarh,2022,total,2,0,2,2,0,PASS
+Chandigarh,2022,indigenous,2,0,2,2,0,PASS
+Chandigarh,2022,api,1202,0,1202,1202,0,PASS
+Chandigarh,2023,total,2,0,2,2,0,PASS
+Chandigarh,2023,indigenous,2,0,2,2,0,PASS
+Chandigarh,2023,api,1205,0,1205,1205,0,PASS
+Chandigarh,2024,total,2,0,2,2,0,PASS
+Chandigarh,2024,indigenous,2,0,2,2,0,PASS
+Chandigarh,2024,api,1205,0,1205,1205,0,PASS
+Delhi,2022,total,263,0,263,263,0,PASS
+Delhi,2022,indigenous,263,0,263,263,0,PASS
+Delhi,2022,api,20809,0,20809,20809,0,PASS
+Delhi,2023,total,344,0,344,344,0,PASS
+Delhi,2023,indigenous,343,0,343,343,0,PASS
+Delhi,2023,api,26336,0,26336,26336,0,PASS
+Delhi,2024,total,910,0,910,910,0,PASS
+Delhi,2024,indigenous,792,0,792,792,0,PASS
+Delhi,2024,api,26814,0,26814,26814,0,PASS
+Goa,2022,total,587,0,587,587,0,PASS
+Goa,2022,indigenous,2,0,2,2,0,PASS
+Goa,2022,api,1566,0,1566,1566,1,PASS
+Goa,2023,total,1346,0,1346,1346,0,PASS
+Goa,2023,indigenous,0,0,0,0,0,PASS
+Goa,2023,api,1571,0,1571,1571,1,PASS
+Goa,2024,total,884,0,884,884,0,PASS
+Goa,2024,indigenous,0,0,0,0,0,PASS
+Goa,2024,api,1591,0,1591,1591,1,PASS
+Jammu And Kashmir,2022,total,35,0,35,35,0,PASS
+Jammu And Kashmir,2022,indigenous,17,0,17,17,0,PASS
+Jammu And Kashmir,2022,api,6240,0,6240,6240,11,PASS
+Jammu And Kashmir,2023,total,44,0,44,44,0,PASS
+Jammu And Kashmir,2023,indigenous,30,0,30,30,0,PASS
+Jammu And Kashmir,2023,api,6212,0,6212,6212,12,PASS
+Jammu And Kashmir,2024,total,108,0,108,108,0,PASS
+Jammu And Kashmir,2024,indigenous,13,0,13,13,0,PASS
+Jammu And Kashmir,2024,api,11832,0,11832,11832,4,PASS
+Ladakh,2022,total,2,0,2,2,0,PASS
+Ladakh,2022,indigenous,0,0,0,0,0,PASS
+Ladakh,2022,api,257,0,257,257,1,PASS
+Ladakh,2023,total,10,0,10,10,0,PASS
+Ladakh,2023,indigenous,0,0,0,0,0,PASS
+Ladakh,2023,api,260,0,260,260,1,PASS
+Ladakh,2024,total,9,0,9,9,0,PASS
+Ladakh,2024,indigenous,0,0,0,0,0,PASS
+Ladakh,2024,api,261,0,261,261,1,PASS
+Lakshadweep,2022,total,0,0,0,0,0,PASS
+Lakshadweep,2022,indigenous,0,0,0,0,0,PASS
+Lakshadweep,2022,api,64,0,64,64,0,PASS
+Lakshadweep,2023,total,0,0,0,0,0,PASS
+Lakshadweep,2023,indigenous,0,0,0,0,0,PASS
+Lakshadweep,2023,api,64,0,64,64,0,PASS
+Lakshadweep,2024,total,1,0,1,1,0,PASS
+Lakshadweep,2024,indigenous,0,0,0,0,0,PASS
+Lakshadweep,2024,api,64,0,64,64,0,PASS
+Sikkim,2022,total,8,0,8,8,0,PASS
+Sikkim,2022,indigenous,0,0,0,0,0,PASS
+Sikkim,2022,api,265,0,265,265,4,PASS
+Sikkim,2023,total,6,0,6,6,0,PASS
+Sikkim,2023,indigenous,0,0,0,0,0,PASS
+Sikkim,2023,api,273,0,273,273,4,PASS
+Sikkim,2024,total,7,0,7,7,0,PASS
+Sikkim,2024,indigenous,0,0,0,0,0,PASS
+Sikkim,2024,api,279,0,279,279,4,PASS
+Tamil Nadu,2022,total,354,0,354,354,0,PASS
+Tamil Nadu,2022,indigenous,130,0,130,130,0,PASS
+Tamil Nadu,2022,api,78919,0,78919,78919,2,PASS
+Tamil Nadu,2023,total,385,0,385,385,0,PASS
+Tamil Nadu,2023,indigenous,54,0,54,54,0,PASS
+Tamil Nadu,2023,api,79041,0,79041,79041,2,PASS
+Tamil Nadu,2024,total,347,0,347,347,0,PASS
+Tamil Nadu,2024,indigenous,139,0,139,139,0,PASS
+Tamil Nadu,2024,api,77168,0,77168,77168,2,PASS
+Telangana,2022,total,611,0,611,611,0,PASS
+Telangana,2022,indigenous,579,0,579,579,0,PASS
+Telangana,2022,api,41368,0,41368,41368,1,PASS
+Telangana,2023,total,420,0,420,420,0,PASS
+Telangana,2023,indigenous,420,0,420,420,0,PASS
+Telangana,2023,api,42071,0,42071,42071,1,PASS
+Telangana,2024,total,269,0,269,269,0,PASS
+Telangana,2024,indigenous,269,0,269,269,0,PASS
+Telangana,2024,api,40979,0,40979,40979,2,PASS
+Puducherry,2022,total,0,0,0,0,0,PASS
+Puducherry,2022,indigenous,0,0,0,0,0,PASS
+Puducherry,2022,api,1490,0,1490,1490,0,PASS
+Puducherry,2023,total,6,0,6,6,0,PASS
+Puducherry,2023,indigenous,0,0,0,0,0,PASS
+Puducherry,2023,api,1285,0,1285,1285,0,PASS
+Puducherry,2024,total,4,0,4,4,0,PASS
+Puducherry,2024,indigenous,0,0,0,0,0,PASS
+Puducherry,2024,api,1285,0,1285,1285,0,PASS
+The Dadra And Nagar Haveli And Daman And Diu,2022,total,111,0,111,111,0,PASS
+The Dadra And Nagar Haveli And Daman And Diu,2022,indigenous,39,0,39,39,0,PASS
+The Dadra And Nagar Haveli And Daman And Diu,2022,api,828,0,828,828,1,PASS
+The Dadra And Nagar Haveli And Daman And Diu,2023,total,128,0,128,128,0,PASS
+The Dadra And Nagar Haveli And Daman And Diu,2023,indigenous,36,0,36,36,0,PASS
+The Dadra And Nagar Haveli And Daman And Diu,2023,api,856,0,856,856,1,PASS
+The Dadra And Nagar Haveli And Daman And Diu,2024,total,207,0,207,207,0,PASS
+The Dadra And Nagar Haveli And Daman And Diu,2024,indigenous,30,0,30,30,0,PASS
+The Dadra And Nagar Haveli And Daman And Diu,2024,api,735,0,735,735,1,PASS
+Andaman And Nicobar Islands,2025,total,48,0,48,48,0,PASS
+Andaman And Nicobar Islands,2025,indigenous,47,0,47,47,0,PASS
+Andaman And Nicobar Islands,2025,api,397.42,0,397.42,397.42,0,PASS
+Chandigarh,2025,total,65,0,65,65,0,PASS
+Chandigarh,2025,indigenous,2,0,2,2,0,PASS
+Chandigarh,2025,api,1202,0,1202,1202,0,PASS
+Delhi,2025,total,941,0,941,941,0,PASS
+Delhi,2025,indigenous,744,0,744,744,0,PASS
+Delhi,2025,api,28998.868,0,28998.868,28998.868,1,PASS
+Goa,2025,total,448,0,448,448,0,PASS
+Goa,2025,indigenous,2,0,2,2,0,PASS
+Goa,2025,api,1556.109,0,1556.109,1556.109,1,PASS
+Jammu And Kashmir,2025,total,127,0,127,127,0,PASS
+Jammu And Kashmir,2025,indigenous,112,0,112,112,0,PASS
+Jammu And Kashmir,2025,api,11831.712,0,11831.712,11831.712,4,PASS
+Ladakh,2025,total,10,0,10,10,0,PASS
+Ladakh,2025,indigenous,7,0,7,7,0,PASS
+Ladakh,2025,api,260.435,0,260.435,260.435,1,PASS
+Lakshadweep,2025,total,0,0,0,0,0,PASS
+Lakshadweep,2025,indigenous,0,0,0,0,0,PASS
+Lakshadweep,2025,api,64.429,0,64.429,64.429,0,PASS
+Sikkim,2025,total,14,0,14,14,0,PASS
+Sikkim,2025,indigenous,6,0,6,6,0,PASS
+Sikkim,2025,api,450.446,0,450.446,450.446,4,PASS
+Tamil Nadu,2025,total,324,0,324,324,0,PASS
+Tamil Nadu,2025,indigenous,192,0,192,189,0,FAIL
+Tamil Nadu,2025,api,71519.331,0,71519.331,71519.331,9,PASS
+Telangana,2025,total,259,0,259,259,0,PASS
+Telangana,2025,indigenous,243,0,243,243,0,PASS
+Telangana,2025,api,42071.819,0,42071.819,42071.819,1,PASS
+Puducherry,2025,total,17,0,17,17,0,PASS
+Puducherry,2025,indigenous,3,0,3,3,0,PASS
+Puducherry,2025,api,1490,0,1490,1490,0,PASS
+The Dadra And Nagar Haveli And Daman And Diu,2025,total,212,0,212,212,0,PASS
+The Dadra And Nagar Haveli And Daman And Diu,2025,indigenous,22,0,22,22,0,PASS
+The Dadra And Nagar Haveli And Daman And Diu,2025,api,828,0,828,828,1,PASS

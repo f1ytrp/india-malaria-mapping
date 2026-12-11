@@ -1,0 +1,83 @@
+Persistence forecast (B0) backtest and 2026 uncertainty intervals
+NOTE: This is a B0 persistence forecast with an empirical 80% range. It is NOT a mechanistic model.
+
+=== 1. Backtest: 2025 predicted from 2024 (interval from steps strictly before 2025: 2022->2023, 2023->2024) ===
+Pooled pre-2025 steps: 849
+Pooled empirical log-change quantiles: q10_raw=-0.133240, q90_raw=+0.300962
+Pooled applied log-change bounds (bracketed at 0): q_low=-0.133240, q_high=+0.300962
+
+Pooled 2025 backtest metrics (all valid units combined):
+  scored units: 408 across 16 states
+  Spearman rho (pooled units): +0.8259
+  mean per-state Spearman rho: +0.7164
+  MAE(log API): 0.1215
+  share inside 80% interval (pooled interval): 0.7917 (79.2%)
+
+Per-state 2025 backtest metrics:
+state                |  n |   rho | MAE_log | cov80_pooled | steps_pre25 | state_q_low | state_q_high | cov80_state
+---------------------+----+-------+---------+--------------+-------------+-------------+--------------+------------
+Bihar                | 37 | -0.023 |  0.0744 |       0.9730 |          74 |     -0.1653 |      +0.0740 |      0.7568
+Chhattisgarh         | 21 | +0.983 |  0.2850 |       0.3333 |          42 |     -0.2355 |      +0.4372 |      0.4286
+Gujarat              | 27 | +0.948 |  0.0733 |       0.7778 |          54 |     -0.2179 |      +0.1663 |      0.9259
+Haryana              | 21 | +0.689 |  0.0399 |       1.0000 |          42 |     -0.0109 |      +0.0673 |      0.6667
+Himachal Pradesh     |  4 | +0.775 |  0.0202 |       1.0000 |           - |           - |            - |           -
+Jharkhand            | 24 | +0.950 |  0.2448 |       0.4583 |          48 |     -0.3129 |      +0.5241 |      0.7083
+Karnataka            | 29 | +0.534 |  0.0504 |       0.9655 |          58 |     -0.0113 |      +0.0098 |      0.2414
+Kerala               | 14 | +0.366 |  0.0076 |       1.0000 |           - |           - |            - |           -
+Madhya Pradesh       | 50 | +0.702 |  0.1151 |       0.7800 |         100 |     -0.1438 |      +0.1913 |      0.7400
+Maharashtra          | 35 | +0.812 |  0.1137 |       0.8571 |          70 |     -0.0167 |      +0.2325 |      0.7429
+Mizoram              |  8 | +0.857 |  0.4240 |       0.3750 |           - |           - |            - |           -
+Odisha               | 30 | +0.949 |  0.2935 |       0.3333 |          60 |     -0.0011 |      +0.8435 |      0.4333
+Punjab               | 19 | +0.453 |  0.0234 |       1.0000 |          38 |     -0.0346 |      +0.0154 |      0.6842
+Tripura              |  5 | +1.000 |  0.5065 |       0.4000 |           - |           - |            - |           -
+Uttar Pradesh        | 71 | +0.896 |  0.0725 |       0.9155 |         142 |     -0.0978 |      +0.1722 |      0.8592
+Uttarakhand          | 13 | +0.572 |  0.0332 |       1.0000 |           - |           - |            - |           -
+
+=== 2. 2026 forecast parameters (steps before 2026: 2022->2023, 2023->2024, 2024->2025) ===
+Forecast units written: 408
+Excluded/missing map units: 64; unallocated 2025 reporting units: 8; total excluded rows: 72
+Pooled steps before 2026: 1257
+Pooled empirical log-change quantiles: q10_raw=-0.184760, q90_raw=+0.229305
+Pooled applied log-change bounds (bracketed at 0): q_low=-0.184760, q_high=+0.229305
+Total 2025 population covered (000s): 914527.9
+Total 2026 expected indigenous cases (408 forecast units): point=184679.0, lower=145985.3, upper=255845.2
+
+Per-state 2026 empirical log-change quantiles (reported where steps >= 30):
+state                | steps |   q10_raw |   q90_raw |     q_low |    q_high
+---------------------+-------+-----------+-----------+-----------+----------
+Bihar                |   111 | -0.105423 | +0.105031 | -0.105423 | +0.105031
+Chhattisgarh         |    63 | -0.425844 | +0.392674 | -0.425844 | +0.392674
+Gujarat              |    81 | -0.211706 | +0.069447 | -0.211706 | +0.069447
+Haryana              |    63 | -0.017270 | +0.068849 | -0.017270 | +0.068849
+Jharkhand            |    72 | -0.353189 | +0.524827 | -0.353189 | +0.524827
+Karnataka            |    87 | -0.009101 | +0.059833 | -0.009101 | +0.059833
+Kerala               |    42 | -0.000047 | +0.010919 | -0.000047 | +0.010919
+Madhya Pradesh       |   150 | -0.219217 | +0.117089 | -0.219217 | +0.117089
+Maharashtra          |   105 | -0.065852 | +0.168487 | -0.065852 | +0.168487
+Odisha               |    90 | -0.231101 | +0.779966 | -0.231101 | +0.779966
+Punjab               |    57 | -0.020642 | +0.024587 | -0.020642 | +0.024587
+Rajasthan            |    33 | -0.067407 | +0.150623 | -0.067407 | +0.150623
+Uttar Pradesh        |   213 | -0.090152 | +0.134101 | -0.090152 | +0.134101
+Uttarakhand          |    39 | -0.004540 | +0.050104 | -0.004540 | +0.050104
+
+Per-state 2026 forecast summary (expected cases; population_basis='2025 NCVBDC, not projected'):
+state                | fc_units | excl_map | unalloc | pop_000   | cases_pt | cases_low | cases_high
+---------------------+----------+----------+---------+-----------+----------+-----------+-----------
+Bihar                |       37 |        1 |       0 |  131552.0 |   1024.0 |     138.4 |     4678.4
+Chhattisgarh         |       21 |        5 |       0 |   24762.0 |  22394.0 |   18265.9 |    28803.7
+Gujarat              |       27 |        6 |       0 |   59232.0 |   2620.0 |    1411.1 |     4821.8
+Haryana              |       21 |        0 |       0 |   29310.0 |    218.0 |      21.6 |     1029.6
+Himachal Pradesh     |        4 |        8 |       0 |    3016.3 |      7.0 |       0.0 |       86.5
+Jharkhand            |       24 |        0 |       0 |   45271.2 |  42236.0 |   34404.2 |    54288.0
+Karnataka            |       29 |        1 |       0 |   56263.0 |    331.0 |      22.9 |     1866.4
+Kerala               |       14 |        0 |       0 |   35459.2 |     27.0 |       0.0 |      947.8
+Madhya Pradesh       |       50 |        0 |       0 |   88884.0 |   2197.0 |    1027.1 |     5054.0
+Maharashtra          |       35 |        0 |       0 |  131292.5 |  22265.0 |   17357.9 |    31387.0
+Mizoram              |        8 |        0 |       0 |    1287.3 |   9263.0 |    7678.6 |    11683.5
+Odisha               |       30 |        0 |       0 |   46676.3 |  62137.0 |   50867.3 |    79354.3
+Punjab               |       19 |        3 |       0 |   26081.0 |    119.0 |       4.0 |      821.8
+Rajasthan            |        0 |       33 |       8 |       0.0 |      0.0 |       0.0 |        0.0
+Tripura              |        5 |        3 |       0 |    2068.0 |   5618.0 |    4640.6 |     7119.2
+Uttar Pradesh        |       71 |        4 |       0 |  223256.4 |  14146.0 |   10145.6 |    23545.7
+Uttarakhand          |       13 |        0 |       0 |   10116.8 |     77.0 |       0.0 |      357.6
+TOTAL                |      408 |       64 |       8 |  914527.9 | 184679.0 |  145985.3 |   255845.2

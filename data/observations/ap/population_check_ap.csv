@@ -1,0 +1,53 @@
+state,year,map_unit,boundary_objectid,source_units,ncvbdc_population_000,census2011_population,ratio,flag
+Andhra Pradesh,2022,Anantapur,146,2,4439,4081148,1.09,
+Andhra Pradesh,2022,Chittoor,141,2,4075,4174064,0.98,
+Andhra Pradesh,2022,East Godavari,138,3,5269,5154296,1.02,
+Andhra Pradesh,2022,Guntur,144,3,5711,4887813,1.17,
+Andhra Pradesh,2022,Kadapa(YSR),148,2,3715,2882469,1.29,
+Andhra Pradesh,2022,Krishna,135,2,3854,4517398,0.85,review
+Andhra Pradesh,2022,Kurnool,143,2,4827,4053463,1.19,
+Andhra Pradesh,2022,Prakasam,134,1,2341,3397448,0.69,review
+Andhra Pradesh,2022,Sri Potti Sriramulu Nellore,140,1,3045,2963557,1.03,
+Andhra Pradesh,2022,Srikakulam,142,1,2777,2703114,1.03,
+Andhra Pradesh,2022,Visakhapatnam,139,3,4703,4290589,1.10,
+Andhra Pradesh,2022,Vizianagaram,145,2,2193,2344474,0.94,
+Andhra Pradesh,2022,West Godavari,147,2,3945,3936966,1.00,
+Andhra Pradesh,2023,Anantapur,146,2,4377,4081148,1.07,
+Andhra Pradesh,2023,Chittoor,141,2,4365,4174064,1.05,
+Andhra Pradesh,2023,East Godavari,138,3,6053,5154296,1.17,
+Andhra Pradesh,2023,Guntur,144,3,6135,4887813,1.26,
+Andhra Pradesh,2023,Kadapa(YSR),148,2,4030,2882469,1.40,
+Andhra Pradesh,2023,Krishna,135,2,4240,4517398,0.94,
+Andhra Pradesh,2023,Kurnool,143,2,4347,4053463,1.07,
+Andhra Pradesh,2023,Prakasam,134,1,2454,3397448,0.72,review
+Andhra Pradesh,2023,Sri Potti Sriramulu Nellore,140,1,2649,2963557,0.89,review
+Andhra Pradesh,2023,Srikakulam,142,1,2350,2703114,0.87,review
+Andhra Pradesh,2023,Visakhapatnam,139,3,4977,4290589,1.16,
+Andhra Pradesh,2023,Vizianagaram,145,2,3063,2344474,1.31,
+Andhra Pradesh,2023,West Godavari,147,2,4131,3936966,1.05,
+Andhra Pradesh,2024,Anantapur,146,2,4400,4081148,1.08,
+Andhra Pradesh,2024,Chittoor,141,2,4388,4174064,1.05,
+Andhra Pradesh,2024,East Godavari,138,3,6084,5154296,1.18,
+Andhra Pradesh,2024,Guntur,144,3,6166,4887813,1.26,
+Andhra Pradesh,2024,Kadapa(YSR),148,2,4052,2882469,1.41,
+Andhra Pradesh,2024,Krishna,135,2,4263,4517398,0.94,
+Andhra Pradesh,2024,Kurnool,143,2,4370,4053463,1.08,
+Andhra Pradesh,2024,Prakasam,134,1,2467,3397448,0.73,review
+Andhra Pradesh,2024,Sri Potti Sriramulu Nellore,140,1,2663,2963557,0.90,review
+Andhra Pradesh,2024,Srikakulam,142,1,2363,2703114,0.87,review
+Andhra Pradesh,2024,Visakhapatnam,139,3,5002,4290589,1.17,
+Andhra Pradesh,2024,Vizianagaram,145,2,3080,2344474,1.31,
+Andhra Pradesh,2024,West Godavari,147,2,4152,3936966,1.05,
+Andhra Pradesh,2025,Anantapur,146,2,4376.9529999999995,4081148,1.07,
+Andhra Pradesh,2025,Chittoor,141,2,4359.042,4174064,1.04,
+Andhra Pradesh,2025,East Godavari,138,4,6427.606,5154296,1.25,
+Andhra Pradesh,2025,Guntur,144,3,6134.341,4887813,1.26,
+Andhra Pradesh,2025,Kadapa(YSR),148,2,4030.4300000000003,2882469,1.40,
+Andhra Pradesh,2025,Krishna,135,2,4240.317,4517398,0.94,
+Andhra Pradesh,2025,Kurnool,143,2,4347.352,4053463,1.07,
+Andhra Pradesh,2025,Prakasam,134,2,3123.526,3397448,0.92,
+Andhra Pradesh,2025,Sri Potti Sriramulu Nellore,140,1,2648.737,2963557,0.89,review
+Andhra Pradesh,2025,Srikakulam,142,1,2350.262,2703114,0.87,review
+Andhra Pradesh,2025,Visakhapatnam,139,3,4613.071,4290589,1.08,
+Andhra Pradesh,2025,Vizianagaram,145,2,3063.148,2344474,1.31,
+Andhra Pradesh,2025,West Godavari,147,2,4130.8150000000005,3936966,1.05,

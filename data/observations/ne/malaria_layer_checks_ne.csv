@@ -1,0 +1,61 @@
+state,year,layer,mapped_sum,unallocated,mapped_plus_unallocated,printed_state_total,no_data_polygons,check
+Arunachal Pradesh,2022,total,18,0,18,18,0,PASS
+Arunachal Pradesh,2022,indigenous,13,0,13,13,0,PASS
+Arunachal Pradesh,2022,api,1657,0,1657,1657,0,PASS
+Arunachal Pradesh,2023,total,11,0,11,11,0,PASS
+Arunachal Pradesh,2023,indigenous,5,0,5,5,0,PASS
+Arunachal Pradesh,2023,api,1814,0,1814,1814,2,PASS
+Arunachal Pradesh,2024,total,19,0,19,19,0,PASS
+Arunachal Pradesh,2024,indigenous,10,0,10,10,0,PASS
+Arunachal Pradesh,2024,api,1709,0,1709,1709,0,PASS
+Assam,2022,total,280,0,280,280,0,PASS
+Assam,2022,indigenous,152,0,152,152,0,PASS
+Assam,2022,api,34654,0,34654,34654,0,PASS
+Assam,2023,total,567,0,567,567,0,PASS
+Assam,2023,indigenous,348,0,348,348,0,PASS
+Assam,2023,api,34814,0,34814,34814,0,PASS
+Assam,2024,total,5036,0,5036,5036,0,PASS
+Assam,2024,indigenous,4660,0,4660,4660,0,PASS
+Assam,2024,api,35173,0,35173,35173,0,PASS
+Manipur,2022,total,29,1,30,30,0,PASS
+Manipur,2022,indigenous,16,0,16,16,0,PASS
+Manipur,2022,api,2671,221,2892,2892,4,PASS
+Manipur,2023,total,34,0,34,34,0,PASS
+Manipur,2023,indigenous,15,0,15,15,0,PASS
+Manipur,2023,api,2996,0,2996,2996,2,PASS
+Manipur,2024,total,43,0,43,43,0,PASS
+Manipur,2024,indigenous,12,0,12,12,0,PASS
+Manipur,2024,api,2996,0,2996,2996,2,PASS
+Meghalaya,2022,total,479,0,479,479,0,PASS
+Meghalaya,2022,indigenous,473,0,473,473,0,PASS
+Meghalaya,2022,api,3808,0,3808,3808,0,PASS
+Meghalaya,2023,total,1755,0,1755,1755,0,PASS
+Meghalaya,2023,indigenous,1743,0,1743,1743,0,PASS
+Meghalaya,2023,api,3839,0,3839,3839,0,PASS
+Meghalaya,2024,total,673,0,673,673,0,PASS
+Meghalaya,2024,indigenous,617,0,617,617,0,PASS
+Meghalaya,2024,api,3979,0,3979,3979,0,PASS
+Nagaland,2022,total,9,0,9,9,0,PASS
+Nagaland,2022,indigenous,5,0,5,5,0,PASS
+Nagaland,2022,api,1978,0,1978,1978,0,PASS
+Nagaland,2023,total,10,0,10,10,0,PASS
+Nagaland,2023,indigenous,4,0,4,4,0,PASS
+Nagaland,2023,api,1978,0,1978,1978,0,PASS
+Nagaland,2024,total,12,0,12,12,0,PASS
+Nagaland,2024,indigenous,5,0,5,5,0,PASS
+Nagaland,2024,api,1978,0,1978,1978,0,PASS
+Arunachal Pradesh,2025,total,32,0,32,32,0,PASS
+Arunachal Pradesh,2025,indigenous,18,0,18,18,0,PASS
+Arunachal Pradesh,2025,api,1708.683,0,1708.683,1708.683,0,PASS
+Assam,2025,total,3995,0,3995,3995,0,PASS
+Assam,2025,indigenous,3939,0,3939,3939,0,PASS
+Assam,2025,api,34034.408,0,34034.408,34034.408,1,PASS
+Manipur,2025,total,78,0,78,78,0,PASS
+Manipur,2025,indigenous,49,0,49,49,0,PASS
+Manipur,2025,api,2927.476,0,2927.476,2927.476,2,PASS
+Meghalaya,2025,total,418,0,418,418,0,PASS
+Meghalaya,2025,indigenous,268,0,268,268,0,PASS
+Meghalaya,2025,api,3875.983,0,3875.983,3875.983,0,PASS
+Nagaland,2025,total,210,0,210,210,0,PASS
+Nagaland,2025,indigenous,176,0,176,176,0,PASS
+Nagaland,2025,api,1978.502,0,1978.502,1978.502,0,PASS

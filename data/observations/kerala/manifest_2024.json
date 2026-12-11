@@ -1,0 +1,74 @@
+{
+  "slices": [
+    "KER-DATA",
+    "KER-MAP"
+  ],
+  "year": 2024,
+  "source_id": "kerala_dhs_2024",
+  "source_file": "docs/reports/IDSP-Annual-Data-2024.pdf",
+  "source_sha256": "cfccec0cb19f473d3678e045cdbdf4ca61830b9cadadc9f3e82d57caf14e1c92",
+  "pages": 18,
+  "source_saved_date": "2026-11-07 (user record)",
+  "inputs_sha256": {
+    "docs/reports/IDSP-Annual-Data-2024.pdf": "cfccec0cb19f473d3678e045cdbdf4ca61830b9cadadc9f3e82d57caf14e1c92",
+    "data/retrieval-2026-11-06/kerala_2024_district_counts.csv": "60522ae2dceb11950e26d0fcd0fa50590eedb88d9166f5b1cf0329401de95969",
+    "data/disease-reports/Malaria-Annual-Report-2024.pdf": "ac15c6af6654d49ba857df54a766ab36cba690d08ab25051f3bee2c78536baab",
+    "data/observations/malaria_ncvbdc_2022_2024.csv": "8ac04bc44b3f41060eb831b7679ac1d26ed8a0dc984406739826ed31eacc0e66",
+    "data/observations/crosswalk/crosswalk.csv": "24dfeb9faf22718664f492dc08f23e340e1f82de92965ca182715bb5215aba28",
+    "data/boundaries/india-districts/output.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "data/boundaries/india-districts/output.dbf": "bf33bd60790c7fb2a1785bdc32f92fa06fe9478b7560eabf001fd1f459b670a0",
+    "data/boundaries/india-districts/output.prj": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+    "data/boundaries/india-districts/output.shp": "7e99995611861dcfef4fbb088448c3f7b89881fdb21d783895a2bfc2c6481484",
+    "data/boundaries/india-districts/output.shx": "6e8eb5d5768fcd1970de5b25769ec56e1efc87209394b970e2b150b327369dc3"
+  },
+  "draft_check": {
+    "districts": 14,
+    "cells": 84,
+    "differences": 0
+  },
+  "probable_dengue": "Parsed separately. Excluded from maps; never added to confirmed.",
+  "same_source_totals": {
+    "dengue_confirmed": {
+      "cases": 20674,
+      "deaths": 128
+    },
+    "dengue_probable": {
+      "cases": 53536,
+      "deaths": 13
+    },
+    "malaria": {
+      "cases": 952,
+      "deaths": 6
+    },
+    "chikungunya": {
+      "cases": 29,
+      "deaths": 2
+    }
+  },
+  "malaria_source_difference": {
+    "dhs_annual": 952,
+    "ncvbdc_annual": 954,
+    "dhs_monthly": 948,
+    "status": "unresolved",
+    "action": "Preserve all sources; map malaria from existing MAL-MAP only."
+  },
+  "population_decision": {
+    "status": "checked_same_year",
+    "source_id": "ncvbdc_malaria_2024",
+    "source_file": "data/disease-reports/Malaria-Annual-Report-2024.pdf",
+    "source_pdf_page_index": 5,
+    "source_unit": "thousand persons",
+    "mapped_unit": "persons",
+    "districts": 14,
+    "population_persons": 36648000,
+    "rate_scale": 100000,
+    "notes": "Denominator: NCVBDC malaria report 2024 district population, checked against PDF page index 5; thousands converted to persons. Same 14 district polygons. This is not a DHS population estimate."
+  },
+  "boundary": {
+    "file": "data/boundaries/india-districts/output.shp",
+    "crs": "EPSG:4326",
+    "districts": 14,
+    "key": "objectid",
+    "vintage": "Mixed local boundary vintage; Kerala matches 14 districts 1:1. Census 2011 population attributes are not used."
+  }
+}

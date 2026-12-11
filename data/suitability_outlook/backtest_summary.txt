@@ -1,0 +1,32 @@
+Suitability outlook backtest (V2-H scores only, no case data)
+Expected suitability = mean V2-H score of 2022-2025 (climatology). Not a weather forecast and not a forecast of cases. Climate of the next year is not used.
+
+Predict the score of year Y from the years before Y. rho = Spearman rank correlation with the actual score; MAE = mean absolute error of the score (the score runs from 0 to about 0.75).
+
+Mean over the 7 states
+target  predictor               years  cell_rho  cell_MAE  district_rho  district_MAE  SD of districts
+2023    last_year                   1    0.9903    0.0141        0.9624        0.0121           0.0510
+2023    mean_of_earlier_years       1    0.9903    0.0141        0.9624        0.0121           0.0510
+2024    last_year                   1    0.9864    0.0167        0.9438        0.0153           0.0488
+2024    mean_of_earlier_years       2    0.9879    0.0153        0.9446        0.0145           0.0488
+2025    last_year                   1    0.9804    0.0188        0.9361        0.0167           0.0487
+2025    mean_of_earlier_years       3    0.9911    0.0122        0.9690        0.0107           0.0487
+
+Per state, target 2025 (the longest history), predictor mean of 2022-2024
+state            cell_rho  cell_MAE  district_rho  district_MAE  districts
+MadhyaPradesh      0.9957    0.0053        0.9518        0.0048         50
+Jharkhand          0.9941    0.0173        0.9522        0.0166         24
+Maharashtra        0.9937    0.0104        0.9682        0.0104         34
+Karnataka          0.9928    0.0139        0.9800        0.0118         30
+Kerala             0.9797    0.0177        0.9780        0.0143         14
+Odisha             0.9898    0.0116        0.9778        0.0097         30
+Chhattisgarh       0.9919    0.0093        0.9750        0.0072         27
+
+Checks
+MadhyaPradesh: 337839 cells with an expected score; 0 cells valid in some years but not all (left empty); score range 0.0000 to 0.4487; largest spread 0.0477
+Jharkhand: 87591 cells with an expected score; 0 cells valid in some years but not all (left empty); score range 0.0000 to 0.4844; largest spread 0.0565
+Maharashtra: 327148 cells with an expected score; 0 cells valid in some years but not all (left empty); score range 0.0000 to 0.7332; largest spread 0.0763
+Karnataka: 199626 cells with an expected score; 0 cells valid in some years but not all (left empty); score range 0.0000 to 0.7524; largest spread 0.0754
+Kerala: 39304 cells with an expected score; 0 cells valid in some years but not all (left empty); score range 0.0000 to 0.6878; largest spread 0.0517
+Odisha: 166389 cells with an expected score; 0 cells valid in some years but not all (left empty); score range 0.0000 to 0.6512; largest spread 0.0640
+Chhattisgarh: 145791 cells with an expected score; 0 cells valid in some years but not all (left empty); score range 0.0000 to 0.5769; largest spread 0.0478

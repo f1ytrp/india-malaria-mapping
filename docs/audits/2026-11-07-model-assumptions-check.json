@@ -1,0 +1,5152 @@
+{
+  "HimachalPradesh": {
+    "run": "runs/HimachalPradesh-2023-20261106T182557974309Z",
+    "formula_max_absolute_error": 2.980103053218386e-08,
+    "weights": {
+      "Rain": 0.0525,
+      "WaterDist": 0.0922,
+      "LST": 0.0525,
+      "NDVI": 0.1435,
+      "NDMI": 0.1435,
+      "PopDensity": 0.0525,
+      "WaterProx_JRC": 0.0577,
+      "Elevation": 0.373,
+      "SeasonalWater": 0.0327
+    },
+    "consistency_ratio": 0.008813029573223493,
+    "baseline_vs_test_rate": {
+      "n": 11,
+      "rho": 0.4000000000000001,
+      "p": 0.22286835013352
+    },
+    "layers": {
+      "Rain": {
+        "mean": 0.59943142811177,
+        "zero_percent": 0.0,
+        "one_percent": 19.42858944845637,
+        "district_mean_range": [
+          0.21171349789001756,
+          0.9908829898274828
+        ],
+        "weighted_district_sd": 0.01284244252654572,
+        "layer_vs_test_rate": {
+          "n": 11,
+          "rho": 0.0,
+          "p": 1.0
+        },
+        "without_layer_vs_test_rate": {
+          "n": 11,
+          "rho": 0.4000000000000001,
+          "p": 0.22286835013352
+        }
+      },
+      "WaterDist": {
+        "mean": 0.6482599649886853,
+        "zero_percent": 20.24691747343193,
+        "one_percent": 45.845290277821576,
+        "district_mean_range": [
+          0.003778324956075332,
+          0.9423952108782867
+        ],
+        "weighted_district_sd": 0.029366512552086253,
+        "layer_vs_test_rate": {
+          "n": 11,
+          "rho": -0.4000000000000001,
+          "p": 0.22286835013352
+        },
+        "without_layer_vs_test_rate": {
+          "n": 11,
+          "rho": 0.4000000000000001,
+          "p": 0.22286835013352
+        }
+      },
+      "LST": {
+        "mean": 0.3297215910111016,
+        "zero_percent": 61.183816341332665,
+        "one_percent": 25.65198196209517,
+        "district_mean_range": [
+          0.01067533049821068,
+          1.0
+        ],
+        "weighted_district_sd": 0.02086906048973115,
+        "layer_vs_test_rate": {
+          "n": 11,
+          "rho": 0.4510262271024232,
+          "p": 0.16381594539485245
+        },
+        "without_layer_vs_test_rate": {
+          "n": 11,
+          "rho": 0.4000000000000001,
+          "p": 0.22286835013352
+        }
+      },
+      "NDVI": {
+        "mean": 0.3490990197660734,
+        "zero_percent": 44.576014632146574,
+        "one_percent": 1.422219419129009,
+        "district_mean_range": [
+          0.016011439083160838,
+          0.7808610539531018
+        ],
+        "weighted_district_sd": 0.03560008810746727,
+        "layer_vs_test_rate": {
+          "n": 11,
+          "rho": 0.20000000000000004,
+          "p": 0.5554454421055853
+        },
+        "without_layer_vs_test_rate": {
+          "n": 11,
+          "rho": 0.4000000000000001,
+          "p": 0.22286835013352
+        }
+      },
+      "NDMI": {
+        "mean": 0.6495957479690528,
+        "zero_percent": 0.0,
+        "one_percent": 0.0,
+        "district_mean_range": [
+          0.5762305353364112,
+          0.7045444298489688
+        ],
+        "weighted_district_sd": 0.005995610927784713,
+        "layer_vs_test_rate": {
+          "n": 11,
+          "rho": -0.5,
+          "p": 0.11730680301423817
+        },
+        "without_layer_vs_test_rate": {
+          "n": 11,
+          "rho": 0.4000000000000001,
+          "p": 0.22286835013352
+        }
+      },
+      "PopDensity": {
+        "mean": 0.0005174549890472147,
+        "zero_percent": 0.0,
+        "one_percent": 0.0,
+        "district_mean_range": [
+          8.23585454440427e-06,
+          0.001793165522936005
+        ],
+        "weighted_district_sd": 3.034041446336789e-05,
+        "layer_vs_test_rate": {
+          "n": 11,
+          "rho": 0.30000000000000004,
+          "p": 0.37008312228206763
+        },
+        "without_layer_vs_test_rate": {
+          "n": 11,
+          "rho": 0.4000000000000001,
+          "p": 0.22286835013352
+        }
+      },
+      "WaterProx_JRC": {
+        "mean": 0.33625705652197146,
+        "zero_percent": 40.18164044022579,
+        "one_percent": 5.308883352779793,
+        "district_mean_range": [
+          0.014572963569166082,
+          0.6434121595861344
+        ],
+        "weighted_district_sd": 0.010871144880465615,
+        "layer_vs_test_rate": {
+          "n": 11,
+          "rho": -0.30000000000000004,
+          "p": 0.37008312228206763
+        },
+        "without_layer_vs_test_rate": {
+          "n": 11,
+          "rho": 0.4000000000000001,
+          "p": 0.22286835013352
+        }
+      },
+      "Elevation": {
+        "mean": 0.26796648641881865,
+        "zero_percent": 56.37633628709281,
+        "one_percent": 4.730219797546593,
+        "district_mean_range": [
+          1.8255903674346955e-05,
+          0.9660418829705797
+        ],
+        "weighted_district_sd": 0.13079529623839667,
+        "layer_vs_test_rate": {
+          "n": 11,
+          "rho": 0.5,
+          "p": 0.11730680301423817
+        },
+        "without_layer_vs_test_rate": {
+          "n": 11,
+          "rho": -0.10000000000000002,
+          "p": 0.7698749998921367
+        }
+      },
+      "SeasonalWater": {
+        "mean": 0.08618154098262934,
+        "zero_percent": 77.50780486266595,
+        "one_percent": 0.4430639210368642,
+        "district_mean_range": [
+          0.020206223088548442,
+          0.2916844920819338
+        ],
+        "weighted_district_sd": 0.002325547466900485,
+        "layer_vs_test_rate": {
+          "n": 11,
+          "rho": 0.20000000000000004,
+          "p": 0.5554454421055853
+        },
+        "without_layer_vs_test_rate": {
+          "n": 11,
+          "rho": 0.4000000000000001,
+          "p": 0.22286835013352
+        }
+      }
+    },
+    "districts": [
+      {
+        "district": "Lahul & Spiti",
+        "full": 0.24401683024534782,
+        "case_rate_per_1000_collected_plus_rdt": null,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.21171349789001756,
+          "WaterDist": 0.9423952108782867,
+          "LST": 0.01067533049821068,
+          "NDVI": 0.016011439083160838,
+          "NDMI": 0.7045444298489688,
+          "PopDensity": 8.23585454440427e-06,
+          "WaterProx_JRC": 0.6434121595861344,
+          "Elevation": 1.8255903674346955e-05,
+          "SeasonalWater": 0.15047974549458967
+        },
+        "without": {
+          "Rain": 0.23290187160612189,
+          "WaterDist": 0.15712799180236978,
+          "LST": 0.24345637539419177,
+          "NDVI": 0.24171918873691423,
+          "NDMI": 0.1429147045620208,
+          "PopDensity": 0.24401639786298424,
+          "WaterProx_JRC": 0.20689194863722787,
+          "Elevation": 0.24401002079327727,
+          "SeasonalWater": 0.23909614256767472
+        }
+      },
+      {
+        "district": "Chamba",
+        "full": 0.33360032548592705,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.7061850208372877,
+          "WaterDist": 0.7440384122340118,
+          "LST": 0.17758521661348076,
+          "NDVI": 0.3515862187934634,
+          "NDMI": 0.6592821158275451,
+          "PopDensity": 0.00032695425835662306,
+          "WaterProx_JRC": 0.32280346920458225,
+          "Elevation": 0.14250611171463484,
+          "SeasonalWater": 0.05335582423376746
+        },
+        "without": {
+          "Rain": 0.29652561189196947,
+          "WaterDist": 0.26499998387795115,
+          "LST": 0.3242771016137193,
+          "NDVI": 0.28314770308906506,
+          "NDMI": 0.23899334186467433,
+          "PopDensity": 0.33358316038736335,
+          "WaterProx_JRC": 0.31497456531282264,
+          "Elevation": 0.28044554581636827,
+          "SeasonalWater": 0.33185559003348286
+        }
+      },
+      {
+        "district": "Kangra",
+        "full": 0.5445139515278927,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.9233498412892235,
+          "WaterDist": 0.36448567101686835,
+          "LST": 0.7178525313914257,
+          "NDVI": 0.5348830836181563,
+          "NDMI": 0.6218736369601101,
+          "PopDensity": 0.0011092160479076337,
+          "WaterProx_JRC": 0.16550958862709392,
+          "Elevation": 0.6596438271269442,
+          "SeasonalWater": 0.09465975739368611
+        },
+        "without": {
+          "Rain": 0.4960380848602085,
+          "WaterDist": 0.5109083726601374,
+          "LST": 0.5068266936298429,
+          "NDVI": 0.4677582290286873,
+          "NDMI": 0.4552750846241169,
+          "PopDensity": 0.5444557176853776,
+          "WaterProx_JRC": 0.5349640482641094,
+          "Elevation": 0.2984668040095425,
+          "SeasonalWater": 0.5414185774611192
+        }
+      },
+      {
+        "district": "Kullu",
+        "full": 0.3005289757297574,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.4642182232162061,
+          "WaterDist": 0.8083122019057833,
+          "LST": 0.07809839655415589,
+          "NDVI": 0.33419329958472116,
+          "NDMI": 0.6818034132266588,
+          "PopDensity": 0.0003061606269412253,
+          "WaterProx_JRC": 0.3192811868643518,
+          "Elevation": 0.08589656501037593,
+          "SeasonalWater": 0.03845330959661888
+        },
+        "without": {
+          "Rain": 0.27615751901090657,
+          "WaterDist": 0.22600259071404416,
+          "LST": 0.2964288099106642,
+          "NDVI": 0.2525722372393499,
+          "NDMI": 0.20269018593173188,
+          "PopDensity": 0.30051290229684297,
+          "WaterProx_JRC": 0.2821064512476843,
+          "Elevation": 0.26848955698088717,
+          "SeasonalWater": 0.29927155250594795
+        }
+      },
+      {
+        "district": "Mandi",
+        "full": 0.4828221896379584,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.8598121439481065,
+          "WaterDist": 0.337888297051606,
+          "LST": 0.6439913862963581,
+          "NDVI": 0.6466485907979186,
+          "NDMI": 0.597718669671417,
+          "PopDensity": 0.0010433480563228443,
+          "WaterProx_JRC": 0.17554725435307622,
+          "Elevation": 0.4871501612718231,
+          "SeasonalWater": 0.06916327006412348
+        },
+        "without": {
+          "Rain": 0.43768205208068284,
+          "WaterDist": 0.45166888864980037,
+          "LST": 0.44901264185739964,
+          "NDVI": 0.3900281168584571,
+          "NDMI": 0.3970495605401101,
+          "PopDensity": 0.4827674138650015,
+          "WaterProx_JRC": 0.4726931130617859,
+          "Elevation": 0.3011151794835684,
+          "SeasonalWater": 0.4805605507068616
+        }
+      },
+      {
+        "district": "Kinnaur",
+        "full": 0.24498734714123865,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.39641893848664717,
+          "WaterDist": 0.8712523765699084,
+          "LST": 0.042656169066136125,
+          "NDVI": 0.09211150100369378,
+          "NDMI": 0.6615661275989815,
+          "PopDensity": 5.1773551591220975e-05,
+          "WaterProx_JRC": 0.4917620049395748,
+          "Elevation": 0.006846234000971558,
+          "SeasonalWater": 0.07714569087625921
+        },
+        "without": {
+          "Rain": 0.22417535287068968,
+          "WaterDist": 0.1646578780214931,
+          "LST": 0.24274789826526652,
+          "NDVI": 0.2317693467472086,
+          "NDMI": 0.15005260783078483,
+          "PopDensity": 0.2449846290297801,
+          "WaterProx_JRC": 0.2166126794562252,
+          "Elevation": 0.24243370185887625,
+          "SeasonalWater": 0.242464683049585
+        }
+      },
+      {
+        "district": "Una",
+        "full": 0.6523026602320539,
+        "case_rate_per_1000_collected_plus_rdt": 0.041959509073743836,
+        "cases_per_1000_people": 0.003663003663003663,
+        "means_common_mask": {
+          "Rain": 0.868393620300036,
+          "WaterDist": 0.023294299234746015,
+          "LST": 1.0,
+          "NDVI": 0.7142138861834161,
+          "NDMI": 0.5762305353364112,
+          "PopDensity": 0.0013585875106241435,
+          "WaterProx_JRC": 0.061243041186455134,
+          "Elevation": 0.9660418829705797,
+          "SeasonalWater": 0.0901166550449806
+        },
+        "without": {
+          "Rain": 0.6067119951663019,
+          "WaterDist": 0.6501549258426103,
+          "LST": 0.5998026602320539,
+          "NDVI": 0.5498129675647336,
+          "NDMI": 0.5696135784112788,
+          "PopDensity": 0.652231334387746,
+          "WaterProx_JRC": 0.6487689367555954,
+          "Elevation": 0.2919690378840276,
+          "SeasonalWater": 0.649355845612083
+        }
+      },
+      {
+        "district": "Shimla",
+        "full": 0.3574270754625944,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.7591012192496566,
+          "WaterDist": 0.6101191493983271,
+          "LST": 0.2891086186101099,
+          "NDVI": 0.537146117716091,
+          "NDMI": 0.6190473758924726,
+          "PopDensity": 0.0006722727688527719,
+          "WaterProx_JRC": 0.10024021576781815,
+          "Elevation": 0.1961961185631394,
+          "SeasonalWater": 0.03758410010346114
+        },
+        "without": {
+          "Rain": 0.3175742614519874,
+          "WaterDist": 0.3011740898880686,
+          "LST": 0.3422488729855636,
+          "NDVI": 0.28034660757033536,
+          "NDMI": 0.2685937770220246,
+          "PopDensity": 0.35739178114222964,
+          "WaterProx_JRC": 0.3516432150127913,
+          "Elevation": 0.28424592323854336,
+          "SeasonalWater": 0.3561980753892112
+        }
+      },
+      {
+        "district": "Solan",
+        "full": 0.5775395123834142,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.9369226101570157,
+          "WaterDist": 0.15029481964579244,
+          "LST": 0.9679032915899868,
+          "NDVI": 0.7283972241833682,
+          "NDMI": 0.5853280964965013,
+          "PopDensity": 0.0012797030284254084,
+          "WaterProx_JRC": 0.014572963569166082,
+          "Elevation": 0.7334868599218887,
+          "SeasonalWater": 0.020206223088548442
+        },
+        "without": {
+          "Rain": 0.5283510753501708,
+          "WaterDist": 0.5636823300120721,
+          "LST": 0.5267245895749398,
+          "NDVI": 0.47301451071310086,
+          "NDMI": 0.4935449305361662,
+          "PopDensity": 0.5774723279744218,
+          "WaterProx_JRC": 0.5766986523854732,
+          "Elevation": 0.3039489136325497,
+          "SeasonalWater": 0.5768787688884186
+        }
+      },
+      {
+        "district": "Sirmaur",
+        "full": 0.5492459327998319,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.9908829898274828,
+          "WaterDist": 0.39567352937421857,
+          "LST": 0.8705938203913863,
+          "NDVI": 0.6112007526922395,
+          "NDMI": 0.5908942413674095,
+          "PopDensity": 0.0007135988028481914,
+          "WaterProx_JRC": 0.034391949161590475,
+          "Elevation": 0.6426472714218432,
+          "SeasonalWater": 0.024689833741832926
+        },
+        "without": {
+          "Rain": 0.49722457583388907,
+          "WaterDist": 0.512764833391529,
+          "LST": 0.5035397572292841,
+          "NDVI": 0.46153862478849556,
+          "NDMI": 0.46445260916360864,
+          "PopDensity": 0.5492084688626824,
+          "WaterProx_JRC": 0.5472615173332082,
+          "Elevation": 0.3095385005594844,
+          "SeasonalWater": 0.548438575236474
+        }
+      },
+      {
+        "district": "Hamirpur",
+        "full": 0.6325404277672596,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.9753770300221863,
+          "WaterDist": 0.003778324956075332,
+          "LST": 1.0,
+          "NDVI": 0.7761863203138789,
+          "NDMI": 0.5858845374709873,
+          "PopDensity": 0.0016283221665609378,
+          "WaterProx_JRC": 0.1000085176754181,
+          "Elevation": 0.8692051189559575,
+          "SeasonalWater": 0.09046227167670329
+        },
+        "without": {
+          "Rain": 0.5813331336910948,
+          "WaterDist": 0.6321920662063094,
+          "LST": 0.5800404277672596,
+          "NDVI": 0.521157690802218,
+          "NDMI": 0.5484659966401729,
+          "PopDensity": 0.6324549408535152,
+          "WaterProx_JRC": 0.626769936297388,
+          "Elevation": 0.30832691839668747,
+          "SeasonalWater": 0.6295823114834314
+        }
+      },
+      {
+        "district": "Bilaspur",
+        "full": 0.6727675740294354,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.8905294579722456,
+          "WaterDist": 0.19832030652178734,
+          "LST": 0.9997280349193056,
+          "NDVI": 0.7808610539531018,
+          "NDMI": 0.5860012216364512,
+          "PopDensity": 0.001793165522936005,
+          "WaterProx_JRC": 0.35649927382440577,
+          "Elevation": 0.881761272556348,
+          "SeasonalWater": 0.2916844920819338
+        },
+        "without": {
+          "Rain": 0.6260147774858925,
+          "WaterDist": 0.6544824417681266,
+          "LST": 0.6202818521961719,
+          "NDVI": 0.5607140127871654,
+          "NDMI": 0.5886763987246046,
+          "PopDensity": 0.6726734328394813,
+          "WaterProx_JRC": 0.6521975659297672,
+          "Elevation": 0.3438706193659177,
+          "SeasonalWater": 0.6632294911383562
+        }
+      }
+    ]
+  },
+  "Bihar": {
+    "run": "runs/Bihar-2023-20261106T182643831466Z",
+    "formula_max_absolute_error": 2.9794868239285677e-08,
+    "weights": {
+      "Rain": 0.0488,
+      "WaterDist": 0.0488,
+      "LST": 0.0426,
+      "NDVI": 0.1654,
+      "NDMI": 0.1654,
+      "PopDensity": 0.1856,
+      "WaterProx_JRC": 0.1654,
+      "Elevation": 0.0896,
+      "SeasonalWater": 0.0883
+    },
+    "consistency_ratio": 0.004965801289463128,
+    "baseline_vs_test_rate": {
+      "n": 38,
+      "rho": 0.2279396006063484,
+      "p": 0.16870607872229162
+    },
+    "layers": {
+      "Rain": {
+        "mean": 0.6144490220629799,
+        "zero_percent": 0.0,
+        "one_percent": 3.8806669450697195,
+        "district_mean_range": [
+          0.4081038140110481,
+          0.9999735493145783
+        ],
+        "weighted_district_sd": 0.007369224501574955,
+        "layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.08692797448676302,
+          "p": 0.603800018227838
+        },
+        "without_layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.22301295217825728,
+          "p": 0.17835352415663747
+        }
+      },
+      "WaterDist": {
+        "mean": 0.04083145562048437,
+        "zero_percent": 90.4042616038053,
+        "one_percent": 0.3177868994387802,
+        "district_mean_range": [
+          0.0,
+          0.18109797554295134
+        ],
+        "weighted_district_sd": 0.002341012742498257,
+        "layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.17614532130725039,
+          "p": 0.29011953858380723
+        },
+        "without_layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.2336326165676981,
+          "p": 0.15803176412435516
+        }
+      },
+      "LST": {
+        "mean": 0.8321520351459583,
+        "zero_percent": 0.007129834282280325,
+        "one_percent": 37.973497387425006,
+        "district_mean_range": [
+          0.5962625956413202,
+          0.9998358282322474
+        ],
+        "weighted_district_sd": 0.005939470695597875,
+        "layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.027479750121130377,
+          "p": 0.8699132957233382
+        },
+        "without_layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.26505368543130137,
+          "p": 0.10778417024991054
+        }
+      },
+      "NDVI": {
+        "mean": 0.3865758846109057,
+        "zero_percent": 0.8056712738976768,
+        "one_percent": 0.001018547754611475,
+        "district_mean_range": [
+          0.28088419557391564,
+          0.5647874386592805
+        ],
+        "weighted_district_sd": 0.01176381256153777,
+        "layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.08988396354361768,
+          "p": 0.591501717026114
+        },
+        "without_layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.2766586795063604,
+          "p": 0.09267220233530019
+        }
+      },
+      "NDMI": {
+        "mean": 0.5257824434106706,
+        "zero_percent": 0.0,
+        "one_percent": 0.0,
+        "district_mean_range": [
+          0.48274371646685943,
+          0.5599354842940315
+        ],
+        "weighted_district_sd": 0.0029622517012624435,
+        "layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.11462668676025302,
+          "p": 0.4931760035152848
+        },
+        "without_layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.2151303146933115,
+          "p": 0.1945962588519574
+        }
+      },
+      "PopDensity": {
+        "mean": 0.005601878409327719,
+        "zero_percent": 0.0,
+        "one_percent": 0.0,
+        "district_mean_range": [
+          0.00231758536068925,
+          0.010364140713954507
+        ],
+        "weighted_district_sd": 0.00035332600378128794,
+        "layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.09262099044811274,
+          "p": 0.5802137524626754
+        },
+        "without_layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.22750167630162918,
+          "p": 0.16954811860159408
+        }
+      },
+      "WaterProx_JRC": {
+        "mean": 0.0839164611595111,
+        "zero_percent": 80.419437965349,
+        "one_percent": 0.7262245490379816,
+        "district_mean_range": [
+          0.0,
+          0.30005203613166415
+        ],
+        "weighted_district_sd": 0.0119146680123139,
+        "layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.20849760213993893,
+          "p": 0.20904669412157614
+        },
+        "without_layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.23943511360522762,
+          "p": 0.1476651045356007
+        }
+      },
+      "Elevation": {
+        "mean": 0.975894088550963,
+        "zero_percent": 0.0,
+        "one_percent": 81.43594862445126,
+        "district_mean_range": [
+          0.8463085086875309,
+          1.0
+        ],
+        "weighted_district_sd": 0.003185922890152451,
+        "layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.08378187665688108,
+          "p": 0.6170086483728101
+        },
+        "without_layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.2151303146933115,
+          "p": 0.1945962588519574
+        }
+      },
+      "SeasonalWater": {
+        "mean": 0.3136094428154224,
+        "zero_percent": 41.86333126228623,
+        "one_percent": 5.941189052648734,
+        "district_mean_range": [
+          0.09705743634650717,
+          0.6741668105187548
+        ],
+        "weighted_district_sd": 0.014991943874048496,
+        "layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.2001314072566786,
+          "p": 0.22831326992651593
+        },
+        "without_layer_vs_test_rate": {
+          "n": 38,
+          "rho": 0.2103131473414002,
+          "p": 0.205019323434393
+        }
+      }
+    },
+    "districts": [
+      {
+        "district": "Pashchim Champaran",
+        "full": 0.3483755356470942,
+        "case_rate_per_1000_collected_plus_rdt": 3.468208092485549,
+        "cases_per_1000_people": 0.0005518763796909492,
+        "means_common_mask": {
+          "Rain": 0.7363840771390622,
+          "WaterDist": 0.10715042219048544,
+          "LST": 0.9252759798912508,
+          "NDVI": 0.3748278312887707,
+          "NDMI": 0.5358373570046302,
+          "PopDensity": 0.003726361807028865,
+          "WaterProx_JRC": 0.05098545210860391,
+          "Elevation": 0.9699264503485225,
+          "SeasonalWater": 0.23941400579095348
+        },
+        "without": {
+          "Rain": 0.312439992682708,
+          "WaterDist": 0.34314659504419853,
+          "LST": 0.3089587789037269,
+          "NDVI": 0.2863790123519316,
+          "NDMI": 0.2597480367985284,
+          "PopDensity": 0.34768392289570965,
+          "WaterProx_JRC": 0.3399425418683311,
+          "Elevation": 0.2614701256958666,
+          "SeasonalWater": 0.32723527893575305
+        }
+      },
+      {
+        "district": "Purba Champaran",
+        "full": 0.3531787082436019,
+        "case_rate_per_1000_collected_plus_rdt": 12.260912211868563,
+        "cases_per_1000_people": 0.0035430839002267575,
+        "means_common_mask": {
+          "Rain": 0.60580142970398,
+          "WaterDist": 0.035757473040831,
+          "LST": 0.9196632501855652,
+          "NDVI": 0.34060267230008096,
+          "NDMI": 0.5268321169345681,
+          "PopDensity": 0.006354159990753114,
+          "WaterProx_JRC": 0.0684287822155102,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.4204055777985273
+        },
+        "without": {
+          "Rain": 0.3236155984740477,
+          "WaterDist": 0.35143374355920937,
+          "LST": 0.31400105378569687,
+          "NDVI": 0.29684302624516856,
+          "NDMI": 0.2660406761026244,
+          "PopDensity": 0.35199937614931814,
+          "WaterProx_JRC": 0.34186058766515653,
+          "Elevation": 0.2635787082436019,
+          "SeasonalWater": 0.316056895723992
+        }
+      },
+      {
+        "district": "Sitamarhi",
+        "full": 0.3322025403292717,
+        "case_rate_per_1000_collected_plus_rdt": 0.5227391531625718,
+        "cases_per_1000_people": 0.001554519209415945,
+        "means_common_mask": {
+          "Rain": 0.6489823899444533,
+          "WaterDist": 0.0,
+          "LST": 0.9774634505971268,
+          "NDVI": 0.36024748629037473,
+          "NDMI": 0.5148707700366529,
+          "PopDensity": 0.00745540706382429,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.26233265636476366
+        },
+        "without": {
+          "Rain": 0.3005321996999824,
+          "WaterDist": 0.3322025403292717,
+          "LST": 0.2905625973338341,
+          "NDVI": 0.2726176060968437,
+          "NDMI": 0.2470429149652093,
+          "PopDensity": 0.33081881677822594,
+          "WaterProx_JRC": 0.3322025403292717,
+          "Elevation": 0.2426025403292717,
+          "SeasonalWater": 0.3090385667722631
+        }
+      },
+      {
+        "district": "Sheohar",
+        "full": 0.3315602424625822,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.620651928746004,
+          "WaterDist": 0.0,
+          "LST": 0.9866903755342056,
+          "NDVI": 0.3870443525120482,
+          "NDMI": 0.525063572593571,
+          "PopDensity": 0.007539389272863717,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.1968001911722214
+        },
+        "without": {
+          "Rain": 0.3012724283397772,
+          "WaterDist": 0.3315602424625822,
+          "LST": 0.28952723246482504,
+          "NDVI": 0.26754310655708946,
+          "NDMI": 0.24471472755560558,
+          "PopDensity": 0.33016093181353867,
+          "WaterProx_JRC": 0.3315602424625822,
+          "Elevation": 0.2419602424625822,
+          "SeasonalWater": 0.3141827855820751
+        }
+      },
+      {
+        "district": "Gopalganj",
+        "full": 0.33034719769388476,
+        "case_rate_per_1000_collected_plus_rdt": 2.6094520150768337,
+        "cases_per_1000_people": 0.002847200253084467,
+        "means_common_mask": {
+          "Rain": 0.566334493978073,
+          "WaterDist": 0.07409809583576485,
+          "LST": 0.782840855400549,
+          "NDVI": 0.3014232671149748,
+          "NDMI": 0.5228754532702454,
+          "PopDensity": 0.005811627080305496,
+          "WaterProx_JRC": 0.049978102217518826,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.3449721679083625
+        },
+        "without": {
+          "Rain": 0.3027100743877548,
+          "WaterDist": 0.3267312106170994,
+          "LST": 0.2969981772538214,
+          "NDVI": 0.28049178931306795,
+          "NDMI": 0.24386359772298616,
+          "PopDensity": 0.3292685597077801,
+          "WaterProx_JRC": 0.32208081958710716,
+          "Elevation": 0.24074719769388475,
+          "SeasonalWater": 0.29988615526757634
+        }
+      },
+      {
+        "district": "Samastipur",
+        "full": 0.38791360591773283,
+        "case_rate_per_1000_collected_plus_rdt": 4.075691411935954,
+        "cases_per_1000_people": 0.0028357302005266355,
+        "means_common_mask": {
+          "Rain": 0.5938806641258402,
+          "WaterDist": 0.029180455008761118,
+          "LST": 0.9177467065389069,
+          "NDVI": 0.4063459712184875,
+          "NDMI": 0.5272328153641725,
+          "PopDensity": 0.009121129292354185,
+          "WaterProx_JRC": 0.09317545446437499,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.6488582167561304
+        },
+        "without": {
+          "Rain": 0.3589322295083918,
+          "WaterDist": 0.38648959971330527,
+          "LST": 0.3488175962191754,
+          "NDVI": 0.320703982278195,
+          "NDMI": 0.3007092982564987,
+          "PopDensity": 0.3862207243210719,
+          "WaterProx_JRC": 0.3725023857493252,
+          "Elevation": 0.2983136059177328,
+          "SeasonalWater": 0.3306194253781665
+        }
+      },
+      {
+        "district": "Katihar",
+        "full": 0.4105377231246465,
+        "case_rate_per_1000_collected_plus_rdt": 4.693140794223827,
+        "cases_per_1000_people": 0.0030952380952380953,
+        "means_common_mask": {
+          "Rain": 0.8980763363199976,
+          "WaterDist": 0.08562273975454084,
+          "LST": 0.9992582437519753,
+          "NDVI": 0.4613009566717167,
+          "NDMI": 0.5552585216965749,
+          "PopDensity": 0.005433361702146456,
+          "WaterProx_JRC": 0.16468111725758816,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.38481518210573035
+        },
+        "without": {
+          "Rain": 0.3667115979122306,
+          "WaterDist": 0.4063593334246249,
+          "LST": 0.36796932194081233,
+          "NDVI": 0.3342385448911446,
+          "NDMI": 0.318697963636033,
+          "PopDensity": 0.4095292911927281,
+          "WaterProx_JRC": 0.3832994663302414,
+          "Elevation": 0.32093772312464647,
+          "SeasonalWater": 0.3765585425447105
+        }
+      },
+      {
+        "district": "Khagaria",
+        "full": 0.433998395619877,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.6706648952087512,
+          "WaterDist": 0.11799636391608963,
+          "LST": 0.9630987055717716,
+          "NDVI": 0.3975531802531774,
+          "NDMI": 0.5361718506132385,
+          "PopDensity": 0.006940005748593009,
+          "WaterProx_JRC": 0.30005203613166415,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.6741668105187548
+        },
+        "without": {
+          "Rain": 0.40126994873369,
+          "WaterDist": 0.42824017306077183,
+          "LST": 0.39297039076251955,
+          "NDVI": 0.3682430996060015,
+          "NDMI": 0.3453155715284474,
+          "PopDensity": 0.43271033055293817,
+          "WaterProx_JRC": 0.38436978884369977,
+          "Elevation": 0.344398395619877,
+          "SeasonalWater": 0.37446946625107097
+        }
+      },
+      {
+        "district": "Bhojpur",
+        "full": 0.3314946282417965,
+        "case_rate_per_1000_collected_plus_rdt": 4.151100041511,
+        "cases_per_1000_people": 0.006045949214026602,
+        "means_common_mask": {
+          "Rain": 0.41500182932987956,
+          "WaterDist": 0.05205006910905283,
+          "LST": 0.709134789539681,
+          "NDVI": 0.3058032440909897,
+          "NDMI": 0.5414975554974178,
+          "PopDensity": 0.005502361495949479,
+          "WaterProx_JRC": 0.15449139970886347,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.25114026620803326
+        },
+        "without": {
+          "Rain": 0.31124253897049836,
+          "WaterDist": 0.3289545848692747,
+          "LST": 0.3012854862074061,
+          "NDVI": 0.2809147716691468,
+          "NDMI": 0.24193093256252357,
+          "PopDensity": 0.3304733899481483,
+          "WaterProx_JRC": 0.30594175072995045,
+          "Elevation": 0.24189462824179647,
+          "SeasonalWater": 0.30931894273562716
+        }
+      },
+      {
+        "district": "Buxar",
+        "full": 0.31641408791536274,
+        "case_rate_per_1000_collected_plus_rdt": 7.650542941757157,
+        "cases_per_1000_people": 0.013716814159292035,
+        "means_common_mask": {
+          "Rain": 0.4081038140110481,
+          "WaterDist": 0.03487601278368591,
+          "LST": 0.7444908346392607,
+          "NDVI": 0.2954532224098091,
+          "NDMI": 0.5413333258458546,
+          "PopDensity": 0.0047136931774490465,
+          "WaterProx_JRC": 0.10886781991371398,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.18341187840540898
+        },
+        "without": {
+          "Rain": 0.29649862179162356,
+          "WaterDist": 0.31471213849151886,
+          "LST": 0.28469877835973023,
+          "NDVI": 0.2675461249287803,
+          "NDMI": 0.22687755582045838,
+          "PopDensity": 0.3155392264616282,
+          "WaterProx_JRC": 0.29840735050163447,
+          "Elevation": 0.22681408791536273,
+          "SeasonalWater": 0.30021881905216513
+        }
+      },
+      {
+        "district": "Darbhanga",
+        "full": 0.3698533293053149,
+        "case_rate_per_1000_collected_plus_rdt": 4.337050805452293,
+        "cases_per_1000_people": 0.0014303228442991418,
+        "means_common_mask": {
+          "Rain": 0.6167294029794316,
+          "WaterDist": 0.0,
+          "LST": 0.9632272278688804,
+          "NDVI": 0.35487946079727084,
+          "NDMI": 0.516407615685333,
+          "PopDensity": 0.008919647739552847,
+          "WaterProx_JRC": 0.07894685624332105,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.5696407184527219
+        },
+        "without": {
+          "Rain": 0.3397569344399186,
+          "WaterDist": 0.3698533293053149,
+          "LST": 0.3288198493981006,
+          "NDVI": 0.3111562664894463,
+          "NDMI": 0.2844395096709608,
+          "PopDensity": 0.3681978426848539,
+          "WaterProx_JRC": 0.3567955192826696,
+          "Elevation": 0.2802533293053149,
+          "SeasonalWater": 0.31955405386593955
+        }
+      },
+      {
+        "district": "Saharsa",
+        "full": 0.3907168752033908,
+        "case_rate_per_1000_collected_plus_rdt": 3.1545741324921135,
+        "cases_per_1000_people": 0.0015766653527788726,
+        "means_common_mask": {
+          "Rain": 0.6909067694504584,
+          "WaterDist": 0.04205965455129596,
+          "LST": 0.9988255106086917,
+          "NDVI": 0.5089005606031599,
+          "NDMI": 0.5412046183818172,
+          "PopDensity": 0.006223847747860526,
+          "WaterProx_JRC": 0.12567528801095604,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.30768869283176303
+        },
+        "without": {
+          "Rain": 0.35700062485420847,
+          "WaterDist": 0.38866436406128757,
+          "LST": 0.34816690845146053,
+          "NDVI": 0.30654472247962816,
+          "NDMI": 0.30120163132303823,
+          "PopDensity": 0.3895617290613879,
+          "WaterProx_JRC": 0.3699301825663787,
+          "Elevation": 0.3011168752033908,
+          "SeasonalWater": 0.36354796362634617
+        }
+      },
+      {
+        "district": "Kaimur (bhabua)",
+        "full": 0.29131702602041654,
+        "case_rate_per_1000_collected_plus_rdt": 2.852005704011408,
+        "cases_per_1000_people": 0.023397761953204477,
+        "means_common_mask": {
+          "Rain": 0.4295156790578546,
+          "WaterDist": 0.011475976765496564,
+          "LST": 0.733996453591896,
+          "NDVI": 0.33033634541595,
+          "NDMI": 0.5144937829269504,
+          "PopDensity": 0.00231758536068925,
+          "WaterProx_JRC": 0.04222176694015802,
+          "Elevation": 0.8463085086875309,
+          "SeasonalWater": 0.1761111505329294
+        },
+        "without": {
+          "Rain": 0.27035666088239324,
+          "WaterDist": 0.2907569983542603,
+          "LST": 0.26004877709740176,
+          "NDVI": 0.2366793944886184,
+          "NDMI": 0.20621975432429895,
+          "PopDensity": 0.2908868821774726,
+          "WaterProx_JRC": 0.2843335457685144,
+          "Elevation": 0.21548778364201376,
+          "SeasonalWater": 0.2757664114283589
+        }
+      },
+      {
+        "district": "Rohtas",
+        "full": 0.3093897156167604,
+        "case_rate_per_1000_collected_plus_rdt": 1.7087867613994063,
+        "cases_per_1000_people": 0.005714285714285714,
+        "means_common_mask": {
+          "Rain": 0.42025422089889625,
+          "WaterDist": 0.01565722633747557,
+          "LST": 0.8285436929626105,
+          "NDVI": 0.3647308147446521,
+          "NDMI": 0.536156658659573,
+          "PopDensity": 0.003749304743783173,
+          "WaterProx_JRC": 0.07542257785868954,
+          "Elevation": 0.9159994486907298,
+          "SeasonalWater": 0.09705743634650717
+        },
+        "without": {
+          "Rain": 0.28888130963689423,
+          "WaterDist": 0.3086256429714916,
+          "LST": 0.27409375429655314,
+          "NDVI": 0.24906323885799492,
+          "NDMI": 0.220709404274467,
+          "PopDensity": 0.3086938446563142,
+          "WaterProx_JRC": 0.29691482123893315,
+          "Elevation": 0.22731616501407098,
+          "SeasonalWater": 0.30081954398736377
+        }
+      },
+      {
+        "district": "Jamui",
+        "full": 0.3129356263426256,
+        "case_rate_per_1000_collected_plus_rdt": 2.536023054755043,
+        "cases_per_1000_people": 0.009918845807033363,
+        "means_common_mask": {
+          "Rain": 0.5732830459026976,
+          "WaterDist": 0.0,
+          "LST": 0.6181023905200905,
+          "NDVI": 0.3726030793025433,
+          "NDMI": 0.48274371646685943,
+          "PopDensity": 0.0028385139969912846,
+          "WaterProx_JRC": 0.15942253001773668,
+          "Elevation": 0.878788136233892,
+          "SeasonalWater": 0.13045481513960275
+        },
+        "without": {
+          "Rain": 0.284959413702574,
+          "WaterDist": 0.3129356263426256,
+          "LST": 0.28660446450646976,
+          "NDVI": 0.251307077025985,
+          "NDMI": 0.23308981563900708,
+          "PopDensity": 0.31240879814478406,
+          "WaterProx_JRC": 0.28656713987769195,
+          "Elevation": 0.23419620933606888,
+          "SeasonalWater": 0.3014164661657987
+        }
+      },
+      {
+        "district": "Banka",
+        "full": 0.31645213495616864,
+        "case_rate_per_1000_collected_plus_rdt": 9.161859518154056,
+        "cases_per_1000_people": 0.019223923104307584,
+        "means_common_mask": {
+          "Rain": 0.6536898726815196,
+          "WaterDist": 0.028046438818564046,
+          "LST": 0.609411718016247,
+          "NDVI": 0.35391656022723306,
+          "NDMI": 0.49306266895344153,
+          "PopDensity": 0.003644140071288858,
+          "WaterProx_JRC": 0.11208821514507074,
+          "Elevation": 0.9454501544125662,
+          "SeasonalWater": 0.14953592574628516
+        },
+        "without": {
+          "Rain": 0.2845520691693105,
+          "WaterDist": 0.3150834687418227,
+          "LST": 0.2904911957686765,
+          "NDVI": 0.2579143358945843,
+          "NDMI": 0.23489956951126942,
+          "PopDensity": 0.3157757825589374,
+          "WaterProx_JRC": 0.2979127441711739,
+          "Elevation": 0.23173980112080272,
+          "SeasonalWater": 0.30324811271277163
+        }
+      },
+      {
+        "district": "Nawada",
+        "full": 0.31709123662577077,
+        "case_rate_per_1000_collected_plus_rdt": 8.502516050668055,
+        "cases_per_1000_people": 0.054163596168017684,
+        "means_common_mask": {
+          "Rain": 0.547173794186721,
+          "WaterDist": 0.010740654244282147,
+          "LST": 0.7004355019465612,
+          "NDVI": 0.39645855326955615,
+          "NDMI": 0.5064309507165257,
+          "PopDensity": 0.004415188693767327,
+          "WaterProx_JRC": 0.04414861102098578,
+          "Elevation": 0.9425730221665924,
+          "SeasonalWater": 0.20512291199949506
+        },
+        "without": {
+          "Rain": 0.29038915546945876,
+          "WaterDist": 0.3165670926986498,
+          "LST": 0.2872526842428473,
+          "NDVI": 0.25151699191498617,
+          "NDMI": 0.2333275573772574,
+          "PopDensity": 0.31627177760420755,
+          "WaterProx_JRC": 0.3097890563628997,
+          "Elevation": 0.23263669383964408,
+          "SeasonalWater": 0.2989788834962154
+        }
+      },
+      {
+        "district": "Gaya",
+        "full": 0.29817271147921265,
+        "case_rate_per_1000_collected_plus_rdt": 3.6326556624816773,
+        "cases_per_1000_people": 0.01,
+        "means_common_mask": {
+          "Rain": 0.4686042536658368,
+          "WaterDist": 0.005367555321562488,
+          "LST": 0.6135850377969282,
+          "NDVI": 0.36364486092783554,
+          "NDMI": 0.5044908074789158,
+          "PopDensity": 0.004284511129294018,
+          "WaterProx_JRC": 0.005327960242006098,
+          "Elevation": 0.9341494337448816,
+          "SeasonalWater": 0.22580165212724332
+        },
+        "without": {
+          "Rain": 0.2753048239003198,
+          "WaterDist": 0.2979107747795204,
+          "LST": 0.2720339888690635,
+          "NDVI": 0.23802585148174865,
+          "NDMI": 0.21472993192219997,
+          "PopDensity": 0.2973775062136157,
+          "WaterProx_JRC": 0.2972914668551848,
+          "Elevation": 0.21447292221567127,
+          "SeasonalWater": 0.27823442559637707
+        }
+      },
+      {
+        "district": "Munger",
+        "full": 0.38039425432088253,
+        "case_rate_per_1000_collected_plus_rdt": 4.1928721174004195,
+        "cases_per_1000_people": 0.009286128845037725,
+        "means_common_mask": {
+          "Rain": 0.6026256420293288,
+          "WaterDist": 0.13718835633665963,
+          "LST": 0.8748082275298845,
+          "NDVI": 0.4032153783920408,
+          "NDMI": 0.5169074230194092,
+          "PopDensity": 0.00525687810505571,
+          "WaterProx_JRC": 0.2040913599879501,
+          "Elevation": 0.9706846754767678,
+          "SeasonalWater": 0.3752033399022836
+        },
+        "without": {
+          "Rain": 0.35098612298985127,
+          "WaterDist": 0.37369946253165354,
+          "LST": 0.34312742382810946,
+          "NDVI": 0.313702430734839,
+          "NDMI": 0.2948977665534723,
+          "PopDensity": 0.3794185777445842,
+          "WaterProx_JRC": 0.3466375433788756,
+          "Elevation": 0.2934209073981641,
+          "SeasonalWater": 0.3472637994075109
+        }
+      },
+      {
+        "district": "Vaishali",
+        "full": 0.4099904493057131,
+        "case_rate_per_1000_collected_plus_rdt": 16.608391608391607,
+        "cases_per_1000_people": 0.008085106382978723,
+        "means_common_mask": {
+          "Rain": 0.5252306890432293,
+          "WaterDist": 0.12017135064565032,
+          "LST": 0.956593944254916,
+          "NDVI": 0.43826070652424814,
+          "NDMI": 0.5373794676981056,
+          "PopDensity": 0.010364140713954507,
+          "WaterProx_JRC": 0.15992403641830988,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.6613592614627476
+        },
+        "without": {
+          "Rain": 0.3843591916804035,
+          "WaterDist": 0.40412608739420536,
+          "LST": 0.36923954728045366,
+          "NDVI": 0.33750212844660243,
+          "NDMI": 0.3211078853484464,
+          "PopDensity": 0.4080668647892031,
+          "WaterProx_JRC": 0.3835390136821246,
+          "Elevation": 0.3203904493057131,
+          "SeasonalWater": 0.3515924265185525
+        }
+      },
+      {
+        "district": "Begusarai",
+        "full": 0.3893710346505473,
+        "case_rate_per_1000_collected_plus_rdt": 2.849544072948328,
+        "cases_per_1000_people": 0.0037641154328732747,
+        "means_common_mask": {
+          "Rain": 0.60289084436526,
+          "WaterDist": 0.10419630792840007,
+          "LST": 0.8539851012904437,
+          "NDVI": 0.3491555743906139,
+          "NDMI": 0.5165742919009219,
+          "PopDensity": 0.008717350832731788,
+          "WaterProx_JRC": 0.18500628101331448,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.6056140116066423
+        },
+        "without": {
+          "Rain": 0.3599499614455226,
+          "WaterDist": 0.38428625482364137,
+          "LST": 0.3529912693355744,
+          "NDVI": 0.33162070264633975,
+          "NDMI": 0.3039296467701348,
+          "PopDensity": 0.38775309433599225,
+          "WaterProx_JRC": 0.35877099577094507,
+          "Elevation": 0.2997710346505473,
+          "SeasonalWater": 0.3358953174256808
+        }
+      },
+      {
+        "district": "Bhagalpur",
+        "full": 0.4124389994288444,
+        "case_rate_per_1000_collected_plus_rdt": 17.865765330758087,
+        "cases_per_1000_people": 0.07254901960784314,
+        "means_common_mask": {
+          "Rain": 0.7179036819509633,
+          "WaterDist": 0.18109797554295134,
+          "LST": 0.8560280812662218,
+          "NDVI": 0.3550888640491336,
+          "NDMI": 0.5260250565138276,
+          "PopDensity": 0.006228658371943819,
+          "WaterProx_JRC": 0.2190580488920061,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.6724398588846657
+        },
+        "without": {
+          "Rain": 0.3774052997496374,
+          "WaterDist": 0.40360141822234835,
+          "LST": 0.37597220316690333,
+          "NDVI": 0.3537073013151177,
+          "NDMI": 0.3254344550814573,
+          "PopDensity": 0.4112829604350116,
+          "WaterProx_JRC": 0.37620679814210656,
+          "Elevation": 0.32283899942884436,
+          "SeasonalWater": 0.3530625598893284
+        }
+      },
+      {
+        "district": "Lakhisarai",
+        "full": 0.34104015310627345,
+        "case_rate_per_1000_collected_plus_rdt": 3.470650369699713,
+        "cases_per_1000_people": 0.017543859649122806,
+        "means_common_mask": {
+          "Rain": 0.5766928573174981,
+          "WaterDist": 0.02432901154165368,
+          "LST": 0.6952007551306858,
+          "NDVI": 0.3624263939992423,
+          "NDMI": 0.5023148943646409,
+          "PopDensity": 0.004101178862412909,
+          "WaterProx_JRC": 0.09016368817922384,
+          "Elevation": 0.9770807453214976,
+          "SeasonalWater": 0.40595511935990586
+        },
+        "without": {
+          "Rain": 0.31289754166917955,
+          "WaterDist": 0.33985289734304075,
+          "LST": 0.31142460093770624,
+          "NDVI": 0.2810948275387988,
+          "NDMI": 0.25795726957836185,
+          "PopDensity": 0.3402789743094096,
+          "WaterProx_JRC": 0.32612707908142985,
+          "Elevation": 0.2534937183254673,
+          "SeasonalWater": 0.30519431606679376
+        }
+      },
+      {
+        "district": "Sheikhpura",
+        "full": 0.31364774778278326,
+        "case_rate_per_1000_collected_plus_rdt": 4.149377593360996,
+        "cases_per_1000_people": 0.008641975308641974,
+        "means_common_mask": {
+          "Rain": 0.5879415910871976,
+          "WaterDist": 0.0,
+          "LST": 0.5962625956413202,
+          "NDVI": 0.3311877765446441,
+          "NDMI": 0.5019936739423944,
+          "PopDensity": 0.0047889846073823905,
+          "WaterProx_JRC": 0.07879399614346658,
+          "Elevation": 0.9998404048281729,
+          "SeasonalWater": 0.2065700665344022
+        },
+        "without": {
+          "Rain": 0.284956198137728,
+          "WaterDist": 0.31364774778278326,
+          "LST": 0.288246961208463,
+          "NDVI": 0.25886928954229915,
+          "NDMI": 0.23061799411271122,
+          "PopDensity": 0.3127589122396531,
+          "WaterProx_JRC": 0.3006152208206539,
+          "Elevation": 0.22406204751017897,
+          "SeasonalWater": 0.29540761090779555
+        }
+      },
+      {
+        "district": "Arwal",
+        "full": 0.3258845625088998,
+        "case_rate_per_1000_collected_plus_rdt": 2.6857654431512983,
+        "cases_per_1000_people": 0.007134363852556481,
+        "means_common_mask": {
+          "Rain": 0.45203765166577503,
+          "WaterDist": 0.014064414078998624,
+          "LST": 0.6913363277821565,
+          "NDVI": 0.3467687568008561,
+          "NDMI": 0.5288708002670951,
+          "PopDensity": 0.0036865555146452633,
+          "WaterProx_JRC": 0.11424998822958173,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.22283010918805032
+        },
+        "without": {
+          "Rain": 0.30382512510760995,
+          "WaterDist": 0.32519821910184465,
+          "LST": 0.29643363494537994,
+          "NDVI": 0.2685290101340382,
+          "NDMI": 0.23840933214472226,
+          "PopDensity": 0.32520033780538166,
+          "WaterProx_JRC": 0.306987614455727,
+          "Elevation": 0.2362845625088998,
+          "SeasonalWater": 0.30620866386759493
+        }
+      },
+      {
+        "district": "Jehanabad",
+        "full": 0.307237479286091,
+        "case_rate_per_1000_collected_plus_rdt": 13.788098693759071,
+        "cases_per_1000_people": 0.02661064425770308,
+        "means_common_mask": {
+          "Rain": 0.5062625805688136,
+          "WaterDist": 0.0,
+          "LST": 0.7101365701449914,
+          "NDVI": 0.3849909216674626,
+          "NDMI": 0.5216226286969139,
+          "PopDensity": 0.00581326066319677,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.9995700416055698,
+          "SeasonalWater": 0.1323414420038509
+        },
+        "without": {
+          "Rain": 0.28253186535433295,
+          "WaterDist": 0.307237479286091,
+          "LST": 0.27698566139791436,
+          "NDVI": 0.2435599808422927,
+          "NDMI": 0.22096109649962148,
+          "PopDensity": 0.3061585381070017,
+          "WaterProx_JRC": 0.307237479286091,
+          "Elevation": 0.21767600355823197,
+          "SeasonalWater": 0.295551729957151
+        }
+      },
+      {
+        "district": "Nalanda",
+        "full": 0.32338433502251085,
+        "case_rate_per_1000_collected_plus_rdt": 0.585051923358198,
+        "cases_per_1000_people": 0.0010772959870724481,
+        "means_common_mask": {
+          "Rain": 0.5486463111846344,
+          "WaterDist": 0.0,
+          "LST": 0.7246269725603016,
+          "NDVI": 0.38932528460805343,
+          "NDMI": 0.5060293657115157,
+          "PopDensity": 0.006144850497000803,
+          "WaterProx_JRC": 0.018775319762243406,
+          "Elevation": 0.9974561890136011,
+          "SeasonalWater": 0.27215889202987564
+        },
+        "without": {
+          "Rain": 0.29661039503670067,
+          "WaterDist": 0.32338433502251085,
+          "LST": 0.292515225991442,
+          "NDVI": 0.25898993294833883,
+          "NDMI": 0.23968707793382615,
+          "PopDensity": 0.3222438507702675,
+          "WaterProx_JRC": 0.3202788971338358,
+          "Elevation": 0.2340122604868922,
+          "SeasonalWater": 0.29935270485627286
+        }
+      },
+      {
+        "district": "Patna",
+        "full": 0.3619575996943783,
+        "case_rate_per_1000_collected_plus_rdt": 23.865414710485133,
+        "cases_per_1000_people": 0.007770700636942675,
+        "means_common_mask": {
+          "Rain": 0.5144462494385889,
+          "WaterDist": 0.08361879193066084,
+          "LST": 0.696710394618989,
+          "NDVI": 0.3446758412552406,
+          "NDMI": 0.5139742700720942,
+          "PopDensity": 0.009253906263760471,
+          "WaterProx_JRC": 0.18068687682119927,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.45150962652852117
+        },
+        "without": {
+          "Rain": 0.3368526227217752,
+          "WaterDist": 0.357877002648162,
+          "LST": 0.33227773688360934,
+          "NDVI": 0.3049482155507615,
+          "NDMI": 0.27694625542445395,
+          "PopDensity": 0.36024007469182434,
+          "WaterProx_JRC": 0.33207199026815193,
+          "Elevation": 0.2723575996943783,
+          "SeasonalWater": 0.32208929967190986
+        }
+      },
+      {
+        "district": "Saran",
+        "full": 0.36503858992931487,
+        "case_rate_per_1000_collected_plus_rdt": 3.2769694586446456,
+        "cases_per_1000_people": 0.004859086491739553,
+        "means_common_mask": {
+          "Rain": 0.4811253349102743,
+          "WaterDist": 0.11718302762899187,
+          "LST": 0.7676796532256547,
+          "NDVI": 0.3313501538761075,
+          "NDMI": 0.5280893572283396,
+          "PopDensity": 0.007992759538617968,
+          "WaterProx_JRC": 0.17992899195789885,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.45462040807594856
+        },
+        "without": {
+          "Rain": 0.3415596735856935,
+          "WaterDist": 0.3593200581810201,
+          "LST": 0.33233543670190197,
+          "NDVI": 0.3102332744782067,
+          "NDMI": 0.2776926102437475,
+          "PopDensity": 0.3635551337589474,
+          "WaterProx_JRC": 0.3352783346594784,
+          "Elevation": 0.27543858992931486,
+          "SeasonalWater": 0.32489560789620864
+        }
+      },
+      {
+        "district": "Siwan",
+        "full": 0.3208573023753511,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.5420170738063727,
+          "WaterDist": 0.028465998568495403,
+          "LST": 0.7698099516847235,
+          "NDVI": 0.28088419557391564,
+          "NDMI": 0.5178783563213217,
+          "PopDensity": 0.007161764663849274,
+          "WaterProx_JRC": 0.0422746323458398,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.3418692039252977
+        },
+        "without": {
+          "Rain": 0.2944068691736001,
+          "WaterDist": 0.3194681616452085,
+          "LST": 0.28806339843358186,
+          "NDVI": 0.27439905642742546,
+          "NDMI": 0.23520022223980447,
+          "PopDensity": 0.3195280788537407,
+          "WaterProx_JRC": 0.3138650781853492,
+          "Elevation": 0.23125730237535108,
+          "SeasonalWater": 0.2906702516687473
+        }
+      },
+      {
+        "district": "Muzaffarpur",
+        "full": 0.38011751038179786,
+        "case_rate_per_1000_collected_plus_rdt": 8.825526137135098,
+        "cases_per_1000_people": 0.0019826140003050175,
+        "means_common_mask": {
+          "Rain": 0.5301734713094395,
+          "WaterDist": 0.021272816028626497,
+          "LST": 0.9371671833503273,
+          "NDVI": 0.43879211441793375,
+          "NDMI": 0.5392221113137317,
+          "PopDensity": 0.008049334406642433,
+          "WaterProx_JRC": 0.07752704849387071,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.5391067534110969
+        },
+        "without": {
+          "Rain": 0.35424504498189724,
+          "WaterDist": 0.3790793969596009,
+          "LST": 0.3401941883710739,
+          "NDVI": 0.30754129465707164,
+          "NDMI": 0.2909301731705066,
+          "PopDensity": 0.378623553915925,
+          "WaterProx_JRC": 0.36729453656091166,
+          "Elevation": 0.29051751038179785,
+          "SeasonalWater": 0.332514384055598
+        }
+      },
+      {
+        "district": "Madhepura",
+        "full": 0.3694410284931596,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.8032866074478701,
+          "WaterDist": 0.0010100291138223979,
+          "LST": 0.9997064013438675,
+          "NDVI": 0.5647874386592805,
+          "NDMI": 0.5518975308127835,
+          "PopDensity": 0.005489818933484129,
+          "WaterProx_JRC": 0.002487182658159884,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.13447197707028954
+        },
+        "without": {
+          "Rain": 0.3302406420497035,
+          "WaterDist": 0.369391739072405,
+          "LST": 0.3268535357959108,
+          "NDVI": 0.2760251861389146,
+          "NDMI": 0.2781571768967252,
+          "PopDensity": 0.3684221180991049,
+          "WaterProx_JRC": 0.36902964848149994,
+          "Elevation": 0.27984102849315956,
+          "SeasonalWater": 0.357567152917853
+        }
+      },
+      {
+        "district": "Araria",
+        "full": 0.37432399678430833,
+        "case_rate_per_1000_collected_plus_rdt": 5.04201680672269,
+        "cases_per_1000_people": 0.001492908683752177,
+        "means_common_mask": {
+          "Rain": 0.9349426215138982,
+          "WaterDist": 0.0,
+          "LST": 0.9996775383395029,
+          "NDVI": 0.5230658973520197,
+          "NDMI": 0.5599354842940315,
+          "PopDensity": 0.005065679286347061,
+          "WaterProx_JRC": 0.011823206921612624,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.16408104979082225
+        },
+        "without": {
+          "Rain": 0.3286987968544301,
+          "WaterDist": 0.37432399678430833,
+          "LST": 0.33173773365104553,
+          "NDVI": 0.28780889736228427,
+          "NDMI": 0.28171066768207553,
+          "PopDensity": 0.3733838067087623,
+          "WaterProx_JRC": 0.3723684383594736,
+          "Elevation": 0.2847239967843083,
+          "SeasonalWater": 0.35983564008777874
+        }
+      },
+      {
+        "district": "Supaul",
+        "full": 0.3945677857135878,
+        "case_rate_per_1000_collected_plus_rdt": 6.082725060827251,
+        "cases_per_1000_people": 0.012504465880671669,
+        "means_common_mask": {
+          "Rain": 0.8539488075653461,
+          "WaterDist": 0.08043408484293846,
+          "LST": 0.9998358282322474,
+          "NDVI": 0.5518181611285217,
+          "NDMI": 0.5501432446291363,
+          "PopDensity": 0.004932564851319339,
+          "WaterProx_JRC": 0.0653680575630434,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.2580420952629776
+        },
+        "without": {
+          "Rain": 0.35289508390439894,
+          "WaterDist": 0.39064260237325243,
+          "LST": 0.35197477943089406,
+          "NDVI": 0.3032970618629303,
+          "NDMI": 0.3035740930519287,
+          "PopDensity": 0.39365230167718296,
+          "WaterProx_JRC": 0.38375590899266043,
+          "Elevation": 0.3049677857135878,
+          "SeasonalWater": 0.3717826687018669
+        }
+      },
+      {
+        "district": "Madhubani",
+        "full": 0.34581135716633693,
+        "case_rate_per_1000_collected_plus_rdt": 12.72931486334706,
+        "cases_per_1000_people": 0.011118378024852845,
+        "means_common_mask": {
+          "Rain": 0.6758633191488738,
+          "WaterDist": 0.0027861129900824963,
+          "LST": 0.9907334878271383,
+          "NDVI": 0.35391627640081824,
+          "NDMI": 0.5209712323705878,
+          "PopDensity": 0.005950775832147769,
+          "WaterProx_JRC": 0.026808584888561016,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.3470330737340271
+        },
+        "without": {
+          "Rain": 0.3128292271918719,
+          "WaterDist": 0.3456753948524209,
+          "LST": 0.30360611058490083,
+          "NDVI": 0.2872736050496416,
+          "NDMI": 0.2596427153322417,
+          "PopDensity": 0.3447068931718903,
+          "WaterProx_JRC": 0.3413772172257689,
+          "Elevation": 0.2562113571663369,
+          "SeasonalWater": 0.31516833675562234
+        }
+      },
+      {
+        "district": "Purnia",
+        "full": 0.36997108318624783,
+        "case_rate_per_1000_collected_plus_rdt": 5.037783375314861,
+        "cases_per_1000_people": 0.0035842293906810036,
+        "means_common_mask": {
+          "Rain": 0.9034192401671864,
+          "WaterDist": 0.0055079673693197075,
+          "LST": 0.9974094829538025,
+          "NDVI": 0.48175249472529524,
+          "NDMI": 0.5583709983740657,
+          "PopDensity": 0.005109164236581635,
+          "WaterProx_JRC": 0.008121821116738627,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.21741512605868557
+        },
+        "without": {
+          "Rain": 0.32588422426608915,
+          "WaterDist": 0.369702294378625,
+          "LST": 0.32748143921241585,
+          "NDVI": 0.290289220558684,
+          "NDMI": 0.27761652005517734,
+          "PopDensity": 0.3690228223039383,
+          "WaterProx_JRC": 0.36862773397353926,
+          "Elevation": 0.2803710831862478,
+          "SeasonalWater": 0.3507733275552659
+        }
+      },
+      {
+        "district": "Kishanganj",
+        "full": 0.4100666233625087,
+        "case_rate_per_1000_collected_plus_rdt": 10.211267605633804,
+        "cases_per_1000_people": 0.04090267983074753,
+        "means_common_mask": {
+          "Rain": 0.9999735493145783,
+          "WaterDist": 0.00023895425132109614,
+          "LST": 0.9992804419585577,
+          "NDVI": 0.5265025651120533,
+          "NDMI": 0.545001262438098,
+          "PopDensity": 0.004453797753022996,
+          "WaterProx_JRC": 0.13532157395507155,
+          "Elevation": 0.9999992976673936,
+          "SeasonalWater": 0.3244781768758193
+        },
+        "without": {
+          "Rain": 0.36126791415595727,
+          "WaterDist": 0.41005496239504424,
+          "LST": 0.36749727653507414,
+          "NDVI": 0.32298309909297507,
+          "NDMI": 0.3199234145552473,
+          "PopDensity": 0.4092399984995476,
+          "WaterProx_JRC": 0.3876844350303399,
+          "Elevation": 0.32046668629151026,
+          "SeasonalWater": 0.3814152003443739
+        }
+      },
+      {
+        "district": "Aurangabad",
+        "full": 0.29700063512125635,
+        "case_rate_per_1000_collected_plus_rdt": 3.90785684903332,
+        "cases_per_1000_people": 0.02194628934449899,
+        "means_common_mask": {
+          "Rain": 0.4153735079717742,
+          "WaterDist": 0.01667997197284354,
+          "LST": 0.6229239847781267,
+          "NDVI": 0.33112741953105906,
+          "NDMI": 0.5178135903159822,
+          "PopDensity": 0.003778177797763125,
+          "WaterProx_JRC": 0.051655990070195286,
+          "Elevation": 0.9677838931591177,
+          "SeasonalWater": 0.14729845000881248
+        },
+        "without": {
+          "Rain": 0.27673040793223375,
+          "WaterDist": 0.29618665248898157,
+          "LST": 0.2704640733697081,
+          "NDVI": 0.2422321599308192,
+          "NDMI": 0.2113542672829929,
+          "PopDensity": 0.2962994053219915,
+          "WaterProx_JRC": 0.28845673436364605,
+          "Elevation": 0.2102871982941994,
+          "SeasonalWater": 0.2839941819854782
+        }
+      }
+    ]
+  },
+  "Haryana": {
+    "run": "runs/Haryana-2023-20261106T182710961176Z",
+    "formula_max_absolute_error": 2.9650059851782373e-08,
+    "weights": {
+      "Rain": 0.0777,
+      "WaterDist": 0.1439,
+      "LST": 0.0777,
+      "NDVI": 0.0777,
+      "NDMI": 0.0777,
+      "PopDensity": 0.1439,
+      "WaterProx_JRC": 0.1439,
+      "Elevation": 0.0197,
+      "SeasonalWater": 0.2382
+    },
+    "consistency_ratio": 0.006873283908874761,
+    "baseline_vs_test_rate": {
+      "n": 22,
+      "rho": -0.35131490131760434,
+      "p": 0.10888738842869396
+    },
+    "layers": {
+      "Rain": {
+        "mean": 0.6860174454167485,
+        "zero_percent": 0.0,
+        "one_percent": 13.799131902580179,
+        "district_mean_range": [
+          0.5079861229685338,
+          1.0
+        ],
+        "weighted_district_sd": 0.012456751909457919,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.3813641965975699,
+          "p": 0.07990713472042268
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.2070248525621597,
+          "p": 0.35526690370537256
+        }
+      },
+      "WaterDist": {
+        "mean": 0.004178369471026386,
+        "zero_percent": 98.90684028615063,
+        "one_percent": 0.028132786753476406,
+        "district_mean_range": [
+          0.0,
+          0.025600759288574
+        ],
+        "weighted_district_sd": 0.0013961907554906725,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": 0.07702268066465091,
+          "p": 0.7333391634833955
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.3587290144947615,
+          "p": 0.10111533117311824
+        }
+      },
+      "LST": {
+        "mean": 0.931461240655267,
+        "zero_percent": 0.3094606542882405,
+        "one_percent": 68.28631138975967,
+        "district_mean_range": [
+          0.7241326688853362,
+          1.0
+        ],
+        "weighted_district_sd": 0.0063453303470727635,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.36941212462653095,
+          "p": 0.09064404294692217
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.2994161090775037,
+          "p": 0.1758292338788744
+        }
+      },
+      "NDVI": {
+        "mean": 0.35259129067868034,
+        "zero_percent": 0.07435093641990194,
+        "one_percent": 0.00803793907242183,
+        "district_mean_range": [
+          0.2414948268168278,
+          0.6221352979428376
+        ],
+        "weighted_district_sd": 0.006391974297231668,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.3524555341140901,
+          "p": 0.10766417901572739
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.28230661713021776,
+          "p": 0.2030444844876169
+        }
+      },
+      "NDMI": {
+        "mean": 0.5378206362056249,
+        "zero_percent": 0.0,
+        "one_percent": 0.0,
+        "district_mean_range": [
+          0.49270847904014475,
+          0.5697068218447146
+        ],
+        "weighted_district_sd": 0.0019735736424628544,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.4003621115664906,
+          "p": 0.06484143009425505
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.32051781581248967,
+          "p": 0.14586310729719001
+        }
+      },
+      "PopDensity": {
+        "mean": 0.0025570821864268622,
+        "zero_percent": 0.0,
+        "one_percent": 0.0,
+        "district_mean_range": [
+          0.0013225924200747968,
+          0.01216809992025832
+        ],
+        "weighted_district_sd": 0.00033987561129961895,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.2880097811126464,
+          "p": 0.19367645873469547
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.34333047174220427,
+          "p": 0.11773512125902495
+        }
+      },
+      "WaterProx_JRC": {
+        "mean": 0.011796543724325266,
+        "zero_percent": 96.86520376175548,
+        "one_percent": 0.07836990595611285,
+        "district_mean_range": [
+          0.0,
+          0.11336696947991597
+        ],
+        "weighted_district_sd": 0.003955210979777166,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.16349896814924403,
+          "p": 0.4672085575385625
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.37583850644204747,
+          "p": 0.08474568959399964
+        }
+      },
+      "Elevation": {
+        "mean": 0.8047923629945385,
+        "zero_percent": 0.19090105297001847,
+        "one_percent": 0.0,
+        "district_mean_range": [
+          0.4695579623674676,
+          0.8674638946769667
+        ],
+        "weighted_district_sd": 0.0015884342818751392,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": 0.18649346222541657,
+          "p": 0.4059740388904371
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.33135382737910407,
+          "p": 0.13196516698292543
+        }
+      },
+      "SeasonalWater": {
+        "mean": 0.06971449677085816,
+        "zero_percent": 81.55694879832811,
+        "one_percent": 0.3396029258098223,
+        "district_mean_range": [
+          0.0,
+          0.1967084907923063
+        ],
+        "weighted_district_sd": 0.013451202261575949,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.1528447947290876,
+          "p": 0.49709636415247827
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.40891685754013357,
+          "p": 0.05881027296882146
+        }
+      }
+    },
+    "districts": [
+      {
+        "district": "Jhajjar",
+        "full": 0.2521892119193621,
+        "case_rate_per_1000_collected_plus_rdt": 0.026850106594923182,
+        "cases_per_1000_people": 0.004516711833785004,
+        "means_common_mask": {
+          "Rain": 0.5937259715322523,
+          "WaterDist": 0.0,
+          "LST": 0.9548724187940147,
+          "NDVI": 0.33082595268338927,
+          "NDMI": 0.5221889745590724,
+          "PopDensity": 0.002059002605150683,
+          "WaterProx_JRC": 0.014222203566406197,
+          "Elevation": 0.8317273639318511,
+          "SeasonalWater": 0.1967084907923063
+        },
+        "without": {
+          "Rain": 0.2060567039313061,
+          "WaterDist": 0.2521892119193621,
+          "LST": 0.17799562497906718,
+          "NDVI": 0.22648403539586276,
+          "NDMI": 0.2116151285961222,
+          "PopDensity": 0.25189292144448094,
+          "WaterProx_JRC": 0.2501426368261563,
+          "Elevation": 0.23580418284990465,
+          "SeasonalWater": 0.20533324941263476
+        }
+      },
+      {
+        "district": "Gurugram",
+        "full": 0.22567083742861885,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.6078587779848819,
+          "WaterDist": 0.020639266773370465,
+          "LST": 0.9190905309375831,
+          "NDVI": 0.31581167723883563,
+          "NDMI": 0.5077889580846423,
+          "PopDensity": 0.007491005998807093,
+          "WaterProx_JRC": 0.024259666799481112,
+          "Elevation": 0.8111667183385365,
+          "SeasonalWater": 0.08192363604147024
+        },
+        "without": {
+          "Rain": 0.17844021037919353,
+          "WaterDist": 0.22270084693993084,
+          "LST": 0.15425750317476863,
+          "NDVI": 0.2011322701071613,
+          "NDMI": 0.18621563538544214,
+          "PopDensity": 0.22459288166539051,
+          "WaterProx_JRC": 0.2221798713761735,
+          "Elevation": 0.2096908530773497,
+          "SeasonalWater": 0.20615662732354065
+        }
+      },
+      {
+        "district": "Faridabad",
+        "full": 0.2535497520848999,
+        "case_rate_per_1000_collected_plus_rdt": 0.00856509040452922,
+        "cases_per_1000_people": 0.0009090909090909091,
+        "means_common_mask": {
+          "Rain": 0.7483666565573577,
+          "WaterDist": 0.0,
+          "LST": 0.9731973674968889,
+          "NDVI": 0.37238249388065664,
+          "NDMI": 0.5327308073188319,
+          "PopDensity": 0.01216809992025832,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8448917735706676,
+          "SeasonalWater": 0.1304012023292078
+        },
+        "without": {
+          "Rain": 0.19540166287039318,
+          "WaterDist": 0.2535497520848999,
+          "LST": 0.1779323166303916,
+          "NDVI": 0.22461563231037285,
+          "NDMI": 0.21215656835622665,
+          "PopDensity": 0.25179876250637473,
+          "WaterProx_JRC": 0.2535497520848999,
+          "Elevation": 0.23690538414555773,
+          "SeasonalWater": 0.22248818569008258
+        }
+      },
+      {
+        "district": "Mahendragarh",
+        "full": 0.18470123993659632,
+        "case_rate_per_1000_collected_plus_rdt": 0.021098975293099932,
+        "cases_per_1000_people": 0.0029182879377431907,
+        "means_common_mask": {
+          "Rain": 0.5927682904777406,
+          "WaterDist": 0.0,
+          "LST": 0.815508962060434,
+          "NDVI": 0.2850136186025758,
+          "NDMI": 0.49732395881352504,
+          "PopDensity": 0.0019179950185173752,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.7215466074103787,
+          "SeasonalWater": 0.0
+        },
+        "without": {
+          "Rain": 0.13864314376647588,
+          "WaterDist": 0.18470123993659632,
+          "LST": 0.1213361935845006,
+          "NDVI": 0.16255568177117619,
+          "NDMI": 0.14605916833678542,
+          "PopDensity": 0.18442524045343167,
+          "WaterProx_JRC": 0.18470123993659632,
+          "Elevation": 0.17048677177061186,
+          "SeasonalWater": 0.18470123993659632
+        }
+      },
+      {
+        "district": "Rewari",
+        "full": 0.1943869194040205,
+        "case_rate_per_1000_collected_plus_rdt": 0.06574237753656006,
+        "cases_per_1000_people": 0.008884501480750246,
+        "means_common_mask": {
+          "Rain": 0.595178478706189,
+          "WaterDist": 0.0,
+          "LST": 0.7838966398194125,
+          "NDVI": 0.2414948268168278,
+          "NDMI": 0.49270847904014475,
+          "PopDensity": 0.0024336520015473162,
+          "WaterProx_JRC": 2.651745353163535e-05,
+          "Elevation": 0.7870820145206384,
+          "SeasonalWater": 0.060141275226079136
+        },
+        "without": {
+          "Rain": 0.1481415516085496,
+          "WaterDist": 0.1943869194040205,
+          "LST": 0.13347815049005216,
+          "NDVI": 0.17562277136035298,
+          "NDMI": 0.15610347058260127,
+          "PopDensity": 0.19403671688099786,
+          "WaterProx_JRC": 0.1943831035424573,
+          "Elevation": 0.17888140371796393,
+          "SeasonalWater": 0.18006126764516844
+        }
+      },
+      {
+        "district": "Nuh",
+        "full": 0.24440872427010046,
+        "case_rate_per_1000_collected_plus_rdt": 0.04728355950635964,
+        "cases_per_1000_people": 0.0033025099075297227,
+        "means_common_mask": {
+          "Rain": 0.6027288776938102,
+          "WaterDist": 0.025600759288574,
+          "LST": 0.9355328758227917,
+          "NDVI": 0.27412656250355866,
+          "NDMI": 0.5084462728086225,
+          "PopDensity": 0.0032420446024758265,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8370920195007209,
+          "SeasonalWater": 0.18236223532333232
+        },
+        "without": {
+          "Rain": 0.1975766904732914,
+          "WaterDist": 0.24072477500847467,
+          "LST": 0.17171781981866954,
+          "NDVI": 0.22310909036357396,
+          "NDMI": 0.20490244887287049,
+          "PopDensity": 0.2439421940518042,
+          "WaterProx_JRC": 0.24440872427010046,
+          "Elevation": 0.22791801148593627,
+          "SeasonalWater": 0.2009700398160827
+        }
+      },
+      {
+        "district": "Palwal",
+        "full": 0.23868964114129873,
+        "case_rate_per_1000_collected_plus_rdt": 0.02466577869863352,
+        "cases_per_1000_people": 0.0031397174254317113,
+        "means_common_mask": {
+          "Rain": 0.6623314634918189,
+          "WaterDist": 0.02493059206131312,
+          "LST": 0.9882537676988543,
+          "NDVI": 0.3347452450966545,
+          "NDMI": 0.5303871556505805,
+          "PopDensity": 0.0038278500241837516,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8674638946769667,
+          "SeasonalWater": 0.09232158941429061
+        },
+        "without": {
+          "Rain": 0.1872264864279844,
+          "WaterDist": 0.23510212894367577,
+          "LST": 0.16190232339109775,
+          "NDVI": 0.21267993559728868,
+          "NDMI": 0.19747855914724863,
+          "PopDensity": 0.23813881352281868,
+          "WaterProx_JRC": 0.23868964114129873,
+          "Elevation": 0.22160060241616247,
+          "SeasonalWater": 0.2166986385428147
+        }
+      },
+      {
+        "district": "Charki Dadri",
+        "full": 0.1976839504215276,
+        "case_rate_per_1000_collected_plus_rdt": 0.08418419501870092,
+        "cases_per_1000_people": 0.012259194395796848,
+        "means_common_mask": {
+          "Rain": 0.6151519375307186,
+          "WaterDist": 0.0,
+          "LST": 0.8156902729098272,
+          "NDVI": 0.28882981925073264,
+          "NDMI": 0.5012630142125244,
+          "PopDensity": 0.0014806007572880015,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8061141782429039,
+          "SeasonalWater": 0.037883248320080345
+        },
+        "without": {
+          "Rain": 0.14988664487539075,
+          "WaterDist": 0.1976839504215276,
+          "LST": 0.134304816216434,
+          "NDVI": 0.17524187346574566,
+          "NDMI": 0.15873581421721444,
+          "PopDensity": 0.19747089197255385,
+          "WaterProx_JRC": 0.1976839504215276,
+          "Elevation": 0.18180350111014237,
+          "SeasonalWater": 0.18866016067168445
+        }
+      },
+      {
+        "district": "Yamunanagar",
+        "full": 0.29001103726471866,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 1.0,
+          "WaterDist": 0.0,
+          "LST": 1.0,
+          "NDVI": 0.4821040489509887,
+          "NDMI": 0.5635791139052369,
+          "PopDensity": 0.0030491787197986005,
+          "WaterProx_JRC": 0.07231582343691957,
+          "Elevation": 0.7136547991028594,
+          "SeasonalWater": 0.11946864885857221
+        },
+        "without": {
+          "Rain": 0.21231103726471867,
+          "WaterDist": 0.29001103726471866,
+          "LST": 0.21231103726471867,
+          "NDVI": 0.25255155266122686,
+          "NDMI": 0.24622094011428175,
+          "PopDensity": 0.2895722604469396,
+          "WaterProx_JRC": 0.2796047902721459,
+          "Elevation": 0.27595203772239235,
+          "SeasonalWater": 0.26155360510660675
+        }
+      },
+      {
+        "district": "Kurukshetra",
+        "full": 0.25631391481052707,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.9836425390420457,
+          "WaterDist": 0.0,
+          "LST": 1.0,
+          "NDVI": 0.43443741414740844,
+          "NDMI": 0.5652121672775069,
+          "PopDensity": 0.002434742773028084,
+          "WaterProx_JRC": 0.015756144493809264,
+          "Elevation": 0.777754466955564,
+          "SeasonalWater": 0.02759313758825221
+        },
+        "without": {
+          "Rain": 0.1798848895269601,
+          "WaterDist": 0.25631391481052707,
+          "LST": 0.17861391481052707,
+          "NDVI": 0.22255812773127343,
+          "NDMI": 0.21239692941306476,
+          "PopDensity": 0.2559635553254883,
+          "WaterProx_JRC": 0.2540466056178679,
+          "Elevation": 0.24099215181150246,
+          "SeasonalWater": 0.24974122943700539
+        }
+      },
+      {
+        "district": "Kaithal",
+        "full": 0.24681158369525766,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.7910761203874076,
+          "WaterDist": 0.0,
+          "LST": 0.9993145354702421,
+          "NDVI": 0.39910919352662916,
+          "NDMI": 0.5623882691125837,
+          "PopDensity": 0.0019901697634205724,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8025929153169283,
+          "SeasonalWater": 0.07091692286881489
+        },
+        "without": {
+          "Rain": 0.18534496914115609,
+          "WaterDist": 0.24681158369525766,
+          "LST": 0.16916484428921985,
+          "NDVI": 0.21580079935823857,
+          "NDMI": 0.2031140151852099,
+          "PopDensity": 0.24652519826630143,
+          "WaterProx_JRC": 0.24681158369525766,
+          "Elevation": 0.23100050326351418,
+          "SeasonalWater": 0.22991917266790596
+        }
+      },
+      {
+        "district": "Sirsa",
+        "full": 0.209802593419269,
+        "case_rate_per_1000_collected_plus_rdt": 0.04784296571709771,
+        "cases_per_1000_people": 0.005068790731354091,
+        "means_common_mask": {
+          "Rain": 0.5079861229685338,
+          "WaterDist": 0.009519920572342147,
+          "LST": 0.9439184787622463,
+          "NDVI": 0.36461660494321146,
+          "NDMI": 0.5441188517386648,
+          "PopDensity": 0.0013225924200747968,
+          "WaterProx_JRC": 0.002384053914366649,
+          "Elevation": 0.8577790309171207,
+          "SeasonalWater": 0.03181910576680157
+        },
+        "without": {
+          "Rain": 0.1703320716646139,
+          "WaterDist": 0.20843267684890895,
+          "LST": 0.13646012761944243,
+          "NDVI": 0.18147188321518146,
+          "NDMI": 0.16752455863917473,
+          "PopDensity": 0.20961227237002023,
+          "WaterProx_JRC": 0.20945952806099163,
+          "Elevation": 0.19290434651020172,
+          "SeasonalWater": 0.20222328242561685
+        }
+      },
+      {
+        "district": "Karnal",
+        "full": 0.2610036445254216,
+        "case_rate_per_1000_collected_plus_rdt": 0.009699179934336551,
+        "cases_per_1000_people": 0.0011792452830188679,
+        "means_common_mask": {
+          "Rain": 0.9121388982975731,
+          "WaterDist": 0.0,
+          "LST": 0.9999166742497116,
+          "NDVI": 0.38540053357607484,
+          "NDMI": 0.5619998915803045,
+          "PopDensity": 0.002624185100837375,
+          "WaterProx_JRC": 0.04439474357073346,
+          "Elevation": 0.7913785005364378,
+          "SeasonalWater": 0.0691340604846347
+        },
+        "without": {
+          "Rain": 0.19013045212770013,
+          "WaterDist": 0.2610036445254216,
+          "LST": 0.18331011893621896,
+          "NDVI": 0.23105802306656056,
+          "NDMI": 0.2173362529496319,
+          "PopDensity": 0.26062602428941106,
+          "WaterProx_JRC": 0.254615240925593,
+          "Elevation": 0.24541348806485375,
+          "SeasonalWater": 0.24453591131798158
+        }
+      },
+      {
+        "district": "Jind",
+        "full": 0.2359888966997033,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.6584498942831901,
+          "WaterDist": 0.0,
+          "LST": 0.9984258846086534,
+          "NDVI": 0.3492684326510343,
+          "NDMI": 0.5597890650530343,
+          "PopDensity": 0.0020321291563804747,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8171973866619147,
+          "SeasonalWater": 0.08490625191166262
+        },
+        "without": {
+          "Rain": 0.18482733991389944,
+          "WaterDist": 0.2359888966997033,
+          "LST": 0.15841120546561094,
+          "NDVI": 0.20885073948271793,
+          "NDMI": 0.19249328634508253,
+          "PopDensity": 0.23569647331410015,
+          "WaterProx_JRC": 0.2359888966997033,
+          "Elevation": 0.21989010818246357,
+          "SeasonalWater": 0.21576422749434526
+        }
+      },
+      {
+        "district": "Fatehabad",
+        "full": 0.21000526401847125,
+        "case_rate_per_1000_collected_plus_rdt": 0.01639747478888251,
+        "cases_per_1000_people": 0.0019704433497536944,
+        "means_common_mask": {
+          "Rain": 0.5232284223653973,
+          "WaterDist": 0.0,
+          "LST": 0.9792510774688262,
+          "NDVI": 0.39588978796106034,
+          "NDMI": 0.5586108824665535,
+          "PopDensity": 0.0015707868691924145,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8343521596366686,
+          "SeasonalWater": 0.010223052115059831
+        },
+        "without": {
+          "Rain": 0.16935041560067987,
+          "WaterDist": 0.21000526401847125,
+          "LST": 0.13391745529914345,
+          "NDVI": 0.17924462749389686,
+          "NDMI": 0.16660119845082003,
+          "PopDensity": 0.20977922778799446,
+          "WaterProx_JRC": 0.21000526401847125,
+          "Elevation": 0.19356852647362888,
+          "SeasonalWater": 0.207570133004664
+        }
+      },
+      {
+        "district": "Hisar",
+        "full": 0.20566577867525998,
+        "case_rate_per_1000_collected_plus_rdt": 0.064667105864094,
+        "cases_per_1000_people": 0.007759456838021339,
+        "means_common_mask": {
+          "Rain": 0.6127547653391557,
+          "WaterDist": 0.0,
+          "LST": 0.8701936935342763,
+          "NDVI": 0.31599957534095285,
+          "NDMI": 0.5273828557387624,
+          "PopDensity": 0.0017892510484040294,
+          "WaterProx_JRC": 0.006465268394025084,
+          "Elevation": 0.8347539314770295,
+          "SeasonalWater": 0.03055159835448107
+        },
+        "without": {
+          "Rain": 0.1580547334084076,
+          "WaterDist": 0.20566577867525998,
+          "LST": 0.1380517286876467,
+          "NDVI": 0.18111261167126794,
+          "NDMI": 0.16468813078435812,
+          "PopDensity": 0.20540830544939465,
+          "WaterProx_JRC": 0.20473542655335977,
+          "Elevation": 0.1892211262251625,
+          "SeasonalWater": 0.19838838794722258
+        }
+      },
+      {
+        "district": "Panipat",
+        "full": 0.2717503143453423,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.8087590809818554,
+          "WaterDist": 0.02475954564673092,
+          "LST": 0.9942746909338481,
+          "NDVI": 0.3695937782265432,
+          "NDMI": 0.5594791041830209,
+          "PopDensity": 0.004388847089125797,
+          "WaterProx_JRC": 0.017824028057690726,
+          "Elevation": 0.810829560718039,
+          "SeasonalWater": 0.15421055250181426
+        },
+        "without": {
+          "Rain": 0.20890973375305213,
+          "WaterDist": 0.26818741572677773,
+          "LST": 0.1944951708597823,
+          "NDVI": 0.2430328777771399,
+          "NDMI": 0.22827878795032158,
+          "PopDensity": 0.2711187592492171,
+          "WaterProx_JRC": 0.2691854367078406,
+          "Elevation": 0.2557769719991969,
+          "SeasonalWater": 0.23501736073941015
+        }
+      },
+      {
+        "district": "Sonipat",
+        "full": 0.2375373641369069,
+        "case_rate_per_1000_collected_plus_rdt": 0.04969931911932806,
+        "cases_per_1000_people": 0.007220216606498195,
+        "means_common_mask": {
+          "Rain": 0.6682711779404115,
+          "WaterDist": 0.0,
+          "LST": 0.9990821201218174,
+          "NDVI": 0.36101731270645465,
+          "NDMI": 0.5513443417628022,
+          "PopDensity": 0.003090382251137901,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8227591036630222,
+          "SeasonalWater": 0.0858121409618396
+        },
+        "without": {
+          "Rain": 0.18561269361093694,
+          "WaterDist": 0.2375373641369069,
+          "LST": 0.15990868340344166,
+          "NDVI": 0.2094863189396154,
+          "NDMI": 0.19469790878193716,
+          "PopDensity": 0.23709265813096816,
+          "WaterProx_JRC": 0.2375373641369069,
+          "Elevation": 0.22132900979474537,
+          "SeasonalWater": 0.2170969121597967
+        }
+      },
+      {
+        "district": "Bhiwani",
+        "full": 0.18877494367418832,
+        "case_rate_per_1000_collected_plus_rdt": 0.006122536444398185,
+        "cases_per_1000_people": 0.0008077544426494346,
+        "means_common_mask": {
+          "Rain": 0.6152050974461556,
+          "WaterDist": 0.0,
+          "LST": 0.7241326688853362,
+          "NDVI": 0.25027467036610557,
+          "NDMI": 0.5041832842739148,
+          "PopDensity": 0.0014804046544281864,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8197610868635428,
+          "SeasonalWater": 0.040825745229713745
+        },
+        "without": {
+          "Rain": 0.14097350760262203,
+          "WaterDist": 0.18877494367418832,
+          "LST": 0.1325098353017977,
+          "NDVI": 0.16932860178674192,
+          "NDMI": 0.14959990248610514,
+          "PopDensity": 0.1885619134444161,
+          "WaterProx_JRC": 0.18877494367418832,
+          "Elevation": 0.17262565026297652,
+          "SeasonalWater": 0.1790502511604705
+        }
+      },
+      {
+        "district": "Rohtak",
+        "full": 0.2545148702728418,
+        "case_rate_per_1000_collected_plus_rdt": 0.017592212513927168,
+        "cases_per_1000_people": 0.0024529844644317253,
+        "means_common_mask": {
+          "Rain": 0.6211351548480523,
+          "WaterDist": 0.0,
+          "LST": 0.9939455577830758,
+          "NDVI": 0.34532547564210253,
+          "NDMI": 0.5404177790957612,
+          "PopDensity": 0.0026813151960732875,
+          "WaterProx_JRC": 0.015590490763171212,
+          "Elevation": 0.8273966565070214,
+          "SeasonalWater": 0.1732654114086796
+        },
+        "without": {
+          "Rain": 0.20625266874114814,
+          "WaterDist": 0.2545148702728418,
+          "LST": 0.17728530043309682,
+          "NDVI": 0.22768308081545044,
+          "NDMI": 0.21252440883710116,
+          "PopDensity": 0.2541290290161269,
+          "WaterProx_JRC": 0.2522713986520215,
+          "Elevation": 0.2382151561396535,
+          "SeasonalWater": 0.21324304927529433
+        }
+      },
+      {
+        "district": "Panchkula",
+        "full": 0.2854907993930694,
+        "case_rate_per_1000_collected_plus_rdt": 0.07588212975844189,
+        "cases_per_1000_people": 0.008379888268156424,
+        "means_common_mask": {
+          "Rain": 1.0,
+          "WaterDist": 0.01927700432001897,
+          "LST": 1.0,
+          "NDVI": 0.6221352979428376,
+          "NDMI": 0.5697068218447146,
+          "PopDensity": 0.0024626813836921874,
+          "WaterProx_JRC": 0.11336696947991597,
+          "Elevation": 0.4695579623674676,
+          "SeasonalWater": 0.036912372569326585
+        },
+        "without": {
+          "Rain": 0.20779079939306944,
+          "WaterDist": 0.2827168384714187,
+          "LST": 0.20779079939306944,
+          "NDVI": 0.23715088674291093,
+          "NDMI": 0.2412245793357351,
+          "PopDensity": 0.2851364195419561,
+          "WaterProx_JRC": 0.2691772924849095,
+          "Elevation": 0.2762405075344303,
+          "SeasonalWater": 0.27669827224705584
+        }
+      },
+      {
+        "district": "Ambala",
+        "full": 0.25645573164487484,
+        "case_rate_per_1000_collected_plus_rdt": 0.008818419915519538,
+        "cases_per_1000_people": 0.0009049773755656109,
+        "means_common_mask": {
+          "Rain": 0.9999656459278562,
+          "WaterDist": 0.0,
+          "LST": 0.9999932304038005,
+          "NDVI": 0.43872880855712193,
+          "NDMI": 0.5627668220328605,
+          "PopDensity": 0.0031733443511062637,
+          "WaterProx_JRC": 0.015887613351587483,
+          "Elevation": 0.7368442479547582,
+          "SeasonalWater": 0.025121800835168344
+        },
+        "without": {
+          "Rain": 0.17875840095628043,
+          "WaterDist": 0.25645573164487484,
+          "LST": 0.17875625764249953,
+          "NDVI": 0.22236650321998647,
+          "NDMI": 0.21272874957292157,
+          "PopDensity": 0.2559990873927506,
+          "WaterProx_JRC": 0.2541695040835814,
+          "Elevation": 0.2419398999601661,
+          "SeasonalWater": 0.25047171868593776
+        }
+      }
+    ]
+  },
+  "Punjab": {
+    "run": "runs/Punjab-2023-20261106T182725290217Z",
+    "formula_max_absolute_error": 2.978420177157659e-08,
+    "weights": {
+      "Rain": 0.0737,
+      "WaterDist": 0.215,
+      "LST": 0.0737,
+      "NDVI": 0.0737,
+      "NDMI": 0.0737,
+      "PopDensity": 0.1269,
+      "WaterProx_JRC": 0.1269,
+      "Elevation": 0.0212,
+      "SeasonalWater": 0.215
+    },
+    "consistency_ratio": 0.011254466624940685,
+    "baseline_vs_test_rate": {
+      "n": 22,
+      "rho": -0.22877122736625297,
+      "p": 0.3058072010932673
+    },
+    "layers": {
+      "Rain": {
+        "mean": 0.6917778605781146,
+        "zero_percent": 0.0,
+        "one_percent": 15.53840269809812,
+        "district_mean_range": [
+          0.3370061348895256,
+          1.0
+        ],
+        "weighted_district_sd": 0.01534542267332675,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.3366821836710894,
+          "p": 0.1254900143888254
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.003083170180138181,
+          "p": 0.9891353999052099
+        }
+      },
+      "WaterDist": {
+        "mean": 0.009032142336573849,
+        "zero_percent": 97.4983484579813,
+        "one_percent": 0.027815444525572827,
+        "district_mean_range": [
+          0.0,
+          0.0701011028995272
+        ],
+        "weighted_district_sd": 0.003933950367823005,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.2115124358082373,
+          "p": 0.34469860468959124
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.21705518068172788,
+          "p": 0.33190407655484605
+        }
+      },
+      "LST": {
+        "mean": 0.9993845356857701,
+        "zero_percent": 0.0,
+        "one_percent": 99.29592156044644,
+        "district_mean_range": [
+          0.996990426932592,
+          1.0
+        ],
+        "weighted_district_sd": 6.086792509871664e-05,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.39213138896034716,
+          "p": 0.071077533867103
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.22877122736625297,
+          "p": 0.3058072010932673
+        }
+      },
+      "NDVI": {
+        "mean": 0.4933309037260488,
+        "zero_percent": 0.07649247244532527,
+        "one_percent": 0.12864643093077432,
+        "district_mean_range": [
+          0.4319280687135569,
+          0.5966267371321152
+        ],
+        "weighted_district_sd": 0.0029067035452420274,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.1689577258715723,
+          "p": 0.4522601998447184
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.22322152104200427,
+          "p": 0.3180079586153775
+        }
+      },
+      "NDMI": {
+        "mean": 0.5787611451792802,
+        "zero_percent": 0.0,
+        "one_percent": 0.0,
+        "district_mean_range": [
+          0.5557084328592702,
+          0.5974640392519811
+        ],
+        "weighted_district_sd": 0.0007174393688273819,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.12332680720552723,
+          "p": 0.5845277636898542
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.24295381019488863,
+          "p": 0.2759495977525479
+        }
+      },
+      "PopDensity": {
+        "mean": 0.002321538460317371,
+        "zero_percent": 0.0,
+        "one_percent": 0.0,
+        "district_mean_range": [
+          0.0012530599509808574,
+          0.005622750173292768
+        ],
+        "weighted_district_sd": 0.0001288904441269686,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.22507142315008716,
+          "p": 0.3139087943540876
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.22877122736625297,
+          "p": 0.3058072010932673
+        }
+      },
+      "WaterProx_JRC": {
+        "mean": 0.04581995486158932,
+        "zero_percent": 89.90299363721707,
+        "one_percent": 0.5962935920169674,
+        "district_mean_range": [
+          0.0,
+          0.2448096314204801
+        ],
+        "weighted_district_sd": 0.007796904162003515,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.05511948909850907,
+          "p": 0.8075197022535907
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.23617083579858464,
+          "p": 0.28999183619570995
+        }
+      },
+      "Elevation": {
+        "mean": 0.8018968397552823,
+        "zero_percent": 0.006953861131393207,
+        "one_percent": 0.0,
+        "district_mean_range": [
+          0.607728543263038,
+          0.8794003104559619
+        ],
+        "weighted_district_sd": 0.0013922277655113217,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": 0.2546698568794137,
+          "p": 0.25272094205035434
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.24665361441105446,
+          "p": 0.26847386164237147
+        }
+      },
+      "SeasonalWater": {
+        "mean": 0.056277177147468944,
+        "zero_percent": 85.32387608219464,
+        "one_percent": 0.3042314244984528,
+        "district_mean_range": [
+          0.008634390246051355,
+          0.22839777085891513
+        ],
+        "weighted_district_sd": 0.012409232809330433,
+        "layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.032681603909464715,
+          "p": 0.8852000389965374
+        },
+        "without_layer_vs_test_rate": {
+          "n": 22,
+          "rho": -0.2904346309690166,
+          "p": 0.18978359586424443
+        }
+      }
+    },
+    "districts": [
+      {
+        "district": "Gurdaspur",
+        "full": 0.2667523583680722,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.9824143426826095,
+          "WaterDist": 0.015453146853567894,
+          "LST": 1.0,
+          "NDVI": 0.46450579715902607,
+          "NDMI": 0.5786596181799668,
+          "PopDensity": 0.0024776794234422483,
+          "WaterProx_JRC": 0.06214942099484382,
+          "Elevation": 0.7868876019334999,
+          "SeasonalWater": 0.07237910429903398
+        },
+        "without": {
+          "Rain": 0.19434842131236388,
+          "WaterDist": 0.2634299317945551,
+          "LST": 0.19305235836807222,
+          "NDVI": 0.23251828111745199,
+          "NDMI": 0.22410514450820865,
+          "PopDensity": 0.2664379408492374,
+          "WaterProx_JRC": 0.25886559684382654,
+          "Elevation": 0.250070341207082,
+          "SeasonalWater": 0.2511908509437799
+        }
+      },
+      {
+        "district": "Hoshiarpur",
+        "full": 0.27480150636406786,
+        "case_rate_per_1000_collected_plus_rdt": 0.040709774925831874,
+        "cases_per_1000_people": 0.0044943820224719105,
+        "means_common_mask": {
+          "Rain": 0.981428245643754,
+          "WaterDist": 0.023551050929908494,
+          "LST": 1.0,
+          "NDVI": 0.5966267371321152,
+          "NDMI": 0.5696306012345553,
+          "PopDensity": 0.001925763993395521,
+          "WaterProx_JRC": 0.09028301938046526,
+          "Elevation": 0.6903429917672628,
+          "SeasonalWater": 0.05310249691609448
+        },
+        "without": {
+          "Rain": 0.2024702446601232,
+          "WaterDist": 0.2697380304141375,
+          "LST": 0.20110150636406787,
+          "NDVI": 0.23083011583743096,
+          "NDMI": 0.23281973105308112,
+          "PopDensity": 0.27455712691330597,
+          "WaterProx_JRC": 0.26334459120468684,
+          "Elevation": 0.2601662349386019,
+          "SeasonalWater": 0.26338446952710753
+        }
+      },
+      {
+        "district": "Amritsar",
+        "full": 0.2501816862493318,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.8525399633014537,
+          "WaterDist": 0.005848086068004898,
+          "LST": 0.9999923058878724,
+          "NDVI": 0.49776835617232273,
+          "NDMI": 0.5872155824709799,
+          "PopDensity": 0.003880632007928498,
+          "WaterProx_JRC": 0.02893648531977533,
+          "Elevation": 0.8143119882088773,
+          "SeasonalWater": 0.05116975296991712
+        },
+        "without": {
+          "Rain": 0.18734949095401465,
+          "WaterDist": 0.24892434774471073,
+          "LST": 0.1764822533053956,
+          "NDVI": 0.2134961583994316,
+          "NDMI": 0.20690389782122057,
+          "PopDensity": 0.24968923404752566,
+          "WaterProx_JRC": 0.2465096462622523,
+          "Elevation": 0.2329182720993036,
+          "SeasonalWater": 0.2391801893607996
+        }
+      },
+      {
+        "district": "Jalandhar",
+        "full": 0.2373308730304696,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.7684506944333941,
+          "WaterDist": 0.00021777431269626106,
+          "LST": 0.999740966399838,
+          "NDVI": 0.501426537300556,
+          "NDMI": 0.5676471547240339,
+          "PopDensity": 0.0034475255101048623,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8092724312965865,
+          "SeasonalWater": 0.049225714032085824
+        },
+        "without": {
+          "Rain": 0.18069605685072845,
+          "WaterDist": 0.2372840515532399,
+          "LST": 0.16364996380680152,
+          "NDVI": 0.2003757372314186,
+          "NDMI": 0.1954952777273083,
+          "PopDensity": 0.2368933820432373,
+          "WaterProx_JRC": 0.2373308730304696,
+          "Elevation": 0.22017429748698197,
+          "SeasonalWater": 0.22674734451357115
+        }
+      },
+      {
+        "district": "Tarn Taran",
+        "full": 0.24911972235748261,
+        "case_rate_per_1000_collected_plus_rdt": 0.014598327031722164,
+        "cases_per_1000_people": 0.0015961691939345571,
+        "means_common_mask": {
+          "Rain": 0.7272920583154175,
+          "WaterDist": 0.027670033503368375,
+          "LST": 1.0,
+          "NDVI": 0.4780553627035211,
+          "NDMI": 0.5787459328468773,
+          "PopDensity": 0.0019521701323622271,
+          "WaterProx_JRC": 0.07433248349928219,
+          "Elevation": 0.8305924755653185,
+          "SeasonalWater": 0.04973907882096432
+        },
+        "without": {
+          "Rain": 0.19551829765963635,
+          "WaterDist": 0.24317066515425842,
+          "LST": 0.1754197223574826,
+          "NDVI": 0.2138870421262331,
+          "NDMI": 0.20646614710666777,
+          "PopDensity": 0.24887199196768583,
+          "WaterProx_JRC": 0.2396869302014237,
+          "Elevation": 0.23151116187549786,
+          "SeasonalWater": 0.2384258204109753
+        }
+      },
+      {
+        "district": "Rupnagar",
+        "full": 0.32365506748996997,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.997724803127707,
+          "WaterDist": 0.022122822198419625,
+          "LST": 1.0,
+          "NDVI": 0.5848785446586201,
+          "NDMI": 0.5714115194657589,
+          "PopDensity": 0.001970873351599238,
+          "WaterProx_JRC": 0.2448096314204801,
+          "Elevation": 0.7048892289758685,
+          "SeasonalWater": 0.18691938274867761
+        },
+        "without": {
+          "Rain": 0.25012274949945795,
+          "WaterDist": 0.31889866071730977,
+          "LST": 0.24995506748996998,
+          "NDVI": 0.28054951874862966,
+          "NDMI": 0.28154203850534354,
+          "PopDensity": 0.32340496366165206,
+          "WaterProx_JRC": 0.29258872526271107,
+          "Elevation": 0.30871141583568157,
+          "SeasonalWater": 0.2834674001990043
+        }
+      },
+      {
+        "district": "Shahid Bhagat Singh Nagar",
+        "full": 0.2623922751440576,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.8986130947505347,
+          "WaterDist": 0.0033904262816459455,
+          "LST": 1.0,
+          "NDVI": 0.5316388126224326,
+          "NDMI": 0.5649243224215604,
+          "PopDensity": 0.0018712869192050148,
+          "WaterProx_JRC": 0.041605069415734657,
+          "Elevation": 0.751463366720286,
+          "SeasonalWater": 0.09056126681057292
+        },
+        "without": {
+          "Rain": 0.1961644900609432,
+          "WaterDist": 0.26166333349350374,
+          "LST": 0.18869227514405762,
+          "NDVI": 0.2232104946537843,
+          "NDMI": 0.2207573525815886,
+          "PopDensity": 0.2621548088340105,
+          "WaterProx_JRC": 0.25711259183520085,
+          "Elevation": 0.24646125176958755,
+          "SeasonalWater": 0.24292160277978442
+        }
+      },
+      {
+        "district": "Fazilka",
+        "full": 0.1984353989194164,
+        "case_rate_per_1000_collected_plus_rdt": 0.023751276631118923,
+        "cases_per_1000_people": 0.0017699115044247787,
+        "means_common_mask": {
+          "Rain": 0.3370061348895256,
+          "WaterDist": 0.0012045816965225527,
+          "LST": 0.9985177689312118,
+          "NDVI": 0.4935849930163815,
+          "NDMI": 0.5791241695926905,
+          "PopDensity": 0.0014968981419986116,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8794003104559619,
+          "SeasonalWater": 0.008634390246051355
+        },
+        "without": {
+          "Rain": 0.17359804677805835,
+          "WaterDist": 0.19817641385466403,
+          "LST": 0.12484463934918608,
+          "NDVI": 0.16205818493410906,
+          "NDMI": 0.1557539476204351,
+          "PopDensity": 0.19824544254519677,
+          "WaterProx_JRC": 0.1984353989194164,
+          "Elevation": 0.17979211233775,
+          "SeasonalWater": 0.19657900501651535
+        }
+      },
+      {
+        "district": "Moga",
+        "full": 0.22531804882873854,
+        "case_rate_per_1000_collected_plus_rdt": 0.027533039647577095,
+        "cases_per_1000_people": 0.0019230769230769232,
+        "means_common_mask": {
+          "Rain": 0.5867154897384079,
+          "WaterDist": 0.0,
+          "LST": 0.9995805197522915,
+          "NDVI": 0.49777620310565135,
+          "NDMI": 0.5974640392519811,
+          "PopDensity": 0.001693554995462096,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8293276986753395,
+          "SeasonalWater": 0.04601008244965169
+        },
+        "without": {
+          "Rain": 0.18207711723501788,
+          "WaterDist": 0.22531804882873854,
+          "LST": 0.15164896452299464,
+          "NDVI": 0.18863194265985203,
+          "NDMI": 0.18128494913586754,
+          "PopDensity": 0.2251031366998144,
+          "WaterProx_JRC": 0.22531804882873854,
+          "Elevation": 0.20773630161682136,
+          "SeasonalWater": 0.21542588110206343
+        }
+      },
+      {
+        "district": "Ludhiana",
+        "full": 0.25329335637814937,
+        "case_rate_per_1000_collected_plus_rdt": 0.06511311595198993,
+        "cases_per_1000_people": 0.004920721705850191,
+        "means_common_mask": {
+          "Rain": 0.7018037480805491,
+          "WaterDist": 0.0,
+          "LST": 0.996990426932592,
+          "NDVI": 0.49131440029491097,
+          "NDMI": 0.5757066862136997,
+          "PopDensity": 0.003981698764963294,
+          "WaterProx_JRC": 0.07113683829153837,
+          "Elevation": 0.7905139520154362,
+          "SeasonalWater": 0.10772713241301836
+        },
+        "without": {
+          "Rain": 0.2015704201446129,
+          "WaterDist": 0.25329335637814937,
+          "LST": 0.17981516191321734,
+          "NDVI": 0.21708348507641442,
+          "NDMI": 0.2108637736041997,
+          "PopDensity": 0.2527880788048755,
+          "WaterProx_JRC": 0.24426609159895316,
+          "Elevation": 0.23653446059542213,
+          "SeasonalWater": 0.23013202290935042
+        }
+      },
+      {
+        "district": "S.A.S Nagar",
+        "full": 0.25899837971535544,
+        "case_rate_per_1000_collected_plus_rdt": 0.021620686673008732,
+        "cases_per_1000_people": 0.0012322858903265558,
+        "means_common_mask": {
+          "Rain": 0.998670569287521,
+          "WaterDist": 0.0,
+          "LST": 1.0,
+          "NDVI": 0.4842990694435348,
+          "NDMI": 0.5557084328592702,
+          "PopDensity": 0.005622750173292768,
+          "WaterProx_JRC": 0.08366611607109718,
+          "Elevation": 0.6921893186602299,
+          "SeasonalWater": 0.042058768172736904
+        },
+        "without": {
+          "Rain": 0.18539635875886515,
+          "WaterDist": 0.25899837971535544,
+          "LST": 0.18529837971535545,
+          "NDVI": 0.22330553829736693,
+          "NDMI": 0.21804266821362722,
+          "PopDensity": 0.2582848527183646,
+          "WaterProx_JRC": 0.24838114958593321,
+          "Elevation": 0.24432396615975857,
+          "SeasonalWater": 0.249955744558217
+        }
+      },
+      {
+        "district": "Faridkot",
+        "full": 0.21753004931949785,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.5059695115498434,
+          "WaterDist": 0.0,
+          "LST": 0.9999307917888564,
+          "NDVI": 0.4794115360628561,
+          "NDMI": 0.5906551861343495,
+          "PopDensity": 0.0016600548993670476,
+          "WaterProx_JRC": 0.043037627005539585,
+          "Elevation": 0.8527448682840968,
+          "SeasonalWater": 0.01828349998207489
+        },
+        "without": {
+          "Rain": 0.1802400963182744,
+          "WaterDist": 0.21753004931949785,
+          "LST": 0.14383514996465913,
+          "NDVI": 0.18219741911166537,
+          "NDMI": 0.17399876210139628,
+          "PopDensity": 0.21731938835276818,
+          "WaterProx_JRC": 0.21206857445249488,
+          "Elevation": 0.199451858111875,
+          "SeasonalWater": 0.21359909682335174
+        }
+      },
+      {
+        "district": "Fatehgarh Sahib",
+        "full": 0.2327127655854266,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.8436744859123231,
+          "WaterDist": 0.0,
+          "LST": 0.9999552028218694,
+          "NDVI": 0.48091706421026337,
+          "NDMI": 0.5752745498109747,
+          "PopDensity": 0.002045119834839608,
+          "WaterProx_JRC": 0.004954833840046686,
+          "Elevation": 0.7595005291479605,
+          "SeasonalWater": 0.009331303409635129
+        },
+        "without": {
+          "Rain": 0.1705339559736884,
+          "WaterDist": 0.2327127655854266,
+          "LST": 0.15901606713745484,
+          "NDVI": 0.1972691779531302,
+          "NDMI": 0.19031503126435778,
+          "PopDensity": 0.23245323987838545,
+          "WaterProx_JRC": 0.23208399717112468,
+          "Elevation": 0.21661135436748985,
+          "SeasonalWater": 0.23070653535235505
+        }
+      },
+      {
+        "district": "Sri Muktsar Sahib",
+        "full": 0.21764435950642372,
+        "case_rate_per_1000_collected_plus_rdt": 0.03705030195996097,
+        "cases_per_1000_people": 0.003161222339304531,
+        "means_common_mask": {
+          "Rain": 0.4383528754811567,
+          "WaterDist": 0.0,
+          "LST": 0.9999199349626718,
+          "NDVI": 0.46921368566284516,
+          "NDMI": 0.5895851461545869,
+          "PopDensity": 0.0016284049454740222,
+          "WaterProx_JRC": 0.011787779019623431,
+          "Elevation": 0.8626253694168898,
+          "SeasonalWater": 0.0633488739300461
+        },
+        "without": {
+          "Rain": 0.18533775258346247,
+          "WaterDist": 0.21764435950642372,
+          "LST": 0.14395026029967478,
+          "NDVI": 0.18306331087307204,
+          "NDMI": 0.17419193423483065,
+          "PopDensity": 0.21743771491884306,
+          "WaterProx_JRC": 0.21614849034883352,
+          "Elevation": 0.19935670167478564,
+          "SeasonalWater": 0.20402435161146382
+        }
+      },
+      {
+        "district": "Sangrur",
+        "full": 0.21495949059334793,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.5672171016067625,
+          "WaterDist": 0.0,
+          "LST": 0.9996366594552809,
+          "NDVI": 0.49552333131364334,
+          "NDMI": 0.5871430518815843,
+          "PopDensity": 0.0018877985095005032,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8046933888674354,
+          "SeasonalWater": 0.01111997435693881
+        },
+        "without": {
+          "Rain": 0.17315559020492954,
+          "WaterDist": 0.21495949059334793,
+          "LST": 0.14128626879149372,
+          "NDVI": 0.1784394210755324,
+          "NDMI": 0.17168704766967516,
+          "PopDensity": 0.2147199289624923,
+          "WaterProx_JRC": 0.21495949059334793,
+          "Elevation": 0.1978999907493583,
+          "SeasonalWater": 0.2125686961066061
+        }
+      },
+      {
+        "district": "Barnala",
+        "full": 0.2192306165826976,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.570320531719389,
+          "WaterDist": 0.0,
+          "LST": 0.9999344491263378,
+          "NDVI": 0.5244537552748546,
+          "NDMI": 0.5896428693942816,
+          "PopDensity": 0.0017590366460926397,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8158863719742177,
+          "SeasonalWater": 0.018018094976788957
+        },
+        "without": {
+          "Rain": 0.17719799339497863,
+          "WaterDist": 0.2192306165826976,
+          "LST": 0.1455354476820865,
+          "NDVI": 0.18057837481894082,
+          "NDMI": 0.17577393710833905,
+          "PopDensity": 0.21900739483230844,
+          "WaterProx_JRC": 0.2192306165826976,
+          "Elevation": 0.2019338254968442,
+          "SeasonalWater": 0.21535672616268797
+        }
+      },
+      {
+        "district": "Bathinda",
+        "full": 0.212292068668659,
+        "case_rate_per_1000_collected_plus_rdt": 0.01581440217606174,
+        "cases_per_1000_people": 0.0013577732518669382,
+        "means_common_mask": {
+          "Rain": 0.485072368413712,
+          "WaterDist": 0.0,
+          "LST": 0.9975041362957662,
+          "NDVI": 0.4617579667415081,
+          "NDMI": 0.5767213502489986,
+          "PopDensity": 0.001887366821056707,
+          "WaterProx_JRC": 0.037557726551031005,
+          "Elevation": 0.8427934711941415,
+          "SeasonalWater": 0.016825351958773754
+        },
+        "without": {
+          "Rain": 0.1765422351165684,
+          "WaterDist": 0.212292068668659,
+          "LST": 0.138776013823661,
+          "NDVI": 0.17826050651980985,
+          "NDMI": 0.16978770515530778,
+          "PopDensity": 0.2120525618190669,
+          "WaterProx_JRC": 0.20752599316933315,
+          "Elevation": 0.19442484707934318,
+          "SeasonalWater": 0.20867461799752263
+        }
+      },
+      {
+        "district": "Patiala",
+        "full": 0.2253127201402381,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.7572671788391789,
+          "WaterDist": 0.0,
+          "LST": 0.9996956379819778,
+          "NDVI": 0.4519471038509085,
+          "NDMI": 0.5731162421919496,
+          "PopDensity": 0.002587018813197507,
+          "WaterProx_JRC": 0.00825806319260557,
+          "Elevation": 0.7824770932591171,
+          "SeasonalWater": 0.010756449551304744
+        },
+        "without": {
+          "Rain": 0.16950212905979062,
+          "WaterDist": 0.2253127201402381,
+          "LST": 0.15163515162096633,
+          "NDVI": 0.19200421858642613,
+          "NDMI": 0.1830740530906914,
+          "PopDensity": 0.22498442745284333,
+          "WaterProx_JRC": 0.22426477192109645,
+          "Elevation": 0.20872420576314482,
+          "SeasonalWater": 0.22300008348670758
+        }
+      },
+      {
+        "district": "Mansa",
+        "full": 0.2027311021828925,
+        "case_rate_per_1000_collected_plus_rdt": 0.05871214901143419,
+        "cases_per_1000_people": 0.0049261083743842365,
+        "means_common_mask": {
+          "Rain": 0.4203170719560783,
+          "WaterDist": 0.0,
+          "LST": 0.99882466432561,
+          "NDVI": 0.4319280687135569,
+          "NDMI": 0.5710544014569245,
+          "PopDensity": 0.0012530599509808574,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.8314164540638639,
+          "SeasonalWater": 0.029932586202019617
+        },
+        "without": {
+          "Rain": 0.17175373397972954,
+          "WaterDist": 0.2027311021828925,
+          "LST": 0.12911772442209504,
+          "NDVI": 0.17089800351870335,
+          "NDMI": 0.16064439279551718,
+          "PopDensity": 0.20257208887511302,
+          "WaterProx_JRC": 0.2027311021828925,
+          "Elevation": 0.1851050733567386,
+          "SeasonalWater": 0.1962955961494583
+        }
+      },
+      {
+        "district": "Ferozepur",
+        "full": 0.26236882264365885,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.5846625082901749,
+          "WaterDist": 0.02440447637397842,
+          "LST": 1.0,
+          "NDVI": 0.47214930206418765,
+          "NDMI": 0.5875090697667743,
+          "PopDensity": 0.0016831954254077415,
+          "WaterProx_JRC": 0.11575066862529455,
+          "Elevation": 0.8581362520466093,
+          "SeasonalWater": 0.1355375137995509
+        },
+        "without": {
+          "Rain": 0.21927919578267296,
+          "WaterDist": 0.2571218602232535,
+          "LST": 0.18866882264365886,
+          "NDVI": 0.22757141908152823,
+          "NDMI": 0.2190694042018476,
+          "PopDensity": 0.2621552251441746,
+          "WaterProx_JRC": 0.24768006279510896,
+          "Elevation": 0.24417633410027073,
+          "SeasonalWater": 0.2332282571767554
+        }
+      },
+      {
+        "district": "Pathankot",
+        "full": 0.3240146690935062,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 1.0,
+          "WaterDist": 0.04955366333350318,
+          "LST": 1.0,
+          "NDVI": 0.5546647925304091,
+          "NDMI": 0.5794042769068608,
+          "PopDensity": 0.0028028558772419526,
+          "WaterProx_JRC": 0.15787779981568972,
+          "Elevation": 0.607728543263038,
+          "SeasonalWater": 0.22839777085891513
+        },
+        "without": {
+          "Rain": 0.2503146690935062,
+          "WaterDist": 0.313360631476803,
+          "LST": 0.2503146690935062,
+          "NDVI": 0.283135873884015,
+          "NDMI": 0.28131257388547054,
+          "PopDensity": 0.32365898668268417,
+          "WaterProx_JRC": 0.30397997629689516,
+          "Elevation": 0.3111308239763298,
+          "SeasonalWater": 0.27490914835883945
+        }
+      },
+      {
+        "district": "Kapurthala",
+        "full": 0.2862299958370257,
+        "case_rate_per_1000_collected_plus_rdt": 0.01302643062774369,
+        "cases_per_1000_people": 0.0011376564277588168,
+        "means_common_mask": {
+          "Rain": 0.8459091600050455,
+          "WaterDist": 0.0701011028995272,
+          "LST": 1.0,
+          "NDVI": 0.4832460320683194,
+          "NDMI": 0.5718275416197468,
+          "PopDensity": 0.0020119092772885893,
+          "WaterProx_JRC": 0.11820736953571405,
+          "Elevation": 0.8233988822049232,
+          "SeasonalWater": 0.11462301607595626
+        },
+        "without": {
+          "Rain": 0.22388649074465383,
+          "WaterDist": 0.2711582587136273,
+          "LST": 0.2125299958370257,
+          "NDVI": 0.25061476327359056,
+          "NDMI": 0.24408630601965034,
+          "PopDensity": 0.2859746845497378,
+          "WaterProx_JRC": 0.27122948064294355,
+          "Elevation": 0.2687739395342813,
+          "SeasonalWater": 0.2615860473806951
+        }
+      }
+    ]
+  },
+  "Rajasthan": {
+    "run": "runs/Rajasthan-2023-20261106T182741997942Z",
+    "formula_max_absolute_error": 2.9780299781734243e-08,
+    "weights": {
+      "Rain": 0.0728,
+      "WaterDist": 0.1279,
+      "LST": 0.0728,
+      "NDVI": 0.0403,
+      "NDMI": 0.0403,
+      "PopDensity": 0.1279,
+      "WaterProx_JRC": 0.2227,
+      "Elevation": 0.0728,
+      "SeasonalWater": 0.2227
+    },
+    "consistency_ratio": 0.002826328146167697,
+    "baseline_vs_test_rate": {
+      "n": 33,
+      "rho": -0.4242728421681435,
+      "p": 0.01386318641325629
+    },
+    "layers": {
+      "Rain": {
+        "mean": 0.6213904668241016,
+        "zero_percent": 0.0,
+        "one_percent": 12.223065230460659,
+        "district_mean_range": [
+          0.2930104250582633,
+          1.0
+        ],
+        "weighted_district_sd": 0.014270267846097856,
+        "layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.09498327759197324,
+          "p": 0.5990342668116341
+        },
+        "without_layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.4610498418832702,
+          "p": 0.006925648225677943
+        }
+      },
+      "WaterDist": {
+        "mean": 0.008278421764268917,
+        "zero_percent": 97.81628779426164,
+        "one_percent": 0.05513098860363707,
+        "district_mean_range": [
+          0.0,
+          0.05797170829025763
+        ],
+        "weighted_district_sd": 0.001740696411531631,
+        "layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.2421924334868968,
+          "p": 0.17447580509241967
+        },
+        "without_layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.4242728421681435,
+          "p": 0.01386318641325629
+        }
+      },
+      "LST": {
+        "mean": 0.29915618048468423,
+        "zero_percent": 40.95654890512482,
+        "one_percent": 3.861531958909036,
+        "district_mean_range": [
+          0.002435072972324559,
+          0.8434068767925346
+        ],
+        "weighted_district_sd": 0.01773865451060161,
+        "layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.44065532385942724,
+          "p": 0.010269678981260251
+        },
+        "without_layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.35539955179254257,
+          "p": 0.042387190728465696
+        }
+      },
+      "NDVI": {
+        "mean": 0.18127632075393832,
+        "zero_percent": 6.040256122821342,
+        "one_percent": 0.0007875855514805296,
+        "district_mean_range": [
+          0.03692887544844982,
+          0.37650871422098986
+        ],
+        "weighted_district_sd": 0.0032139726740515423,
+        "layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.04112337240873259,
+          "p": 0.8202504434393127
+        },
+        "without_layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.4373119602489611,
+          "p": 0.010930824938218495
+        }
+      },
+      "NDMI": {
+        "mean": 0.4694399158341616,
+        "zero_percent": 0.0,
+        "one_percent": 0.0,
+        "district_mean_range": [
+          0.4518154351184667,
+          0.5016527707119424
+        ],
+        "weighted_district_sd": 0.0005397024241111409,
+        "layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.34403211551695795,
+          "p": 0.049946899636234006
+        },
+        "without_layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.42326983308500365,
+          "p": 0.014113760498738782
+        }
+      },
+      "PopDensity": {
+        "mean": 0.0009221473694654401,
+        "zero_percent": 0.0,
+        "one_percent": 0.0,
+        "district_mean_range": [
+          8.460668415850864e-05,
+          0.002826175137739753
+        ],
+        "weighted_district_sd": 7.826929801681943e-05,
+        "layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.4078903604768598,
+          "p": 0.01845703813856459
+        },
+        "without_layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.4242728421681435,
+          "p": 0.01386318641325629
+        }
+      },
+      "WaterProx_JRC": {
+        "mean": 0.051540774202051796,
+        "zero_percent": 87.40466933220621,
+        "one_percent": 0.45548697727290627,
+        "district_mean_range": [
+          0.0,
+          0.34693194394841953
+        ],
+        "weighted_district_sd": 0.020910791170970736,
+        "layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.12822870920626012,
+          "p": 0.4769855708150671
+        },
+        "without_layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.5188900323443332,
+          "p": 0.0019750241834231184
+        }
+      },
+      "Elevation": {
+        "mean": 0.7445422008582124,
+        "zero_percent": 0.45076146396402306,
+        "one_percent": 4.75990454463116,
+        "district_mean_range": [
+          0.2554773478907296,
+          0.9290345039052131
+        ],
+        "weighted_district_sd": 0.010992177543303415,
+        "layer_vs_test_rate": {
+          "n": 33,
+          "rho": 0.012370445358724436,
+          "p": 0.9455267438071729
+        },
+        "without_layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.35707123359777565,
+          "p": 0.04135756559578716
+        }
+      },
+      "SeasonalWater": {
+        "mean": 0.08073478922732058,
+        "zero_percent": 80.09377518632962,
+        "one_percent": 0.5392335742470026,
+        "district_mean_range": [
+          0.004464873243461327,
+          0.3398707333603819
+        ],
+        "weighted_district_sd": 0.022701694526221644,
+        "layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.34837848821056383,
+          "p": 0.04693881346480173
+        },
+        "without_layer_vs_test_rate": {
+          "n": 33,
+          "rho": -0.358408579041962,
+          "p": 0.04054844177295479
+        }
+      }
+    },
+    "districts": [
+      {
+        "district": "Churu",
+        "full": 0.12359684361079432,
+        "case_rate_per_1000_collected_plus_rdt": 0.0535209659463934,
+        "cases_per_1000_people": 0.005914826498422713,
+        "means_common_mask": {
+          "Rain": 0.5544512426761482,
+          "WaterDist": 0.0,
+          "LST": 0.0431373903332693,
+          "NDVI": 0.10417920794265373,
+          "NDMI": 0.46305092203258147,
+          "PopDensity": 0.0005992662928232454,
+          "WaterProx_JRC": 0.0018865561236177531,
+          "Elevation": 0.7610547432355382,
+          "SeasonalWater": 0.005978668049294112
+        },
+        "without": {
+          "Rain": 0.08323279314397072,
+          "WaterDist": 0.12359684361079432,
+          "LST": 0.12045644159453231,
+          "NDVI": 0.11939842153070537,
+          "NDMI": 0.10493589145288128,
+          "PopDensity": 0.12352019745194222,
+          "WaterProx_JRC": 0.12317670756206464,
+          "Elevation": 0.06819205830324712,
+          "SeasonalWater": 0.12226539423621652
+        }
+      },
+      {
+        "district": "Jhunjhunun",
+        "full": 0.16076608783640933,
+        "case_rate_per_1000_collected_plus_rdt": 0.011996880810989144,
+        "cases_per_1000_people": 0.0016413623307345096,
+        "means_common_mask": {
+          "Rain": 0.6404567024079378,
+          "WaterDist": 0.0,
+          "LST": 0.5039542121171177,
+          "NDVI": 0.2553879716629974,
+          "NDMI": 0.48518903846703704,
+          "PopDensity": 0.001572218116781581,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.6375316728336496,
+          "SeasonalWater": 0.004464873243461327
+        },
+        "without": {
+          "Rain": 0.11414083990111146,
+          "WaterDist": 0.16076608783640933,
+          "LST": 0.12407822119428316,
+          "NDVI": 0.15047395257839052,
+          "NDMI": 0.14121296958618773,
+          "PopDensity": 0.16056500113927297,
+          "WaterProx_JRC": 0.16076608783640933,
+          "Elevation": 0.11435378205411964,
+          "SeasonalWater": 0.1597717605650905
+        }
+      },
+      {
+        "district": "Jaisalmer",
+        "full": 0.1151570150294809,
+        "case_rate_per_1000_collected_plus_rdt": 1.7962607681601024,
+        "cases_per_1000_people": 0.20626349892008639,
+        "means_common_mask": {
+          "Rain": 0.2930104250582633,
+          "WaterDist": 0.0020234588876256246,
+          "LST": 0.002435072972324559,
+          "NDVI": 0.03692887544844982,
+          "NDMI": 0.4561204274412601,
+          "PopDensity": 8.460668415850864e-05,
+          "WaterProx_JRC": 0.0051143840982473526,
+          "Elevation": 0.9009723683377784,
+          "SeasonalWater": 0.0304414572343856
+        },
+        "without": {
+          "Rain": 0.09382585608523933,
+          "WaterDist": 0.11489821463775358,
+          "LST": 0.11497974171709567,
+          "NDVI": 0.11366878134890837,
+          "NDMI": 0.09677536180359812,
+          "PopDensity": 0.11514619383457703,
+          "WaterProx_JRC": 0.11401804169080122,
+          "Elevation": 0.04956622661449063,
+          "SeasonalWater": 0.10837770250338323
+        }
+      },
+      {
+        "district": "Sikar",
+        "full": 0.15722087394299994,
+        "case_rate_per_1000_collected_plus_rdt": 0.00948532620036803,
+        "cases_per_1000_people": 0.0012406947890818859,
+        "means_common_mask": {
+          "Rain": 0.6897863813452875,
+          "WaterDist": 0.0,
+          "LST": 0.5047867528852179,
+          "NDVI": 0.2534551069916724,
+          "NDMI": 0.4785427372853963,
+          "PopDensity": 0.0014860674572565887,
+          "WaterProx_JRC": 0.0,
+          "Elevation": 0.5346637305222134,
+          "SeasonalWater": 0.00737696020140546
+        },
+        "without": {
+          "Rain": 0.107004425381063,
+          "WaterDist": 0.15722087394299994,
+          "LST": 0.12047239833295607,
+          "NDVI": 0.14700663313123555,
+          "NDMI": 0.13793560163039847,
+          "PopDensity": 0.15703080591521681,
+          "WaterProx_JRC": 0.15722087394299994,
+          "Elevation": 0.11829735436098279,
+          "SeasonalWater": 0.15557802490614694
+        }
+      },
+      {
+        "district": "Alwar",
+        "full": 0.2020253753022689,
+        "case_rate_per_1000_collected_plus_rdt": 0.08970946947528505,
+        "cases_per_1000_people": 0.008976276982261167,
+        "means_common_mask": {
+          "Rain": 0.6871953729755392,
+          "WaterDist": 0.0,
+          "LST": 0.8434068767925346,
+          "NDVI": 0.31617653081587377,
+          "NDMI": 0.5016527707119424,
+          "PopDensity": 0.002029457531728408,
+          "WaterProx_JRC": 0.01245610604083735,
+          "Elevation": 0.68022255976145,
+          "SeasonalWater": 0.02283460208058396
+        },
+        "without": {
+          "Rain": 0.15199755214964966,
+          "WaterDist": 0.2020253753022689,
+          "LST": 0.1406253546717724,
+          "NDVI": 0.18928346111038918,
+          "NDMI": 0.18180876864257764,
+          "PopDensity": 0.20176580768396085,
+          "WaterProx_JRC": 0.19925140048697443,
+          "Elevation": 0.15250517295163535,
+          "SeasonalWater": 0.19694010941892287
+        }
+      },
+      {
+        "district": "Jaipur",
+        "full": 0.1919916640295418,
+        "case_rate_per_1000_collected_plus_rdt": 0.033170104827008426,
+        "cases_per_1000_people": 0.004018831094270295,
+        "means_common_mask": {
+          "Rain": 0.6660349163366667,
+          "WaterDist": 0.014870920058567973,
+          "LST": 0.5915522321586414,
+          "NDVI": 0.26738987188981855,
+          "NDMI": 0.48160534203766064,
+          "PopDensity": 0.002826175137739753,
+          "WaterProx_JRC": 0.007983902998705593,
+          "Elevation": 0.5838565726894573,
+          "SeasonalWater": 0.106459723092025
+        },
+        "without": {
+          "Rain": 0.14350432212023245,
+          "WaterDist": 0.19008967335405094,
+          "LST": 0.1489266615283927,
+          "NDVI": 0.1812158521923821,
+          "NDMI": 0.17258296874542406,
+          "PopDensity": 0.19163019622942487,
+          "WaterProx_JRC": 0.19021364883173006,
+          "Elevation": 0.1494869055377493,
+          "SeasonalWater": 0.16828308369694783
+        }
+      },
+      {
+        "district": "Jodhpur",
+        "full": 0.12881348552081706,
+        "case_rate_per_1000_collected_plus_rdt": 0.20796809341849012,
+        "cases_per_1000_people": 0.02177895379605129,
+        "means_common_mask": {
+          "Rain": 0.5270300267344493,
+          "WaterDist": 1.338522742718561e-05,
+          "LST": 0.053902145677594084,
+          "NDVI": 0.12063197590787825,
+          "NDMI": 0.467354666710433,
+          "PopDensity": 0.0007848788197445615,
+          "WaterProx_JRC": 0.010451709912286174,
+          "Elevation": 0.7802810514339408,
+          "SeasonalWater": 0.016127558860404383
+        },
+        "without": {
+          "Rain": 0.09044569957454915,
+          "WaterDist": 0.12881177355022913,
+          "LST": 0.12488940931548821,
+          "NDVI": 0.12395201689172956,
+          "NDMI": 0.10997909245238661,
+          "PopDensity": 0.12871309951977172,
+          "WaterProx_JRC": 0.12648588972335092,
+          "Elevation": 0.07200902497642617,
+          "SeasonalWater": 0.125221878162605
+        }
+      },
+      {
+        "district": "Bharatpur",
+        "full": 0.20656102078677557,
+        "case_rate_per_1000_collected_plus_rdt": 0.01259152464476161,
+        "cases_per_1000_people": 0.0006244146113019045,
+        "means_common_mask": {
+          "Rain": 0.7119232141937102,
+          "WaterDist": 0.0,
+          "LST": 0.7457480802996573,
+          "NDVI": 0.21987939622471522,
+          "NDMI": 0.4915429557796272,
+          "PopDensity": 0.0022259047514630185,
+          "WaterProx_JRC": 0.01028986983443376,
+          "Elevation": 0.8539920038739798,
+          "SeasonalWater": 0.031546316344935474
+        },
+        "without": {
+          "Rain": 0.15473301079347346,
+          "WaterDist": 0.20656102078677557,
+          "LST": 0.15227056054096053,
+          "NDVI": 0.19769988111891956,
+          "NDMI": 0.18675183966885658,
+          "PopDensity": 0.20627632756906344,
+          "WaterProx_JRC": 0.20426946677464716,
+          "Elevation": 0.14439040290474986,
+          "SeasonalWater": 0.19953565613675844
+        }
+      },
+      {
+        "district": "Nagaur",
+        "full": 0.14437734106401512,
+        "case_rate_per_1000_collected_plus_rdt": 0.0649566820126828,
+        "cases_per_1000_people": 0.007862407862407862,
+        "means_common_mask": {
+          "Rain": 0.6124044375821117,
+          "WaterDist": 0.012647079317994053,
+          "LST": 0.1674021294981693,
+          "NDVI": 0.1463431398439022,
+          "NDMI": 0.4561016946109208,
+          "PopDensity": 0.0008184559389027194,
+          "WaterProx_JRC": 0.029827513534851365,
+          "Elevation": 0.651671706651566,
+          "SeasonalWater": 0.03377802732033574
+        },
+        "without": {
+          "Rain": 0.09979429800803738,
+          "WaterDist": 0.1427597796192437,
+          "LST": 0.13219046603654838,
+          "NDVI": 0.13847971252830585,
+          "NDMI": 0.125996442771195,
+          "PopDensity": 0.14427266054942947,
+          "WaterProx_JRC": 0.1377347537998037,
+          "Elevation": 0.09693564081978111,
+          "SeasonalWater": 0.13685497437977634
+        }
+      },
+      {
+        "district": "Dausa",
+        "full": 0.1826604357327301,
+        "case_rate_per_1000_collected_plus_rdt": 0.08299160320249951,
+        "cases_per_1000_people": 0.007176023638666104,
+        "means_common_mask": {
+          "Rain": 0.6914569852999088,
+          "WaterDist": 0.0,
+          "LST": 0.5672366067932526,
+          "NDVI": 0.26008378417002864,
+          "NDMI": 0.487122213059319,
+          "PopDensity": 0.00242249686664362,
+          "WaterProx_JRC": 0.00523847334404202,
+          "Elevation": 0.7160183873771068,
+          "SeasonalWater": 0.03283590739106416
+        },
+        "without": {
+          "Rain": 0.13232236720289675,
+          "WaterDist": 0.1826604357327301,
+          "LST": 0.14136561075818133,
+          "NDVI": 0.17217905923067794,
+          "NDMI": 0.16302941054643955,
+          "PopDensity": 0.18235059838348638,
+          "WaterProx_JRC": 0.18149382771901196,
+          "Elevation": 0.13053429713167675,
+          "SeasonalWater": 0.17534787915674013
+        }
+      },
+      {
+        "district": "Karauli",
+        "full": 0.22508256525748463,
+        "case_rate_per_1000_collected_plus_rdt": 0.005584720205517703,
+        "cases_per_1000_people": 0.0005482456140350877,
+        "means_common_mask": {
+          "Rain": 0.7047524415705536,
+          "WaterDist": 0.0053898425738365665,
+          "LST": 0.6523937611666338,
+          "NDVI": 0.2491351961624905,
+          "NDMI": 0.4814286414721836,
+          "PopDensity": 0.0013690865915213285,
+          "WaterProx_JRC": 0.08498477970829708,
+          "Elevation": 0.7451985634770396,
+          "SeasonalWater": 0.1023779350656691
+        },
+        "without": {
+          "Rain": 0.17377658751114833,
+          "WaterDist": 0.22439320439229093,
+          "LST": 0.17758829944455368,
+          "NDVI": 0.21504241685213626,
+          "NDMI": 0.20568099100615564,
+          "PopDensity": 0.22490745908242904,
+          "WaterProx_JRC": 0.20615645481644687,
+          "Elevation": 0.17083210983635613,
+          "SeasonalWater": 0.20228299911836012
+        }
+      },
+      {
+        "district": "Dhaulpur",
+        "full": 0.26747610709477115,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.7185845040269766,
+          "WaterDist": 0.00894550087090241,
+          "LST": 0.7181494119033769,
+          "NDVI": 0.22930746023088944,
+          "NDMI": 0.4848239283496087,
+          "PopDensity": 0.001918264397697499,
+          "WaterProx_JRC": 0.14377924813909448,
+          "Elevation": 0.8542516374624468,
+          "SeasonalWater": 0.1728951491223663
+        },
+        "without": {
+          "Rain": 0.21516315520160725,
+          "WaterDist": 0.2663319775333827,
+          "LST": 0.21519482990820532,
+          "NDVI": 0.2582350164474663,
+          "NDMI": 0.24793770278228192,
+          "PopDensity": 0.2672307610783056,
+          "WaterProx_JRC": 0.2354564685341948,
+          "Elevation": 0.20528658788750503,
+          "SeasonalWater": 0.22897235738522018
+        }
+      },
+      {
+        "district": "Barmer",
+        "full": 0.12432324572576808,
+        "case_rate_per_1000_collected_plus_rdt": 2.576818229057023,
+        "cases_per_1000_people": 0.2672008842221608,
+        "means_common_mask": {
+          "Rain": 0.44031590443102053,
+          "WaterDist": 0.0011932135342156624,
+          "LST": 0.009063015175246499,
+          "NDVI": 0.0789308950804419,
+          "NDMI": 0.4628593625423968,
+          "PopDensity": 0.0004529379480173731,
+          "WaterProx_JRC": 0.005669465402129499,
+          "Elevation": 0.9122739563099663,
+          "SeasonalWater": 0.008476139457719146
+        },
+        "without": {
+          "Rain": 0.0922682478831898,
+          "WaterDist": 0.12417063371474191,
+          "LST": 0.12366345822101014,
+          "NDVI": 0.12114233065402627,
+          "NDMI": 0.10567001341530949,
+          "PopDensity": 0.12426531496221666,
+          "WaterProx_JRC": 0.12306065578071385,
+          "Elevation": 0.05790970170640253,
+          "SeasonalWater": 0.12243560946853403
+        }
+      },
+      {
+        "district": "Sawai Madhopur",
+        "full": 0.2733713420945775,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.7259444082743051,
+          "WaterDist": 0.017769863308775852,
+          "LST": 0.7039401081301587,
+          "NDVI": 0.2644291046111339,
+          "NDMI": 0.48986799651451035,
+          "PopDensity": 0.0011745215263636022,
+          "WaterProx_JRC": 0.07937558101906066,
+          "Elevation": 0.7655632311860735,
+          "SeasonalWater": 0.2830922504771609
+        },
+        "without": {
+          "Rain": 0.22052258917220807,
+          "WaterDist": 0.27109857657738506,
+          "LST": 0.22212450222270191,
+          "NDVI": 0.26271484917874877,
+          "NDMI": 0.2536296618350427,
+          "PopDensity": 0.2732211207913556,
+          "WaterProx_JRC": 0.25569440020163264,
+          "Elevation": 0.2176383388642313,
+          "SeasonalWater": 0.21032669791331374
+        }
+      },
+      {
+        "district": "Tonk",
+        "full": 0.2702810478477256,
+        "case_rate_per_1000_collected_plus_rdt": 0.004366030536017569,
+        "cases_per_1000_people": 0.0005827505827505828,
+        "means_common_mask": {
+          "Rain": 0.6964323150455117,
+          "WaterDist": 0.05797170829025763,
+          "LST": 0.5437880683538721,
+          "NDVI": 0.21294023157470818,
+          "NDMI": 0.4636796678810156,
+          "PopDensity": 0.0009051722047589387,
+          "WaterProx_JRC": 0.0805500211785692,
+          "Elevation": 0.7083402051792278,
+          "SeasonalWater": 0.3398707333603819
+        },
+        "without": {
+          "Rain": 0.21958077531241235,
+          "WaterDist": 0.26286646635740163,
+          "LST": 0.23069327647156374,
+          "NDVI": 0.2616995565152649,
+          "NDMI": 0.25159475723212066,
+          "PopDensity": 0.27016527632273696,
+          "WaterProx_JRC": 0.2523425581312582,
+          "Elevation": 0.21871388091067784,
+          "SeasonalWater": 0.19459183552836856
+        }
+      },
+      {
+        "district": "Pali",
+        "full": 0.17380587048735005,
+        "case_rate_per_1000_collected_plus_rdt": 0.16748797808512855,
+        "cases_per_1000_people": 0.019321597252039503,
+        "means_common_mask": {
+          "Rain": 0.7574570986809819,
+          "WaterDist": 0.006066166142342308,
+          "LST": 0.19429229484060995,
+          "NDVI": 0.2092857451026345,
+          "NDMI": 0.4518154351184667,
+          "PopDensity": 0.0007037300399531465,
+          "WaterProx_JRC": 0.03994689108234778,
+          "Elevation": 0.7234743088194463,
+          "SeasonalWater": 0.06935413124498264
+        },
+        "without": {
+          "Rain": 0.11866299370337458,
+          "WaterDist": 0.17303000783774447,
+          "LST": 0.15966139142295366,
+          "NDVI": 0.16537165495971387,
+          "NDMI": 0.15559770845207585,
+          "PopDensity": 0.17371586341524003,
+          "WaterProx_JRC": 0.1649096978433112,
+          "Elevation": 0.12113694080529436,
+          "SeasonalWater": 0.15836070545909242
+        }
+      },
+      {
+        "district": "Bhilwara",
+        "full": 0.25539351717007674,
+        "case_rate_per_1000_collected_plus_rdt": 0.08990882758888824,
+        "cases_per_1000_people": 0.012487343908201148,
+        "means_common_mask": {
+          "Rain": 0.8828517354474072,
+          "WaterDist": 0.011693790831403504,
+          "LST": 0.508886740482141,
+          "NDVI": 0.27657655557383226,
+          "NDMI": 0.45499745603227887,
+          "PopDensity": 0.0010442167171087215,
+          "WaterProx_JRC": 0.09567511131541824,
+          "Elevation": 0.5275642825510124,
+          "SeasonalWater": 0.2840134945198351
+        },
+        "without": {
+          "Rain": 0.1911219108295055,
+          "WaterDist": 0.2538978813227402,
+          "LST": 0.21834656246297687,
+          "NDVI": 0.2442474819804513,
+          "NDMI": 0.2370571196919759,
+          "PopDensity": 0.25525996185195854,
+          "WaterProx_JRC": 0.2340866698801331,
+          "Elevation": 0.21698683740036304,
+          "SeasonalWater": 0.19214371194050947
+        }
+      },
+      {
+        "district": "Jalor",
+        "full": 0.16217830101202688,
+        "case_rate_per_1000_collected_plus_rdt": 0.044526146389247574,
+        "cases_per_1000_people": 0.005823627287853577,
+        "means_common_mask": {
+          "Rain": 0.7238511505961165,
+          "WaterDist": 0.0017044747619981524,
+          "LST": 0.10005105651551248,
+          "NDVI": 0.19068701342536493,
+          "NDMI": 0.47277221847388706,
+          "PopDensity": 0.0008233356670357122,
+          "WaterProx_JRC": 0.00445733087462469,
+          "Elevation": 0.9290345039052131,
+          "SeasonalWater": 0.02923730069514387
+        },
+        "without": {
+          "Rain": 0.10948193724862959,
+          "WaterDist": 0.1619602986899673,
+          "LST": 0.15489458409769757,
+          "NDVI": 0.15449361437098466,
+          "NDMI": 0.14312558060752922,
+          "PopDensity": 0.162072996380213,
+          "WaterProx_JRC": 0.16118565342624797,
+          "Elevation": 0.09454458912772735,
+          "SeasonalWater": 0.15566715414721832
+        }
+      },
+      {
+        "district": "Bundi",
+        "full": 0.2663293512710984,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.765984669753573,
+          "WaterDist": 0.027746497336239573,
+          "LST": 0.6671223352123798,
+          "NDVI": 0.2728353228823258,
+          "NDMI": 0.4804475871601968,
+          "PopDensity": 0.000910227883389298,
+          "WaterProx_JRC": 0.12704812387528613,
+          "Elevation": 0.7252880969816394,
+          "SeasonalWater": 0.21051672308928265
+        },
+        "without": {
+          "Rain": 0.2105656673130383,
+          "WaterDist": 0.26278057426179335,
+          "LST": 0.21776284526763717,
+          "NDVI": 0.2553340877589407,
+          "NDMI": 0.24696731350854248,
+          "PopDensity": 0.2662129331248129,
+          "WaterProx_JRC": 0.2380357340840722,
+          "Elevation": 0.21352837781083506,
+          "SeasonalWater": 0.21944727703911515
+        }
+      },
+      {
+        "district": "Kota",
+        "full": 0.27808930791510844,
+        "case_rate_per_1000_collected_plus_rdt": 0.024828527978647465,
+        "cases_per_1000_people": 0.0031720856463124504,
+        "means_common_mask": {
+          "Rain": 0.8036472557106171,
+          "WaterDist": 0.008306982117759902,
+          "LST": 0.4935434704401483,
+          "NDVI": 0.26031797816513974,
+          "NDMI": 0.47295328434269956,
+          "PopDensity": 0.0017432926020038895,
+          "WaterProx_JRC": 0.23317878149951599,
+          "Elevation": 0.7306063629758858,
+          "SeasonalWater": 0.21419175200279425
+        },
+        "without": {
+          "Rain": 0.2195837876993755,
+          "WaterDist": 0.27702684490224694,
+          "LST": 0.24215934326706565,
+          "NDVI": 0.2675984933950533,
+          "NDMI": 0.25902929055609764,
+          "PopDensity": 0.2778663407913121,
+          "WaterProx_JRC": 0.22616039327516624,
+          "Elevation": 0.22490116469046395,
+          "SeasonalWater": 0.23038880474408616
+        }
+      },
+      {
+        "district": "Sirohi",
+        "full": 0.21558272162005215,
+        "case_rate_per_1000_collected_plus_rdt": 0.09177890461877337,
+        "cases_per_1000_people": 0.009181331293037491,
+        "means_common_mask": {
+          "Rain": 0.9727505623103883,
+          "WaterDist": 0.010571366625372612,
+          "LST": 0.492326949824331,
+          "NDVI": 0.3263469869765511,
+          "NDMI": 0.47618618605932445,
+          "PopDensity": 0.0009702544982538293,
+          "WaterProx_JRC": 0.059332343452237854,
+          "Elevation": 0.646720479494985,
+          "SeasonalWater": 0.06651214516182617
+        },
+        "without": {
+          "Rain": 0.1447664806838559,
+          "WaterDist": 0.214230643828667,
+          "LST": 0.17974131967284085,
+          "NDVI": 0.20243093804489715,
+          "NDMI": 0.19639241832186138,
+          "PopDensity": 0.2154586260697255,
+          "WaterProx_JRC": 0.20236940873323878,
+          "Elevation": 0.16850147071281724,
+          "SeasonalWater": 0.20077046689251346
+        }
+      },
+      {
+        "district": "Baran",
+        "full": 0.2725007106784245,
+        "case_rate_per_1000_collected_plus_rdt": 0.004481150042346868,
+        "cases_per_1000_people": 0.0006613756613756613,
+        "means_common_mask": {
+          "Rain": 0.8544638558225756,
+          "WaterDist": 0.016075134420637557,
+          "LST": 0.42737817607452366,
+          "NDVI": 0.24167263984123047,
+          "NDMI": 0.4657851047537945,
+          "PopDensity": 0.0008208843002177202,
+          "WaterProx_JRC": 0.20296015943823034,
+          "Elevation": 0.6863476942929011,
+          "SeasonalWater": 0.2395407418200346
+        },
+        "without": {
+          "Rain": 0.210295741974541,
+          "WaterDist": 0.27044470098602497,
+          "LST": 0.2413875794601992,
+          "NDVI": 0.26276130329282293,
+          "NDMI": 0.2537295709568466,
+          "PopDensity": 0.27239571957642666,
+          "WaterProx_JRC": 0.22730148317153062,
+          "Elevation": 0.2225345985339013,
+          "SeasonalWater": 0.2191549874751028
+        }
+      },
+      {
+        "district": "Udaipur",
+        "full": 0.25653030410665845,
+        "case_rate_per_1000_collected_plus_rdt": 0.5099142827636064,
+        "cases_per_1000_people": 0.08018269474752601,
+        "means_common_mask": {
+          "Rain": 0.9997805465038521,
+          "WaterDist": 0.026379583211855157,
+          "LST": 0.7024727420451521,
+          "NDVI": 0.37650871422098986,
+          "NDMI": 0.47355025330882994,
+          "PopDensity": 0.001208882380139943,
+          "WaterProx_JRC": 0.1737987161733161,
+          "Elevation": 0.4190974433928307,
+          "SeasonalWater": 0.11497555271139408
+        },
+        "without": {
+          "Rain": 0.183746280321178,
+          "WaterDist": 0.25315635541386217,
+          "LST": 0.20539028848577137,
+          "NDVI": 0.24135700292355255,
+          "NDMI": 0.2374462288983126,
+          "PopDensity": 0.2563756880502385,
+          "WaterProx_JRC": 0.21782533001486096,
+          "Elevation": 0.22602001022766036,
+          "SeasonalWater": 0.23092524851783097
+        }
+      },
+      {
+        "district": "Jhalawar",
+        "full": 0.2879264097627622,
+        "case_rate_per_1000_collected_plus_rdt": 0.018187770543086828,
+        "cases_per_1000_people": 0.002294893861158921,
+        "means_common_mask": {
+          "Rain": 0.9569935607738688,
+          "WaterDist": 0.04432854210971496,
+          "LST": 0.35981711652756815,
+          "NDVI": 0.26865745935336005,
+          "NDMI": 0.48893137971324613,
+          "PopDensity": 0.001053731895627452,
+          "WaterProx_JRC": 0.21837905461749196,
+          "Elevation": 0.6211343042124073,
+          "SeasonalWater": 0.27784363082878905
+        },
+        "without": {
+          "Rain": 0.21825727853842453,
+          "WaterDist": 0.28225678922692965,
+          "LST": 0.2617317236795552,
+          "NDVI": 0.2770995141508218,
+          "NDMI": 0.2682224751603184,
+          "PopDensity": 0.28779163745331143,
+          "WaterProx_JRC": 0.2392933942994467,
+          "Elevation": 0.24270783241609892,
+          "SeasonalWater": 0.22605063317719087
+        }
+      },
+      {
+        "district": "Dungarpur",
+        "full": 0.31381242575820095,
+        "case_rate_per_1000_collected_plus_rdt": 0.04918137599653763,
+        "cases_per_1000_people": 0.005518763796909493,
+        "means_common_mask": {
+          "Rain": 1.0,
+          "WaterDist": 0.009936232754965746,
+          "LST": 0.35746871686938547,
+          "NDVI": 0.26986053521645204,
+          "NDMI": 0.45965238763836713,
+          "PopDensity": 0.0017628791697691664,
+          "WaterProx_JRC": 0.34693194394841953,
+          "Elevation": 0.8046415475506971,
+          "SeasonalWater": 0.21667430347949307
+        },
+        "without": {
+          "Rain": 0.24101242575820095,
+          "WaterDist": 0.3125415815888408,
+          "LST": 0.2877887031701097,
+          "NDVI": 0.30293704618897793,
+          "NDMI": 0.29528843453637477,
+          "PopDensity": 0.31358695351238747,
+          "WaterProx_JRC": 0.2365506818408879,
+          "Elevation": 0.2552345210965102,
+          "SeasonalWater": 0.26555905837331784
+        }
+      },
+      {
+        "district": "Banswara",
+        "full": 0.31222399690902275,
+        "case_rate_per_1000_collected_plus_rdt": 0.08745612934381286,
+        "cases_per_1000_people": 0.009708737864077669,
+        "means_common_mask": {
+          "Rain": 1.0,
+          "WaterDist": 0.026207443811971338,
+          "LST": 0.2947902729867371,
+          "NDVI": 0.30565568022926076,
+          "NDMI": 0.48899740446573015,
+          "PopDensity": 0.001994166679740197,
+          "WaterProx_JRC": 0.31565294387704085,
+          "Elevation": 0.7809691000071937,
+          "SeasonalWater": 0.24778311027637878
+        },
+        "without": {
+          "Rain": 0.23942399690902275,
+          "WaterDist": 0.30887206484547164,
+          "LST": 0.2907632650355883,
+          "NDVI": 0.29990607299578353,
+          "NDMI": 0.2925174015090538,
+          "PopDensity": 0.311968942990684,
+          "WaterProx_JRC": 0.24192808630760576,
+          "Elevation": 0.25536944642849907,
+          "SeasonalWater": 0.2570426982504732
+        }
+      },
+      {
+        "district": "Ajmer",
+        "full": 0.21577676891078884,
+        "case_rate_per_1000_collected_plus_rdt": 0.03594222543990717,
+        "cases_per_1000_people": 0.004430379746835443,
+        "means_common_mask": {
+          "Rain": 0.7892299344874273,
+          "WaterDist": 0.01505461900436471,
+          "LST": 0.502271947800159,
+          "NDVI": 0.2585551330770212,
+          "NDMI": 0.45632198782291944,
+          "PopDensity": 0.0013733512814549315,
+          "WaterProx_JRC": 0.02379863645144407,
+          "Elevation": 0.5470007741340862,
+          "SeasonalWater": 0.2053126799000023
+        },
+        "without": {
+          "Rain": 0.15832082968010414,
+          "WaterDist": 0.2138512831401306,
+          "LST": 0.17921137111093727,
+          "NDVI": 0.20535699704778487,
+          "NDMI": 0.1973869928015252,
+          "PopDensity": 0.21560111728189074,
+          "WaterProx_JRC": 0.21047681257305226,
+          "Elevation": 0.17595511255382737,
+          "SeasonalWater": 0.17005363509705834
+        }
+      },
+      {
+        "district": "Rajsamand",
+        "full": 0.2234108158925445,
+        "case_rate_per_1000_collected_plus_rdt": 0.14326736805386853,
+        "cases_per_1000_people": 0.016405135520684736,
+        "means_common_mask": {
+          "Rain": 0.9540021360646291,
+          "WaterDist": 0.015482460535437292,
+          "LST": 0.8105529999179988,
+          "NDVI": 0.33852396630572756,
+          "NDMI": 0.46647681183164136,
+          "PopDensity": 0.0011383047465539173,
+          "WaterProx_JRC": 0.11202005061721859,
+          "Elevation": 0.2554773478907296,
+          "SeasonalWater": 0.07560960285409446
+        },
+        "without": {
+          "Rain": 0.1539594603870395,
+          "WaterDist": 0.22143060919006208,
+          "LST": 0.16440255749851418,
+          "NDVI": 0.20976830005042368,
+          "NDMI": 0.20461180037572935,
+          "PopDensity": 0.22326522671546026,
+          "WaterProx_JRC": 0.19846395062008992,
+          "Elevation": 0.20481206496609938,
+          "SeasonalWater": 0.20657255733693766
+        }
+      },
+      {
+        "district": "Chittaurgarh",
+        "full": 0.26767318791182915,
+        "case_rate_per_1000_collected_plus_rdt": 0.08337944469289835,
+        "cases_per_1000_people": 0.011937059142702116,
+        "means_common_mask": {
+          "Rain": 0.9912918107524489,
+          "WaterDist": 0.03134796532442908,
+          "LST": 0.5757400176728213,
+          "NDVI": 0.32367105744086055,
+          "NDMI": 0.4643570929326031,
+          "PopDensity": 0.0009708726374837629,
+          "WaterProx_JRC": 0.169005243947236,
+          "Elevation": 0.5086936664091799,
+          "SeasonalWater": 0.19322761663876278
+        },
+        "without": {
+          "Rain": 0.19550714408905087,
+          "WaterDist": 0.26366378314683464,
+          "LST": 0.22575931462524776,
+          "NDVI": 0.2546292442969625,
+          "NDMI": 0.24895959706664525,
+          "PopDensity": 0.267549013301495,
+          "WaterProx_JRC": 0.23003572008477968,
+          "Elevation": 0.23064028899724084,
+          "SeasonalWater": 0.22464139768637667
+        }
+      },
+      {
+        "district": "Ganganagar",
+        "full": 0.16856264723377154,
+        "case_rate_per_1000_collected_plus_rdt": 0.24021817462448247,
+        "cases_per_1000_people": 0.02312925170068027,
+        "means_common_mask": {
+          "Rain": 0.31066825861532776,
+          "WaterDist": 0.00013535827094854114,
+          "LST": 0.5402747834746219,
+          "NDVI": 0.19610667548705474,
+          "NDMI": 0.4950488583153991,
+          "PopDensity": 0.0007396340080869654,
+          "WaterProx_JRC": 0.024583419086230164,
+          "Elevation": 0.9020666421905373,
+          "SeasonalWater": 0.03369256965837934
+        },
+        "without": {
+          "Rain": 0.14594599800657568,
+          "WaterDist": 0.16854533491091722,
+          "LST": 0.12923064299681908,
+          "NDVI": 0.16065954821164324,
+          "NDMI": 0.14861217824366096,
+          "PopDensity": 0.16846804804413723,
+          "WaterProx_JRC": 0.1630879198032681,
+          "Elevation": 0.10289219568230042,
+          "SeasonalWater": 0.16105931197085047
+        }
+      },
+      {
+        "district": "Hanumangarh",
+        "full": 0.17078473735964117,
+        "case_rate_per_1000_collected_plus_rdt": 0.01825163899718195,
+        "cases_per_1000_people": 0.00234192037470726,
+        "means_common_mask": {
+          "Rain": 0.4807335335147317,
+          "WaterDist": 0.0021986751275190125,
+          "LST": 0.4298447712535915,
+          "NDVI": 0.18159561396403942,
+          "NDMI": 0.49332318203555947,
+          "PopDensity": 0.0007801976631062887,
+          "WaterProx_JRC": 0.023131243968879018,
+          "Elevation": 0.8666702623538197,
+          "SeasonalWater": 0.03892900014627304
+        },
+        "without": {
+          "Rain": 0.1357873361197687,
+          "WaterDist": 0.1705035268108315,
+          "LST": 0.1394920380123797,
+          "NDVI": 0.16346643411689038,
+          "NDMI": 0.15090381312360812,
+          "PopDensity": 0.17068495007852988,
+          "WaterProx_JRC": 0.16563340932777182,
+          "Elevation": 0.10769114226028309,
+          "SeasonalWater": 0.16211524902706617
+        }
+      },
+      {
+        "district": "Bikaner",
+        "full": 0.12376619510989154,
+        "case_rate_per_1000_collected_plus_rdt": 0.531060214058117,
+        "cases_per_1000_people": 0.05109728136259417,
+        "means_common_mask": {
+          "Rain": 0.447509740685289,
+          "WaterDist": 0.0,
+          "LST": 0.03206566716362224,
+          "NDVI": 0.07294867530606108,
+          "NDMI": 0.46345604118376543,
+          "PopDensity": 0.00038882066911159795,
+          "WaterProx_JRC": 0.010139977683245432,
+          "Elevation": 0.8414316437006066,
+          "SeasonalWater": 0.016487959088049012
+        },
+        "without": {
+          "Rain": 0.0911874859880025,
+          "WaterDist": 0.12376619510989154,
+          "LST": 0.12143181454037984,
+          "NDVI": 0.12082636349505728,
+          "NDMI": 0.10508891665018578,
+          "PopDensity": 0.12371646494631217,
+          "WaterProx_JRC": 0.12150802207983277,
+          "Elevation": 0.06250997144848737,
+          "SeasonalWater": 0.12009432662098302
+        }
+      },
+      {
+        "district": "Pratapgarh",
+        "full": 0.23053638970843063,
+        "case_rate_per_1000_collected_plus_rdt": 0.6050416257003066,
+        "cases_per_1000_people": 0.09411764705882353,
+        "means_common_mask": {
+          "Rain": 1.0,
+          "WaterDist": 0.006410589111474012,
+          "LST": 0.3082490913649579,
+          "NDVI": 0.3096801598088198,
+          "NDMI": 0.4745178029444698,
+          "PopDensity": 0.0009513868180279145,
+          "WaterProx_JRC": 0.13642486201573353,
+          "Elevation": 0.5620674652932931,
+          "SeasonalWater": 0.14122475524232242
+        },
+        "without": {
+          "Rain": 0.15773638970843062,
+          "WaterDist": 0.2297164753610731,
+          "LST": 0.2080958558570617,
+          "NDVI": 0.2180562792681352,
+          "NDMI": 0.2114133222497685,
+          "PopDensity": 0.23041470733440486,
+          "WaterProx_JRC": 0.20015457293752675,
+          "Elevation": 0.1896178782350789,
+          "SeasonalWater": 0.1990856367159654
+        }
+      }
+    ]
+  },
+  "Uttarakhand": {
+    "run": "runs/Uttarakhand-2023-20261106T182920964377Z",
+    "formula_max_absolute_error": 2.9801811574081682e-08,
+    "weights": {
+      "Rain": 0.0491,
+      "WaterDist": 0.0905,
+      "LST": 0.0491,
+      "NDVI": 0.1524,
+      "NDMI": 0.1524,
+      "PopDensity": 0.0905,
+      "WaterProx_JRC": 0.0546,
+      "Elevation": 0.2709,
+      "SeasonalWater": 0.0905
+    },
+    "consistency_ratio": 0.005967976874289868,
+    "baseline_vs_test_rate": {
+      "n": 13,
+      "rho": 0.5972750829980367,
+      "p": 0.03112783210745769
+    },
+    "layers": {
+      "Rain": {
+        "mean": 0.7574424002379155,
+        "zero_percent": 0.0,
+        "one_percent": 10.132002629937455,
+        "district_mean_range": [
+          0.5758903943187395,
+          0.9899918480369877
+        ],
+        "weighted_district_sd": 0.0057755761155639926,
+        "layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.7784708946940704,
+          "p": 0.0017198655284374348
+        },
+        "without_layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.5637203030543269,
+          "p": 0.04480881739226197
+        }
+      },
+      "WaterDist": {
+        "mean": 0.4436193856989155,
+        "zero_percent": 40.195896623227746,
+        "one_percent": 28.93774128833218,
+        "district_mean_range": [
+          0.02623734208475582,
+          0.7490625431117927
+        ],
+        "weighted_district_sd": 0.023972744721718193,
+        "layer_vs_test_rate": {
+          "n": 13,
+          "rho": -0.5771422150318107,
+          "p": 0.03890096733289014
+        },
+        "without_layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.6442517749192307,
+          "p": 0.017467184367324605
+        }
+      },
+      "LST": {
+        "mean": 0.5393568714894001,
+        "zero_percent": 36.77866378947014,
+        "one_percent": 40.85000927221539,
+        "district_mean_range": [
+          0.13765464298950414,
+          0.9998849693752782
+        ],
+        "weighted_district_sd": 0.015781258097774618,
+        "layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.44963405124571304,
+          "p": 0.12318690708855541
+        },
+        "without_layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.5972750829980367,
+          "p": 0.03112783210745769
+        }
+      },
+      "NDVI": {
+        "mean": 0.498413086465669,
+        "zero_percent": 24.54608291046412,
+        "one_percent": 1.6791139133806496,
+        "district_mean_range": [
+          0.28480248556449045,
+          0.7344780602652268
+        ],
+        "weighted_district_sd": 0.023527609925130824,
+        "layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.4966107431669069,
+          "p": 0.08429121190363652
+        },
+        "without_layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.5838531710205529,
+          "p": 0.03616903956906681
+        }
+      },
+      "NDMI": {
+        "mean": 0.6159011492435048,
+        "zero_percent": 0.0,
+        "one_percent": 0.0,
+        "district_mean_range": [
+          0.5587429157440063,
+          0.6666023365980512
+        ],
+        "weighted_district_sd": 0.005740348803860803,
+        "layer_vs_test_rate": {
+          "n": 13,
+          "rho": -0.4295011832794871,
+          "p": 0.1430085352621056
+        },
+        "without_layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.5972750829980367,
+          "p": 0.03112783210745769
+        }
+      },
+      "PopDensity": {
+        "mean": 0.0008588022400999106,
+        "zero_percent": 0.0,
+        "one_percent": 0.0,
+        "district_mean_range": [
+          0.00020488492721110955,
+          0.00398469478810213
+        ],
+        "weighted_district_sd": 0.00010833689747374918,
+        "layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.5570093470655848,
+          "p": 0.047993169808718456
+        },
+        "without_layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.5972750829980367,
+          "p": 0.03112783210745769
+        }
+      },
+      "WaterProx_JRC": {
+        "mean": 0.19164421638467172,
+        "zero_percent": 60.8206753544515,
+        "one_percent": 2.6451101707773486,
+        "district_mean_range": [
+          0.011539135959593445,
+          0.3356585167064747
+        ],
+        "weighted_district_sd": 0.005493618599881358,
+        "layer_vs_test_rate": {
+          "n": 13,
+          "rho": -0.3758135353695512,
+          "p": 0.20569014431848096
+        },
+        "without_layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.6375408189304886,
+          "p": 0.01907400277765554
+        }
+      },
+      "Elevation": {
+        "mean": 0.4255132423684649,
+        "zero_percent": 31.370433433922823,
+        "one_percent": 14.559064012003303,
+        "district_mean_range": [
+          0.10406612388739131,
+          1.0
+        ],
+        "weighted_district_sd": 0.08140547949044888,
+        "layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.6375408189304886,
+          "p": 0.01907400277765554
+        },
+        "without_layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.22146154762848555,
+          "p": 0.46714017272923725
+        }
+      },
+      "SeasonalWater": {
+        "mean": 0.06750930438048541,
+        "zero_percent": 82.13328388151795,
+        "one_percent": 0.37257447274811606,
+        "district_mean_range": [
+          0.030907573344307323,
+          0.13368146465291508
+        ],
+        "weighted_district_sd": 0.0025629477645962148,
+        "layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.04026573593245192,
+          "p": 0.8960894861428885
+        },
+        "without_layer_vs_test_rate": {
+          "n": 13,
+          "rho": 0.5972750829980367,
+          "p": 0.03112783210745769
+        }
+      }
+    },
+    "districts": [
+      {
+        "district": "Uttar Kashi",
+        "full": 0.32137563672069647,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.8217560081700127,
+          "WaterDist": 0.7490625431117927,
+          "LST": 0.13765464298950414,
+          "NDVI": 0.3525920814011173,
+          "NDMI": 0.6666023365980512,
+          "PopDensity": 0.00022414419668789445,
+          "WaterProx_JRC": 0.2721265056972022,
+          "Elevation": 0.11937907001382496,
+          "SeasonalWater": 0.043480684712276764
+        },
+        "without": {
+          "Rain": 0.28102741671954884,
+          "WaterDist": 0.25358547656907926,
+          "LST": 0.3146167937499118,
+          "NDVI": 0.26764060351516616,
+          "NDMI": 0.21978544062315347,
+          "PopDensity": 0.32135535167089624,
+          "WaterProx_JRC": 0.30651752950962924,
+          "Elevation": 0.28903584665395127,
+          "SeasonalWater": 0.3174406347542354
+        }
+      },
+      {
+        "district": "Chamoli",
+        "full": 0.30148280419405044,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.5975159227451752,
+          "WaterDist": 0.7487824811703351,
+          "LST": 0.14219016185579414,
+          "NDVI": 0.28480248556449045,
+          "NDMI": 0.6575432055655545,
+          "PopDensity": 0.00020488492721110955,
+          "WaterProx_JRC": 0.3297583387695182,
+          "Elevation": 0.10406612388739131,
+          "SeasonalWater": 0.08364726212360328
+        },
+        "without": {
+          "Rain": 0.2721447723872623,
+          "WaterDist": 0.23371798964813512,
+          "LST": 0.29450126724693093,
+          "NDVI": 0.2580789053940221,
+          "NDMI": 0.20127321966585993,
+          "PopDensity": 0.3014642621081378,
+          "WaterProx_JRC": 0.28347799889723474,
+          "Elevation": 0.27329129123295615,
+          "SeasonalWater": 0.2939127269718643
+        }
+      },
+      {
+        "district": "Dehradun",
+        "full": 0.49950947016122527,
+        "case_rate_per_1000_collected_plus_rdt": 0.01784015223596575,
+        "cases_per_1000_people": 0.0017657445556209534,
+        "means_common_mask": {
+          "Rain": 0.9899918480369877,
+          "WaterDist": 0.28276532830063555,
+          "LST": 0.8412032160661205,
+          "NDVI": 0.6137706619757065,
+          "NDMI": 0.588363124380523,
+          "PopDensity": 0.002554027170107495,
+          "WaterProx_JRC": 0.10161782594626607,
+          "Elevation": 0.6976816018279374,
+          "SeasonalWater": 0.06652953117255972
+        },
+        "without": {
+          "Rain": 0.4509008704226092,
+          "WaterDist": 0.47391920795001774,
+          "LST": 0.45820639225237875,
+          "NDVI": 0.4059708212761276,
+          "NDMI": 0.40984293000563354,
+          "PopDensity": 0.4992783307023305,
+          "WaterProx_JRC": 0.4939611368645591,
+          "Elevation": 0.31050752422603706,
+          "SeasonalWater": 0.49348854759010863
+        }
+      },
+      {
+        "district": "Tehri Garhwal",
+        "full": 0.4221218646250763,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.8460163641610617,
+          "WaterDist": 0.4542782731383278,
+          "LST": 0.5664533549580265,
+          "NDVI": 0.5815258220569922,
+          "NDMI": 0.6144199382739834,
+          "PopDensity": 0.0006362734375561911,
+          "WaterProx_JRC": 0.19580854517078283,
+          "Elevation": 0.4109089709321653,
+          "SeasonalWater": 0.08100899762345326
+        },
+        "without": {
+          "Rain": 0.3805824611447681,
+          "WaterDist": 0.38100968090605764,
+          "LST": 0.39430900489663717,
+          "NDVI": 0.33349732934359066,
+          "NDMI": 0.3284842660321212,
+          "PopDensity": 0.42206428187897743,
+          "WaterProx_JRC": 0.41143071805875153,
+          "Elevation": 0.3108066243995527,
+          "SeasonalWater": 0.4147905503401538
+        }
+      },
+      {
+        "district": "Rudra Prayag",
+        "full": 0.35055236452216776,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.7205229782451382,
+          "WaterDist": 0.5916067848053363,
+          "LST": 0.2792836224625871,
+          "NDVI": 0.4724627952233905,
+          "NDMI": 0.6282351313346504,
+          "PopDensity": 0.00046258724598426793,
+          "WaterProx_JRC": 0.16577235488921238,
+          "Elevation": 0.2414894078433807,
+          "SeasonalWater": 0.06256980207299091
+        },
+        "without": {
+          "Rain": 0.31517468629033146,
+          "WaterDist": 0.2970119504972848,
+          "LST": 0.33683953865925476,
+          "NDVI": 0.27854903453012303,
+          "NDMI": 0.254809330506767,
+          "PopDensity": 0.3505105003764062,
+          "WaterProx_JRC": 0.3415011939452168,
+          "Elevation": 0.28513288393739594,
+          "SeasonalWater": 0.3448897974345621
+        }
+      },
+      {
+        "district": "Pithoragarh",
+        "full": 0.32675649571696214,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.5758903943187395,
+          "WaterDist": 0.721677140414291,
+          "LST": 0.28539293539448485,
+          "NDVI": 0.2950889740409417,
+          "NDMI": 0.6562434825114906,
+          "PopDensity": 0.00026917384368574913,
+          "WaterProx_JRC": 0.3356585167064747,
+          "Elevation": 0.1836110623673885,
+          "SeasonalWater": 0.06719430499012366
+        },
+        "without": {
+          "Rain": 0.29848027735591204,
+          "WaterDist": 0.2614447145094688,
+          "LST": 0.31274370258909295,
+          "NDVI": 0.2817849360731226,
+          "NDMI": 0.22674498898221096,
+          "PopDensity": 0.32673213548410857,
+          "WaterProx_JRC": 0.3084295407047886,
+          "Elevation": 0.2770162589216366,
+          "SeasonalWater": 0.32067541111535597
+        }
+      },
+      {
+        "district": "Bageshwar",
+        "full": 0.35960034266605845,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.7451589496377347,
+          "WaterDist": 0.4872490901250373,
+          "LST": 0.49212280193218394,
+          "NDVI": 0.4719615918369125,
+          "NDMI": 0.6097988179308831,
+          "PopDensity": 0.00042471979465678726,
+          "WaterProx_JRC": 0.042696092114964404,
+          "Elevation": 0.30904836206888037,
+          "SeasonalWater": 0.04201806081430209
+        },
+        "without": {
+          "Rain": 0.3230130382388457,
+          "WaterDist": 0.31550430000974256,
+          "LST": 0.33543711309118823,
+          "NDVI": 0.287673396070113,
+          "NDMI": 0.26666700281339184,
+          "PopDensity": 0.359561905524642,
+          "WaterProx_JRC": 0.3572691360365814,
+          "Elevation": 0.27587914138159875,
+          "SeasonalWater": 0.3557977081623641
+        }
+      },
+      {
+        "district": "Haridwar",
+        "full": 0.5504738087871239,
+        "case_rate_per_1000_collected_plus_rdt": 0.25604697608521243,
+        "cases_per_1000_people": 0.007784120394395433,
+        "means_common_mask": {
+          "Rain": 0.8919112454221053,
+          "WaterDist": 0.02623734208475582,
+          "LST": 0.9989032096860243,
+          "NDVI": 0.5387565334235712,
+          "NDMI": 0.5610582289160142,
+          "PopDensity": 0.00398469478810213,
+          "WaterProx_JRC": 0.15433957102397106,
+          "Elevation": 0.9966052430505457,
+          "SeasonalWater": 0.0981287735189674
+        },
+        "without": {
+          "Rain": 0.5066809666368985,
+          "WaterDist": 0.5480993293284535,
+          "LST": 0.5014276611915401,
+          "NDVI": 0.46836731309337165,
+          "NDMI": 0.46496853470032334,
+          "PopDensity": 0.5501131939088006,
+          "WaterProx_JRC": 0.5420468682092151,
+          "Elevation": 0.2804934484447311,
+          "SeasonalWater": 0.5415931547836573
+        }
+      },
+      {
+        "district": "Pauri Garhwal",
+        "full": 0.48495252844109077,
+        "case_rate_per_1000_collected_plus_rdt": 0.055970671368203065,
+        "cases_per_1000_people": 0.002911208151382824,
+        "means_common_mask": {
+          "Rain": 0.8640452042859625,
+          "WaterDist": 0.10379859216109011,
+          "LST": 0.8795442129026704,
+          "NDVI": 0.7334843996083831,
+          "NDMI": 0.5769775045573253,
+          "PopDensity": 0.000510565994951738,
+          "WaterProx_JRC": 0.08819597889597741,
+          "Elevation": 0.6596791680387728,
+          "SeasonalWater": 0.07365003292518563
+        },
+        "without": {
+          "Rain": 0.44252790891065,
+          "WaterDist": 0.4755587558505121,
+          "LST": 0.44176690758756965,
+          "NDVI": 0.3731695059407732,
+          "NDMI": 0.39702115674655436,
+          "PopDensity": 0.4849063222185476,
+          "WaterProx_JRC": 0.4801370279933704,
+          "Elevation": 0.30624544181938723,
+          "SeasonalWater": 0.4782872004613615
+        }
+      },
+      {
+        "district": "Almora",
+        "full": 0.42893180133303804,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.6993166911714055,
+          "WaterDist": 0.12825918877277448,
+          "LST": 0.8801926428413127,
+          "NDVI": 0.6925663467012584,
+          "NDMI": 0.5589148891221104,
+          "PopDensity": 0.0007410298946728755,
+          "WaterProx_JRC": 0.011539135959593445,
+          "Elevation": 0.5372848309083593,
+          "SeasonalWater": 0.030907573344307323
+        },
+        "without": {
+          "Rain": 0.39459535179652205,
+          "WaterDist": 0.41732434474910196,
+          "LST": 0.3857143425695296,
+          "NDVI": 0.32338469009576626,
+          "NDMI": 0.3437531722308284,
+          "PopDensity": 0.42886473812757014,
+          "WaterProx_JRC": 0.42830176450964424,
+          "Elevation": 0.2833813406399635,
+          "SeasonalWater": 0.42613466594537824
+        }
+      },
+      {
+        "district": "Nainital",
+        "full": 0.515028573723713,
+        "case_rate_per_1000_collected_plus_rdt": 0.05605773947165581,
+        "cases_per_1000_people": 0.004188481675392671,
+        "means_common_mask": {
+          "Rain": 0.8645703212291571,
+          "WaterDist": 0.14075699024080446,
+          "LST": 0.9038308203442366,
+          "NDVI": 0.7344780602652268,
+          "NDMI": 0.5781240075644208,
+          "PopDensity": 0.0010451252381612015,
+          "WaterProx_JRC": 0.04445202524546844,
+          "Elevation": 0.775423808482861,
+          "SeasonalWater": 0.03134851699408925
+        },
+        "without": {
+          "Rain": 0.4725781709513614,
+          "WaterDist": 0.5022900661069202,
+          "LST": 0.470650480444811,
+          "NDVI": 0.40309411733929246,
+          "NDMI": 0.4269224749708953,
+          "PopDensity": 0.5149339898896594,
+          "WaterProx_JRC": 0.5126014931453104,
+          "Elevation": 0.30496626400570603,
+          "SeasonalWater": 0.5121915329357479
+        }
+      },
+      {
+        "district": "Champawat",
+        "full": 0.48761706472754474,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.6604216097406556,
+          "WaterDist": 0.17940239561778826,
+          "LST": 0.9159807475257041,
+          "NDVI": 0.7206602303807215,
+          "NDMI": 0.5783802648779772,
+          "PopDensity": 0.000619478793165539,
+          "WaterProx_JRC": 0.15805350558367115,
+          "Elevation": 0.6594071963067091,
+          "SeasonalWater": 0.09598703856125451
+        },
+        "without": {
+          "Rain": 0.45519036368927857,
+          "WaterDist": 0.4713811479241349,
+          "LST": 0.44264241002403265,
+          "NDVI": 0.3777884456175228,
+          "NDMI": 0.399471912360141,
+          "PopDensity": 0.48756100189676327,
+          "WaterProx_JRC": 0.4789873433226763,
+          "Elevation": 0.30898365524805727,
+          "SeasonalWater": 0.47893023773775123
+        }
+      },
+      {
+        "district": "Udham Singh Nagar",
+        "full": 0.5621453593925618,
+        "case_rate_per_1000_collected_plus_rdt": 0.0,
+        "cases_per_1000_people": 0.0,
+        "means_common_mask": {
+          "Rain": 0.8299877631071544,
+          "WaterDist": 0.07235001395004416,
+          "LST": 0.9998849693752782,
+          "NDVI": 0.5885534014234053,
+          "NDMI": 0.5587429157440063,
+          "PopDensity": 0.0031416272098621465,
+          "WaterProx_JRC": 0.13956929332052262,
+          "Elevation": 1.0,
+          "SeasonalWater": 0.13368146465291508
+        },
+        "without": {
+          "Rain": 0.5213929602240005,
+          "WaterDist": 0.5555976831300828,
+          "LST": 0.5130510073962357,
+          "NDVI": 0.4724498210156349,
+          "NDMI": 0.4769929390331753,
+          "PopDensity": 0.5618610421300693,
+          "WaterProx_JRC": 0.5545248759772613,
+          "Elevation": 0.29124535939256185,
+          "SeasonalWater": 0.550047186841473
+        }
+      }
+    ]
+  }
+}

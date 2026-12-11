@@ -1,0 +1,56 @@
+{
+  "status": "completed",
+  "backend": "GDAL",
+  "state": "HimachalPradesh",
+  "year": 2023,
+  "disease": "malaria",
+  "python": "3.14.7",
+  "gdal": "3130300",
+  "district_rows": 12,
+  "unmatched_districts": [],
+  "grid": {
+    "width": 381,
+    "height": 311,
+    "geotransform": [
+      75.57526485297535,
+      0.008983152841195215,
+      0.0,
+      33.17478344253393,
+      0.0,
+      -0.008983152841195215
+    ]
+  },
+  "ahp_consistency_ratio": 0.008813029573223493,
+  "weights": {
+    "Rain": 0.0525,
+    "WaterDist": 0.0922,
+    "LST": 0.0525,
+    "NDVI": 0.1435,
+    "NDMI": 0.1435,
+    "PopDensity": 0.0525,
+    "WaterProx_JRC": 0.0577,
+    "Elevation": 0.373,
+    "SeasonalWater": 0.0327
+  },
+  "valid_cells": 63926,
+  "score_range": [
+    0.09088759805259657,
+    0.8760378600669938
+  ],
+  "inputs": {
+    "Rain": "states/Himachal Pradesh/HimachalPradesh_Rain_Fuzzy_2023_final.tif",
+    "WaterDist": "states/Himachal Pradesh/HimachalPradesh_WaterDist_Fuzzy_2023_final.tif",
+    "LST": "states/Himachal Pradesh/HimachalPradesh_LST_Fuzzy_2023_final.tif",
+    "NDVI": "states/Himachal Pradesh/HimachalPradesh_NDVI_Fuzzy_2023_final.tif",
+    "NDMI": "states/Himachal Pradesh/HimachalPradesh_NDMI_Fuzzy_2023_final.tif",
+    "PopDensity": "states/Himachal Pradesh/HimachalPradesh_PopDensity_Fuzzy_final.tif",
+    "WaterProx_JRC": "states/Himachal Pradesh/HimachalPradesh_WaterProx_JRC_Fuzzy_final.tif",
+    "Elevation": "states/Himachal Pradesh/HimachalPradesh_Elevation_Fuzzy_final.tif",
+    "SeasonalWater": "states/Himachal Pradesh/HimachalPradesh_SeasonalWater_Fuzzy_final.tif"
+  },
+  "resampling": "nearest neighbor onto the LST grid",
+  "warp_error_threshold": 0,
+  "source_overviews": "disabled; sample original raster values",
+  "zonal_method": "pixel centers; requires every input valid for suitability",
+  "limitation": "Same weighted formula; raster grid and zonal method may differ from historical QGIS outputs. Not independent scientific validation."
+}

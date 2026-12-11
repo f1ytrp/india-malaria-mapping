@@ -1,0 +1,15 @@
+source_id,source_district,source_pdf_page,boundary_unit_id,boundary_district,rule,evidence
+kerala_dhs_2024,TRIVANDRUM,3,160,Thiruvananthapuram,rename,Trivandrum is the earlier name; GEO-01 maps the NCVBDC label Thiruvananthapu to this same district
+kerala_dhs_2024,KOLLAM,4,153,Kollam,case_only,"same district name, case only"
+kerala_dhs_2024,PATHANAMTHITTA,5,150,Pathanamthitta,case_only,"same district name, case only"
+kerala_dhs_2024,IDUKKI,6,155,Idukki,case_only,"same district name, case only"
+kerala_dhs_2024,KOTTAYAM,7,157,Kottayam,case_only,"same district name, case only"
+kerala_dhs_2024,ALAPPUZHA,8,151,Alappuzha,case_only,"same district name, case only"
+kerala_dhs_2024,ERNAKULAM,9,152,Ernakulam,case_only,"same district name, case only"
+kerala_dhs_2024,THRISSUR,10,158,Thrissur,case_only,"same district name, case only"
+kerala_dhs_2024,PALAKKAD,11,159,Palakkad,case_only,"same district name, case only"
+kerala_dhs_2024,MALAPPURAM,12,161,Malappuram,case_only,"same district name, case only"
+kerala_dhs_2024,KOZHIKKODE,13,156,Kozhikode,rename,"same district name, case only"
+kerala_dhs_2024,WAYANAD,14,162,Wayanad,case_only,"same district name, case only"
+kerala_dhs_2024,KANNUR,15,149,Kannur,case_only,"same district name, case only"
+kerala_dhs_2024,KASARAGODE,16,154,Kasaragod,rename,spelling variant; NCVBDC and the polygon both use Kasaragod

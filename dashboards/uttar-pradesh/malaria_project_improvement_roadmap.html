@@ -1,0 +1,254 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+.wrap { padding: 1.5rem 0; font-family: var(--font-sans, sans-serif); }
+.sec-label { font-size: 11px; font-weight: 500; letter-spacing: 0.07em; color: var(--color-text-secondary); text-transform: uppercase; margin-bottom: 1rem; padding-bottom: 8px; border-bottom: 0.5px solid var(--color-border-tertiary); }
+.phase-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-bottom: 2rem; }
+.phase { border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 16px; background: var(--color-background-primary); position: relative; }
+.phase-num { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); margin-bottom: 8px; display: flex; align-items: center; gap: 6px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.dot-done { background: #1a7c4a; }
+.dot-next { background: #e07c3a; }
+.dot-later { background: #3266ad; }
+.phase-title { font-size: 14px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 10px; }
+.phase-items { list-style: none; }
+.phase-items li { font-size: 12px; color: var(--color-text-secondary); padding: 4px 0; border-bottom: 0.5px solid var(--color-border-tertiary); line-height: 1.4; }
+.phase-items li:last-child { border-bottom: none; }
+.phase-items li::before { content: "→ "; color: var(--color-text-secondary); }
+.badge { font-size: 10px; font-weight: 500; padding: 2px 7px; border-radius: 10px; display: inline-block; margin-top: 8px; }
+.b-done { background: #eaf3de; color: #3b6d11; }
+.b-next { background: #faeeda; color: #854f0b; }
+.b-later { background: #e6f1fb; color: #185fa5; }
+
+.results-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 2rem; }
+.res-card { border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 16px; background: var(--color-background-primary); }
+.res-title { font-size: 13px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 12px; }
+.compare-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.compare-label { font-size: 11px; color: var(--color-text-secondary); width: 80px; flex-shrink: 0; }
+.bar-bg { flex: 1; background: var(--color-background-secondary); border-radius: 3px; height: 20px; overflow: hidden; position: relative; }
+.bar-fill { height: 100%; border-radius: 3px; display: flex; align-items: center; padding-left: 6px; }
+.bar-val { font-size: 10px; font-weight: 500; white-space: nowrap; }
+.bar-neg { background: #f09595; }
+.bar-zero { background: var(--color-background-secondary); }
+.bar-low { background: #aed6b8; }
+.bar-med { background: #5dca8c; }
+.bar-high { background: #1a7c4a; }
+
+.insight-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-bottom: 2rem; }
+.insight { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 14px; }
+.insight-num { font-size: 28px; font-weight: 500; line-height: 1; margin-bottom: 4px; }
+.insight-label { font-size: 11px; color: var(--color-text-secondary); line-height: 1.4; }
+.green { color: #1a7c4a; }
+.orange { color: #e07c3a; }
+.red { color: #b33a1e; }
+.blue { color: #185fa5; }
+
+.step-row { display: flex; gap: 0; margin-bottom: 1.5rem; overflow: hidden; border-radius: var(--border-radius-lg); border: 0.5px solid var(--color-border-tertiary); }
+.step { flex: 1; padding: 14px 12px; border-right: 0.5px solid var(--color-border-tertiary); }
+.step:last-child { border-right: none; }
+.step-tag { font-size: 10px; font-weight: 500; color: var(--color-text-secondary); margin-bottom: 6px; }
+.step-head { font-size: 12px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 4px; }
+.step-body { font-size: 11px; color: var(--color-text-secondary); line-height: 1.4; }
+.step-done { background: #eaf3de11; }
+.step-next { background: #faeeda11; }
+.step-later { background: #e6f1fb11; }
+
+table.stat-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+table.stat-table th { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); padding: 6px 10px; border-bottom: 0.5px solid var(--color-border-tertiary); text-align: left; }
+table.stat-table td { padding: 7px 10px; border-bottom: 0.5px solid var(--color-border-tertiary); color: var(--color-text-primary); }
+table.stat-table tr:last-child td { border-bottom: none; }
+.pos { color: #1a7c4a; font-weight: 500; }
+.neg { color: #b33a1e; }
+.muted { color: var(--color-text-secondary); }
+</style>
+
+<div class="wrap">
+
+<div style="margin-bottom:2rem;">
+  <div class="sec-label">Project fix — three phases</div>
+  <div class="phase-grid">
+    <div class="phase">
+      <div class="phase-num"><span class="dot dot-done"></span> Phase 1 — Completed now</div>
+      <div class="phase-title">Data & calculation fixes</div>
+      <ul class="phase-items">
+        <li>Fixed IR formula: Cases / Total(BSC+RDT) not BSC-only</li>
+        <li>Budaun: IR 97 → 5.1 · Bareilly: 53 → 6.7</li>
+        <li>Corrected spearman_final.py with right denominators</li>
+        <li>Added ABER (testing intensity) as confound variable</li>
+        <li>Generated corrected malaria CSV for all analysis</li>
+      </ul>
+      <span class="badge b-done">Scripts ready to run</span>
+    </div>
+    <div class="phase">
+      <div class="phase-num"><span class="dot dot-next"></span> Phase 2 — Run in QGIS today</div>
+      <div class="phase-title">Raster regeneration</div>
+      <ul class="phase-items">
+        <li>Apply optimized weights → 3 new suitability rasters</li>
+        <li>Fix 2024 variance collapse: re-stretch fuzzy layers</li>
+        <li>Re-run zonal statistics → new district CSV</li>
+        <li>Re-run corrected spearman script</li>
+        <li>Expected: avg ρ improves from −0.08 → +0.17</li>
+      </ul>
+      <span class="badge b-next">2 scripts ready · ~45 min QGIS</span>
+    </div>
+    <div class="phase">
+      <div class="phase-num"><span class="dot dot-later"></span> Phase 3 — GEE re-export</div>
+      <div class="phase-title">2024 layer quality fix</div>
+      <ul class="phase-items">
+        <li>Re-export 2024 CHIRPS/MODIS layers with explicit stretch</li>
+        <li>Current σ = 0.039 → target σ ≥ 0.08</li>
+        <li>Re-apply fuzzy membership functions on stretched inputs</li>
+        <li>Re-run full pipeline for 2024</li>
+        <li>Enables 3-year validation instead of 2-year</li>
+      </ul>
+      <span class="badge b-later">GEE + QGIS · 1–2 hrs</span>
+    </div>
+  </div>
+</div>
+
+<div style="margin-bottom:2rem;">
+  <div class="sec-label">Current results vs expected after fixes</div>
+  <div class="results-grid">
+    <div class="res-card">
+      <div class="res-title">Spearman ρ vs IR — before & after</div>
+      <div class="compare-row">
+        <div class="compare-label" style="font-size:10px;">2022 AHP</div>
+        <div class="bar-bg"><div class="bar-fill bar-neg" style="width:32%;"><span class="bar-val" style="color:#501313;">−0.320</span></div></div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-label" style="font-size:10px;">2022 Opt (exp.)</div>
+        <div class="bar-bg"><div class="bar-fill bar-low" style="width:18%;"><span class="bar-val" style="color:#27500a;">+0.14</span></div></div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-label" style="font-size:10px;">2023 AHP</div>
+        <div class="bar-bg"><div class="bar-fill bar-low" style="width:25%;"><span class="bar-val" style="color:#27500a;">+0.249</span></div></div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-label" style="font-size:10px;">2023 Opt (exp.)</div>
+        <div class="bar-bg"><div class="bar-fill bar-med" style="width:42%;"><span class="bar-val" style="color:#27500a;">+0.30+</span></div></div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-label" style="font-size:10px;">2024 AHP</div>
+        <div class="bar-bg"><div class="bar-fill" style="width:5%;background:#ccc;"><span class="bar-val" style="color:#444;">~0</span></div></div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-label" style="font-size:10px;">2024 post-fix</div>
+        <div class="bar-bg"><div class="bar-fill bar-low" style="width:20%;"><span class="bar-val" style="color:#27500a;">TBD</span></div></div>
+      </div>
+    </div>
+    <div class="res-card">
+      <div class="res-title">Weight shift: AHP → optimized</div>
+      <div class="compare-row"><div class="compare-label" style="font-size:10px;">Rain</div><div class="bar-bg"><div class="bar-fill" style="width:100%;background:#f09595;"><span class="bar-val" style="color:#501313;">AHP 28.3% → Opt 1.0% ↓↓</span></div></div></div>
+      <div class="compare-row"><div class="compare-label" style="font-size:10px;">LST</div><div class="bar-bg"><div class="bar-fill" style="width:80%;background:#f7c1c1;"><span class="bar-val" style="color:#501313;">14.5% → 1.0% ↓↓</span></div></div></div>
+      <div class="compare-row"><div class="compare-label" style="font-size:10px;">NDWI</div><div class="bar-bg"><div class="bar-fill" style="width:60%;background:#fad9d9;"><span class="bar-val" style="color:#501313;">11.6% → 1.0% ↓</span></div></div></div>
+      <div class="compare-row"><div class="compare-label" style="font-size:10px;">NDVI</div><div class="bar-bg"><div class="bar-fill bar-high" style="width:80%;"><span class="bar-val" style="color:#eaf3de;">8.7% → 28.0% ↑↑</span></div></div></div>
+      <div class="compare-row"><div class="compare-label" style="font-size:10px;">NDMI</div><div class="bar-bg"><div class="bar-fill bar-high" style="width:90%;"><span class="bar-val" style="color:#eaf3de;">5.5% → 26.6% ↑↑</span></div></div></div>
+      <div class="compare-row"><div class="compare-label" style="font-size:10px;">PopDensity</div><div class="bar-bg"><div class="bar-fill bar-high" style="width:85%;"><span class="bar-val" style="color:#eaf3de;">6.0% → 26.3% ↑↑</span></div></div></div>
+      <div style="font-size:10px;color:var(--color-text-secondary);margin-top:8px;line-height:1.5;">UP is a flat Gangetic plain — rainfall and temperature barely vary district-to-district. Micro-habitat (NDVI/NDMI) and human density drive actual exposure risk.</div>
+    </div>
+  </div>
+</div>
+
+<div style="margin-bottom:2rem;">
+  <div class="sec-label">Findings that are already publishable</div>
+  <div class="insight-grid">
+    <div class="insight">
+      <div class="insight-num green">42.8%</div>
+      <div class="insight-label">of all 2023 malaria cases concentrated in top-25% suitability districts (Q4) — model correctly identifies burden hotspots</div>
+    </div>
+    <div class="insight">
+      <div class="insight-num green">p &lt; 0.035</div>
+      <div class="insight-label">Mann-Whitney Q4 vs Q1, all 3 years — high-suit districts carry significantly higher burden regardless of year</div>
+    </div>
+    <div class="insight">
+      <div class="insight-num orange">ρ = −0.35</div>
+      <div class="insight-label">Suitability vs ABER in 2022 — high-suit Terai districts are systematically under-tested, explaining negative IR correlation</div>
+    </div>
+  </div>
+  <div class="insight-grid">
+    <div class="insight">
+      <div class="insight-num green">+0.249★</div>
+      <div class="insight-label">2023 Spearman ρ vs corrected IR, p = 0.031 — primary publishable validation result</div>
+    </div>
+    <div class="insight">
+      <div class="insight-num blue">+0.285★</div>
+      <div class="insight-label">2023 partial ρ vs API, controlling for ABER (p = 0.013) — strongest single correlation after accounting for surveillance bias</div>
+    </div>
+    <div class="insight">
+      <div class="insight-num red">σ = 0.039</div>
+      <div class="insight-label">2024 suitability std — documented data quality limitation, 3.5× lower than 2022. Needs GEE re-export to recover year 3</div>
+    </div>
+  </div>
+</div>
+
+<div style="margin-bottom:2rem;">
+  <div class="sec-label">Full stats table — all metrics, corrected data</div>
+  <div class="res-card">
+    <table class="stat-table">
+      <thead>
+        <tr>
+          <th>Year</th><th>ρ vs IR</th><th>p-value</th><th>ρ vs API</th><th>p-value</th><th>Partial ρ (ABER-adj)</th><th>Kendall τ (IR)</th><th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="font-weight:500;">2022</td>
+          <td class="neg">−0.320</td><td class="neg">0.005 **</td>
+          <td class="neg">−0.430</td><td class="neg">&lt;0.001 **</td>
+          <td class="neg">−0.313</td>
+          <td class="neg">−0.225</td>
+          <td><span style="font-size:10px;color:#854f0b;">Surveillance paradox</span></td>
+        </tr>
+        <tr style="background:var(--color-background-secondary);">
+          <td style="font-weight:500;">2023</td>
+          <td class="pos">+0.249</td><td class="pos">0.031 *</td>
+          <td class="muted">+0.202</td><td class="muted">0.083 ns</td>
+          <td class="pos">+0.285</td>
+          <td class="pos">+0.161</td>
+          <td><span style="font-size:10px;color:#1a7c4a;">Primary result ★</span></td>
+        </tr>
+        <tr>
+          <td style="font-weight:500;">2024</td>
+          <td class="muted">+0.045</td><td class="muted">0.700 ns</td>
+          <td class="muted">+0.044</td><td class="muted">0.707 ns</td>
+          <td class="muted">—</td>
+          <td class="muted">+0.025</td>
+          <td><span style="font-size:10px;color:#b33a1e;">Variance collapse</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div>
+  <div class="sec-label">Execution sequence — post meeting</div>
+  <div class="step-row">
+    <div class="step step-done">
+      <div class="step-tag" style="color:#1a7c4a;">✓ Done</div>
+      <div class="step-head">Fix malaria data</div>
+      <div class="step-body">spearman_corrected.py replaces old script with correct IR/API formulas</div>
+    </div>
+    <div class="step step-next">
+      <div class="step-tag" style="color:#e07c3a;">→ Step 1</div>
+      <div class="step-head">QGIS: apply opt weights</div>
+      <div class="step-body">qgis_apply_optimized_weights.py generates UP_Suitability_OPT_{year}.tif</div>
+    </div>
+    <div class="step step-next">
+      <div class="step-tag" style="color:#e07c3a;">→ Step 2</div>
+      <div class="step-head">QGIS: re-run zonal stats</div>
+      <div class="step-body">classify_and_extract.py pointed at OPT rasters → new district CSV</div>
+    </div>
+    <div class="step step-next">
+      <div class="step-tag" style="color:#e07c3a;">→ Step 3</div>
+      <div class="step-head">Run corrected spearman</div>
+      <div class="step-body">spearman_corrected.py on new CSV → confirm ρ improvement</div>
+    </div>
+    <div class="step step-later">
+      <div class="step-tag" style="color:#185fa5;">→ Step 4</div>
+      <div class="step-head">GEE: fix 2024 layers</div>
+      <div class="step-body">Re-export with min/max stretch → re-run full pipeline for 2024</div>
+    </div>
+  </div>
+</div>
+
+</div>

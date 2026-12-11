@@ -1,0 +1,15 @@
+sha256	size_bytes	current_paths (tab separated)
+7e99995611861dcfef4fbb088448c3f7b89881fdb21d783895a2bfc2c6481484	31602708	data/boundaries/other/output.shp	data/boundaries/india-districts/output.shp
+1fb1b7e18943023df1b642dfb85b2e6ed2ac2f4f4822b66d3c5c40de0650b68a	851676	maps/multi-state/MAL_IR_AV.png	maps/disease-maps/MAL_IR_AV.png
+17edeb492f034e7c777fd2655f1d1a9b8bf56f6e594ffc964d2b012bd2c8ea8f	842196	maps/multi-state/additional-copies/003/DEN_IR_AV.png	maps/disease-maps/DEN_IR_AV.png
+ea593111e07a1187db1ad7d4b153f775475501034eef4e280cfc014df8ce20be	773337	maps/multi-state/CHI_IR_AV.png	maps/disease-maps/CHI_IR_AV.png
+a1a913d5583571b241d2f74e84104d04ae926107ee55b21af52f88918df91d38	589732	papers/Kar2014_Article_AReviewOfMalariaTransmissionDy(1).pdf	papers/Kar2014_Article_AReviewOfMalariaTransmissionDy.pdf
+7fc1c7bdc94b5d767f89cd42ec3f7f156ad9f28ffc0839bf252a1069a403c7fb	570189	papers/RS_GIS_SS-powerful tools(1).pdf	papers/RS_GIS_SS-powerful tools.pdf
+bf33bd60790c7fb2a1785bdc32f92fa06fe9478b7560eabf001fd1f459b670a0	111329	data/boundaries/other/output.dbf	data/boundaries/india-districts/output.dbf
+67c7eb5c4c833801af5d3dee367322c0d12c9a709e06cc5d03f29c845c75146d	23118	states/Rajasthan/Malaria_MCE_Methodology_Report.docx	docs/reports/Malaria_MCE_Methodology_Report.docx
+fdba888ddcc112284a16c518f71c47aec78d006d2713b64099c97ab19d47c5cb	15054	docs/reports/GEE_Methodology (1).docx	docs/reports/additional-copies/up/GEE_Methodology (1).docx
+6e8eb5d5768fcd1970de5b25769ec56e1efc87209394b970e2b150b327369dc3	5644	data/boundaries/other/output.shx	data/boundaries/india-districts/output.shx
+98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb	143	data/boundaries/other/output.prj	data/boundaries/india-districts/output.prj
+a145cd62425c84e8a0d67e3d953401feee62dcd613845406b251049cefc42f9a	132	data/boundaries/source-shapefiles/ar.prj	data/boundaries/source-shapefiles/bo.prj	data/boundaries/source-shapefiles/uy.prj	data/boundaries/source-shapefiles/pe.prj	data/boundaries/source-shapefiles/cl.prj	data/boundaries/source-shapefiles/in.prj	data/boundaries/source-shapefiles/my.prj
+9412085db10a033ebeefda5d6fdca521ba195fc91cfabc807e43f0a235db3855	109	scripts/multi-state/Untitled-2.py	scripts/multi-state/Untitled-0.py
+3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824	5	data/boundaries/other/output.cpg	states/Uttar Pradesh/boundaries/up_state.cpg	states/Uttar Pradesh/gis-data/UP_Boundary.cpg	data/boundaries/india-districts/output.cpg

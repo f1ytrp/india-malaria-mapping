@@ -1,0 +1,452 @@
+source_id,source_state,unit_type,source_unit_name,year,boundary_objectid,boundary_distcode,boundary_distname,rule,evidence
+ncvbdc_malaria_2022,Andaman And Nicobar Islands,district,Nicobars,2022,382,638,Nicobars,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Andaman And Nicobar Islands,district,North &Middle Andama,2022,380,639,North  & Middle Andaman,rename,NCVBDC malaria 2022 sheet; cut-off label; the boundary file spells it North  & Middle Andaman
+ncvbdc_malaria_2022,Andaman And Nicobar Islands,district,South Andamans,2022,381,640,South Andaman,rename,NCVBDC malaria 2022 sheet; spelling variant; the boundary file spells it South Andaman
+ncvbdc_malaria_2022,Chandigarh,district,Chandigarh,2022,272,055,Chandigarh,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Delhi,district,Delhi,2022,268;261;253;279;273;263;262;264;248,095;093;094;091;092;090;098;097;096,Central;East;New Delhi;North;North East;North West;South;South West;West,union_polygons,NCVBDC malaria 2022 sheet; Delhi is reported as one unit (Delhi; Delhi## in 2024-2025) for the whole NCT; one union map unit of the nine NCT of Delhi polygons; decision 1 Dec 2026 (Lane B under the user's delegation)
+ncvbdc_malaria_2022,Goa,district,North Goa,2022,378,585,North Goa,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Goa,district,South Goa,2022,379,586,South Goa,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Jammu And Kashmir,district,Baramulla,2022,28,008,Baramula,rename,NCVBDC malaria 2022 sheet; spelling variant; the boundary file spells it Baramula
+ncvbdc_malaria_2022,Jammu And Kashmir,district,Doda,2022,50,016,Doda,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Jammu And Kashmir,district,Jammu,2022,33,021,Jammu,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Jammu And Kashmir,district,Kathua,2022,40,007,Kathua,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Jammu And Kashmir,district,Kishtwar,2022,42,018,Kishtwar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Jammu And Kashmir,district,Poonch,2022,36,005,Punch,rename,NCVBDC malaria 2022 sheet; spelling variant; the boundary file spells it Punch
+ncvbdc_malaria_2022,Jammu And Kashmir,district,Rajouri,2022,32,006,Rajouri,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Jammu And Kashmir,district,Ramban,2022,54,017,Ramban,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Jammu And Kashmir,district,Reasi,2022,31,020,Reasi,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Jammu And Kashmir,district,Samba,2022,38,022,Samba,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Jammu And Kashmir,district,Udhampur,2022,56,019,Udhampur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Jammu And Kashmir,special_unit,UMCP Jammu#,2022,33,021,Jammu,aggregate_up,"NCVBDC malaria 2022 sheet; urban malaria control programme unit 'UMCP Jammu#' (2022) lies inside Jammu (general knowledge, not from a local file); cases and population added into Jammu, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2022,Ladakh,district,Kargil,2022,41,004,Kargil,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Ladakh,district,Leh,2022,34,003,Leh (Ladakh),rename,NCVBDC malaria 2022 sheet; spelling variant; the boundary file spells it Leh (Ladakh)
+ncvbdc_malaria_2022,Lakshadweep,district,Lakshadweep,2022,163,587,Lakshadweep,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Puducherry,district,Karaikal,2022,383,637,Karaikal,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Puducherry,district,Mahe,2022,385,636,Mahe,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Puducherry,district,Pondicherry,2022,384,635,Puducherry,rename,NCVBDC malaria 2022 sheet; old spelling (2022-2023 tables); the boundary file spells it Puducherry
+ncvbdc_malaria_2022,Puducherry,district,Yanam,2022,364,634,Yanam,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Sikkim,district,Gangtok,2022,165,244,East District,rename,"NCVBDC malaria 2022 sheet; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it East District"
+ncvbdc_malaria_2022,Sikkim,district,Gyalshing,2022,169,242,West District,rename,"NCVBDC malaria 2022 sheet; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it West District"
+ncvbdc_malaria_2022,Sikkim,district,Mangan,2022,164,241,North District,rename,"NCVBDC malaria 2022 sheet; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it North District"
+ncvbdc_malaria_2022,Sikkim,district,Namchi,2022,168,243,South District,rename,"NCVBDC malaria 2022 sheet; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it South District"
+ncvbdc_malaria_2022,Tamil Nadu,district,Ariyalur,2022,549,616,Ariyalur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Chengalpattu,2022,652,604,Kancheepuram,aggregate_up,"NCVBDC malaria 2022 sheet; district created after the boundary file was made; no polygon of its own; parent Kancheepuram (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2022,Tamil Nadu,district,Chennai,2022,649,603,Chennai,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Coimbatore,2022,647,632,Coimbatore,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Cuddalore,2022,636,617,Cuddalore,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Dharmapuri,2022,562,630,Dharmapuri,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Dindigul,2022,576,612,Dindigul,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Erode,2022,646,610,Erode,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Kallakurichi,2022,651,607,Viluppuram,aggregate_up,"NCVBDC malaria 2022 sheet; district created after the boundary file was made; no polygon of its own; parent Viluppuram (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2022,Tamil Nadu,district,Kanchipuram,2022,652,604,Kancheepuram,rename,NCVBDC malaria 2022 sheet; spelling variant; the boundary file spells it Kancheepuram
+ncvbdc_malaria_2022,Tamil Nadu,district,Kanniyakumari,2022,654,629,Kanniyakumari,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Karur,2022,561,613,Karur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Krishnagiri,2022,645,631,Krishnagiri,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Madurai,2022,560,623,Madurai,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Mayiladuthurai,2022,650,618,Nagapattinam,aggregate_up,"NCVBDC malaria 2022 sheet; district created after the boundary file was made; no polygon of its own; parent Nagapattinam (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2022,Tamil Nadu,district,Nagapattinam,2022,650,618,Nagapattinam,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Namakkal,2022,563,609,Namakkal,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Perambalur,2022,575,615,Perambalur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Pudukkottai,2022,637,621,Pudukkottai,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Ramanathapuram,2022,553,626,Ramanathapuram,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Ranipet,2022,638,605,Vellore,aggregate_up,"NCVBDC malaria 2022 sheet; district created after the boundary file was made; no polygon of its own; parent Vellore (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2022,Tamil Nadu,district,Salem,2022,574,608,Salem,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Sivaganga,2022,550,622,Sivaganga,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Tenkasi,2022,554,628,Tirunelveli,aggregate_up,"NCVBDC malaria 2022 sheet; district created after the boundary file was made; no polygon of its own; parent Tirunelveli (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2022,Tamil Nadu,district,Thanjavur,2022,551,620,Thanjavur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,The Nilgiris,2022,657,611,The Nilgiris,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Theni,2022,573,624,Theni,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Thiruvallur,2022,557,602,Thiruvallur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Thiruvarur,2022,556,619,Thiruvarur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Tiruchirappalli,2022,558,614,Tiruchirappalli,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Tirunelveli,2022,554,628,Tirunelveli,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Tirupathur,2022,638,605,Vellore,aggregate_up,"NCVBDC malaria 2022 sheet; district created after the boundary file was made; no polygon of its own; parent Vellore (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2022,Tamil Nadu,district,Tiruppur,2022,559,633,Tiruppur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Tiruvannamalai,2022,552,606,Tiruvannamalai,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Tuticorin,2022,655,627,Thoothukkudi,rename,NCVBDC malaria 2022 sheet; spelling variant; the boundary file spells it Thoothukkudi
+ncvbdc_malaria_2022,Tamil Nadu,district,Vellore,2022,638,605,Vellore,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,district,Villupuram,2022,651,607,Viluppuram,rename,NCVBDC malaria 2022 sheet; spelling variant; the boundary file spells it Viluppuram
+ncvbdc_malaria_2022,Tamil Nadu,district,Virudhunagar,2022,555,625,Virudhunagar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Tamil Nadu,special_unit,Aranthangi#,2022,637,621,Pudukkottai,aggregate_up,"NCVBDC malaria 2022 sheet; health unit district 'Aranthangi#' lies inside Pudukkottai (general knowledge, not from a local file); cases and population added into Pudukkottai, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2022,Tamil Nadu,special_unit,Attur#,2022,574,608,Salem,aggregate_up,"NCVBDC malaria 2022 sheet; health unit district 'Attur#' lies inside Salem (general knowledge, not from a local file); cases and population added into Salem, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2022,Tamil Nadu,special_unit,Cheyyar#,2022,552,606,Tiruvannamalai,aggregate_up,"NCVBDC malaria 2022 sheet; health unit district 'Cheyyar#' lies inside Tiruvannamalai (general knowledge, not from a local file); cases and population added into Tiruvannamalai, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2022,Tamil Nadu,special_unit,Kovilpatti#,2022,655,627,Thoothukkudi,aggregate_up,"NCVBDC malaria 2022 sheet; health unit district 'Kovilpatti#' lies inside Thoothukkudi (general knowledge, not from a local file); cases and population added into Thoothukkudi, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2022,Tamil Nadu,special_unit,Palani#,2022,576,612,Dindigul,aggregate_up,"NCVBDC malaria 2022 sheet; health unit district 'Palani#' lies inside Dindigul (general knowledge, not from a local file); cases and population added into Dindigul, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2022,Tamil Nadu,special_unit,Paramakudi#,2022,553,626,Ramanathapuram,aggregate_up,"NCVBDC malaria 2022 sheet; health unit district 'Paramakudi#' lies inside Ramanathapuram (general knowledge, not from a local file); cases and population added into Ramanathapuram, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2022,Tamil Nadu,special_unit,Poonamallee#,2022,557,602,Thiruvallur,aggregate_up,"NCVBDC malaria 2022 sheet; health unit district 'Poonamallee#' lies inside Thiruvallur (general knowledge, not from a local file); cases and population added into Thiruvallur, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2022,Tamil Nadu,special_unit,Sivakasi#,2022,555,625,Virudhunagar,aggregate_up,"NCVBDC malaria 2022 sheet; health unit district 'Sivakasi#' lies inside Virudhunagar (general knowledge, not from a local file); cases and population added into Virudhunagar, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2022,Telangana,district,Adilabad,2022,674,T1,Adilabad,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Bhadradri Kothagudem,2022,666,T2,Bhadradri,rename,NCVBDC malaria 2022 sheet; short name in the boundary file; the boundary file spells it Bhadradri
+ncvbdc_malaria_2022,Telangana,district,Hanumakonda,2022,679,T30,Warangal (U),rename,"NCVBDC malaria 2022 sheet; Warangal Urban was renamed Hanumakonda in 2021, with some boundary changes (general knowledge, not from a local file); the boundary file spells it Warangal (U)"
+ncvbdc_malaria_2022,Telangana,district,Hyderabad,2022,667,T3,Hydrabad,rename,NCVBDC malaria 2022 sheet; spelling variant; the boundary file spells it Hydrabad
+ncvbdc_malaria_2022,Telangana,district,Jagitial,2022,677,T4,Jagtial,rename,NCVBDC malaria 2022 sheet; spelling variant; the boundary file spells it Jagtial
+ncvbdc_malaria_2022,Telangana,district,Jangoan,2022,664,T5,Jangaon,rename,NCVBDC malaria 2022 sheet; spelling variant; the boundary file spells it Jangaon
+ncvbdc_malaria_2022,Telangana,district,Jayashankar Bhupalap,2022,680,T6,Jayashankar,rename,NCVBDC malaria 2022 sheet; cut-off label; short name in the boundary file; the boundary file spells it Jayashankar
+ncvbdc_malaria_2022,Telangana,district,Jogulamba Gadwal,2022,688,T7,Jogulamba,rename,NCVBDC malaria 2022 sheet; short name in the boundary file; the boundary file spells it Jogulamba
+ncvbdc_malaria_2022,Telangana,district,Kamareddy,2022,678,T8,Kamareddy,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Karimnagar,2022,668,T9,Karimnagar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Khammam,2022,686,T10,Khammam,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Kumuram Bheem Asifa,2022,675,T11,Komaram Bheem,rename,NCVBDC malaria 2022 sheet; cut-off label; the boundary file spells it Komaram Bheem
+ncvbdc_malaria_2022,Telangana,district,Mahabubabad,2022,685,T12,Mahabubabad,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Mahabubnagar,2022,693,T13,Mahabubnagar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Mancherial,2022,665,T14,Mancherial,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Medak,2022,670,T15,Medak,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Medchal Malkajgiri,2022,690,T16,Medchal,rename,NCVBDC malaria 2022 sheet; short name in the boundary file; the boundary file spells it Medchal
+ncvbdc_malaria_2022,Telangana,district,Mulugu,2022,680,T6,Jayashankar,aggregate_up,"NCVBDC malaria 2022 sheet; district created in 2019; no polygon of its own; parent Jayashankar (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2022,Telangana,district,Nagarkurnool,2022,673,T17,Nagarkurnool,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Nalgonda,2022,672,T18,Nalgonda,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Narayanpet,2022,693,T13,Mahabubnagar,aggregate_up,"NCVBDC malaria 2022 sheet; district created in 2019; no polygon of its own; parent Mahabubnagar (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2022,Telangana,district,Nirmal,2022,676,T19,Nirmal,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Nizamabad,2022,669,T20,Nizamabad,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Peddapalli,2022,681,T21,Peddapalli,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Rajanna Sircilla,2022,682,T22,Rajanna Sircilla,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Ranga Reddy,2022,671,T23,Rangareddy,rename,NCVBDC malaria 2022 sheet; spelling variant; the boundary file spells it Rangareddy
+ncvbdc_malaria_2022,Telangana,district,Sangareddy,2022,683,T24,Sangareddy,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Siddipet,2022,684,T25,Siddipet,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Suryapet,2022,687,T26,Suryapet,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Vikarabad,2022,692,T27,Vikarabad,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Wanaparthy,2022,691,T28,Wanaparthy,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Telangana,district,Warangal,2022,648,T29,Warangal (R),rename,"NCVBDC malaria 2022 sheet; Warangal Rural was renamed Warangal in 2021, with some boundary changes (general knowledge, not from a local file); the boundary file spells it Warangal (R)"
+ncvbdc_malaria_2022,Telangana,district,Yadadri Bhuvanagiri,2022,689,T31,Yadadri,rename,NCVBDC malaria 2022 sheet; short name in the boundary file; the boundary file spells it Yadadri
+ncvbdc_malaria_2022,The Dadra And Nagar Haveli And Daman And Diu,district,DNH,2022,95,496,Dadra & Nagar Haveli,rename,NCVBDC malaria 2022 sheet; abbreviation (2022 table); the boundary file spells it Dadra & Nagar Haveli
+ncvbdc_malaria_2022,The Dadra And Nagar Haveli And Daman And Diu,district,Daman,2022,58,495,Daman,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,The Dadra And Nagar Haveli And Daman And Diu,district,Diu,2022,59,494,Diu,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2023,Andaman And Nicobar Islands,district,N& M Andaman,2023,380,639,North  & Middle Andaman,rename,NCVBDC malaria 2023 sheet; spelling variant; the boundary file spells it North  & Middle Andaman
+ncvbdc_malaria_2023,Andaman And Nicobar Islands,district,Nicobars,2023,382,638,Nicobars,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Andaman And Nicobar Islands,district,South Andamans,2023,381,640,South Andaman,rename,NCVBDC malaria 2023 sheet; spelling variant; the boundary file spells it South Andaman
+ncvbdc_malaria_2023,Chandigarh,district,Chandigarh,2023,272,055,Chandigarh,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Delhi,district,Delhi,2023,268;261;253;279;273;263;262;264;248,095;093;094;091;092;090;098;097;096,Central;East;New Delhi;North;North East;North West;South;South West;West,union_polygons,NCVBDC malaria 2023 sheet; Delhi is reported as one unit (Delhi; Delhi## in 2024-2025) for the whole NCT; one union map unit of the nine NCT of Delhi polygons; decision 1 Dec 2026 (Lane B under the user's delegation)
+ncvbdc_malaria_2023,Goa,district,North Goa,2023,378,585,North Goa,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Goa,district,South Goa,2023,379,586,South Goa,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Jammu And Kashmir,district,Baramulla,2023,28,008,Baramula,rename,NCVBDC malaria 2023 sheet; spelling variant; the boundary file spells it Baramula
+ncvbdc_malaria_2023,Jammu And Kashmir,district,Doda,2023,50,016,Doda,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Jammu And Kashmir,district,Jammu,2023,33,021,Jammu,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Jammu And Kashmir,district,Kathua,2023,40,007,Kathua,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Jammu And Kashmir,district,Kishtwar,2023,42,018,Kishtwar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Jammu And Kashmir,district,Poonch,2023,36,005,Punch,rename,NCVBDC malaria 2023 sheet; spelling variant; the boundary file spells it Punch
+ncvbdc_malaria_2023,Jammu And Kashmir,district,Rajouri,2023,32,006,Rajouri,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Jammu And Kashmir,district,Ramban,2023,54,017,Ramban,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Jammu And Kashmir,district,Reasi,2023,31,020,Reasi,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Jammu And Kashmir,district,Samba,2023,38,022,Samba,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Jammu And Kashmir,district,Udhampur,2023,56,019,Udhampur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Ladakh,district,Kargil,2023,41,004,Kargil,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Ladakh,district,Leh,2023,34,003,Leh (Ladakh),rename,NCVBDC malaria 2023 sheet; spelling variant; the boundary file spells it Leh (Ladakh)
+ncvbdc_malaria_2023,Lakshadweep,district,Lakshadweep,2023,163,587,Lakshadweep,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Puducherry,district,Karaikal,2023,383,637,Karaikal,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Puducherry,district,Mahe,2023,385,636,Mahe,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Puducherry,district,Pondicherry,2023,384,635,Puducherry,rename,NCVBDC malaria 2023 sheet; old spelling (2022-2023 tables); the boundary file spells it Puducherry
+ncvbdc_malaria_2023,Puducherry,district,Yanam,2023,364,634,Yanam,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Sikkim,district,Gangtok,2023,165,244,East District,rename,"NCVBDC malaria 2023 sheet; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it East District"
+ncvbdc_malaria_2023,Sikkim,district,Gyalshing,2023,169,242,West District,rename,"NCVBDC malaria 2023 sheet; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it West District"
+ncvbdc_malaria_2023,Sikkim,district,Mangan,2023,164,241,North District,rename,"NCVBDC malaria 2023 sheet; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it North District"
+ncvbdc_malaria_2023,Sikkim,district,Namchi,2023,168,243,South District,rename,"NCVBDC malaria 2023 sheet; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it South District"
+ncvbdc_malaria_2023,Tamil Nadu,district,Ariyalur,2023,549,616,Ariyalur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Chengalpattu,2023,652,604,Kancheepuram,aggregate_up,"NCVBDC malaria 2023 sheet; district created after the boundary file was made; no polygon of its own; parent Kancheepuram (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2023,Tamil Nadu,district,Chennai,2023,649,603,Chennai,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Coimbatore,2023,647,632,Coimbatore,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Cuddalore,2023,636,617,Cuddalore,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Dharmapuri,2023,562,630,Dharmapuri,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Dindigul,2023,576,612,Dindigul,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Erode,2023,646,610,Erode,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Kallakurichi,2023,651,607,Viluppuram,aggregate_up,"NCVBDC malaria 2023 sheet; district created after the boundary file was made; no polygon of its own; parent Viluppuram (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2023,Tamil Nadu,district,Kanchipuram,2023,652,604,Kancheepuram,rename,NCVBDC malaria 2023 sheet; spelling variant; the boundary file spells it Kancheepuram
+ncvbdc_malaria_2023,Tamil Nadu,district,Kanniyakumari,2023,654,629,Kanniyakumari,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Karur,2023,561,613,Karur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Krishnagiri,2023,645,631,Krishnagiri,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Madurai,2023,560,623,Madurai,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Mayiladuthurai,2023,650,618,Nagapattinam,aggregate_up,"NCVBDC malaria 2023 sheet; district created after the boundary file was made; no polygon of its own; parent Nagapattinam (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2023,Tamil Nadu,district,Nagapattinam,2023,650,618,Nagapattinam,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Namakkal,2023,563,609,Namakkal,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Perambalur,2023,575,615,Perambalur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Pudukkottai,2023,637,621,Pudukkottai,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Ramanathapuram,2023,553,626,Ramanathapuram,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Ranipet,2023,638,605,Vellore,aggregate_up,"NCVBDC malaria 2023 sheet; district created after the boundary file was made; no polygon of its own; parent Vellore (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2023,Tamil Nadu,district,Salem,2023,574,608,Salem,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Sivaganga,2023,550,622,Sivaganga,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Tenkasi,2023,554,628,Tirunelveli,aggregate_up,"NCVBDC malaria 2023 sheet; district created after the boundary file was made; no polygon of its own; parent Tirunelveli (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2023,Tamil Nadu,district,Thanjavur,2023,551,620,Thanjavur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,The Nilgiris,2023,657,611,The Nilgiris,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Theni,2023,573,624,Theni,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Thiruvallur,2023,557,602,Thiruvallur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Thiruvarur,2023,556,619,Thiruvarur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Tiruchirappalli,2023,558,614,Tiruchirappalli,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Tirunelveli,2023,554,628,Tirunelveli,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Tirupathur,2023,638,605,Vellore,aggregate_up,"NCVBDC malaria 2023 sheet; district created after the boundary file was made; no polygon of its own; parent Vellore (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2023,Tamil Nadu,district,Tiruppur,2023,559,633,Tiruppur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Tiruvannamalai,2023,552,606,Tiruvannamalai,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Tuticorin,2023,655,627,Thoothukkudi,rename,NCVBDC malaria 2023 sheet; spelling variant; the boundary file spells it Thoothukkudi
+ncvbdc_malaria_2023,Tamil Nadu,district,Vellore,2023,638,605,Vellore,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,district,Villupuram,2023,651,607,Viluppuram,rename,NCVBDC malaria 2023 sheet; spelling variant; the boundary file spells it Viluppuram
+ncvbdc_malaria_2023,Tamil Nadu,district,Virudhunagar,2023,555,625,Virudhunagar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Tamil Nadu,special_unit,Aranthangi#,2023,637,621,Pudukkottai,aggregate_up,"NCVBDC malaria 2023 sheet; health unit district 'Aranthangi#' lies inside Pudukkottai (general knowledge, not from a local file); cases and population added into Pudukkottai, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2023,Tamil Nadu,special_unit,Attur#,2023,574,608,Salem,aggregate_up,"NCVBDC malaria 2023 sheet; health unit district 'Attur#' lies inside Salem (general knowledge, not from a local file); cases and population added into Salem, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2023,Tamil Nadu,special_unit,Cheyyar#,2023,552,606,Tiruvannamalai,aggregate_up,"NCVBDC malaria 2023 sheet; health unit district 'Cheyyar#' lies inside Tiruvannamalai (general knowledge, not from a local file); cases and population added into Tiruvannamalai, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2023,Tamil Nadu,special_unit,Kovilpatti#,2023,655,627,Thoothukkudi,aggregate_up,"NCVBDC malaria 2023 sheet; health unit district 'Kovilpatti#' lies inside Thoothukkudi (general knowledge, not from a local file); cases and population added into Thoothukkudi, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2023,Tamil Nadu,special_unit,Palani#,2023,576,612,Dindigul,aggregate_up,"NCVBDC malaria 2023 sheet; health unit district 'Palani#' lies inside Dindigul (general knowledge, not from a local file); cases and population added into Dindigul, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2023,Tamil Nadu,special_unit,Paramakudi#,2023,553,626,Ramanathapuram,aggregate_up,"NCVBDC malaria 2023 sheet; health unit district 'Paramakudi#' lies inside Ramanathapuram (general knowledge, not from a local file); cases and population added into Ramanathapuram, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2023,Tamil Nadu,special_unit,Poonamallee#,2023,557,602,Thiruvallur,aggregate_up,"NCVBDC malaria 2023 sheet; health unit district 'Poonamallee#' lies inside Thiruvallur (general knowledge, not from a local file); cases and population added into Thiruvallur, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2023,Tamil Nadu,special_unit,Sivakasi#,2023,555,625,Virudhunagar,aggregate_up,"NCVBDC malaria 2023 sheet; health unit district 'Sivakasi#' lies inside Virudhunagar (general knowledge, not from a local file); cases and population added into Virudhunagar, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2023,Telangana,district,Adilabad,2023,674,T1,Adilabad,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Bhadradri Kothagudem,2023,666,T2,Bhadradri,rename,NCVBDC malaria 2023 sheet; short name in the boundary file; the boundary file spells it Bhadradri
+ncvbdc_malaria_2023,Telangana,district,Hanumakonda,2023,679,T30,Warangal (U),rename,"NCVBDC malaria 2023 sheet; Warangal Urban was renamed Hanumakonda in 2021, with some boundary changes (general knowledge, not from a local file); the boundary file spells it Warangal (U)"
+ncvbdc_malaria_2023,Telangana,district,Hyderabad,2023,667,T3,Hydrabad,rename,NCVBDC malaria 2023 sheet; spelling variant; the boundary file spells it Hydrabad
+ncvbdc_malaria_2023,Telangana,district,Jagitial,2023,677,T4,Jagtial,rename,NCVBDC malaria 2023 sheet; spelling variant; the boundary file spells it Jagtial
+ncvbdc_malaria_2023,Telangana,district,Jangoan,2023,664,T5,Jangaon,rename,NCVBDC malaria 2023 sheet; spelling variant; the boundary file spells it Jangaon
+ncvbdc_malaria_2023,Telangana,district,Jayashankar Bhupalapally,2023,680,T6,Jayashankar,rename,NCVBDC malaria 2023 sheet; short name in the boundary file; the boundary file spells it Jayashankar
+ncvbdc_malaria_2023,Telangana,district,Jogulamba Gadwal,2023,688,T7,Jogulamba,rename,NCVBDC malaria 2023 sheet; short name in the boundary file; the boundary file spells it Jogulamba
+ncvbdc_malaria_2023,Telangana,district,Kamareddy,2023,678,T8,Kamareddy,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Karimnagar,2023,668,T9,Karimnagar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Khammam,2023,686,T10,Khammam,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Kumuram Bheem Asifabad,2023,675,T11,Komaram Bheem,rename,NCVBDC malaria 2023 sheet; spelling variant; the boundary file spells it Komaram Bheem
+ncvbdc_malaria_2023,Telangana,district,Mahabubabad,2023,685,T12,Mahabubabad,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Mahabubnagar,2023,693,T13,Mahabubnagar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Mancherial,2023,665,T14,Mancherial,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Medak,2023,670,T15,Medak,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Medchal Malkajgiri,2023,690,T16,Medchal,rename,NCVBDC malaria 2023 sheet; short name in the boundary file; the boundary file spells it Medchal
+ncvbdc_malaria_2023,Telangana,district,Mulugu,2023,680,T6,Jayashankar,aggregate_up,"NCVBDC malaria 2023 sheet; district created in 2019; no polygon of its own; parent Jayashankar (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2023,Telangana,district,Nagarkurnool,2023,673,T17,Nagarkurnool,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Nalgonda,2023,672,T18,Nalgonda,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Narayanpet,2023,693,T13,Mahabubnagar,aggregate_up,"NCVBDC malaria 2023 sheet; district created in 2019; no polygon of its own; parent Mahabubnagar (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2023,Telangana,district,Nirmal,2023,676,T19,Nirmal,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Nizamabad,2023,669,T20,Nizamabad,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Peddapalli,2023,681,T21,Peddapalli,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Rajanna Sircilla,2023,682,T22,Rajanna Sircilla,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Ranga Reddy,2023,671,T23,Rangareddy,rename,NCVBDC malaria 2023 sheet; spelling variant; the boundary file spells it Rangareddy
+ncvbdc_malaria_2023,Telangana,district,Sangareddy,2023,683,T24,Sangareddy,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Siddipet,2023,684,T25,Siddipet,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Suryapet,2023,687,T26,Suryapet,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Vikarabad,2023,692,T27,Vikarabad,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Wanaparthy,2023,691,T28,Wanaparthy,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Telangana,district,Warangal,2023,648,T29,Warangal (R),rename,"NCVBDC malaria 2023 sheet; Warangal Rural was renamed Warangal in 2021, with some boundary changes (general knowledge, not from a local file); the boundary file spells it Warangal (R)"
+ncvbdc_malaria_2023,Telangana,district,Yadadri Bhuvanagiri,2023,689,T31,Yadadri,rename,NCVBDC malaria 2023 sheet; short name in the boundary file; the boundary file spells it Yadadri
+ncvbdc_malaria_2023,The Dadra And Nagar Haveli And Daman And Diu,district,D & N Haveli,2023,95,496,Dadra & Nagar Haveli,rename,NCVBDC malaria 2023 sheet; abbreviation (2023 table); the boundary file spells it Dadra & Nagar Haveli
+ncvbdc_malaria_2023,The Dadra And Nagar Haveli And Daman And Diu,district,Daman,2023,58,495,Daman,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,The Dadra And Nagar Haveli And Daman And Diu,district,Diu,2023,59,494,Diu,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2024,Andaman And Nicobar Islands,district,Nicobars,2024,382,638,Nicobars,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Andaman And Nicobar Islands,district,North And,2024,380,639,North  & Middle Andaman,rename,NCVBDC malaria 2024 sheet; cut-off label in the 2024 sheet; the boundary file spells it North  & Middle Andaman
+ncvbdc_malaria_2024,Andaman And Nicobar Islands,district,South Andamans,2024,381,640,South Andaman,rename,NCVBDC malaria 2024 sheet; spelling variant; the boundary file spells it South Andaman
+ncvbdc_malaria_2024,Chandigarh,district,Chandigarh,2024,272,055,Chandigarh,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Delhi,special_unit,Delhi##,2024,268;261;253;279;273;263;262;264;248,095;093;094;091;092;090;098;097;096,Central;East;New Delhi;North;North East;North West;South;South West;West,union_polygons,NCVBDC malaria 2024 sheet; Delhi is reported as one unit (Delhi; Delhi## in 2024-2025) for the whole NCT; one union map unit of the nine NCT of Delhi polygons; decision 1 Dec 2026 (Lane B under the user's delegation)
+ncvbdc_malaria_2024,Goa,district,North Goa,2024,378,585,North Goa,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Goa,district,South Goa,2024,379,586,South Goa,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Anantnag,2024,27,014,Anantnag,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Bandipora,2024,39,009,Bandipore,rename,NCVBDC malaria 2024 sheet; spelling variant; the boundary file spells it Bandipore
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Baramulla,2024,28,008,Baramula,rename,NCVBDC malaria 2024 sheet; spelling variant; the boundary file spells it Baramula
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Budgam,2024,57,002,Badgam,rename,NCVBDC malaria 2024 sheet; spelling variant; the boundary file spells it Badgam
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Doda,2024,50,016,Doda,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Ganderbal,2024,55,011,Ganderbal,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Jammu,2024,33,021,Jammu,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Kathua,2024,40,007,Kathua,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Kishtwar,2024,42,018,Kishtwar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Kulgam,2024,29,015,Kulgam,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Kupwara,2024,37,001,Kupwara,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Poonch,2024,36,005,Punch,rename,NCVBDC malaria 2024 sheet; spelling variant; the boundary file spells it Punch
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Pulwama,2024,51,012,Pulwama,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Rajouri,2024,32,006,Rajouri,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Ramban,2024,54,017,Ramban,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Reasi,2024,31,020,Reasi,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Samba,2024,38,022,Samba,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Shopian,2024,30,013,Shupiyan,rename,NCVBDC malaria 2024 sheet; spelling variant; the boundary file spells it Shupiyan
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Srinagar,2024,35,010,Srinagar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Jammu And Kashmir,district,Udhampur,2024,56,019,Udhampur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Ladakh,district,Kargil,2024,41,004,Kargil,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Ladakh,district,Leh Ladakh,2024,34,003,Leh (Ladakh),rename,NCVBDC malaria 2024 sheet; spelling variant; the boundary file spells it Leh (Ladakh)
+ncvbdc_malaria_2024,Lakshadweep,district,Lakshadweep,2024,163,587,Lakshadweep,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Puducherry,district,Karaikal,2024,383,637,Karaikal,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Puducherry,district,Mahe,2024,385,636,Mahe,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Puducherry,district,Puducherry,2024,384,635,Puducherry,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Puducherry,district,Yanam,2024,364,634,Yanam,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Sikkim,district,Gangtok,2024,165,244,East District,rename,"NCVBDC malaria 2024 sheet; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it East District"
+ncvbdc_malaria_2024,Sikkim,district,Gyalshing,2024,169,242,West District,rename,"NCVBDC malaria 2024 sheet; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it West District"
+ncvbdc_malaria_2024,Sikkim,district,Mangan,2024,164,241,North District,rename,"NCVBDC malaria 2024 sheet; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it North District"
+ncvbdc_malaria_2024,Sikkim,district,Namchi,2024,168,243,South District,rename,"NCVBDC malaria 2024 sheet; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it South District"
+ncvbdc_malaria_2024,Sikkim,district,Pakyong,2024,165,244,East District,aggregate_up,"NCVBDC malaria 2024 sheet; district created in 2021; no polygon of its own; parent East District (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2024,Sikkim,district,Soreng,2024,169,242,West District,aggregate_up,"NCVBDC malaria 2024 sheet; district created in 2021; no polygon of its own; parent West District (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2024,Tamil Nadu,district,Ariyalur,2024,549,616,Ariyalur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Chengalpattu,2024,652,604,Kancheepuram,aggregate_up,"NCVBDC malaria 2024 sheet; district created after the boundary file was made; no polygon of its own; parent Kancheepuram (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2024,Tamil Nadu,district,Chennai,2024,649,603,Chennai,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Coimbatore,2024,647,632,Coimbatore,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Cuddalore,2024,636,617,Cuddalore,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Dharmapuri,2024,562,630,Dharmapuri,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Dindigul,2024,576,612,Dindigul,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Erode,2024,646,610,Erode,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Kallakurichi,2024,651,607,Viluppuram,aggregate_up,"NCVBDC malaria 2024 sheet; district created after the boundary file was made; no polygon of its own; parent Viluppuram (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2024,Tamil Nadu,district,Kancheepuram,2024,652,604,Kancheepuram,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Kanniyakumari,2024,654,629,Kanniyakumari,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Karur,2024,561,613,Karur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Krishnagiri,2024,645,631,Krishnagiri,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Madurai,2024,560,623,Madurai,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Mayiladuthurai,2024,650,618,Nagapattinam,aggregate_up,"NCVBDC malaria 2024 sheet; district created after the boundary file was made; no polygon of its own; parent Nagapattinam (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2024,Tamil Nadu,district,Nagapattinam,2024,650,618,Nagapattinam,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Namakkal,2024,563,609,Namakkal,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Perambalur,2024,575,615,Perambalur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Pudukkottai,2024,637,621,Pudukkottai,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Ramanathapura,2024,553,626,Ramanathapuram,rename,NCVBDC malaria 2024 sheet; cut-off label in the 2024 sheet; the boundary file spells it Ramanathapuram
+ncvbdc_malaria_2024,Tamil Nadu,district,Ranipet,2024,638,605,Vellore,aggregate_up,"NCVBDC malaria 2024 sheet; district created after the boundary file was made; no polygon of its own; parent Vellore (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2024,Tamil Nadu,district,Salem,2024,574,608,Salem,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Sivaganga,2024,550,622,Sivaganga,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Tenkasi,2024,554,628,Tirunelveli,aggregate_up,"NCVBDC malaria 2024 sheet; district created after the boundary file was made; no polygon of its own; parent Tirunelveli (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2024,Tamil Nadu,district,Thanjavur,2024,551,620,Thanjavur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,The Nilgiris,2024,657,611,The Nilgiris,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Theni,2024,573,624,Theni,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Thiruvallur,2024,557,602,Thiruvallur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Thiruvarur,2024,556,619,Thiruvarur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Thoothukkudi,2024,655,627,Thoothukkudi,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Tiruchirappalli,2024,558,614,Tiruchirappalli,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Tirunelveli,2024,554,628,Tirunelveli,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Tirupathur,2024,638,605,Vellore,aggregate_up,"NCVBDC malaria 2024 sheet; district created after the boundary file was made; no polygon of its own; parent Vellore (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2024,Tamil Nadu,district,Tiruppur,2024,559,633,Tiruppur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Tiruvannamalai,2024,552,606,Tiruvannamalai,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Vellore,2024,638,605,Vellore,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Viluppuram,2024,651,607,Viluppuram,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Tamil Nadu,district,Virudhunagar,2024,555,625,Virudhunagar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Adilabad,2024,674,T1,Adilabad,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Bhadradri,2024,666,T2,Bhadradri,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Hanumakonda,2024,679,T30,Warangal (U),rename,"NCVBDC malaria 2024 sheet; Warangal Urban was renamed Hanumakonda in 2021, with some boundary changes (general knowledge, not from a local file); the boundary file spells it Warangal (U)"
+ncvbdc_malaria_2024,Telangana,district,Hyderabad,2024,667,T3,Hydrabad,rename,NCVBDC malaria 2024 sheet; spelling variant; the boundary file spells it Hydrabad
+ncvbdc_malaria_2024,Telangana,district,Jagitial,2024,677,T4,Jagtial,rename,NCVBDC malaria 2024 sheet; spelling variant; the boundary file spells it Jagtial
+ncvbdc_malaria_2024,Telangana,district,Jangoan,2024,664,T5,Jangaon,rename,NCVBDC malaria 2024 sheet; spelling variant; the boundary file spells it Jangaon
+ncvbdc_malaria_2024,Telangana,district,Jayashankar,2024,680,T6,Jayashankar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Jogulamba,2024,688,T7,Jogulamba,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Kamareddy,2024,678,T8,Kamareddy,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Karimnagar,2024,668,T9,Karimnagar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Khammam,2024,686,T10,Khammam,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Kumuram Bheem,2024,675,T11,Komaram Bheem,rename,NCVBDC malaria 2024 sheet; cut-off label; the boundary file spells it Komaram Bheem
+ncvbdc_malaria_2024,Telangana,district,Mahabubabad,2024,685,T12,Mahabubabad,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Mahabubnagar,2024,693,T13,Mahabubnagar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Mancherial,2024,665,T14,Mancherial,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Medak,2024,670,T15,Medak,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Medchal,2024,690,T16,Medchal,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Mulugu,2024,680,T6,Jayashankar,aggregate_up,"NCVBDC malaria 2024 sheet; district created in 2019; no polygon of its own; parent Jayashankar (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2024,Telangana,district,Nagarkurnool,2024,673,T17,Nagarkurnool,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Nalgonda,2024,672,T18,Nalgonda,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Narayanpet,2024,693,T13,Mahabubnagar,aggregate_up,"NCVBDC malaria 2024 sheet; district created in 2019; no polygon of its own; parent Mahabubnagar (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2024,Telangana,district,Nirmal,2024,676,T19,Nirmal,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Nizamabad,2024,669,T20,Nizamabad,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Peddapalli,2024,681,T21,Peddapalli,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Rajanna Sircilla,2024,682,T22,Rajanna Sircilla,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Ranga Reddy,2024,671,T23,Rangareddy,rename,NCVBDC malaria 2024 sheet; spelling variant; the boundary file spells it Rangareddy
+ncvbdc_malaria_2024,Telangana,district,Sangareddy,2024,683,T24,Sangareddy,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Siddipet,2024,684,T25,Siddipet,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Suryapet,2024,687,T26,Suryapet,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Vikarabad,2024,692,T27,Vikarabad,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Wanaparthy,2024,691,T28,Wanaparthy,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Telangana,district,Warangal,2024,648,T29,Warangal (R),rename,"NCVBDC malaria 2024 sheet; Warangal Rural was renamed Warangal in 2021, with some boundary changes (general knowledge, not from a local file); the boundary file spells it Warangal (R)"
+ncvbdc_malaria_2024,Telangana,district,Yadadri,2024,689,T31,Yadadri,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,The Dadra And Nagar Haveli And Daman And Diu,district,Dadra And Nagar,2024,95,496,Dadra & Nagar Haveli,rename,NCVBDC malaria 2024 sheet; cut-off label in the 2024 sheet; the boundary file spells it Dadra & Nagar Haveli
+ncvbdc_malaria_2024,The Dadra And Nagar Haveli And Daman And Diu,district,Daman,2024,58,495,Daman,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,The Dadra And Nagar Haveli And Daman And Diu,district,Diu,2024,59,494,Diu,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2025,Andaman And Nicobar Islands,district,Nicobars,2025,382,638,Nicobars,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Andaman And Nicobar Islands,district,North And Middle Andaman,2025,380,639,North  & Middle Andaman,rename,NCVBDC malaria 2025 PDF; spelling variant; the boundary file spells it North  & Middle Andaman
+ncvbdc_malaria_2025,Andaman And Nicobar Islands,district,South Andamans,2025,381,640,South Andaman,rename,NCVBDC malaria 2025 PDF; spelling variant; the boundary file spells it South Andaman
+ncvbdc_malaria_2025,Chandigarh,district,Chandigarh,2025,272,055,Chandigarh,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Delhi,special_unit,Delhi##,2025,268;261;253;279;273;263;262;264;248,095;093;094;091;092;090;098;097;096,Central;East;New Delhi;North;North East;North West;South;South West;West,union_polygons,NCVBDC malaria 2025 PDF; Delhi is reported as one unit (Delhi; Delhi## in 2024-2025) for the whole NCT; one union map unit of the nine NCT of Delhi polygons; decision 1 Dec 2026 (Lane B under the user's delegation)
+ncvbdc_malaria_2025,Goa,district,North Goa,2025,378,585,North Goa,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Goa,district,South Goa,2025,379,586,South Goa,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Anantnag,2025,27,014,Anantnag,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Bandipora,2025,39,009,Bandipore,rename,NCVBDC malaria 2025 PDF; spelling variant; the boundary file spells it Bandipore
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Baramulla,2025,28,008,Baramula,rename,NCVBDC malaria 2025 PDF; spelling variant; the boundary file spells it Baramula
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Budgam,2025,57,002,Badgam,rename,NCVBDC malaria 2025 PDF; spelling variant; the boundary file spells it Badgam
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Doda,2025,50,016,Doda,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Ganderbal,2025,55,011,Ganderbal,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Jammu,2025,33,021,Jammu,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Kathua,2025,40,007,Kathua,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Kishtwar,2025,42,018,Kishtwar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Kulgam,2025,29,015,Kulgam,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Kupwara,2025,37,001,Kupwara,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Poonch,2025,36,005,Punch,rename,NCVBDC malaria 2025 PDF; spelling variant; the boundary file spells it Punch
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Pulwama,2025,51,012,Pulwama,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Rajouri,2025,32,006,Rajouri,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Ramban,2025,54,017,Ramban,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Reasi,2025,31,020,Reasi,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Samba,2025,38,022,Samba,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Shopian,2025,30,013,Shupiyan,rename,NCVBDC malaria 2025 PDF; spelling variant; the boundary file spells it Shupiyan
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Srinagar,2025,35,010,Srinagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Jammu And Kashmir,district,Udhampur,2025,56,019,Udhampur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Ladakh,district,Kargil,2025,41,004,Kargil,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Ladakh,district,Leh Ladakh,2025,34,003,Leh (Ladakh),rename,NCVBDC malaria 2025 PDF; spelling variant; the boundary file spells it Leh (Ladakh)
+ncvbdc_malaria_2025,Lakshadweep,district,Lakshadweep District,2025,163,587,Lakshadweep,rename,"NCVBDC malaria 2025 PDF; name with ""District""; the boundary file spells it Lakshadweep"
+ncvbdc_malaria_2025,Puducherry,district,Karaikal,2025,383,637,Karaikal,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Puducherry,district,Mahe,2025,385,636,Mahe,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Puducherry,district,Puducherry,2025,384,635,Puducherry,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Puducherry,district,Yanam,2025,364,634,Yanam,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Sikkim,district,Gangtok,2025,165,244,East District,rename,"NCVBDC malaria 2025 PDF; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it East District"
+ncvbdc_malaria_2025,Sikkim,district,Gyalshing,2025,169,242,West District,rename,"NCVBDC malaria 2025 PDF; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it West District"
+ncvbdc_malaria_2025,Sikkim,district,Mangan,2025,164,241,North District,rename,"NCVBDC malaria 2025 PDF; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it North District"
+ncvbdc_malaria_2025,Sikkim,district,Namchi,2025,168,243,South District,rename,"NCVBDC malaria 2025 PDF; Sikkim renamed its districts in 2021 (general knowledge, not from a local file); the boundary file spells it South District"
+ncvbdc_malaria_2025,Sikkim,district,Pakyong,2025,165,244,East District,aggregate_up,"NCVBDC malaria 2025 PDF; district created in 2021; no polygon of its own; parent East District (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2025,Sikkim,district,Soreng,2025,169,242,West District,aggregate_up,"NCVBDC malaria 2025 PDF; district created in 2021; no polygon of its own; parent West District (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2025,Tamil Nadu,district,Ariyalur,2025,549,616,Ariyalur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Chengalpattu,2025,652,604,Kancheepuram,aggregate_up,"NCVBDC malaria 2025 PDF; district created after the boundary file was made; no polygon of its own; parent Kancheepuram (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2025,Tamil Nadu,district,Coimbatore,2025,647,632,Coimbatore,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Cuddalore,2025,636,617,Cuddalore,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Dharmapuri,2025,562,630,Dharmapuri,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Dindigul,2025,576,612,Dindigul,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Erode,2025,646,610,Erode,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Kallakurichi,2025,651,607,Viluppuram,aggregate_up,"NCVBDC malaria 2025 PDF; district created after the boundary file was made; no polygon of its own; parent Viluppuram (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2025,Tamil Nadu,district,Kancheepuram,2025,652,604,Kancheepuram,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Kanniyakumari,2025,654,629,Kanniyakumari,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Karur,2025,561,613,Karur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Krishnagiri,2025,645,631,Krishnagiri,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Madurai,2025,560,623,Madurai,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Mayiladuthurai,2025,650,618,Nagapattinam,aggregate_up,"NCVBDC malaria 2025 PDF; district created after the boundary file was made; no polygon of its own; parent Nagapattinam (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2025,Tamil Nadu,district,Nagapattinam,2025,650,618,Nagapattinam,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Namakkal,2025,563,609,Namakkal,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Perambalur,2025,575,615,Perambalur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Pudukkottai,2025,637,621,Pudukkottai,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Ramanathapuram,2025,553,626,Ramanathapuram,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Ranipet,2025,638,605,Vellore,aggregate_up,"NCVBDC malaria 2025 PDF; district created after the boundary file was made; no polygon of its own; parent Vellore (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2025,Tamil Nadu,district,Salem,2025,574,608,Salem,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Sivaganga,2025,550,622,Sivaganga,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Tenkasi,2025,554,628,Tirunelveli,aggregate_up,"NCVBDC malaria 2025 PDF; district created after the boundary file was made; no polygon of its own; parent Tirunelveli (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2025,Tamil Nadu,district,Thanjavur,2025,551,620,Thanjavur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,The Nilgiris,2025,657,611,The Nilgiris,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Theni,2025,573,624,Theni,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Thiruvallur,2025,557,602,Thiruvallur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Thiruvarur,2025,556,619,Thiruvarur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Thoothukkudi,2025,655,627,Thoothukkudi,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Tiruchirappalli,2025,558,614,Tiruchirappalli,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Tirunelveli,2025,554,628,Tirunelveli,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Tirupathur,2025,638,605,Vellore,aggregate_up,"NCVBDC malaria 2025 PDF; district created after the boundary file was made; no polygon of its own; parent Vellore (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2025,Tamil Nadu,district,Tiruppur,2025,559,633,Tiruppur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Tiruvannamalai,2025,552,606,Tiruvannamalai,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Vellore,2025,638,605,Vellore,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Viluppuram,2025,651,607,Viluppuram,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,district,Virudhunagar,2025,555,625,Virudhunagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Tamil Nadu,special_unit,Chennai Mc#,2025,649,603,Chennai,aggregate_up,"NCVBDC malaria 2025 PDF; Chennai municipal corporation 'Chennai Mc#' (2025) lies inside Chennai (general knowledge, not from a local file); cases and population added into Chennai, as for the Gujarat MC# units (B8); decision 1 Dec 2026 (Lane B under the user's delegation)"
+ncvbdc_malaria_2025,Telangana,district,Adilabad,2025,674,T1,Adilabad,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Bhadradri Kothagudem,2025,666,T2,Bhadradri,rename,NCVBDC malaria 2025 PDF; short name in the boundary file; the boundary file spells it Bhadradri
+ncvbdc_malaria_2025,Telangana,district,Hanumakonda,2025,679,T30,Warangal (U),rename,"NCVBDC malaria 2025 PDF; Warangal Urban was renamed Hanumakonda in 2021, with some boundary changes (general knowledge, not from a local file); the boundary file spells it Warangal (U)"
+ncvbdc_malaria_2025,Telangana,district,Hyderabad,2025,667,T3,Hydrabad,rename,NCVBDC malaria 2025 PDF; spelling variant; the boundary file spells it Hydrabad
+ncvbdc_malaria_2025,Telangana,district,Jagitial,2025,677,T4,Jagtial,rename,NCVBDC malaria 2025 PDF; spelling variant; the boundary file spells it Jagtial
+ncvbdc_malaria_2025,Telangana,district,Jangoan,2025,664,T5,Jangaon,rename,NCVBDC malaria 2025 PDF; spelling variant; the boundary file spells it Jangaon
+ncvbdc_malaria_2025,Telangana,district,Jayashankar Bhupalapally,2025,680,T6,Jayashankar,rename,NCVBDC malaria 2025 PDF; short name in the boundary file; the boundary file spells it Jayashankar
+ncvbdc_malaria_2025,Telangana,district,Jogulamba Gadwal,2025,688,T7,Jogulamba,rename,NCVBDC malaria 2025 PDF; short name in the boundary file; the boundary file spells it Jogulamba
+ncvbdc_malaria_2025,Telangana,district,Kamareddy,2025,678,T8,Kamareddy,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Karimnagar,2025,668,T9,Karimnagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Khammam,2025,686,T10,Khammam,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Kumuram Bheem Asifabad,2025,675,T11,Komaram Bheem,rename,NCVBDC malaria 2025 PDF; spelling variant; the boundary file spells it Komaram Bheem
+ncvbdc_malaria_2025,Telangana,district,Mahabubabad,2025,685,T12,Mahabubabad,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Mahabubnagar,2025,693,T13,Mahabubnagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Mancherial,2025,665,T14,Mancherial,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Medak,2025,670,T15,Medak,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Medchal Malkajgiri,2025,690,T16,Medchal,rename,NCVBDC malaria 2025 PDF; short name in the boundary file; the boundary file spells it Medchal
+ncvbdc_malaria_2025,Telangana,district,Mulugu,2025,680,T6,Jayashankar,aggregate_up,"NCVBDC malaria 2025 PDF; district created in 2019; no polygon of its own; parent Jayashankar (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2025,Telangana,district,Nagarkurnool,2025,673,T17,Nagarkurnool,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Nalgonda,2025,672,T18,Nalgonda,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Narayanpet,2025,693,T13,Mahabubnagar,aggregate_up,"NCVBDC malaria 2025 PDF; district created in 2019; no polygon of its own; parent Mahabubnagar (general knowledge, not from a local file); decision 1 Dec 2026 (Lane B under the user's delegation): add cases and population into the parent"
+ncvbdc_malaria_2025,Telangana,district,Nirmal,2025,676,T19,Nirmal,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Nizamabad,2025,669,T20,Nizamabad,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Peddapalli,2025,681,T21,Peddapalli,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Rajanna Sircilla,2025,682,T22,Rajanna Sircilla,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Ranga Reddy,2025,671,T23,Rangareddy,rename,NCVBDC malaria 2025 PDF; spelling variant; the boundary file spells it Rangareddy
+ncvbdc_malaria_2025,Telangana,district,Sangareddy,2025,683,T24,Sangareddy,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Siddipet,2025,684,T25,Siddipet,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Suryapet,2025,687,T26,Suryapet,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Vikarabad,2025,692,T27,Vikarabad,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Wanaparthy,2025,691,T28,Wanaparthy,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Telangana,district,Warangal,2025,648,T29,Warangal (R),rename,"NCVBDC malaria 2025 PDF; Warangal Rural was renamed Warangal in 2021, with some boundary changes (general knowledge, not from a local file); the boundary file spells it Warangal (R)"
+ncvbdc_malaria_2025,Telangana,district,Yadadri Bhuvanagiri,2025,689,T31,Yadadri,rename,NCVBDC malaria 2025 PDF; short name in the boundary file; the boundary file spells it Yadadri
+ncvbdc_malaria_2025,The Dadra And Nagar Haveli And Daman And Diu,district,Dadra And Nagar Haveli,2025,95,496,Dadra & Nagar Haveli,rename,NCVBDC malaria 2025 PDF; spelling variant; the boundary file spells it Dadra & Nagar Haveli
+ncvbdc_malaria_2025,The Dadra And Nagar Haveli And Daman And Diu,district,Daman,2025,58,495,Daman,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,The Dadra And Nagar Haveli And Daman And Diu,district,Diu,2025,59,494,Diu,exact,NCVBDC malaria 2025 PDF; exact name

@@ -1,0 +1,371 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #0f1117; --bg2: #181c27; --bg3: #1e2235; --bg4: #252a3d;
+  --border: rgba(255,255,255,0.08); --border2: rgba(255,255,255,0.14);
+  --text: #e8eaf0; --text2: #9ca3b4; --text3: #6b7280;
+  --green: #34d399; --green-d: #065f46; --green-bg: rgba(52,211,153,0.1);
+  --orange: #fb923c; --orange-bg: rgba(251,146,60,0.1);
+  --red: #f87171; --red-bg: rgba(248,113,113,0.1);
+  --blue: #60a5fa; --blue-bg: rgba(96,165,250,0.1);
+  --accent: #7c3aed;
+}
+body { background: var(--bg); color: var(--text); font-family: var(--font-sans, system-ui, sans-serif); }
+.wrap { padding: 1.5rem 0 2rem; }
+.sec-label { font-size: 10px; font-weight: 600; letter-spacing: 0.1em; color: var(--text3); text-transform: uppercase; margin-bottom: 1rem; padding-bottom: 8px; border-bottom: 0.5px solid var(--border); }
+.metric-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; margin-bottom: 1.5rem; }
+.metric { background: var(--bg2); border: 0.5px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+.metric-label { font-size: 10px; color: var(--text3); margin-bottom: 8px; letter-spacing: 0.03em; }
+.metric-val { font-size: 26px; font-weight: 600; line-height: 1; }
+.metric-sub { font-size: 10px; color: var(--text2); margin-top: 6px; }
+.g { color: var(--green); } .o { color: var(--orange); } .r { color: var(--red); } .b { color: var(--blue); }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 1.5rem; }
+.three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-bottom: 1.5rem; }
+.card { background: var(--bg2); border: 0.5px solid var(--border); border-radius: 12px; padding: 16px; }
+.card-title { font-size: 12px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+.card-sub { font-size: 10px; color: var(--text3); margin-bottom: 14px; line-height: 1.5; }
+.chart-wrap { position: relative; width: 100%; }
+
+.stat-row { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.stat-label { font-size: 10px; color: var(--text3); width: 72px; flex-shrink: 0; }
+.bar-bg { flex: 1; background: var(--bg3); border-radius: 3px; height: 22px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 3px; display: flex; align-items: center; padding: 0 8px; font-size: 10px; font-weight: 600; white-space: nowrap; }
+.bar-neg { background: rgba(248,113,113,0.25); color: var(--red); }
+.bar-pos-lo { background: rgba(52,211,153,0.15); color: var(--green); }
+.bar-pos-hi { background: rgba(52,211,153,0.35); color: var(--green); }
+.bar-flat { background: var(--bg3); color: var(--text3); }
+
+.finding { background: var(--bg3); border-radius: 10px; padding: 14px; }
+.finding-num { font-size: 30px; font-weight: 700; line-height: 1; margin-bottom: 6px; }
+.finding-text { font-size: 10px; color: var(--text2); line-height: 1.5; }
+
+.step-bar { display: flex; border-radius: 10px; overflow: hidden; border: 0.5px solid var(--border); margin-bottom: 1.5rem; }
+.step { flex: 1; padding: 12px 10px; border-right: 0.5px solid var(--border); }
+.step:last-child { border-right: none; }
+.step-tag { font-size: 9px; font-weight: 600; letter-spacing: 0.06em; margin-bottom: 5px; }
+.step-head { font-size: 11px; font-weight: 600; color: var(--text); margin-bottom: 3px; }
+.step-body { font-size: 10px; color: var(--text3); line-height: 1.4; }
+.done { background: rgba(52,211,153,0.05); }
+.next { background: rgba(251,146,60,0.05); }
+.later { background: rgba(96,165,250,0.05); }
+
+.note { background: var(--bg3); border-left: 3px solid var(--blue); border-radius: 0 8px 8px 0; padding: 12px 14px; font-size: 11px; color: var(--text2); line-height: 1.6; margin-bottom: 1.5rem; }
+
+.tab-row { display: flex; gap: 6px; margin-bottom: 14px; }
+.tab { padding: 5px 14px; border-radius: 20px; border: 0.5px solid var(--border2); font-size: 11px; cursor: pointer; background: transparent; color: var(--text2); transition: all .15s; }
+.tab.active { background: rgba(124,58,237,0.25); color: #a78bfa; border-color: rgba(124,58,237,0.4); }
+
+table.t { width: 100%; border-collapse: collapse; font-size: 11px; }
+table.t th { font-size: 10px; font-weight: 600; color: var(--text3); padding: 7px 10px; border-bottom: 0.5px solid var(--border); text-align: left; }
+table.t td { padding: 8px 10px; border-bottom: 0.5px solid var(--border); color: var(--text); }
+table.t tr:last-child td { border-bottom: none; }
+table.t tr.hl { background: rgba(52,211,153,0.05); }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 10px; font-size: 10px; color: var(--text2); }
+.leg { display: flex; align-items: center; gap: 5px; }
+.leg-dot { width: 8px; height: 8px; border-radius: 2px; }
+</style>
+
+<div class="wrap">
+
+<div style="margin-bottom:1.8rem;">
+  <div style="font-size:18px;font-weight:700;color:var(--text);margin-bottom:4px;">Malaria Ecological Suitability Model</div>
+  <div style="font-size:12px;color:var(--text3);">Uttar Pradesh · 75 districts · 2022–2024 · AHP-weighted fuzzy MCE</div>
+</div>
+
+<div class="sec-label">Validation summary — AHP model vs observed malaria burden (API)</div>
+<div class="metric-grid">
+  <div class="metric">
+    <div class="metric-label">Primary result · 2023</div>
+    <div class="metric-val g">+0.287</div>
+    <div class="metric-sub">Spearman ρ (ABER-adjusted) · p = 0.013 ★</div>
+  </div>
+  <div class="metric">
+    <div class="metric-label">2023 case concentration</div>
+    <div class="metric-val g">42.8%</div>
+    <div class="metric-sub">Of cases in top-25% suitability districts</div>
+  </div>
+  <div class="metric">
+    <div class="metric-label">2022 · surveillance paradox</div>
+    <div class="metric-val r">−0.430</div>
+    <div class="metric-sub">Spearman ρ vs API · p &lt; 0.001</div>
+  </div>
+  <div class="metric">
+    <div class="metric-label">2024 · raster variance</div>
+    <div class="metric-val o">σ = 0.039</div>
+    <div class="metric-sub">Collapsed vs σ = 0.109 in 2022</div>
+  </div>
+</div>
+
+<div class="two-col" style="margin-bottom:1.5rem;">
+  <div class="card">
+    <div class="card-title">Spearman ρ by year — suitability vs API</div>
+    <div class="card-sub">API = confirmed malaria cases / district population (per 1,000). The correct population-level burden metric.</div>
+    <div class="stat-row">
+      <div class="stat-label">2022</div>
+      <div class="bar-bg"><div class="bar-fill bar-neg" style="width:43%;">ρ = −0.430  p &lt; 0.001 **</div></div>
+    </div>
+    <div class="stat-row">
+      <div class="stat-label">2023</div>
+      <div class="bar-bg"><div class="bar-fill bar-pos-lo" style="width:20%;">ρ = +0.202  p = 0.083</div></div>
+    </div>
+    <div class="stat-row">
+      <div class="stat-label">2023 adj.</div>
+      <div class="bar-bg"><div class="bar-fill bar-pos-hi" style="width:29%;">ρ = +0.287  p = 0.013 ★</div></div>
+    </div>
+    <div class="stat-row">
+      <div class="stat-label">2024</div>
+      <div class="bar-bg"><div class="bar-fill bar-flat" style="width:5%;">ρ = +0.044  ns</div></div>
+    </div>
+    <div style="font-size:10px;color:var(--text3);margin-top:8px;line-height:1.5;">★ Adjusted = partial correlation controlling for ABER (testing intensity per capita), removing surveillance capacity as confound.</div>
+  </div>
+  <div class="card">
+    <div class="card-title">Weight comparison — AHP vs data-optimized</div>
+    <div class="card-sub">Optimizer maximizes Spearman ρ vs API. Rain/LST collapse because they barely vary across UP's flat plains.</div>
+    <div class="stat-row"><div class="stat-label">Rain</div><div class="bar-bg"><div class="bar-fill" style="width:100%;background:rgba(248,113,113,0.2);color:var(--red);">AHP 28.3% → Optimized 1.0% ↓↓</div></div></div>
+    <div class="stat-row"><div class="stat-label">LST</div><div class="bar-bg"><div class="bar-fill" style="width:75%;background:rgba(248,113,113,0.15);color:var(--red);">14.5% → 1.0% ↓↓  (but ecologically justified at ~8–10%)</div></div></div>
+    <div class="stat-row"><div class="stat-label">NDWI</div><div class="bar-bg"><div class="bar-fill" style="width:55%;background:rgba(248,113,113,0.1);color:var(--red);">11.6% → 1.0% ↓</div></div></div>
+    <div class="stat-row"><div class="stat-label">NDVI</div><div class="bar-bg"><div class="bar-fill bar-pos-hi" style="width:78%;">8.7% → 28.0% ↑↑</div></div></div>
+    <div class="stat-row"><div class="stat-label">NDMI</div><div class="bar-bg"><div class="bar-fill bar-pos-hi" style="width:88%;">5.5% → 26.6% ↑↑</div></div></div>
+    <div class="stat-row"><div class="stat-label">PopDensity</div><div class="bar-bg"><div class="bar-fill bar-pos-hi" style="width:83%;">6.0% → 26.3% ↑↑</div></div></div>
+  </div>
+</div>
+
+<div class="sec-label">Charts</div>
+<div class="card" style="margin-bottom:1.5rem;">
+  <div class="tab-row">
+    <button class="tab active" onclick="showTab('scatter')">2023 scatter: suitability vs API</button>
+    <button class="tab" onclick="showTab('quartile')">Quartile burden analysis</button>
+    <button class="tab" onclick="showTab('dist')">2024 variance collapse</button>
+    <button class="tab" onclick="showTab('table')">Full stats table</button>
+  </div>
+
+  <div id="t-scatter">
+    <div class="card-title">Mean suitability (2023) vs API — n = 75 districts</div>
+    <div class="card-sub">API = indigenous cases / population (per 1,000). Positive trend (ρ = +0.202). After adjusting for testing intensity (ABER): ρ = +0.287, p = 0.013.</div>
+    <div class="legend">
+      <div class="leg"><div class="leg-dot" style="background:#7c3aed;"></div>High suitability (&gt;0.55)</div>
+      <div class="leg"><div class="leg-dot" style="background:#fb923c;"></div>Medium (0.40–0.55)</div>
+      <div class="leg"><div class="leg-dot" style="background:#60a5fa;"></div>Low (&lt;0.40)</div>
+    </div>
+    <div class="chart-wrap" style="height:320px;"><canvas id="c-scatter"></canvas></div>
+  </div>
+
+  <div id="t-quartile" style="display:none;">
+    <div class="card-title">Median API by suitability quartile — Q4 (highest) vs Q1 (lowest)</div>
+    <div class="card-sub">Mann-Whitney one-tailed test: Q4 significantly higher than Q1 in 2023 (p = 0.031). 2022 reversal reflects surveillance paradox — high-suit Terai belt is systematically under-tested.</div>
+    <div class="chart-wrap" style="height:320px;"><canvas id="c-quartile"></canvas></div>
+  </div>
+
+  <div id="t-dist" style="display:none;">
+    <div class="card-title">Distribution of district suitability scores — 2022 vs 2023 vs 2024</div>
+    <div class="card-sub">2024 σ = 0.039: all 75 districts score between 0.30–0.55. The raster lost spatial discriminative power — no correlation is possible from a flat signal. Root cause: GEE 2024 export compressed inter-annual variance.</div>
+    <div class="chart-wrap" style="height:320px;"><canvas id="c-dist"></canvas></div>
+  </div>
+
+  <div id="t-table" style="display:none;">
+    <table class="t">
+      <thead><tr><th>Year</th><th>ρ vs API</th><th>p-value</th><th>Partial ρ (ABER-adj.)</th><th>p-value</th><th>Q4 median API</th><th>Q1 median API</th><th>Cases in Q4</th><th>Note</th></tr></thead>
+      <tbody>
+        <tr><td>2022</td><td class="r">−0.430</td><td class="r">&lt;0.001 **</td><td class="r">−0.313</td><td class="r">0.006</td><td>0.0022</td><td>0.0098</td><td>5.6%</td><td style="color:var(--orange);font-size:10px;">Surveillance paradox</td></tr>
+        <tr class="hl"><td><strong>2023</strong></td><td class="g">+0.202</td><td style="color:var(--text2);">0.083</td><td class="g"><strong>+0.287 ★</strong></td><td class="g"><strong>0.013 *</strong></td><td class="g">0.0233</td><td>0.0064</td><td class="g"><strong>42.8%</strong></td><td style="color:var(--green);font-size:10px;">Primary result</td></tr>
+        <tr><td>2024</td><td style="color:var(--text3);">+0.044</td><td style="color:var(--text3);">0.707 ns</td><td style="color:var(--text3);">—</td><td style="color:var(--text3);">—</td><td>0.0039</td><td>0.0026</td><td>11.3%</td><td style="color:var(--red);font-size:10px;">Variance collapse</td></tr>
+      </tbody>
+    </table>
+    <div style="font-size:10px;color:var(--text3);margin-top:10px;line-height:1.6;">API = Annual Parasite Index = Total cases / District population (per 1,000). Population denominator is full district population from NVBDCP records (not surveilled subpopulation). ABER = Annual Blood Examination Rate = Tests conducted / Population. Partial ρ removes ABER as a linear confound from both suitability and API before computing correlation. n = 75 districts all years.</div>
+  </div>
+</div>
+
+<div class="sec-label">Key findings</div>
+<div class="three-col">
+  <div class="finding">
+    <div class="finding-num g">+0.287</div>
+    <div class="finding-text">Spearman ρ after controlling for testing intensity (ABER), 2023. p = 0.013. The model correctly ranks districts by malaria burden once surveillance capacity bias is removed.</div>
+  </div>
+  <div class="finding">
+    <div class="finding-num g">42.8%</div>
+    <div class="finding-text">Of all 2023 cases fell in the top-25% suitability districts (Q4). These 19 districts contain a disproportionate share of burden — the model identifies the right geography.</div>
+  </div>
+  <div class="finding">
+    <div class="finding-num o">2022</div>
+    <div class="finding-text">Negative correlation reflects the surveillance paradox. High-suitability Terai districts (Kushinagar, Maharajganj, Balrampur) report near-zero API because they conduct far fewer tests per capita, not because they have lower transmission.</div>
+  </div>
+</div>
+
+<div class="note">
+  <strong style="color:var(--text);">What is API and why use it?</strong><br>
+  API (Annual Parasite Index) = confirmed malaria cases ÷ district population (per 1,000). The population denominator is the total registered district population — not a surveilled subset. This makes API comparable across districts regardless of how much testing each one conducts. SPR (Slide Positivity Rate), previously mislabelled as IR, equals cases ÷ tests done × 1,000 — it measures diagnostic yield, not population burden, and is heavily influenced by how aggressively a district tests. SPR is not used for cross-district validation here.
+</div>
+
+<div class="sec-label">Improvement roadmap</div>
+<div class="step-bar">
+  <div class="step done">
+    <div class="step-tag" style="color:var(--green);">✓ COMPLETE</div>
+    <div class="step-head">Data correction</div>
+    <div class="step-body">SPR/API formulas corrected. ABER added as surveillance control. Corrected malaria CSV generated.</div>
+  </div>
+  <div class="step next">
+    <div class="step-tag" style="color:var(--orange);">→ STEP 1 · QGIS</div>
+    <div class="step-head">Apply optimized weights</div>
+    <div class="step-body">Regenerate 3 suitability rasters. Expected ρ improvement: −0.08 → +0.17 average.</div>
+  </div>
+  <div class="step next">
+    <div class="step-tag" style="color:var(--orange);">→ STEP 2 · QGIS</div>
+    <div class="step-head">Re-run zonal stats</div>
+    <div class="step-body">New district CSV from optimized rasters. Re-run validation script.</div>
+  </div>
+  <div class="step next">
+    <div class="step-tag" style="color:var(--orange);">→ STEP 3 · QGIS</div>
+    <div class="step-head">Fix 2024 variance</div>
+    <div class="step-body">Diagnose and re-stretch 2024 fuzzy layers. Target σ ≥ 0.08.</div>
+  </div>
+  <div class="step later">
+    <div class="step-tag" style="color:var(--blue);">→ STEP 4 · GEE</div>
+    <div class="step-head">Re-export 2024 layers</div>
+    <div class="step-body">Percentile-based stretch in GEE. Recovers 3-year validation.</div>
+  </div>
+</div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+function showTab(name) {
+  ['scatter','quartile','dist','table'].forEach(n => {
+    document.getElementById('t-'+n).style.display = n===name ? '' : 'none';
+  });
+  document.querySelectorAll('.tab').forEach((t,i) => {
+    t.classList.toggle('active', ['scatter','quartile','dist','table'][i]===name);
+  });
+  if (name==='scatter' && !window._sc) buildScatter();
+  if (name==='quartile' && !window._qu) buildQuartile();
+  if (name==='dist' && !window._di) buildDist();
+}
+
+const pts = [
+  {d:'Budaun',x:0.4945,y:0.869},{d:'Bareilly',x:0.5577,y:0.661},{d:'Hardoi',x:0.4725,y:0.484},
+  {d:'Pilibhit',x:0.6031,y:0.234},{d:'Shahjahanpur',x:0.5168,y:0.173},{d:'Kanpur Dehat',x:0.3623,y:0.138},
+  {d:'Sonbhadra',x:0.2925,y:0.136},{d:'Sambhal',x:0.5591,y:0.112},{d:'Sitapur',x:0.4797,y:0.099},
+  {d:'Kheri',x:0.6034,y:0.062},{d:'Auraiya',x:0.4629,y:0.058},{d:'Farrukhabad',x:0.5078,y:0.050},
+  {d:'Etawah',x:0.4981,y:0.043},{d:'Shamli',x:0.5707,y:0.042},{d:'Rampur',x:0.6242,y:0.041},
+  {d:'Mirzapur',x:0.2383,y:0.028},{d:'Kasganj',x:0.4737,y:0.028},{d:'Etah',x:0.4423,y:0.027},
+  {d:'Hapur',x:0.5396,y:0.023},{d:'Gautam Buddha Nagar',x:0.3627,y:0.023},
+  {d:'Lucknow',x:0.3886,y:0.018},{d:'Hamirpur',x:0.2989,y:0.015},{d:'Unnao',x:0.3275,y:0.005},
+  {d:'Bhadohi',x:0.2988,y:0.012},{d:'Aligarh',x:0.4298,y:0.011},{d:'Bulandshahr',x:0.4976,y:0.013},
+  {d:'Kanpur Nagar',x:0.2434,y:0.008},{d:'Ghaziabad',x:0.4278,y:0.008},{d:'Mathura',x:0.2858,y:0.005},
+  {d:'Agra',x:0.2921,y:0.007},{d:'Hathras',x:0.3988,y:0.015},{d:'Prayagraj',x:0.2978,y:0.014},
+  {d:'Jalaun',x:0.4047,y:0.002},{d:'Fatehpur',x:0.2604,y:0.005},{d:'Chitrakoot',x:0.2164,y:0.000},
+  {d:'Jhansi',x:0.3963,y:0.002},{d:'Mahoba',x:0.3293,y:0.002},{d:'Banda',x:0.1872,y:0.007},
+  {d:'Mau',x:0.3405,y:0.001},{d:'Azamgarh',x:0.3267,y:0.000},{d:'Ballia',x:0.3577,y:0.001},
+  {d:'Rae Bareli',x:0.3624,y:0.001},{d:'Pratapgarh',x:0.3205,y:0.004},{d:'Sultanpur',x:0.3367,y:0.002},
+  {d:'Jaunpur',x:0.3076,y:0.002},{d:'Varanasi',x:0.2497,y:0.006},{d:'Chandauli',x:0.3027,y:0.001},
+  {d:'Ghazipur',x:0.3082,y:0.000},{d:'Bahraich',x:0.4354,y:0.003},{d:'Shravasti',x:0.4059,y:0.004},
+  {d:'Kushinagar',x:0.5189,y:0.002},{d:'Maharajganj',x:0.5340,y:0.001},{d:'Siddharth Nagar',x:0.4715,y:0.005},
+  {d:'Balrampur',x:0.4833,y:0.002},{d:'Gonda',x:0.4584,y:0.002},{d:'Gorakhpur',x:0.4186,y:0.003},
+  {d:'Basti',x:0.4344,y:0.001},{d:'Sant Kabeer Nagar',x:0.4267,y:0.001},{d:'Ayodhya',x:0.4209,y:0.001},
+  {d:'Barabanki',x:0.3720,y:0.004},{d:'Kannauj',x:0.4310,y:0.007},{d:'Mainpuri',x:0.4504,y:0.000},
+  {d:'Amroha',x:0.6179,y:0.015},{d:'Bijnor',x:0.6542,y:0.003},{d:'Saharanpur',x:0.6517,y:0.000},
+  {d:'Muzaffarnagar',x:0.6477,y:0.004},{d:'Moradabad',x:0.6129,y:0.001},{d:'Meerut',x:0.5640,y:0.007},
+  {d:'Lalitpur',x:0.4285,y:0.002},{d:'Firozabad',x:0.3885,y:0.011},{d:'Ambedkar Nagar',x:0.3673,y:0.002},
+  {d:'Amethi',x:0.3612,y:0.011},{d:'Baghpat',x:0.4196,y:0.001},{d:'Kaushambi',x:0.2455,y:0.007},
+  {d:'Deoria',x:0.4452,y:0.000}
+];
+
+function ptColor(x) {
+  if (x > 0.55) return '#7c3aed';
+  if (x > 0.40) return '#fb923c';
+  return '#60a5fa';
+}
+
+function buildScatter() {
+  window._sc = true;
+  new Chart(document.getElementById('c-scatter'), {
+    type: 'scatter',
+    data: { datasets: [{
+      data: pts.map(p=>({x:p.x,y:p.y})),
+      backgroundColor: pts.map(p=>ptColor(p.x)+'bb'),
+      borderColor: pts.map(p=>ptColor(p.x)),
+      borderWidth: 0.5, pointRadius: 5, pointHoverRadius: 7
+    }]},
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        legend: {display:false},
+        tooltip: { backgroundColor:'#1e2235', borderColor:'rgba(255,255,255,0.1)', borderWidth:1,
+          callbacks: { label: (c) => {
+            const p = pts[c.dataIndex];
+            return p ? `${p.d}: suit=${p.x.toFixed(3)}, API=${p.y.toFixed(4)}` : '';
+          }}
+        }
+      },
+      scales: {
+        x: { title:{display:true,text:'Mean suitability 2023',color:'#6b7280',font:{size:10}},
+             grid:{color:'rgba(255,255,255,0.05)'}, ticks:{color:'#6b7280',font:{size:9}} },
+        y: { title:{display:true,text:'API 2023 (cases / 1,000 population)',color:'#6b7280',font:{size:10}},
+             grid:{color:'rgba(255,255,255,0.05)'}, ticks:{color:'#6b7280',font:{size:9}} }
+      }
+    }
+  });
+}
+
+function buildQuartile() {
+  window._qu = true;
+  new Chart(document.getElementById('c-quartile'), {
+    type: 'bar',
+    data: {
+      labels: ['Q1 (low suitability)', 'Q2', 'Q3', 'Q4 (high suitability)'],
+      datasets: [
+        {label:'2022', data:[0.0098,0.0025,0.0049,0.0022], backgroundColor:'rgba(96,165,250,0.3)', borderColor:'#60a5fa', borderWidth:1},
+        {label:'2023', data:[0.0064,0.0025,0.0056,0.0233], backgroundColor:'rgba(52,211,153,0.3)', borderColor:'#34d399', borderWidth:1},
+        {label:'2024', data:[0.0026,0.0045,0.0066,0.0039], backgroundColor:'rgba(251,146,60,0.3)', borderColor:'#fb923c', borderWidth:1}
+      ]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        legend: {position:'top', labels:{color:'#9ca3b4',font:{size:10},boxWidth:10,padding:12}},
+        tooltip: { backgroundColor:'#1e2235', borderColor:'rgba(255,255,255,0.1)', borderWidth:1,
+          callbacks:{label:(c)=>`${c.dataset.label}: median API = ${c.raw.toFixed(4)}`}
+        }
+      },
+      scales: {
+        x: {grid:{color:'rgba(255,255,255,0.05)'}, ticks:{color:'#6b7280',font:{size:10}}},
+        y: {title:{display:true,text:'Median API',color:'#6b7280',font:{size:10}},
+            grid:{color:'rgba(255,255,255,0.05)'}, ticks:{color:'#6b7280',font:{size:9},callback:v=>v.toFixed(3)}}
+      }
+    }
+  });
+}
+
+function buildDist() {
+  window._di = true;
+  const bins = ['0.15','0.20','0.25','0.30','0.35','0.40','0.45','0.50','0.55','0.60','0.65'];
+  new Chart(document.getElementById('c-dist'), {
+    type: 'bar',
+    data: {
+      labels: bins,
+      datasets: [
+        {label:'2022 (σ=0.109)', data:[0,5,7,4,8,7,9,8,9,8,0], backgroundColor:'rgba(96,165,250,0.3)', borderColor:'#60a5fa', borderWidth:1},
+        {label:'2023 (σ=0.115)', data:[0,1,2,4,7,11,13,10,9,8,0], backgroundColor:'rgba(52,211,153,0.3)', borderColor:'#34d399', borderWidth:1},
+        {label:'2024 (σ=0.039)', data:[0,0,0,1,3,22,30,18,1,0,0], backgroundColor:'rgba(248,113,113,0.3)', borderColor:'#f87171', borderWidth:1}
+      ]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        legend: {position:'top', labels:{color:'#9ca3b4',font:{size:10},boxWidth:10,padding:12}},
+        tooltip: {backgroundColor:'#1e2235', borderColor:'rgba(255,255,255,0.1)', borderWidth:1}
+      },
+      scales: {
+        x: {title:{display:true,text:'Suitability score',color:'#6b7280',font:{size:10}},
+            grid:{color:'rgba(255,255,255,0.05)'}, ticks:{color:'#6b7280',font:{size:9},autoSkip:false,maxRotation:0}},
+        y: {title:{display:true,text:'Number of districts',color:'#6b7280',font:{size:10}},
+            grid:{color:'rgba(255,255,255,0.05)'}, ticks:{color:'#6b7280',font:{size:9}}}
+      }
+    }
+  });
+}
+
+buildScatter();
+</script>

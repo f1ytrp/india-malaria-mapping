@@ -1,0 +1,882 @@
+source_id,source_state,unit_type,source_unit_name,year,boundary_objectid,boundary_distcode,boundary_distname,rule,evidence
+ncvbdc_malaria_2022,Bihar,district,Araria,2022,220,209,Araria,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Arwal,2022,209,240,Arwal,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Aurangabad,2022,218,235,Aurangabad,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Banka,2022,217,225,Banka,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Begusarai,2022,245,222,Begusarai,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Bhagalpur,2022,210,224,Bhagalpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Bhojpur,2022,234,231,Bhojpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Buxar,2022,231,232,Buxar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Darbhanga,2022,235,215,Darbhanga,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Gaya,2022,216,236,Gaya,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Gopalganj,2022,227,217,Gopalganj,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Jamui,2022,244,238,Jamui,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Jehanabad,2022,225,239,Jehanabad,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Kaimur (Bhabua),2022,237,233,Kaimur (Bhabua),exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Katihar,2022,247,212,Katihar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Khagaria,2022,239,223,Khagaria,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Kishanganj,2022,215,210,Kishanganj,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Lakhisarai,2022,243,227,Lakhisarai,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Madhepura,2022,212,213,Madhepura,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Madhubani,2022,232,207,Madhubani,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Munger,2022,240,226,Munger,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Muzaffarpur,2022,222,216,Muzaffarpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Nalanda,2022,246,229,Nalanda,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Nawada,2022,219,237,Nawada,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Pashchim Champaran,2022,221,203,Pashchim Champaran,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Patna,2022,99,230,Patna,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Purbi Champaran,2022,242,204,Purba Champaran,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Bihar,district,Purnia,2022,211,211,Purnia,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Rohtas,2022,238,234,Rohtas,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Saharsa,2022,226,214,Saharsa,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Samastipur,2022,236,221,Samastipur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Saran,2022,223,219,Saran,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Sheikhpura,2022,224,228,Sheikhpura,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Sheohar,2022,230,205,Sheohar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Sitamarhi,2022,241,206,Sitamarhi,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Siwan,2022,229,218,Siwan,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Supaul,2022,233,208,Supaul,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Bihar,district,Vaishali,2022,228,220,Vaishali,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Ambala,2022,271,070,Ambala,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Bhiwani,2022,251,081,Bhiwani,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Charki Dadri,2022,251,081,Bhiwani,aggregate_up,"NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; added into Bhiwani, cases and population together; parent alone 0.75 of Census 2011, parent + Charkhi Dadri 1.09 (1,787k / 1,634k, 2022); user decision 26 Nov 2026 (P1)"
+ncvbdc_malaria_2022,Haryana,district,Faridabad,2022,265,088,Faridabad,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Fatehabad,2022,260,078,Fatehabad,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Gurugram,2022,280,086,Gurgaon,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Haryana,district,Hisar,2022,267,080,Hisar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Jhajjar,2022,250,083,Jhajjar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Jind,2022,257,077,Jind,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Kaithal,2022,252,073,Kaithal,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Karnal,2022,255,074,Karnal,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Kurukshetra,2022,256,072,Kurukshetra,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Mahendragarh,2022,259,084,Mahendragarh,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Nuh,2022,249,087,Mewat,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Haryana,district,Palwal,2022,282,089,Palwal,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Panchkula,2022,283,069,Panchkula,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Panipat,2022,258,075,Panipat,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Rewari,2022,269,085,Rewari,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Rohtak,2022,270,082,Rohtak,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Sirsa,2022,266,079,Sirsa,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Sonipat,2022,254,076,Sonipat,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Haryana,district,Yamunanagar,2022,281,071,Yamunanagar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Himachal Pradesh,district,Bilaspur,2022,16,030,Bilaspur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Himachal Pradesh,district,Chamba,2022,14,023,Chamba,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Himachal Pradesh,district,Hamirpur,2022,25,028,Hamirpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Himachal Pradesh,district,Kangra,2022,17,024,Kangra,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Himachal Pradesh,district,Kinnaur,2022,22,034,Kinnaur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Himachal Pradesh,district,Kullu,2022,24,026,Kullu,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Himachal Pradesh,district,Lahul And Spiti,2022,18,025,Lahul & Spiti,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Himachal Pradesh,district,Mandi,2022,23,027,Mandi,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Himachal Pradesh,district,Shimla,2022,15,033,Shimla,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Himachal Pradesh,district,Sirmaur,2022,21,032,Sirmaur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Himachal Pradesh,district,Solan,2022,20,031,Solan,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Himachal Pradesh,district,Una,2022,19,029,Una,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Amritsar,2022,287,049,Amritsar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Barnala,2022,298,054,Barnala,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Bathinda,2022,290,046,Bathinda,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Faridkot,2022,288,045,Faridkot,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Fatehgarh Sahib,2022,277,040,Fatehgarh Sahib,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Fazilka,2022,297,#N/A,Fazilka,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Ferozepur,2022,296,043,Firozpur,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Punjab,district,Gurdaspur,2022,285,035,Gurdaspur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Hoshiarpur,2022,293,038,Hoshiarpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Jalandhar,2022,291,037,Jalandhar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Kapurthala,2022,276,036,Kapurthala,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Ludhiana,2022,289,041,Ludhiana,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Malerkotla,2022,278,053,Sangrur,aggregate_up,"NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; added into Sangrur, cases and population together; parent alone 0.74 of Census 2011, parent + Malerkotla 1.04 (1,721k / 1,655k, 2022); user decision 26 Nov 2026 (P1)"
+ncvbdc_malaria_2022,Punjab,district,Mansa,2022,286,047,Mansa,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Moga,2022,292,042,Moga,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Pathankot,2022,284,#N/A,Pathankot,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Patiala,2022,274,048,Patiala,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Rupnagar,2022,295,051,Rupnagar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,S.A.S Nagar,2022,299,052,Sahibzada Ajit Singh Nagar,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Punjab,district,Sangrur,2022,278,053,Sangrur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Punjab,district,Shahid Bhagat Singh N,2022,300,039,Shahid Bhagat Singh Nagar,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Punjab,district,Sri Muktsar Sahib,2022,294,044,Muktsar,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Punjab,district,Tarn taran,2022,275,050,Tarn Taran,rename,NCVBDC malaria 2022 sheet; case or spacing variant of the polygon name; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Ajmer,2022,541,119,Ajmer,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Alwar,2022,659,104,Alwar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Banswara,2022,653,125,Banswara,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Baran,2022,660,128,Baran,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Barmer,2022,527,115,Barmer,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Bharatpur,2022,542,105,Bharatpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Bhilwara,2022,534,122,Bhilwara,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Bikaner,2022,531,101,Bikaner,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Bundi,2022,536,121,Bundi,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Chittorgarh,2022,544,126,Chittaurgarh,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Rajasthan,district,Churu,2022,530,102,Churu,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Dausa,2022,547,109,Dausa,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Dholpur,2022,662,106,Dhaulpur,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Rajasthan,district,Dungarpur,2022,543,124,Dungarpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Ganganagar,2022,528,099,Ganganagar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Hanumangarh,2022,525,100,Hanumangarh,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Jaipur,2022,537,110,Jaipur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Jaisalmer,2022,523,114,Jaisalmer,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Jalore,2022,546,116,Jalor,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Rajasthan,district,Jhalawar,2022,658,129,Jhalawar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Jhunjhunu,2022,522,103,Jhunjhunun,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Rajasthan,district,Jodhpur,2022,529,113,Jodhpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Karauli,2022,661,107,Karauli,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Kota,2022,538,127,Kota,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Nagaur,2022,526,112,Nagaur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Pali,2022,539,118,Pali,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Pratapgarh,2022,532,131,Pratapgarh,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Rajsamand,2022,540,123,Rajsamand,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Sawai Madhopur,2022,663,108,Sawai Madhopur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Sikar,2022,524,111,Sikar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Sirohi,2022,548,117,Sirohi,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Tonk,2022,535,120,Tonk,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Rajasthan,district,Udaipur,2022,545,130,Udaipur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Agra,2022,635,146,Agra,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Aligarh,2022,578,143,Aligarh,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Ambedkar Nagar,2022,604,178,Ambedkar Nagar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Amethi,2022,629,#N/A,Amethi,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Amroha,2022,595,137,Jyotiba Phule Nagar,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Uttar Pradesh,district,Auraiya,2022,613,162,Auraiya,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Ayodhya,2022,603,177,Faizabad,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Uttar Pradesh,district,Azamgarh,2022,602,191,Azamgarh,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Baghpat,2022,581,139,Baghpat,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Bahraich,2022,568,180,Bahraich,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Ballia,2022,605,193,Ballia,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Balrampur,2022,588,182,Balrampur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Banda,2022,641,170,Banda,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Barabanki,2022,619,176,Bara Banki,rename,NCVBDC malaria 2022 sheet; case or spacing variant of the polygon name; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Bareilly,2022,584,150,Bareilly,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Basti,2022,599,185,Basti,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Bhadohi,2022,607,198,Sant Ravidas Nagar (Bhadohi),rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Uttar Pradesh,district,Bijnor,2022,580,134,Bijnor,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Budaun,2022,566,149,Budaun,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Bulandshahr,2022,579,142,Bulandshahr,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Chandauli,2022,639,196,Chandauli,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Chitrakoot,2022,598,171,Chitrakoot,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Deoria,2022,624,190,Deoria,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Etah,2022,586,201,Etah,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Etawah,2022,634,161,Etawah,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Farrukhabad,2022,591,159,Farrukhabad,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Fatehpur,2022,626,172,Fatehpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Firozabad,2022,596,147,Firozabad,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Gautam Buddha Nagar,2022,632,141,Gautam Buddha Nagar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Ghaziabad,2022,630,140,Ghaziabad,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Ghazipur,2022,644,195,Ghazipur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Gonda,2022,616,183,Gonda,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Gorakhpur,2022,600,188,Gorakhpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Hamirpur,2022,615,168,Hamirpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Hapur,2022,569,#N/A,Hapur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Hardoi,2022,587,155,Hardoi,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Hathras,2022,589,144,Mahamaya Nagar,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Uttar Pradesh,district,Jalaun,2022,611,165,Jalaun,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Jaunpur,2022,618,194,Jaunpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Jhansi,2022,640,166,Jhansi,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Kannauj,2022,592,160,Kannauj,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Kanpur Dehat,2022,617,163,Kanpur Dehat,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Kanpur Nagar,2022,606,164,Kanpur Nagar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Kasganj,2022,567,202,Kanshiram Nagar,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Uttar Pradesh,district,Kaushambi,2022,610,174,Kaushambi,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Kheri,2022,582,153,Kheri,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Kushi Nagar,2022,623,189,Kushinagar,rename,NCVBDC malaria 2022 sheet; case or spacing variant of the polygon name; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Lalitpur,2022,643,167,Lalitpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Lucknow,2022,601,157,Lucknow,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Maharajganj,2022,621,187,Mahrajganj,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Uttar Pradesh,district,Mahoba,2022,620,169,Mahoba,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Mainpuri,2022,594,148,Mainpuri,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Mathura,2022,585,145,Mathura,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Mau,2022,627,192,Mau,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Meerut,2022,577,138,Meerut,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Mirzapur,2022,622,199,Mirzapur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Moradabad,2022,564,135,Moradabad,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Muzaffarnagar,2022,631,133,Muzaffarnagar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Pilibhit,2022,593,151,Pilibhit,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Pratapgarh,2022,614,173,Pratapgarh,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Prayagraj,2022,656,175,Allahabad,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Uttar Pradesh,district,Rae Bareli,2022,628,158,Rae Bareli,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Rampur,2022,583,136,Rampur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Saharanpur,2022,633,132,Saharanpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Sambhal,2022,565,#N/A,Sambhal,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Sant Kabeer Nagar,2022,609,186,Sant Kabir Nagar,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Uttar Pradesh,district,Shahjahanpur,2022,590,152,Shahjahanpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Shamli,2022,571,#N/A,Samli,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Uttar Pradesh,district,Shravasti,2022,572,181,Shrawasti,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Uttar Pradesh,district,Siddharth Nagar,2022,608,184,Siddharthnagar,rename,NCVBDC malaria 2022 sheet; case or spacing variant of the polygon name; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Sitapur,2022,570,154,Sitapur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Sonbhadra,2022,642,200,Sonbhadra,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Sultanpur,2022,597,179,Sultanpur,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Unnao,2022,625,156,Unnao,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttar Pradesh,district,Varanasi,2022,612,197,Varanasi,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttarakhand,district,Almora,2022,3,064,Almora,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttarakhand,district,Bageshwar,2022,10,063,Bageshwar,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttarakhand,district,Chamoli,2022,12,057,Chamoli,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttarakhand,district,Champawat,2022,4,065,Champawat,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttarakhand,district,Dehradun,2022,2,060,Dehradun,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttarakhand,district,Haridwar,2022,7,068,Hardwar,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Uttarakhand,district,Nainital,2022,1,066,Nainital,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttarakhand,district,Pauri Garhwal,2022,6,061,Garhwal,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Uttarakhand,district,Pithoragarh,2022,11,062,Pithoragarh,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttarakhand,district,Rudra Prayag,2022,8,058,Rudraprayag,rename,NCVBDC malaria 2022 sheet; case or spacing variant of the polygon name; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttarakhand,district,Tehri Garhwal,2022,9,059,Tehri Garhwal,exact,NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2022,Uttarakhand,district,Udam Singh Nagar,2022,13,067,Udham Singh Nagar,rename,NCVBDC malaria 2022 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2022,Uttarakhand,district,Uttar Kashi,2022,5,056,Uttarkashi,rename,NCVBDC malaria 2022 sheet; case or spacing variant of the polygon name; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Araria,2023,220,209,Araria,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Arwal,2023,209,240,Arwal,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Aurangabad,2023,218,235,Aurangabad,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Banka,2023,217,225,Banka,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Begusarai,2023,245,222,Begusarai,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Bhagalpur,2023,210,224,Bhagalpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Bhojpur,2023,234,231,Bhojpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Buxar,2023,231,232,Buxar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Darbhanga,2023,235,215,Darbhanga,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Gaya,2023,216,236,Gaya,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Gopalganj,2023,227,217,Gopalganj,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Jamui,2023,244,238,Jamui,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Jehanabad,2023,225,239,Jehanabad,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Kaimur (Bhabua),2023,237,233,Kaimur (Bhabua),exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Katihar,2023,247,212,Katihar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Khagaria,2023,239,223,Khagaria,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Kishanganj,2023,215,210,Kishanganj,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Lakhisarai,2023,243,227,Lakhisarai,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Madhepura,2023,212,213,Madhepura,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Madhubani,2023,232,207,Madhubani,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Munger,2023,240,226,Munger,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Muzaffarpur,2023,222,216,Muzaffarpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Nalanda,2023,246,229,Nalanda,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Nawada,2023,219,237,Nawada,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Pashchim Champaran,2023,221,203,Pashchim Champaran,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Patna,2023,99,230,Patna,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Purbi Champaran,2023,242,204,Purba Champaran,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Bihar,district,Purnia,2023,211,211,Purnia,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Rohtas,2023,238,234,Rohtas,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Saharsa,2023,226,214,Saharsa,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Samastipur,2023,236,221,Samastipur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Saran,2023,223,219,Saran,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Sheikhpura,2023,224,228,Sheikhpura,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Sheohar,2023,230,205,Sheohar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Sitamarhi,2023,241,206,Sitamarhi,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Siwan,2023,229,218,Siwan,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Supaul,2023,233,208,Supaul,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Bihar,district,Vaishali,2023,228,220,Vaishali,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Ambala,2023,271,070,Ambala,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Bhiwani,2023,251,081,Bhiwani,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Charki Dadri,2023,251,081,Bhiwani,aggregate_up,"NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; added into Bhiwani, cases and population together; parent alone 0.75 of Census 2011, parent + Charkhi Dadri 1.09 (1,787k / 1,634k, 2022); user decision 26 Nov 2026 (P1)"
+ncvbdc_malaria_2023,Haryana,district,Faridabad,2023,265,088,Faridabad,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Fatehabad,2023,260,078,Fatehabad,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Gurugram,2023,280,086,Gurgaon,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Haryana,district,Hisar,2023,267,080,Hisar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Jhajjar,2023,250,083,Jhajjar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Jind,2023,257,077,Jind,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Kaithal,2023,252,073,Kaithal,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Karnal,2023,255,074,Karnal,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Kurukshetra,2023,256,072,Kurukshetra,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Mahendragarh,2023,259,084,Mahendragarh,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Nuh,2023,249,087,Mewat,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Haryana,district,Palwal,2023,282,089,Palwal,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Panchkula,2023,283,069,Panchkula,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Panipat,2023,258,075,Panipat,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Rewari,2023,269,085,Rewari,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Rohtak,2023,270,082,Rohtak,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Sirsa,2023,266,079,Sirsa,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Sonipat,2023,254,076,Sonipat,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Haryana,district,Yamunanagar,2023,281,071,Yamunanagar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Himachal Pradesh,district,Bilaspur,2023,16,030,Bilaspur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Himachal Pradesh,district,Chamba,2023,14,023,Chamba,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Himachal Pradesh,district,Hamirpur,2023,25,028,Hamirpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Himachal Pradesh,district,Kangra,2023,17,024,Kangra,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Himachal Pradesh,district,Kinnaur,2023,22,034,Kinnaur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Himachal Pradesh,district,Kullu,2023,24,026,Kullu,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Himachal Pradesh,district,Lahul And Spiti,2023,18,025,Lahul & Spiti,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Himachal Pradesh,district,Mandi,2023,23,027,Mandi,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Himachal Pradesh,district,Shimla,2023,15,033,Shimla,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Himachal Pradesh,district,Sirmaur,2023,21,032,Sirmaur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Himachal Pradesh,district,Solan,2023,20,031,Solan,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Himachal Pradesh,district,Una,2023,19,029,Una,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Amritsar,2023,287,049,Amritsar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Barnala,2023,298,054,Barnala,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Bathinda,2023,290,046,Bathinda,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Faridkot,2023,288,045,Faridkot,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Fatehgarh Sahib,2023,277,040,Fatehgarh Sahib,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Fazilka,2023,297,#N/A,Fazilka,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Ferozepur,2023,296,043,Firozpur,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Punjab,district,Gurdaspur,2023,285,035,Gurdaspur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Hoshiarpur,2023,293,038,Hoshiarpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Jalandhar,2023,291,037,Jalandhar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Kapurthala,2023,276,036,Kapurthala,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Ludhiana,2023,289,041,Ludhiana,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Malerkotla,2023,278,053,Sangrur,aggregate_up,"NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; added into Sangrur, cases and population together; parent alone 0.74 of Census 2011, parent + Malerkotla 1.04 (1,721k / 1,655k, 2022); user decision 26 Nov 2026 (P1)"
+ncvbdc_malaria_2023,Punjab,district,Mansa,2023,286,047,Mansa,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Moga,2023,292,042,Moga,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Pathankot,2023,284,#N/A,Pathankot,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Patiala,2023,274,048,Patiala,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Rupnagar,2023,295,051,Rupnagar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,S.A.S Nagar,2023,299,052,Sahibzada Ajit Singh Nagar,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Punjab,district,Sangrur,2023,278,053,Sangrur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Shahid Bhagat Singh Nagar,2023,300,039,Shahid Bhagat Singh Nagar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Punjab,district,Sri Muktsar Sahib,2023,294,044,Muktsar,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Punjab,district,Tarn taran,2023,275,050,Tarn Taran,rename,NCVBDC malaria 2023 sheet; case or spacing variant of the polygon name; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Ajmer,2023,541,119,Ajmer,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Alwar,2023,659,104,Alwar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Banswara,2023,653,125,Banswara,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Baran,2023,660,128,Baran,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Barmer,2023,527,115,Barmer,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Bharatpur,2023,542,105,Bharatpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Bhilwara,2023,534,122,Bhilwara,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Bikaner,2023,531,101,Bikaner,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Bundi,2023,536,121,Bundi,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Chittorgarh,2023,544,126,Chittaurgarh,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Rajasthan,district,Churu,2023,530,102,Churu,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Dausa,2023,547,109,Dausa,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Dholpur,2023,662,106,Dhaulpur,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Rajasthan,district,Dungarpur,2023,543,124,Dungarpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Ganganagar,2023,528,099,Ganganagar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Hanumangarh,2023,525,100,Hanumangarh,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Jaipur,2023,537,110,Jaipur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Jaisalmer,2023,523,114,Jaisalmer,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Jalore,2023,546,116,Jalor,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Rajasthan,district,Jhalawar,2023,658,129,Jhalawar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Jhunjhunu,2023,522,103,Jhunjhunun,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Rajasthan,district,Jodhpur,2023,529,113,Jodhpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Karauli,2023,661,107,Karauli,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Kota,2023,538,127,Kota,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Nagaur,2023,526,112,Nagaur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Pali,2023,539,118,Pali,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Pratapgarh,2023,532,131,Pratapgarh,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Rajsamand,2023,540,123,Rajsamand,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Sawai Madhopur,2023,663,108,Sawai Madhopur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Sikar,2023,524,111,Sikar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Sirohi,2023,548,117,Sirohi,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Tonk,2023,535,120,Tonk,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Rajasthan,district,Udaipur,2023,545,130,Udaipur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Agra,2023,635,146,Agra,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Aligarh,2023,578,143,Aligarh,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Ambedkar Nagar,2023,604,178,Ambedkar Nagar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Amethi,2023,629,#N/A,Amethi,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Amroha,2023,595,137,Jyotiba Phule Nagar,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Uttar Pradesh,district,Auraiya,2023,613,162,Auraiya,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Ayodhya,2023,603,177,Faizabad,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Uttar Pradesh,district,Azamgarh,2023,602,191,Azamgarh,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Baghpat,2023,581,139,Baghpat,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Bahraich,2023,568,180,Bahraich,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Ballia,2023,605,193,Ballia,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Balrampur,2023,588,182,Balrampur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Banda,2023,641,170,Banda,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Barabanki,2023,619,176,Bara Banki,rename,NCVBDC malaria 2023 sheet; case or spacing variant of the polygon name; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Bareilly,2023,584,150,Bareilly,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Basti,2023,599,185,Basti,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Bhadohi,2023,607,198,Sant Ravidas Nagar (Bhadohi),rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Uttar Pradesh,district,Bijnor,2023,580,134,Bijnor,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Budaun,2023,566,149,Budaun,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Bulandshahr,2023,579,142,Bulandshahr,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Chandauli,2023,639,196,Chandauli,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Chitrakoot,2023,598,171,Chitrakoot,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Deoria,2023,624,190,Deoria,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Etah,2023,586,201,Etah,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Etawah,2023,634,161,Etawah,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Farrukhabad,2023,591,159,Farrukhabad,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Fatehpur,2023,626,172,Fatehpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Firozabad,2023,596,147,Firozabad,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Gautam Buddha Nagar,2023,632,141,Gautam Buddha Nagar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Ghaziabad,2023,630,140,Ghaziabad,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Ghazipur,2023,644,195,Ghazipur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Gonda,2023,616,183,Gonda,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Gorakhpur,2023,600,188,Gorakhpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Hamirpur,2023,615,168,Hamirpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Hapur,2023,569,#N/A,Hapur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Hardoi,2023,587,155,Hardoi,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Hathras,2023,589,144,Mahamaya Nagar,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Uttar Pradesh,district,Jalaun,2023,611,165,Jalaun,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Jaunpur,2023,618,194,Jaunpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Jhansi,2023,640,166,Jhansi,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Kannauj,2023,592,160,Kannauj,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Kanpur Dehat,2023,617,163,Kanpur Dehat,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Kanpur Nagar,2023,606,164,Kanpur Nagar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Kasganj,2023,567,202,Kanshiram Nagar,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Uttar Pradesh,district,Kaushambi,2023,610,174,Kaushambi,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Kheri,2023,582,153,Kheri,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Kushi Nagar,2023,623,189,Kushinagar,rename,NCVBDC malaria 2023 sheet; case or spacing variant of the polygon name; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Lalitpur,2023,643,167,Lalitpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Lucknow,2023,601,157,Lucknow,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Maharajganj,2023,621,187,Mahrajganj,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Uttar Pradesh,district,Mahoba,2023,620,169,Mahoba,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Mainpuri,2023,594,148,Mainpuri,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Mathura,2023,585,145,Mathura,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Mau,2023,627,192,Mau,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Meerut,2023,577,138,Meerut,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Mirzapur,2023,622,199,Mirzapur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Moradabad,2023,564,135,Moradabad,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Muzaffarnagar,2023,631,133,Muzaffarnagar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Pilibhit,2023,593,151,Pilibhit,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Pratapgarh,2023,614,173,Pratapgarh,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Prayagraj,2023,656,175,Allahabad,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Uttar Pradesh,district,Rae Bareli,2023,628,158,Rae Bareli,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Rampur,2023,583,136,Rampur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Saharanpur,2023,633,132,Saharanpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Sambhal,2023,565,#N/A,Sambhal,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Sant Kabeer Nagar,2023,609,186,Sant Kabir Nagar,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Uttar Pradesh,district,Shahjahanpur,2023,590,152,Shahjahanpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Shamli,2023,571,#N/A,Samli,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Uttar Pradesh,district,Shravasti,2023,572,181,Shrawasti,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Uttar Pradesh,district,Siddharth Nagar,2023,608,184,Siddharthnagar,rename,NCVBDC malaria 2023 sheet; case or spacing variant of the polygon name; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Sitapur,2023,570,154,Sitapur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Sonbhadra,2023,642,200,Sonbhadra,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Sultanpur,2023,597,179,Sultanpur,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Unnao,2023,625,156,Unnao,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttar Pradesh,district,Varanasi,2023,612,197,Varanasi,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttarakhand,district,Almora,2023,3,064,Almora,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttarakhand,district,Bageshwar,2023,10,063,Bageshwar,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttarakhand,district,Chamoli,2023,12,057,Chamoli,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttarakhand,district,Champawat,2023,4,065,Champawat,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttarakhand,district,Dehradun,2023,2,060,Dehradun,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttarakhand,district,Haridwar,2023,7,068,Hardwar,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Uttarakhand,district,Nainital,2023,1,066,Nainital,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttarakhand,district,Pauri Garhwal,2023,6,061,Garhwal,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Uttarakhand,district,Pithoragarh,2023,11,062,Pithoragarh,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttarakhand,district,Rudra Prayag,2023,8,058,Rudraprayag,rename,NCVBDC malaria 2023 sheet; case or spacing variant of the polygon name; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2023,Uttarakhand,district,Tehri Garhwal,2023,9,059,Tehri Garhwal,exact,NCVBDC malaria 2023 sheet; exact name
+ncvbdc_malaria_2023,Uttarakhand,district,Udam Singh Nagar,2023,13,067,Udham Singh Nagar,rename,NCVBDC malaria 2023 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2023,Uttarakhand,district,Uttar Kashi,2023,5,056,Uttarkashi,rename,NCVBDC malaria 2023 sheet; case or spacing variant of the polygon name; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Araria,2024,220,209,Araria,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Arwal,2024,209,240,Arwal,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Aurangabad,2024,218,235,Aurangabad,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Banka,2024,217,225,Banka,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Begusarai,2024,245,222,Begusarai,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Bhagalpur,2024,210,224,Bhagalpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Bhojpur,2024,234,231,Bhojpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Buxar,2024,231,232,Buxar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Darbhanga,2024,235,215,Darbhanga,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Gaya,2024,216,236,Gaya,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Gopalganj,2024,227,217,Gopalganj,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Jamui,2024,244,238,Jamui,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Jehanabad,2024,225,239,Jehanabad,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Kaimur (Bhabua),2024,237,233,Kaimur (Bhabua),exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Katihar,2024,247,212,Katihar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Khagaria,2024,239,223,Khagaria,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Kishanganj,2024,215,210,Kishanganj,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Lakhisarai,2024,243,227,Lakhisarai,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Madhepura,2024,212,213,Madhepura,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Madhubani,2024,232,207,Madhubani,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Munger,2024,240,226,Munger,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Muzaffarpur,2024,222,216,Muzaffarpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Nalanda,2024,246,229,Nalanda,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Nawada,2024,219,237,Nawada,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Pashchim,2024,221,203,Pashchim Champaran,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2024): NCVBDC malaria 2024; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Bihar,district,Patna,2024,99,230,Patna,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Purbi Champaran,2024,242,204,Purba Champaran,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Bihar,district,Purnia,2024,211,211,Purnia,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Rohtas,2024,238,234,Rohtas,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Saharsa,2024,226,214,Saharsa,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Samastipur,2024,236,221,Samastipur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Saran,2024,223,219,Saran,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Sheikhpura,2024,224,228,Sheikhpura,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Sheohar,2024,230,205,Sheohar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Sitamarhi,2024,241,206,Sitamarhi,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Siwan,2024,229,218,Siwan,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Supaul,2024,233,208,Supaul,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Bihar,district,Vaishali,2024,228,220,Vaishali,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Ambala,2024,271,070,Ambala,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Bhiwani,2024,251,081,Bhiwani,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Charkhi Dadri,2024,251,081,Bhiwani,aggregate_up,"NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2024): NCVBDC malaria 2024; added into Bhiwani, cases and population together; parent alone 0.75 of Census 2011, parent + Charkhi Dadri 1.09 (1,787k / 1,634k, 2022); user decision 26 Nov 2026 (P1)"
+ncvbdc_malaria_2024,Haryana,district,Faridabad,2024,265,088,Faridabad,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Fatehabad,2024,260,078,Fatehabad,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Gurugram,2024,280,086,Gurgaon,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Haryana,district,Hisar,2024,267,080,Hisar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Jhajjar,2024,250,083,Jhajjar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Jind,2024,257,077,Jind,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Kaithal,2024,252,073,Kaithal,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Karnal,2024,255,074,Karnal,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Kurukshetra,2024,256,072,Kurukshetra,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Mahendragarh,2024,259,084,Mahendragarh,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Nuh,2024,249,087,Mewat,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Haryana,district,Palwal,2024,282,089,Palwal,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Panchkula,2024,283,069,Panchkula,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Panipat,2024,258,075,Panipat,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Rewari,2024,269,085,Rewari,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Rohtak,2024,270,082,Rohtak,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Sirsa,2024,266,079,Sirsa,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Sonipat,2024,254,076,Sonipat,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Haryana,district,Yamunanagar,2024,281,071,Yamunanagar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Himachal Pradesh,district,Bilaspur,2024,16,030,Bilaspur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Himachal Pradesh,district,Chamba,2024,14,023,Chamba,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Himachal Pradesh,district,Hamirpur,2024,25,028,Hamirpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Himachal Pradesh,district,Kangra,2024,17,024,Kangra,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Himachal Pradesh,district,Kinnaur,2024,22,034,Kinnaur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Himachal Pradesh,district,Kullu,2024,24,026,Kullu,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Himachal Pradesh,district,Lahaul And Spiti,2024,18,025,Lahul & Spiti,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2024): NCVBDC malaria 2024; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Himachal Pradesh,district,Mandi,2024,23,027,Mandi,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Himachal Pradesh,district,Shimla,2024,15,033,Shimla,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Himachal Pradesh,district,Sirmaur,2024,21,032,Sirmaur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Himachal Pradesh,district,Solan,2024,20,031,Solan,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Himachal Pradesh,district,Una,2024,19,029,Una,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Amritsar,2024,287,049,Amritsar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Barnala,2024,298,054,Barnala,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Bathinda,2024,290,046,Bathinda,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Faridkot,2024,288,045,Faridkot,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Fatehgarh Sahib,2024,277,040,Fatehgarh Sahib,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Fazilka,2024,297,#N/A,Fazilka,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Ferozepur,2024,296,043,Firozpur,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Punjab,district,Gurdaspur,2024,285,035,Gurdaspur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Hoshiarpur,2024,293,038,Hoshiarpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Jalandhar,2024,291,037,Jalandhar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Kapurthala,2024,276,036,Kapurthala,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Ludhiana,2024,289,041,Ludhiana,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Malerkotla,2024,278,053,Sangrur,aggregate_up,"NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; added into Sangrur, cases and population together; parent alone 0.74 of Census 2011, parent + Malerkotla 1.04 (1,721k / 1,655k, 2022); user decision 26 Nov 2026 (P1)"
+ncvbdc_malaria_2024,Punjab,district,Mansa,2024,286,047,Mansa,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Moga,2024,292,042,Moga,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Pathankot,2024,284,#N/A,Pathankot,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Patiala,2024,274,048,Patiala,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Rupnagar,2024,295,051,Rupnagar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,S.A.S Nagar,2024,299,052,Sahibzada Ajit Singh Nagar,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Punjab,district,Sangrur,2024,278,053,Sangrur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Punjab,district,Shahid Bhagat,2024,300,039,Shahid Bhagat Singh Nagar,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2024): NCVBDC malaria 2024; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Punjab,district,Sri Muktsar Sahib,2024,294,044,Muktsar,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Punjab,district,Tarn Taran,2024,275,050,Tarn Taran,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Ajmer,2024,541,119,Ajmer,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Alwar,2024,659,104,Alwar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Balotra,2024,527,115,Barmer,aggregate_up,NCVBDC malaria 2024 sheet; district created after the boundary file was made; one evident parent: its 2024 population 1238k is close to the 2023 -> 2024 drop of Barmer (1764k) (docs/planning/checks/fill_2026-11-30/rajasthan_population_drops.txt); parent also from general knowledge (not checked against a gazette); decision 30 Nov 2026 (Lane B under the user's delegation) replaces the unallocated rule of 26 Nov 2026 for this district
+ncvbdc_malaria_2024,Rajasthan,district,Banswara,2024,653,125,Banswara,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Baran,2024,660,128,Baran,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Barmer,2024,527,115,Barmer,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Beawar,2024,,,,unallocated,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2024): NCVBDC malaria 2024; district created after the boundary file; no single parent evident (parent populations drop by about half); user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Rajasthan,district,Bharatpur,2024,542,105,Bharatpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Bhilwara,2024,534,122,Bhilwara,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Bikaner,2024,531,101,Bikaner,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Bundi,2024,536,121,Bundi,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Chittorgarh,2024,544,126,Chittaurgarh,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Rajasthan,district,Churu,2024,530,102,Churu,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Dausa,2024,547,109,Dausa,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Deeg,2024,542,105,Bharatpur,aggregate_up,NCVBDC malaria 2024 sheet; district created after the boundary file was made; one evident parent: its 2024 population 1318k is close to the 2023 -> 2024 drop of Bharatpur (1494k) (docs/planning/checks/fill_2026-11-30/rajasthan_population_drops.txt); parent also from general knowledge (not checked against a gazette); decision 30 Nov 2026 (Lane B under the user's delegation) replaces the unallocated rule of 26 Nov 2026 for this district
+ncvbdc_malaria_2024,Rajasthan,district,Dholpur,2024,662,106,Dhaulpur,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Rajasthan,district,Didwana,2024,526,112,Nagaur,aggregate_up,NCVBDC malaria 2024 sheet; district created after the boundary file was made; one evident parent: its 2024 population 1931k is close to the 2023 -> 2024 drop of Nagaur (2070k) (docs/planning/checks/fill_2026-11-30/rajasthan_population_drops.txt); parent also from general knowledge (not checked against a gazette); decision 30 Nov 2026 (Lane B under the user's delegation) replaces the unallocated rule of 26 Nov 2026 for this district
+ncvbdc_malaria_2024,Rajasthan,district,Dungarpur,2024,543,124,Dungarpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Ganganagar,2024,528,099,Ganganagar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Hanumangarh,2024,525,100,Hanumangarh,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Jaipur,2024,537,110,Jaipur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Jaipur Gramin,2024,537,110,Jaipur,aggregate_up,NCVBDC malaria 2024 sheet; district created after the boundary file was made; one evident parent: its 2024 population 2987k is close to the 2023 -> 2024 drop of Jaipur (4450k) (docs/planning/checks/fill_2026-11-30/rajasthan_population_drops.txt); parent also from general knowledge (not checked against a gazette); decision 30 Nov 2026 (Lane B under the user's delegation) replaces the unallocated rule of 26 Nov 2026 for this district
+ncvbdc_malaria_2024,Rajasthan,district,Jaisalmer,2024,523,114,Jaisalmer,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Jalore,2024,546,116,Jalor,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Rajasthan,district,Jhalawar,2024,658,129,Jhalawar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Jhunjhunu,2024,522,103,Jhunjhunun,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Rajasthan,district,Jodhpur,2024,529,113,Jodhpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Karauli,2024,661,107,Karauli,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Khairthal,2024,659,104,Alwar,aggregate_up,NCVBDC malaria 2024 sheet; district created after the boundary file was made; one evident parent: its 2024 population 1262k is close to the 2023 -> 2024 drop of Alwar (2203k) (docs/planning/checks/fill_2026-11-30/rajasthan_population_drops.txt); parent also from general knowledge (not checked against a gazette); decision 30 Nov 2026 (Lane B under the user's delegation) replaces the unallocated rule of 26 Nov 2026 for this district
+ncvbdc_malaria_2024,Rajasthan,district,Kota,2024,538,127,Kota,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Kotputli,2024,,,,unallocated,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2024): NCVBDC malaria 2024; district created after the boundary file; no single parent evident (parent populations drop by about half); user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Rajasthan,district,Nagaur,2024,526,112,Nagaur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Pali,2024,539,118,Pali,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Phalodi,2024,529,113,Jodhpur,aggregate_up,NCVBDC malaria 2024 sheet; district created after the boundary file was made; one evident parent: its 2024 population 886k is close to the 2023 -> 2024 drop of Jodhpur (1394k) (docs/planning/checks/fill_2026-11-30/rajasthan_population_drops.txt); parent also from general knowledge (not checked against a gazette); decision 30 Nov 2026 (Lane B under the user's delegation) replaces the unallocated rule of 26 Nov 2026 for this district
+ncvbdc_malaria_2024,Rajasthan,district,Pratapgarh,2024,532,131,Pratapgarh,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Rajsamand,2024,540,123,Rajsamand,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Salumber,2024,545,130,Udaipur,aggregate_up,NCVBDC malaria 2024 sheet; district created after the boundary file was made; one evident parent: its 2024 population 678k is close to the 2023 -> 2024 drop of Udaipur (974k) (docs/planning/checks/fill_2026-11-30/rajasthan_population_drops.txt); parent also from general knowledge (not checked against a gazette); decision 30 Nov 2026 (Lane B under the user's delegation) replaces the unallocated rule of 26 Nov 2026 for this district
+ncvbdc_malaria_2024,Rajasthan,district,Sawai Madhopur,2024,663,108,Sawai Madhopur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Sikar,2024,524,111,Sikar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Sirohi,2024,548,117,Sirohi,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Tonk,2024,535,120,Tonk,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Rajasthan,district,Udaipur,2024,545,130,Udaipur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Agra,2024,635,146,Agra,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Aligarh,2024,578,143,Aligarh,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Ambedkar Nagar,2024,604,178,Ambedkar Nagar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Amethi,2024,629,#N/A,Amethi,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Amroha,2024,595,137,Jyotiba Phule Nagar,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Uttar Pradesh,district,Auraiya,2024,613,162,Auraiya,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Ayodhya,2024,603,177,Faizabad,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Uttar Pradesh,district,Azamgarh,2024,602,191,Azamgarh,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Baghpat,2024,581,139,Baghpat,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Bahraich,2024,568,180,Bahraich,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Ballia,2024,605,193,Ballia,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Balrampur,2024,588,182,Balrampur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Banda,2024,641,170,Banda,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Bara Banki,2024,619,176,Bara Banki,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Bareilly,2024,584,150,Bareilly,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Basti,2024,599,185,Basti,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Bhadohi,2024,607,198,Sant Ravidas Nagar (Bhadohi),rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Uttar Pradesh,district,Bijnor,2024,580,134,Bijnor,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Budaun,2024,566,149,Budaun,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Bulandshahr,2024,579,142,Bulandshahr,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Chandauli,2024,639,196,Chandauli,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Chitrakoot,2024,598,171,Chitrakoot,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Deoria,2024,624,190,Deoria,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Etah,2024,586,201,Etah,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Etawah,2024,634,161,Etawah,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Farrukhabad,2024,591,159,Farrukhabad,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Fatehpur,2024,626,172,Fatehpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Firozabad,2024,596,147,Firozabad,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Gautam Buddha,2024,632,141,Gautam Buddha Nagar,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2024): NCVBDC malaria 2024; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Uttar Pradesh,district,Ghaziabad,2024,630,140,Ghaziabad,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Ghazipur,2024,644,195,Ghazipur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Gonda,2024,616,183,Gonda,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Gorakhpur,2024,600,188,Gorakhpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Hamirpur,2024,615,168,Hamirpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Hapur,2024,569,#N/A,Hapur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Hardoi,2024,587,155,Hardoi,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Hathras,2024,589,144,Mahamaya Nagar,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Uttar Pradesh,district,Jalaun,2024,611,165,Jalaun,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Jaunpur,2024,618,194,Jaunpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Jhansi,2024,640,166,Jhansi,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Kannauj,2024,592,160,Kannauj,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Kanpur Dehat,2024,617,163,Kanpur Dehat,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Kanpur Nagar,2024,606,164,Kanpur Nagar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Kasganj,2024,567,202,Kanshiram Nagar,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Uttar Pradesh,district,Kaushambi,2024,610,174,Kaushambi,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Kheri,2024,582,153,Kheri,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Kushinagar,2024,623,189,Kushinagar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Lalitpur,2024,643,167,Lalitpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Lucknow,2024,601,157,Lucknow,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Mahoba,2024,620,169,Mahoba,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Mahrajganj,2024,621,187,Mahrajganj,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Mainpuri,2024,594,148,Mainpuri,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Mathura,2024,585,145,Mathura,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Mau,2024,627,192,Mau,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Meerut,2024,577,138,Meerut,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Mirzapur,2024,622,199,Mirzapur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Moradabad,2024,564,135,Moradabad,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Muzaffarnagar,2024,631,133,Muzaffarnagar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Pilibhit,2024,593,151,Pilibhit,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Pratapgarh,2024,614,173,Pratapgarh,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Prayagraj,2024,656,175,Allahabad,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Uttar Pradesh,district,Rae Bareli,2024,628,158,Rae Bareli,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Rampur,2024,583,136,Rampur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Saharanpur,2024,633,132,Saharanpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Sambhal,2024,565,#N/A,Sambhal,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Sant Kabir Nagar,2024,609,186,Sant Kabir Nagar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Shahjahanpur,2024,590,152,Shahjahanpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Shamli,2024,571,#N/A,Samli,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Uttar Pradesh,district,Shrawasti,2024,572,181,Shrawasti,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Siddharthnagar,2024,608,184,Siddharthnagar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Sitapur,2024,570,154,Sitapur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Sonbhadra,2024,642,200,Sonbhadra,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Sultanpur,2024,597,179,Sultanpur,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Unnao,2024,625,156,Unnao,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttar Pradesh,district,Varanasi,2024,612,197,Varanasi,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttarakhand,district,Almora,2024,3,064,Almora,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttarakhand,district,Bageshwar,2024,10,063,Bageshwar,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttarakhand,district,Chamoli,2024,12,057,Chamoli,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttarakhand,district,Champawat,2024,4,065,Champawat,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttarakhand,district,Dehradun,2024,2,060,Dehradun,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttarakhand,district,Haridwar,2024,7,068,Hardwar,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Uttarakhand,district,Nainital,2024,1,066,Nainital,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttarakhand,district,Pauri Garhwal,2024,6,061,Garhwal,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Uttarakhand,district,Pithoragarh,2024,11,062,Pithoragarh,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttarakhand,district,Rudra Prayag,2024,8,058,Rudraprayag,rename,NCVBDC malaria 2024 sheet; case or spacing variant of the polygon name; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2024,Uttarakhand,district,Tehri Garhwal,2024,9,059,Tehri Garhwal,exact,NCVBDC malaria 2024 sheet; exact name
+ncvbdc_malaria_2024,Uttarakhand,district,Udam Singh,2024,13,067,Udham Singh Nagar,rename,NCVBDC malaria 2024 sheet; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2024): NCVBDC malaria 2024; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2024,Uttarakhand,district,Uttar Kashi,2024,5,056,Uttarkashi,rename,NCVBDC malaria 2024 sheet; case or spacing variant of the polygon name; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022 sheet; exact name
+ncvbdc_malaria_2025,Bihar,district,Araria,2025,220,209,Araria,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Arwal,2025,209,240,Arwal,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Aurangabad,2025,218,235,Aurangabad,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Banka,2025,217,225,Banka,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Begusarai,2025,245,222,Begusarai,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Bhagalpur,2025,210,224,Bhagalpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Bhojpur,2025,234,231,Bhojpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Buxar,2025,231,232,Buxar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Darbhanga,2025,235,215,Darbhanga,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Gaya,2025,216,236,Gaya,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Gopalganj,2025,227,217,Gopalganj,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Jamui,2025,244,238,Jamui,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Jehanabad,2025,225,239,Jehanabad,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Kaimur (Bhabua),2025,237,233,Kaimur (Bhabua),exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Katihar,2025,247,212,Katihar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Khagaria,2025,239,223,Khagaria,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Kishanganj,2025,215,210,Kishanganj,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Lakhisarai,2025,243,227,Lakhisarai,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Madhepura,2025,212,213,Madhepura,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Madhubani,2025,232,207,Madhubani,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Munger,2025,240,226,Munger,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Muzaffarpur,2025,222,216,Muzaffarpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Nalanda,2025,246,229,Nalanda,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Nawada,2025,219,237,Nawada,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Pashchim Champaran,2025,221,203,Pashchim Champaran,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Patna,2025,99,230,Patna,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Purbi Champaran,2025,242,204,Purba Champaran,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Bihar,district,Purnia,2025,211,211,Purnia,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Rohtas,2025,238,234,Rohtas,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Saharsa,2025,226,214,Saharsa,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Samastipur,2025,236,221,Samastipur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Saran,2025,223,219,Saran,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Sheikhpura,2025,224,228,Sheikhpura,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Sheohar,2025,230,205,Sheohar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Sitamarhi,2025,241,206,Sitamarhi,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Siwan,2025,229,218,Siwan,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Supaul,2025,233,208,Supaul,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Bihar,district,Vaishali,2025,228,220,Vaishali,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Ambala,2025,271,070,Ambala,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Bhiwani,2025,251,081,Bhiwani,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Charkhi Dadri,2025,251,081,Bhiwani,aggregate_up,"NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2024): NCVBDC malaria 2024; added into Bhiwani, cases and population together; parent alone 0.75 of Census 2011, parent + Charkhi Dadri 1.09 (1,787k / 1,634k, 2022); user decision 26 Nov 2026 (P1)"
+ncvbdc_malaria_2025,Haryana,district,Faridabad,2025,265,088,Faridabad,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Fatehabad,2025,260,078,Fatehabad,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Gurugram,2025,280,086,Gurgaon,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Haryana,district,Hisar,2025,267,080,Hisar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Jhajjar,2025,250,083,Jhajjar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Jind,2025,257,077,Jind,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Kaithal,2025,252,073,Kaithal,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Karnal,2025,255,074,Karnal,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Kurukshetra,2025,256,072,Kurukshetra,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Mahendragarh,2025,259,084,Mahendragarh,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Nuh,2025,249,087,Mewat,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Haryana,district,Palwal,2025,282,089,Palwal,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Panchkula,2025,283,069,Panchkula,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Panipat,2025,258,075,Panipat,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Rewari,2025,269,085,Rewari,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Rohtak,2025,270,082,Rohtak,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Sirsa,2025,266,079,Sirsa,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Sonipat,2025,254,076,Sonipat,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Haryana,district,Yamunanagar,2025,281,071,Yamunanagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Himachal Pradesh,district,Bilaspur,2025,16,030,Bilaspur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Himachal Pradesh,district,Chamba,2025,14,023,Chamba,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Himachal Pradesh,district,Hamirpur,2025,25,028,Hamirpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Himachal Pradesh,district,Kangra,2025,17,024,Kangra,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Himachal Pradesh,district,Kinnaur,2025,22,034,Kinnaur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Himachal Pradesh,district,Kullu,2025,24,026,Kullu,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Himachal Pradesh,district,Lahaul And Spiti,2025,18,025,Lahul & Spiti,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2024): NCVBDC malaria 2024; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Himachal Pradesh,district,Mandi,2025,23,027,Mandi,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Himachal Pradesh,district,Shimla,2025,15,033,Shimla,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Himachal Pradesh,district,Sirmaur,2025,21,032,Sirmaur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Himachal Pradesh,district,Solan,2025,20,031,Solan,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Himachal Pradesh,district,Una,2025,19,029,Una,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Amritsar,2025,287,049,Amritsar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Barnala,2025,298,054,Barnala,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Bathinda,2025,290,046,Bathinda,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Faridkot,2025,288,045,Faridkot,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Fatehgarh Sahib,2025,277,040,Fatehgarh Sahib,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Fazilka,2025,297,#N/A,Fazilka,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Ferozepur,2025,296,043,Firozpur,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Punjab,district,Gurdaspur,2025,285,035,Gurdaspur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Hoshiarpur,2025,293,038,Hoshiarpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Jalandhar,2025,291,037,Jalandhar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Kapurthala,2025,276,036,Kapurthala,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Ludhiana,2025,289,041,Ludhiana,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Malerkotla,2025,278,053,Sangrur,aggregate_up,"NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; added into Sangrur, cases and population together; parent alone 0.74 of Census 2011, parent + Malerkotla 1.04 (1,721k / 1,655k, 2022); user decision 26 Nov 2026 (P1)"
+ncvbdc_malaria_2025,Punjab,district,Mansa,2025,286,047,Mansa,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Moga,2025,292,042,Moga,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Pathankot,2025,284,#N/A,Pathankot,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Patiala,2025,274,048,Patiala,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Rupnagar,2025,295,051,Rupnagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,S.A.S Nagar,2025,299,052,Sahibzada Ajit Singh Nagar,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Punjab,district,Sangrur,2025,278,053,Sangrur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Shahid Bhagat Singh Nagar,2025,300,039,Shahid Bhagat Singh Nagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Punjab,district,Sri Muktsar Sahib,2025,294,044,Muktsar,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Punjab,district,Tarn Taran,2025,275,050,Tarn Taran,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Ajmer,2025,541,119,Ajmer,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Alwar,2025,659,104,Alwar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Balotra,2025,527,115,Barmer,aggregate_up,NCVBDC malaria 2025 PDF; district created after the boundary file was made; one evident parent: its 2024 population 1238k is close to the 2023 -> 2024 drop of Barmer (1764k) (docs/planning/checks/fill_2026-11-30/rajasthan_population_drops.txt); parent also from general knowledge (not checked against a gazette); decision 30 Nov 2026 (Lane B under the user's delegation) replaces the unallocated rule of 26 Nov 2026 for this district
+ncvbdc_malaria_2025,Rajasthan,district,Banswara,2025,653,125,Banswara,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Baran,2025,660,128,Baran,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Barmer,2025,527,115,Barmer,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Beawar,2025,,,,unallocated,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2024): NCVBDC malaria 2024; district created after the boundary file; no single parent evident (parent populations drop by about half); user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Rajasthan,district,Bharatpur,2025,542,105,Bharatpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Bhilwara,2025,534,122,Bhilwara,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Bikaner,2025,531,101,Bikaner,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Bundi,2025,536,121,Bundi,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Chittorgarh,2025,544,126,Chittaurgarh,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Rajasthan,district,Churu,2025,530,102,Churu,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Dausa,2025,547,109,Dausa,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Deeg,2025,542,105,Bharatpur,aggregate_up,NCVBDC malaria 2025 PDF; district created after the boundary file was made; one evident parent: its 2024 population 1318k is close to the 2023 -> 2024 drop of Bharatpur (1494k) (docs/planning/checks/fill_2026-11-30/rajasthan_population_drops.txt); parent also from general knowledge (not checked against a gazette); decision 30 Nov 2026 (Lane B under the user's delegation) replaces the unallocated rule of 26 Nov 2026 for this district
+ncvbdc_malaria_2025,Rajasthan,district,Dholpur,2025,662,106,Dhaulpur,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Rajasthan,district,Didwana-Kuchaman,2025,526,112,Nagaur,aggregate_up,NCVBDC malaria 2025 PDF; district created after the boundary file was made; one evident parent: its 2024 population 1931k is close to the 2023 -> 2024 drop of Nagaur (2070k) (docs/planning/checks/fill_2026-11-30/rajasthan_population_drops.txt); parent also from general knowledge (not checked against a gazette); decision 30 Nov 2026 (Lane B under the user's delegation) replaces the unallocated rule of 26 Nov 2026 for this district
+ncvbdc_malaria_2025,Rajasthan,district,Dungarpur,2025,543,124,Dungarpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Ganganagar,2025,528,099,Ganganagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Hanumangarh,2025,525,100,Hanumangarh,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Jaipur,2025,537,110,Jaipur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Jaisalmer,2025,523,114,Jaisalmer,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Jalore,2025,546,116,Jalor,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Rajasthan,district,Jhalawar,2025,658,129,Jhalawar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Jhunjhunu,2025,522,103,Jhunjhunun,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Rajasthan,district,Jodhpur,2025,529,113,Jodhpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Karauli,2025,661,107,Karauli,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Khairthal-Tijara,2025,659,104,Alwar,aggregate_up,NCVBDC malaria 2025 PDF; district created after the boundary file was made; one evident parent: its 2024 population 1262k is close to the 2023 -> 2024 drop of Alwar (2203k) (docs/planning/checks/fill_2026-11-30/rajasthan_population_drops.txt); parent also from general knowledge (not checked against a gazette); decision 30 Nov 2026 (Lane B under the user's delegation) replaces the unallocated rule of 26 Nov 2026 for this district
+ncvbdc_malaria_2025,Rajasthan,district,Kota,2025,538,127,Kota,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Kotputli-Behror,2025,,,,unallocated,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2025): NCVBDC malaria 2025; district created after the boundary file; no single parent evident (parent populations drop by about half); user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Rajasthan,district,Nagaur,2025,526,112,Nagaur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Pali,2025,539,118,Pali,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Phalodi,2025,529,113,Jodhpur,aggregate_up,NCVBDC malaria 2025 PDF; district created after the boundary file was made; one evident parent: its 2024 population 886k is close to the 2023 -> 2024 drop of Jodhpur (1394k) (docs/planning/checks/fill_2026-11-30/rajasthan_population_drops.txt); parent also from general knowledge (not checked against a gazette); decision 30 Nov 2026 (Lane B under the user's delegation) replaces the unallocated rule of 26 Nov 2026 for this district
+ncvbdc_malaria_2025,Rajasthan,district,Pratapgarh,2025,532,131,Pratapgarh,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Rajsamand,2025,540,123,Rajsamand,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Salumbar,2025,545,130,Udaipur,aggregate_up,NCVBDC malaria 2025 PDF; district created after the boundary file was made; one evident parent: its 2024 population 678k is close to the 2023 -> 2024 drop of Udaipur (974k) (docs/planning/checks/fill_2026-11-30/rajasthan_population_drops.txt); parent also from general knowledge (not checked against a gazette); decision 30 Nov 2026 (Lane B under the user's delegation) replaces the unallocated rule of 26 Nov 2026 for this district
+ncvbdc_malaria_2025,Rajasthan,district,Sawai Madhopur,2025,663,108,Sawai Madhopur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Sikar,2025,524,111,Sikar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Sirohi,2025,548,117,Sirohi,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Tonk,2025,535,120,Tonk,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Rajasthan,district,Udaipur,2025,545,130,Udaipur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Agra,2025,635,146,Agra,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Aligarh,2025,578,143,Aligarh,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Ambedkar Nagar,2025,604,178,Ambedkar Nagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Amethi,2025,629,#N/A,Amethi,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Amroha,2025,595,137,Jyotiba Phule Nagar,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Uttar Pradesh,district,Auraiya,2025,613,162,Auraiya,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Ayodhya,2025,603,177,Faizabad,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Uttar Pradesh,district,Azamgarh,2025,602,191,Azamgarh,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Baghpat,2025,581,139,Baghpat,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Bahraich,2025,568,180,Bahraich,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Ballia,2025,605,193,Ballia,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Balrampur,2025,588,182,Balrampur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Banda,2025,641,170,Banda,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Bara Banki,2025,619,176,Bara Banki,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Bareilly,2025,584,150,Bareilly,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Basti,2025,599,185,Basti,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Bhadohi,2025,607,198,Sant Ravidas Nagar (Bhadohi),rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Uttar Pradesh,district,Bijnor,2025,580,134,Bijnor,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Budaun,2025,566,149,Budaun,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Bulandshahr,2025,579,142,Bulandshahr,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Chandauli,2025,639,196,Chandauli,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Chitrakoot,2025,598,171,Chitrakoot,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Deoria,2025,624,190,Deoria,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Etah,2025,586,201,Etah,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Etawah,2025,634,161,Etawah,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Farrukhabad,2025,591,159,Farrukhabad,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Fatehpur,2025,626,172,Fatehpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Firozabad,2025,596,147,Firozabad,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Gautam Buddha Nagar,2025,632,141,Gautam Buddha Nagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Ghaziabad,2025,630,140,Ghaziabad,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Ghazipur,2025,644,195,Ghazipur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Gonda,2025,616,183,Gonda,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Gorakhpur,2025,600,188,Gorakhpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Hamirpur,2025,615,168,Hamirpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Hapur,2025,569,#N/A,Hapur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Hardoi,2025,587,155,Hardoi,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Hathras,2025,589,144,Mahamaya Nagar,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Uttar Pradesh,district,Jalaun,2025,611,165,Jalaun,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Jaunpur,2025,618,194,Jaunpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Jhansi,2025,640,166,Jhansi,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Kannauj,2025,592,160,Kannauj,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Kanpur Dehat,2025,617,163,Kanpur Dehat,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Kanpur Nagar,2025,606,164,Kanpur Nagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Kasganj,2025,567,202,Kanshiram Nagar,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Uttar Pradesh,district,Kaushambi,2025,610,174,Kaushambi,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Kheri,2025,582,153,Kheri,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Kushinagar,2025,623,189,Kushinagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Lalitpur,2025,643,167,Lalitpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Lucknow,2025,601,157,Lucknow,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Mahoba,2025,620,169,Mahoba,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Mahrajganj,2025,621,187,Mahrajganj,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Mainpuri,2025,594,148,Mainpuri,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Mathura,2025,585,145,Mathura,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Mau,2025,627,192,Mau,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Meerut,2025,577,138,Meerut,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Mirzapur,2025,622,199,Mirzapur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Moradabad,2025,564,135,Moradabad,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Muzaffarnagar,2025,631,133,Muzaffarnagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Pilibhit,2025,593,151,Pilibhit,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Pratapgarh,2025,614,173,Pratapgarh,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Prayagraj,2025,656,175,Allahabad,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Uttar Pradesh,district,Rae Bareli,2025,628,158,Rae Bareli,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Rampur,2025,583,136,Rampur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Saharanpur,2025,633,132,Saharanpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Sambhal,2025,565,#N/A,Sambhal,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Sant Kabir Nagar,2025,609,186,Sant Kabir Nagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Shahjahanpur,2025,590,152,Shahjahanpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Shamli,2025,571,#N/A,Samli,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Uttar Pradesh,district,Shrawasti,2025,572,181,Shrawasti,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Siddharthnagar,2025,608,184,Siddharthnagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Sitapur,2025,570,154,Sitapur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Sonbhadra,2025,642,200,Sonbhadra,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Sultanpur,2025,597,179,Sultanpur,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Unnao,2025,625,156,Unnao,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttar Pradesh,district,Varanasi,2025,612,197,Varanasi,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttarakhand,district,Almora,2025,3,064,Almora,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttarakhand,district,Bageshwar,2025,10,063,Bageshwar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttarakhand,district,Chamoli,2025,12,057,Chamoli,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttarakhand,district,Champawat,2025,4,065,Champawat,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttarakhand,district,Dehradun,2025,2,060,Dehradun,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttarakhand,district,Haridwar,2025,7,068,Hardwar,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Uttarakhand,district,Nainital,2025,1,066,Nainital,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttarakhand,district,Pauri Garhwal,2025,6,061,Garhwal,rename,NCVBDC malaria 2025 PDF; from data/predictor/crosswalk_older.csv (ncvbdc_malaria_2022): NCVBDC malaria 2022; spelling or cut-off name; user decision 26 Nov 2026 (P1)
+ncvbdc_malaria_2025,Uttarakhand,district,Pithoragarh,2025,11,062,Pithoragarh,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttarakhand,district,Rudraprayag,2025,8,058,Rudraprayag,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttarakhand,district,Tehri Garhwal,2025,9,059,Tehri Garhwal,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttarakhand,district,Udham Singh Nagar,2025,13,067,Udham Singh Nagar,exact,NCVBDC malaria 2025 PDF; exact name
+ncvbdc_malaria_2025,Uttarakhand,district,Uttarkashi,2025,5,056,Uttarkashi,exact,NCVBDC malaria 2025 PDF; exact name

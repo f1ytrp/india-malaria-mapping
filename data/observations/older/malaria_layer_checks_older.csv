@@ -1,0 +1,85 @@
+state,year,layer,mapped_sum,unallocated,mapped_plus_unallocated,printed_state_total,no_data_polygons,check
+Uttar Pradesh,2022,total,7039,0,7039,7039,0,PASS
+Uttar Pradesh,2022,indigenous,7039,0,7039,7039,0,PASS
+Uttar Pradesh,2022,api,241079,0,241079,241079,0,PASS
+Uttar Pradesh,2023,total,13603,0,13603,13603,0,PASS
+Uttar Pradesh,2023,indigenous,13603,0,13603,13603,0,PASS
+Uttar Pradesh,2023,api,237081,0,237081,237081,0,PASS
+Uttar Pradesh,2024,total,13477,0,13477,13477,0,PASS
+Uttar Pradesh,2024,indigenous,13474,0,13474,13474,0,PASS
+Uttar Pradesh,2024,api,237081,0,237081,237081,0,PASS
+Bihar,2022,total,578,0,578,578,0,PASS
+Bihar,2022,indigenous,578,0,578,578,0,PASS
+Bihar,2022,api,133961,0,133961,133961,0,PASS
+Bihar,2023,total,1257,0,1257,1257,0,PASS
+Bihar,2023,indigenous,1234,0,1234,1234,0,PASS
+Bihar,2023,api,136038,0,136038,136038,1,PASS
+Bihar,2024,total,906,0,906,906,0,PASS
+Bihar,2024,indigenous,2,0,2,2,0,PASS
+Bihar,2024,api,134633,0,134633,134633,1,PASS
+Haryana,2022,total,52,0,52,52,0,PASS
+Haryana,2022,indigenous,52,0,52,52,0,PASS
+Haryana,2022,api,29310,0,29310,29310,0,PASS
+Haryana,2023,total,85,0,85,85,0,PASS
+Haryana,2023,indigenous,85,0,85,85,0,PASS
+Haryana,2023,api,29876,0,29876,29876,1,PASS
+Haryana,2024,total,522,0,522,522,0,PASS
+Haryana,2024,indigenous,170,0,170,170,0,PASS
+Haryana,2024,api,29310,0,29310,29310,0,PASS
+Himachal Pradesh,2022,total,12,0,12,12,0,PASS
+Himachal Pradesh,2022,indigenous,1,0,1,1,0,PASS
+Himachal Pradesh,2022,api,6218,0,6218,6218,3,PASS
+Himachal Pradesh,2023,total,23,0,23,23,0,PASS
+Himachal Pradesh,2023,indigenous,2,0,2,2,0,PASS
+Himachal Pradesh,2023,api,4781,0,4781,4781,8,PASS
+Himachal Pradesh,2024,total,28,0,28,28,0,PASS
+Himachal Pradesh,2024,indigenous,3,0,3,3,0,PASS
+Himachal Pradesh,2024,api,4781,0,4781,4781,8,PASS
+Punjab,2022,total,119,0,119,119,0,PASS
+Punjab,2022,indigenous,66,0,66,66,0,PASS
+Punjab,2022,api,30502,0,30502,30502,0,PASS
+Punjab,2023,total,75,0,75,75,0,PASS
+Punjab,2023,indigenous,44,0,44,44,0,PASS
+Punjab,2023,api,30670,0,30670,30670,1,PASS
+Punjab,2024,total,379,0,379,379,0,PASS
+Punjab,2024,indigenous,50,0,50,50,0,PASS
+Punjab,2024,api,30788,0,30788,30788,1,PASS
+Uttarakhand,2022,total,19,0,19,19,0,PASS
+Uttarakhand,2022,indigenous,19,0,19,19,0,PASS
+Uttarakhand,2022,api,10117,0,10117,10117,0,PASS
+Uttarakhand,2023,total,24,0,24,24,0,PASS
+Uttarakhand,2023,indigenous,24,0,24,24,0,PASS
+Uttarakhand,2023,api,10117,0,10117,10117,0,PASS
+Uttarakhand,2024,total,241,0,241,241,0,PASS
+Uttarakhand,2024,indigenous,30,0,30,30,0,PASS
+Uttarakhand,2024,api,12152,0,12152,12152,0,PASS
+Rajasthan,2022,total,1565,0,1565,1565,0,PASS
+Rajasthan,2022,indigenous,1565,0,1565,1565,0,PASS
+Rajasthan,2022,api,83382,0,83382,83382,1,PASS
+Rajasthan,2023,total,2263,0,2263,2263,0,PASS
+Rajasthan,2023,indigenous,2263,0,2263,2263,0,PASS
+Rajasthan,2023,api,86531,0,86531,86531,0,PASS
+Rajasthan,2024,total,2127,86,2213,2213,0,PASS
+Rajasthan,2024,indigenous,2127,86,2213,2213,0,PASS
+Rajasthan,2024,api,78769,2605,81374,81374,0,PASS
+Uttar Pradesh,2025,total,14593,0,14593,14593,0,PASS
+Uttar Pradesh,2025,indigenous,14306,0,14306,14306,0,PASS
+Uttar Pradesh,2025,api,237082.002,0,237082.002,237082.002,0,PASS
+Bihar,2025,total,1041,0,1041,1041,0,PASS
+Bihar,2025,indigenous,1031,0,1031,1031,0,PASS
+Bihar,2025,api,133961,0,133961,133961,0,PASS
+Haryana,2025,total,515,0,515,515,0,PASS
+Haryana,2025,indigenous,218,0,218,218,0,PASS
+Haryana,2025,api,29310,0,29310,29310,0,PASS
+Himachal Pradesh,2025,total,28,0,28,28,0,PASS
+Himachal Pradesh,2025,indigenous,8,0,8,8,0,PASS
+Himachal Pradesh,2025,api,4781.348,0,4781.348,4781.348,8,PASS
+Punjab,2025,total,420,0,420,420,0,PASS
+Punjab,2025,indigenous,147,0,147,147,0,PASS
+Punjab,2025,api,30502,0,30502,30502,0,PASS
+Uttarakhand,2025,total,196,0,196,196,0,PASS
+Uttarakhand,2025,indigenous,77,0,77,77,0,PASS
+Uttarakhand,2025,api,10116.752,0,10116.752,10116.752,0,PASS
+Rajasthan,2025,total,1736,20,1756,1756,0,PASS
+Rajasthan,2025,indigenous,1708,19,1727,1727,0,PASS
+Rajasthan,2025,api,80103.683,2634.823,82738.50600000001,82738.506,0,PASS

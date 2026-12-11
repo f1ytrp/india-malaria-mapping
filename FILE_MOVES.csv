@@ -1,0 +1,606 @@
+original_path,current_path,size_bytes
+Rajasthan_Suitability_AHP_2023-004.tif,states/Rajasthan/results/Rajasthan_Suitability_AHP_2023-004.tif,3459523238
+drive-download-20261106T123014Z-1-001/Bihar/Bihar.qgz,states/Bihar/Bihar.qgz,15425
+drive-download-20261106T123014Z-1-001/Bihar/Bihar_Elevation_Fuzzy_final.tif,states/Bihar/Bihar_Elevation_Fuzzy_final.tif,28764077
+drive-download-20261106T123014Z-1-001/Bihar/Bihar_LST_Fuzzy_2023_final.tif,states/Bihar/Bihar_LST_Fuzzy_2023_final.tif,581506
+drive-download-20261106T123014Z-1-001/Bihar/Bihar_NDVI_Fuzzy_2023_final.tif.aux.xml,states/Bihar/Bihar_NDVI_Fuzzy_2023_final.tif.aux.xml,400
+drive-download-20261106T123014Z-1-001/Bihar/Bihar_PopDensity_Fuzzy_final.tif.aux.xml,states/Bihar/Bihar_PopDensity_Fuzzy_final.tif.aux.xml,489
+drive-download-20261106T123014Z-1-001/Bihar/Bihar_Rain_Fuzzy_2023_final.tif.aux.xml,states/Bihar/Bihar_Rain_Fuzzy_2023_final.tif.aux.xml,417
+drive-download-20261106T123014Z-1-001/Bihar/Bihar_WaterDist_Fuzzy_2023_final.tif,states/Bihar/Bihar_WaterDist_Fuzzy_2023_final.tif,102367
+drive-download-20261106T123014Z-1-001/Bihar/Bihar_WaterDist_Fuzzy_2023_final.tif.aux.xml,states/Bihar/Bihar_WaterDist_Fuzzy_2023_final.tif.aux.xml,408
+drive-download-20261106T123014Z-1-001/Bihar/Bihar_WaterProx_JRC_Fuzzy_final.tif,states/Bihar/Bihar_WaterProx_JRC_Fuzzy_final.tif,162870
+drive-download-20261106T123014Z-1-001/Bihar/Bihar_WaterProx_JRC_Fuzzy_final.tif.aux.xml,states/Bihar/Bihar_WaterProx_JRC_Fuzzy_final.tif.aux.xml,412
+drive-download-20261106T123014Z-1-001/Bihar/Bihar_gov.xlsx,states/Bihar/Bihar_gov.xlsx,17046
+drive-download-20261106T123014Z-1-001/Bihar/results/Bihar_Suitability_AHP_2023.tif,states/Bihar/results/Bihar_Suitability_AHP_2023.tif,890635765
+drive-download-20261106T123014Z-1-001/Bihar/results/zonal_NDMI_2023.gpkg,states/Bihar/results/zonal_NDMI_2023.gpkg,1949696
+drive-download-20261106T123014Z-1-001/Bihar/results/zonal_Rain_2023.gpkg,states/Bihar/results/zonal_Rain_2023.gpkg,1949696
+drive-download-20261106T123014Z-1-001/Bihar/results/zonal_suit_2023.gpkg,states/Bihar/results/zonal_suit_2023.gpkg,1949696
+drive-download-20261106T123014Z-1-001/CHI_IR_AV.png,maps/multi-state/CHI_IR_AV.png,773337
+drive-download-20261106T123014Z-1-001/Haryana/Haryana.qgz,states/Haryana/Haryana.qgz,15154
+drive-download-20261106T123014Z-1-001/Haryana/Haryana_LST_Fuzzy_2023_final.tif,states/Haryana/Haryana_LST_Fuzzy_2023_final.tif,171080
+drive-download-20261106T123014Z-1-001/Haryana/Haryana_NDMI_Fuzzy_2023_final.tif,states/Haryana/Haryana_NDMI_Fuzzy_2023_final.tif,232293
+drive-download-20261106T123014Z-1-001/Haryana/Haryana_NDMI_Fuzzy_2023_final.tif.aux.xml,states/Haryana/Haryana_NDMI_Fuzzy_2023_final.tif.aux.xml,433
+drive-download-20261106T123014Z-1-001/Haryana/Haryana_NDWI_Fuzzy_2023_final.tif,states/Haryana/Haryana_NDWI_Fuzzy_2023_final.tif,516730
+drive-download-20261106T123014Z-1-001/Haryana/Haryana_Rain_Fuzzy_2023_final.tif.aux.xml,states/Haryana/Haryana_Rain_Fuzzy_2023_final.tif.aux.xml,417
+drive-download-20261106T123014Z-1-001/Haryana/Haryana_SeasonalWater_Fuzzy_final.tif.aux.xml,states/Haryana/Haryana_SeasonalWater_Fuzzy_final.tif.aux.xml,420
+drive-download-20261106T123014Z-1-001/Haryana/Haryana_gov.xlsx,states/Haryana/Haryana_gov.xlsx,14209
+drive-download-20261106T123014Z-1-001/Haryana/results/Haryana_Suitability_AHP_2023.tif,states/Haryana/results/Haryana_Suitability_AHP_2023.tif,567838037
+drive-download-20261106T123014Z-1-001/Haryana/results/zonal_NDVI_2023.gpkg,states/Haryana/results/zonal_NDVI_2023.gpkg,1421312
+drive-download-20261106T123014Z-1-001/Haryana/results/zonal_PopDensity.gpkg,states/Haryana/results/zonal_PopDensity.gpkg,1421312
+drive-download-20261106T123014Z-1-001/Haryana/results/zonal_SeasonalWater.gpkg,states/Haryana/results/zonal_SeasonalWater.gpkg,1421312
+drive-download-20261106T123014Z-1-001/Haryana/results/zonal_WaterProx_JRC.gpkg,states/Haryana/results/zonal_WaterProx_JRC.gpkg,1421312
+drive-download-20261106T123014Z-1-001/Himachal Pradesh/HimachalPradesh_NDVI_Fuzzy_2023_final.tif,states/Himachal Pradesh/HimachalPradesh_NDVI_Fuzzy_2023_final.tif,382803
+drive-download-20261106T123014Z-1-001/Himachal Pradesh/HimachalPradesh_NDVI_Fuzzy_2023_final.tif.aux.xml,states/Himachal Pradesh/HimachalPradesh_NDVI_Fuzzy_2023_final.tif.aux.xml,402
+drive-download-20261106T123014Z-1-001/Himachal Pradesh/HimachalPradesh_PopDensity_Fuzzy_final.tif,states/Himachal Pradesh/HimachalPradesh_PopDensity_Fuzzy_final.tif,28921624
+drive-download-20261106T123014Z-1-001/Himachal Pradesh/HimachalPradesh_Rain_Fuzzy_2023_final.tif,states/Himachal Pradesh/HimachalPradesh_Rain_Fuzzy_2023_final.tif,185250
+drive-download-20261106T123014Z-1-001/Himachal Pradesh/HimachalPradesh_Rain_Fuzzy_2023_final.tif.aux.xml,states/Himachal Pradesh/HimachalPradesh_Rain_Fuzzy_2023_final.tif.aux.xml,418
+drive-download-20261106T123014Z-1-001/Himachal Pradesh/HimachalPradesh_SeasonalWater_Fuzzy_final.tif.aux.xml,states/Himachal Pradesh/HimachalPradesh_SeasonalWater_Fuzzy_final.tif.aux.xml,419
+drive-download-20261106T123014Z-1-001/Himachal Pradesh/HimachalPradesh_WaterDist_Fuzzy_2023_final.tif,states/Himachal Pradesh/HimachalPradesh_WaterDist_Fuzzy_2023_final.tif,152416
+drive-download-20261106T123014Z-1-001/Himachal Pradesh/results/zonal_Elevation.gpkg,states/Himachal Pradesh/results/zonal_Elevation.gpkg,1171456
+drive-download-20261106T123014Z-1-001/Himachal Pradesh/results/zonal_NDMI_2023.gpkg,states/Himachal Pradesh/results/zonal_NDMI_2023.gpkg,1171456
+drive-download-20261106T123014Z-1-001/Himachal Pradesh/results/zonal_NDVI_2023.gpkg,states/Himachal Pradesh/results/zonal_NDVI_2023.gpkg,1171456
+drive-download-20261106T123014Z-1-001/Himachal Pradesh/results/zonal_SeasonalWater.gpkg,states/Himachal Pradesh/results/zonal_SeasonalWater.gpkg,1171456
+drive-download-20261106T123014Z-1-001/Punjab/Punjab_Elevation_Fuzzy_final.tif,states/Punjab/Punjab_Elevation_Fuzzy_final.tif,47674020
+drive-download-20261106T123014Z-1-001/Punjab/Punjab_Elevation_Fuzzy_final.tif.aux.xml,states/Punjab/Punjab_Elevation_Fuzzy_final.tif.aux.xml,481
+drive-download-20261106T123014Z-1-001/Punjab/Punjab_LST_Fuzzy_2023_final.tif,states/Punjab/Punjab_LST_Fuzzy_2023_final.tif,26660
+drive-download-20261106T123014Z-1-001/Punjab/Punjab_SeasonalWater_Fuzzy_final.tif.aux.xml,states/Punjab/Punjab_SeasonalWater_Fuzzy_final.tif.aux.xml,420
+drive-download-20261106T123014Z-1-001/Punjab/results/Punjab_Suitability_ByDistrict_2023.csv,states/Punjab/results/Punjab_Suitability_ByDistrict_2023.csv,470
+drive-download-20261106T123014Z-1-001/Punjab/results/zonal_NDMI_2023.gpkg,states/Punjab/results/zonal_NDMI_2023.gpkg,1802240
+drive-download-20261106T123014Z-1-001/Punjab/results/zonal_PopDensity.gpkg,states/Punjab/results/zonal_PopDensity.gpkg,1802240
+drive-download-20261106T123014Z-1-001/Punjab/results/zonal_Rain_2023.gpkg,states/Punjab/results/zonal_Rain_2023.gpkg,1802240
+drive-download-20261106T123014Z-1-001/Punjab/results/zonal_WaterProx_JRC.gpkg,states/Punjab/results/zonal_WaterProx_JRC.gpkg,1802240
+drive-download-20261106T123014Z-1-001/Rajasthan/RAJASTHAN_DISTRICTS.geojson,states/Rajasthan/RAJASTHAN_DISTRICTS.geojson,8414909
+drive-download-20261106T123014Z-1-001/Rajasthan/Rajasthan_Elevation_Fuzzy_final.tif,states/Rajasthan/Rajasthan_Elevation_Fuzzy_final.tif,386939906
+drive-download-20261106T123014Z-1-001/Rajasthan/Rajasthan_LST_Fuzzy_2023_final.tif.aux.xml,states/Rajasthan/Rajasthan_LST_Fuzzy_2023_final.tif.aux.xml,451
+drive-download-20261106T123014Z-1-001/Rajasthan/Rajasthan_NDVI_Fuzzy_2023_final.tif,states/Rajasthan/Rajasthan_NDVI_Fuzzy_2023_final.tif,3721411
+drive-download-20261106T123014Z-1-001/Rajasthan/Rajasthan_Rain_Fuzzy_2023_final.tif,states/Rajasthan/Rajasthan_Rain_Fuzzy_2023_final.tif,1020239
+drive-download-20261106T123014Z-1-001/Rajasthan/Rajasthan_SeasonalWater_Fuzzy_final.tif.aux.xml,states/Rajasthan/Rajasthan_SeasonalWater_Fuzzy_final.tif.aux.xml,469
+drive-download-20261106T123014Z-1-001/Rajasthan/Rajasthan_WaterProx_JRC_Fuzzy_final.tif,states/Rajasthan/Rajasthan_WaterProx_JRC_Fuzzy_final.tif,389055
+drive-download-20261106T123014Z-1-001/Rajasthan/malaria_dashboard_dark.html,states/Rajasthan/malaria_dashboard_dark.html,12783
+drive-download-20261106T123014Z-1-001/Rajasthan/results/per_layer_district_means.csv,states/Rajasthan/results/per_layer_district_means.csv,2995
+drive-download-20261106T123014Z-1-001/Rajasthan/results/zonal_LST_2023.gpkg,states/Rajasthan/results/zonal_LST_2023.gpkg,3514368
+drive-download-20261106T123014Z-1-001/Rajasthan/results/zonal_NDVI_2023.gpkg,states/Rajasthan/results/zonal_NDVI_2023.gpkg,3514368
+drive-download-20261106T123014Z-1-001/Rajasthan/results/zonal_PopDensity.gpkg,states/Rajasthan/results/zonal_PopDensity.gpkg,3514368
+drive-download-20261106T123014Z-1-001/Rajasthan/results/zonal_Rain_2023.gpkg,states/Rajasthan/results/zonal_Rain_2023.gpkg,3514368
+drive-download-20261106T123014Z-1-001/Rajasthan/results/zonal_SeasonalWater.gpkg,states/Rajasthan/results/zonal_SeasonalWater.gpkg,3514368
+drive-download-20261106T123014Z-1-001/Uttarakhand/Uttarakhand_Elevation_Fuzzy_final.tif,states/Uttarakhand/Uttarakhand_Elevation_Fuzzy_final.tif,87539084
+drive-download-20261106T123014Z-1-001/Uttarakhand/Uttarakhand_Elevation_Fuzzy_final.tif.aux.xml,states/Uttarakhand/Uttarakhand_Elevation_Fuzzy_final.tif.aux.xml,451
+drive-download-20261106T123014Z-1-001/Uttarakhand/Uttarakhand_LST_Fuzzy_2023_final.tif.aux.xml,states/Uttarakhand/Uttarakhand_LST_Fuzzy_2023_final.tif.aux.xml,401
+drive-download-20261106T123014Z-1-001/Uttarakhand/Uttarakhand_NDVI_Fuzzy_2023_final.tif.aux.xml,states/Uttarakhand/Uttarakhand_NDVI_Fuzzy_2023_final.tif.aux.xml,402
+drive-download-20261106T123014Z-1-001/Uttarakhand/Uttarakhand_PopDensity_Fuzzy_final.tif,states/Uttarakhand/Uttarakhand_PopDensity_Fuzzy_final.tif,27173611
+drive-download-20261106T123014Z-1-001/Uttarakhand/Uttarakhand_PopDensity_Fuzzy_final.tif.aux.xml,states/Uttarakhand/Uttarakhand_PopDensity_Fuzzy_final.tif.aux.xml,489
+drive-download-20261106T123014Z-1-001/Uttarakhand/Uttarakhand_Rain_Fuzzy_2023_final.tif.aux.xml,states/Uttarakhand/Uttarakhand_Rain_Fuzzy_2023_final.tif.aux.xml,416
+drive-download-20261106T123014Z-1-001/Uttarakhand/Uttarakhand_WaterDist_Fuzzy_2023_final.tif.aux.xml,states/Uttarakhand/Uttarakhand_WaterDist_Fuzzy_2023_final.tif.aux.xml,407
+drive-download-20261106T123014Z-1-001/Uttarakhand/results/Uttarakhand_Suitability_ByDistrict_2023.csv,states/Uttarakhand/results/Uttarakhand_Suitability_ByDistrict_2023.csv,293
+drive-download-20261106T123014Z-1-001/maps/Bihar_comparison_map.png,maps/multi-state/Bihar_comparison_map.png,410301
+drive-download-20261106T123014Z-1-001/maps/HimachalPradesh_comparison_map.png,maps/multi-state/HimachalPradesh_comparison_map.png,252192
+drive-download-20261106T123014Z-1-001/maps/Rajasthan_comparison_map.png,maps/multi-state/Rajasthan_comparison_map.png,366710
+drive-download-20261106T123014Z-1-001/maps/Uttarakhand_govt_cases_map.png,maps/multi-state/Uttarakhand_govt_cases_map.png,161223
+drive-download-20261106T123014Z-1-001/pipeline_scripts/Untitled-0.py,scripts/multi-state/Untitled-0.py,109
+drive-download-20261106T123014Z-1-001/pipeline_scripts/Untitled-2.py,scripts/multi-state/Untitled-2.py,109
+drive-download-20261106T123014Z-1-001/pipeline_scripts/extract_per_layer_stats.py,scripts/multi-state/extract_per_layer_stats.py,4356
+drive-download-20261106T123014Z-1-001/pipeline_scripts/import sys.py,scripts/multi-state/import sys.py,259
+drive-download-20261106T123014Z-1-001/pipeline_scripts/optimize_weights.py,scripts/multi-state/optimize_weights.py,8883
+drive-download-20261106T123014Z-1-001/pipeline_scripts/qgis_apply_weights.py,scripts/multi-state/qgis_apply_weights.py,5621
+drive-download-20261106T123014Z-1-002/Bihar/BIHAR_DISTRICTS.geojson,states/Bihar/BIHAR_DISTRICTS.geojson,4535548
+drive-download-20261106T123014Z-1-002/Bihar/Bihar_LST_Fuzzy_2023_final.tif.aux.xml,states/Bihar/Bihar_LST_Fuzzy_2023_final.tif.aux.xml,399
+drive-download-20261106T123014Z-1-002/Bihar/Bihar_Rain_Fuzzy_2023_final.tif,states/Bihar/Bihar_Rain_Fuzzy_2023_final.tif,347797
+drive-download-20261106T123014Z-1-002/Bihar/results/per_layer_district_means.csv,states/Bihar/results/per_layer_district_means.csv,3363
+drive-download-20261106T123014Z-1-002/Bihar/results/zonal_Elevation.gpkg,states/Bihar/results/zonal_Elevation.gpkg,1949696
+drive-download-20261106T123014Z-1-002/Bihar/results/zonal_NDVI_2023.gpkg,states/Bihar/results/zonal_NDVI_2023.gpkg,1949696
+drive-download-20261106T123014Z-1-002/Bihar/results/zonal_SeasonalWater.gpkg,states/Bihar/results/zonal_SeasonalWater.gpkg,1949696
+drive-download-20261106T123014Z-1-002/Delhi/Delhi_gov.xlsx,states/Delhi/Delhi_gov.xlsx,10808
+drive-download-20261106T123014Z-1-002/Haryana/HARYANA_DISTRICTS.geojson,states/Haryana/HARYANA_DISTRICTS.geojson,3243134
+drive-download-20261106T123014Z-1-002/Haryana/Haryana_Elevation_Fuzzy_final.tif,states/Haryana/Haryana_Elevation_Fuzzy_final.tif,41973430
+drive-download-20261106T123014Z-1-002/Haryana/Haryana_NDVI_Fuzzy_2023_final.tif,states/Haryana/Haryana_NDVI_Fuzzy_2023_final.tif,549085
+drive-download-20261106T123014Z-1-002/Haryana/Haryana_NDVI_Fuzzy_2023_final.tif.aux.xml,states/Haryana/Haryana_NDVI_Fuzzy_2023_final.tif.aux.xml,402
+drive-download-20261106T123014Z-1-002/Haryana/Haryana_PopDensity_Fuzzy_final.tif,states/Haryana/Haryana_PopDensity_Fuzzy_final.tif,22768022
+drive-download-20261106T123014Z-1-002/Haryana/Haryana_PopDensity_Fuzzy_final.tif.aux.xml,states/Haryana/Haryana_PopDensity_Fuzzy_final.tif.aux.xml,489
+drive-download-20261106T123014Z-1-002/Haryana/Haryana_WaterProx_JRC_Fuzzy_final.tif,states/Haryana/Haryana_WaterProx_JRC_Fuzzy_final.tif,34078
+drive-download-20261106T123014Z-1-002/Haryana/Haryana_WaterProx_JRC_Fuzzy_final.tif.aux.xml,states/Haryana/Haryana_WaterProx_JRC_Fuzzy_final.tif.aux.xml,413
+drive-download-20261106T123014Z-1-002/Haryana/results/per_layer_district_means.csv,states/Haryana/results/per_layer_district_means.csv,1924
+drive-download-20261106T123014Z-1-002/Haryana/results/zonal_Elevation.gpkg,states/Haryana/results/zonal_Elevation.gpkg,1421312
+drive-download-20261106T123014Z-1-002/Haryana/results/zonal_LST_2023.gpkg,states/Haryana/results/zonal_LST_2023.gpkg,1421312
+drive-download-20261106T123014Z-1-002/Haryana/results/zonal_NDMI_2023.gpkg,states/Haryana/results/zonal_NDMI_2023.gpkg,1421312
+drive-download-20261106T123014Z-1-002/Haryana/results/zonal_WaterDist_2023.gpkg,states/Haryana/results/zonal_WaterDist_2023.gpkg,1421312
+drive-download-20261106T123014Z-1-002/Haryana/results/zonal_suit_2023.gpkg,states/Haryana/results/zonal_suit_2023.gpkg,1421312
+drive-download-20261106T123014Z-1-002/Himachal Pradesh/HIMACHAL PRADESH_DISTRICTS.geojson,states/Himachal Pradesh/HIMACHAL PRADESH_DISTRICTS.geojson,2648395
+drive-download-20261106T123014Z-1-002/Himachal Pradesh/HimachalPradesh_LST_Fuzzy_2023_final.tif.aux.xml,states/Himachal Pradesh/HimachalPradesh_LST_Fuzzy_2023_final.tif.aux.xml,401
+drive-download-20261106T123014Z-1-002/Himachal Pradesh/HimachalPradesh_NDMI_Fuzzy_2023_final.tif.aux.xml,states/Himachal Pradesh/HimachalPradesh_NDMI_Fuzzy_2023_final.tif.aux.xml,432
+drive-download-20261106T123014Z-1-002/Himachal Pradesh/HimachalPradesh_PopDensity_Fuzzy_final.tif.aux.xml,states/Himachal Pradesh/HimachalPradesh_PopDensity_Fuzzy_final.tif.aux.xml,488
+drive-download-20261106T123014Z-1-002/Himachal Pradesh/HimachalPradesh_SeasonalWater_Fuzzy_final.tif,states/Himachal Pradesh/HimachalPradesh_SeasonalWater_Fuzzy_final.tif,117521
+drive-download-20261106T123014Z-1-002/Himachal Pradesh/HimachalPradesh_WaterDist_Fuzzy_2023_final.tif.aux.xml,states/Himachal Pradesh/HimachalPradesh_WaterDist_Fuzzy_2023_final.tif.aux.xml,407
+drive-download-20261106T123014Z-1-002/Himachal Pradesh/HimachalPradesh_gov.xlsx,states/Himachal Pradesh/HimachalPradesh_gov.xlsx,12642
+drive-download-20261106T123014Z-1-002/Himachal Pradesh/results/HimachalPradesh_Suitability_AHP_2023.tif,states/Himachal Pradesh/results/HimachalPradesh_Suitability_AHP_2023.tif,526769240
+drive-download-20261106T123014Z-1-002/Himachal Pradesh/results/zonal_Rain_2023.gpkg,states/Himachal Pradesh/results/zonal_Rain_2023.gpkg,1171456
+drive-download-20261106T123014Z-1-002/Himachal Pradesh/results/zonal_suit_2023.gpkg,states/Himachal Pradesh/results/zonal_suit_2023.gpkg,1171456
+drive-download-20261106T123014Z-1-002/Punjab/Punjab.qgz,states/Punjab/Punjab.qgz,13302
+drive-download-20261106T123014Z-1-002/Punjab/Punjab_NDMI_Fuzzy_2023_final.tif.aux.xml,states/Punjab/Punjab_NDMI_Fuzzy_2023_final.tif.aux.xml,433
+drive-download-20261106T123014Z-1-002/Punjab/Punjab_NDVI_Fuzzy_2023_final.tif.aux.xml,states/Punjab/Punjab_NDVI_Fuzzy_2023_final.tif.aux.xml,402
+drive-download-20261106T123014Z-1-002/Punjab/Punjab_Rain_Fuzzy_2023_final.tif.aux.xml,states/Punjab/Punjab_Rain_Fuzzy_2023_final.tif.aux.xml,414
+drive-download-20261106T123014Z-1-002/Punjab/Punjab_WaterDist_Fuzzy_2023_final.tif,states/Punjab/Punjab_WaterDist_Fuzzy_2023_final.tif,31641
+drive-download-20261106T123014Z-1-002/Punjab/Punjab_WaterProx_JRC_Fuzzy_final.tif.aux.xml,states/Punjab/Punjab_WaterProx_JRC_Fuzzy_final.tif.aux.xml,412
+drive-download-20261106T123014Z-1-002/Punjab/Punjab_gov.xlsx,states/Punjab/Punjab_gov.xlsx,14639
+drive-download-20261106T123014Z-1-002/Punjab/results/zonal_Elevation.gpkg,states/Punjab/results/zonal_Elevation.gpkg,1802240
+drive-download-20261106T123014Z-1-002/Punjab/results/zonal_LST_2023.gpkg,states/Punjab/results/zonal_LST_2023.gpkg,1802240
+drive-download-20261106T123014Z-1-002/Punjab/results/zonal_SeasonalWater.gpkg,states/Punjab/results/zonal_SeasonalWater.gpkg,1802240
+drive-download-20261106T123014Z-1-002/Punjab/results/zonal_WaterDist_2023.gpkg,states/Punjab/results/zonal_WaterDist_2023.gpkg,1802240
+drive-download-20261106T123014Z-1-002/Punjab/results/zonal_suit_2023.gpkg,states/Punjab/results/zonal_suit_2023.gpkg,1802240
+drive-download-20261106T123014Z-1-002/Rajasthan/Himachal.qgz,states/Rajasthan/Himachal.qgz,12572
+drive-download-20261106T123014Z-1-002/Rajasthan/Malaria_MCE_Methodology_Report.docx,states/Rajasthan/Malaria_MCE_Methodology_Report.docx,23118
+drive-download-20261106T123014Z-1-002/Rajasthan/Rajastan.qgz,states/Rajasthan/Rajastan.qgz,12383
+drive-download-20261106T123014Z-1-002/Rajasthan/Rajasthan_LST_Fuzzy_2023_final.tif,states/Rajasthan/Rajasthan_LST_Fuzzy_2023_final.tif,1938742
+drive-download-20261106T123014Z-1-002/Rajasthan/Rajasthan_PopDensity_Fuzzy_final.tif,states/Rajasthan/Rajasthan_PopDensity_Fuzzy_final.tif,167102470
+drive-download-20261106T123014Z-1-002/Rajasthan/Rajasthan_PopDensity_Fuzzy_final.tif.aux.xml,states/Rajasthan/Rajasthan_PopDensity_Fuzzy_final.tif.aux.xml,490
+drive-download-20261106T123014Z-1-002/Rajasthan/Rajasthan_Rain_Fuzzy_2023_final.tif.aux.xml,states/Rajasthan/Rajasthan_Rain_Fuzzy_2023_final.tif.aux.xml,466
+drive-download-20261106T123014Z-1-002/Rajasthan/Rajasthan_SeasonalWater_Fuzzy_final.tif,states/Rajasthan/Rajasthan_SeasonalWater_Fuzzy_final.tif,520484
+drive-download-20261106T123014Z-1-002/Rajasthan/Rajasthan_WaterDist_Fuzzy_2023_final.tif,states/Rajasthan/Rajasthan_WaterDist_Fuzzy_2023_final.tif,135227
+drive-download-20261106T123014Z-1-002/Rajasthan/Rajasthan_WaterDist_Fuzzy_2023_final.tif.aux.xml,states/Rajasthan/Rajasthan_WaterDist_Fuzzy_2023_final.tif.aux.xml,459
+drive-download-20261106T123014Z-1-002/Rajasthan/results/Rajasthan_Suitability_ByDistrict_2023.csv,states/Rajasthan/results/Rajasthan_Suitability_ByDistrict_2023.csv,619
+drive-download-20261106T123014Z-1-002/Rajasthan/results/zonal_suit_2023.gpkg,states/Rajasthan/results/zonal_suit_2023.gpkg,3514368
+drive-download-20261106T123014Z-1-002/Uttarakhand/UTTARAKHAND_DISTRICTS.geojson,states/Uttarakhand/UTTARAKHAND_DISTRICTS.geojson,2763287
+drive-download-20261106T123014Z-1-002/Uttarakhand/Untitled-0.py,states/Uttarakhand/Untitled-0.py,120
+drive-download-20261106T123014Z-1-002/Uttarakhand/Uttarakhand.qgz,states/Uttarakhand/Uttarakhand.qgz,16110
+drive-download-20261106T123014Z-1-002/Uttarakhand/Uttarakhand_NDMI_Fuzzy_2023_final.tif.aux.xml,states/Uttarakhand/Uttarakhand_NDMI_Fuzzy_2023_final.tif.aux.xml,433
+drive-download-20261106T123014Z-1-002/Uttarakhand/Uttarakhand_SeasonalWater_Fuzzy_final.tif.aux.xml,states/Uttarakhand/Uttarakhand_SeasonalWater_Fuzzy_final.tif.aux.xml,420
+drive-download-20261106T123014Z-1-002/Uttarakhand/Uttarakhand_WaterDist_Fuzzy_2023_final.tif,states/Uttarakhand/Uttarakhand_WaterDist_Fuzzy_2023_final.tif,133395
+drive-download-20261106T123014Z-1-002/Uttarakhand/Uttarakhand_WaterProx_JRC_Fuzzy_final.tif,states/Uttarakhand/Uttarakhand_WaterProx_JRC_Fuzzy_final.tif,152753
+drive-download-20261106T123014Z-1-002/Uttarakhand/Uttarakhand_gov.xlsx,states/Uttarakhand/Uttarakhand_gov.xlsx,12766
+drive-download-20261106T123014Z-1-002/maps/Bihar_govt_cases_map.png,maps/multi-state/Bihar_govt_cases_map.png,193759
+drive-download-20261106T123014Z-1-002/maps/CHI_IR_AV.png,maps/multi-state/additional-copies/002/CHI_IR_AV.png,766816
+drive-download-20261106T123014Z-1-002/maps/CHI_TREND.png,maps/multi-state/CHI_TREND.png,822853
+drive-download-20261106T123014Z-1-002/maps/DEN_IR_AV.png,maps/multi-state/DEN_IR_AV.png,864645
+drive-download-20261106T123014Z-1-002/maps/DEN_IR_TREND.png,maps/multi-state/DEN_IR_TREND.png,960783
+drive-download-20261106T123014Z-1-002/maps/DEN_IR_WE.png,maps/multi-state/DEN_IR_WE.png,842891
+drive-download-20261106T123014Z-1-002/maps/Haryana_comparison_map.png,maps/multi-state/Haryana_comparison_map.png,282040
+drive-download-20261106T123014Z-1-002/maps/Haryana_govt_cases_map.png,maps/multi-state/Haryana_govt_cases_map.png,168729
+drive-download-20261106T123014Z-1-002/maps/Haryana_suitability_map.png,maps/multi-state/Haryana_suitability_map.png,178402
+drive-download-20261106T123014Z-1-002/maps/HimachalPradesh_govt_cases_map.png,maps/multi-state/HimachalPradesh_govt_cases_map.png,153029
+drive-download-20261106T123014Z-1-002/maps/HimachalPradesh_suitability_map.png,maps/multi-state/HimachalPradesh_suitability_map.png,168701
+drive-download-20261106T123014Z-1-002/maps/Punjab_comparison_map.png,maps/multi-state/Punjab_comparison_map.png,308335
+drive-download-20261106T123014Z-1-002/maps/Punjab_govt_cases_map.png,maps/multi-state/Punjab_govt_cases_map.png,175176
+drive-download-20261106T123014Z-1-002/maps/Rajasthan_suitability_map.png,maps/multi-state/Rajasthan_suitability_map.png,229052
+drive-download-20261106T123014Z-1-002/maps/Uttarakhand_suitability_map.png,maps/multi-state/Uttarakhand_suitability_map.png,179009
+drive-download-20261106T123014Z-1-002/pipeline_scripts/Untitled-3.py,scripts/multi-state/Untitled-3.py,215
+drive-download-20261106T123014Z-1-002/pipeline_scripts/state_config.py,scripts/multi-state/state_config.py,41015
+drive-download-20261106T123014Z-1-003/Bihar/Bihar_Elevation_Fuzzy_final.tif.aux.xml,states/Bihar/Bihar_Elevation_Fuzzy_final.tif.aux.xml,467
+drive-download-20261106T123014Z-1-003/Bihar/Bihar_NDMI_Fuzzy_2023_final.tif,states/Bihar/Bihar_NDMI_Fuzzy_2023_final.tif,460021
+drive-download-20261106T123014Z-1-003/Bihar/Bihar_NDMI_Fuzzy_2023_final.tif.aux.xml,states/Bihar/Bihar_NDMI_Fuzzy_2023_final.tif.aux.xml,433
+drive-download-20261106T123014Z-1-003/Bihar/Bihar_NDVI_Fuzzy_2023_final.tif,states/Bihar/Bihar_NDVI_Fuzzy_2023_final.tif,1073034
+drive-download-20261106T123014Z-1-003/Bihar/Bihar_PopDensity_Fuzzy_final.tif,states/Bihar/Bihar_PopDensity_Fuzzy_final.tif,44151287
+drive-download-20261106T123014Z-1-003/Bihar/Bihar_SeasonalWater_Fuzzy_final.tif,states/Bihar/Bihar_SeasonalWater_Fuzzy_final.tif,295077
+drive-download-20261106T123014Z-1-003/Bihar/Bihar_SeasonalWater_Fuzzy_final.tif.aux.xml,states/Bihar/Bihar_SeasonalWater_Fuzzy_final.tif.aux.xml,419
+drive-download-20261106T123014Z-1-003/Bihar/results/Bihar_Suitability_ByDistrict_2023.csv,states/Bihar/results/Bihar_Suitability_ByDistrict_2023.csv,744
+drive-download-20261106T123014Z-1-003/Bihar/results/zonal_LST_2023.gpkg,states/Bihar/results/zonal_LST_2023.gpkg,1949696
+drive-download-20261106T123014Z-1-003/Bihar/results/zonal_PopDensity.gpkg,states/Bihar/results/zonal_PopDensity.gpkg,1949696
+drive-download-20261106T123014Z-1-003/Bihar/results/zonal_WaterDist_2023.gpkg,states/Bihar/results/zonal_WaterDist_2023.gpkg,1949696
+drive-download-20261106T123014Z-1-003/Bihar/results/zonal_WaterProx_JRC.gpkg,states/Bihar/results/zonal_WaterProx_JRC.gpkg,1949696
+drive-download-20261106T123014Z-1-003/DEN_IR_AV.png,maps/multi-state/additional-copies/003/DEN_IR_AV.png,842196
+drive-download-20261106T123014Z-1-003/Haryana/Haryana_Elevation_Fuzzy_final.tif.aux.xml,states/Haryana/Haryana_Elevation_Fuzzy_final.tif.aux.xml,480
+drive-download-20261106T123014Z-1-003/Haryana/Haryana_LST_Fuzzy_2023_final.tif.aux.xml,states/Haryana/Haryana_LST_Fuzzy_2023_final.tif.aux.xml,401
+drive-download-20261106T123014Z-1-003/Haryana/Haryana_NDWI_Fuzzy_2023_final.tif.aux.xml,states/Haryana/Haryana_NDWI_Fuzzy_2023_final.tif.aux.xml,419
+drive-download-20261106T123014Z-1-003/Haryana/Haryana_Rain_Fuzzy_2023_final.tif,states/Haryana/Haryana_Rain_Fuzzy_2023_final.tif,147981
+drive-download-20261106T123014Z-1-003/Haryana/Haryana_SeasonalWater_Fuzzy_final.tif,states/Haryana/Haryana_SeasonalWater_Fuzzy_final.tif,94092
+drive-download-20261106T123014Z-1-003/Haryana/Haryana_WaterDist_Fuzzy_2023_final.tif,states/Haryana/Haryana_WaterDist_Fuzzy_2023_final.tif,23728
+drive-download-20261106T123014Z-1-003/Haryana/Haryana_WaterDist_Fuzzy_2023_final.tif.aux.xml,states/Haryana/Haryana_WaterDist_Fuzzy_2023_final.tif.aux.xml,410
+drive-download-20261106T123014Z-1-003/Haryana/results/Haryana_Suitability_ByDistrict_2023.csv,states/Haryana/results/Haryana_Suitability_ByDistrict_2023.csv,420
+drive-download-20261106T123014Z-1-003/Haryana/results/zonal_Rain_2023.gpkg,states/Haryana/results/zonal_Rain_2023.gpkg,1421312
+drive-download-20261106T123014Z-1-003/Himachal Pradesh/HimachalPradesh_Elevation_Fuzzy_final.tif,states/Himachal Pradesh/HimachalPradesh_Elevation_Fuzzy_final.tif,65086005
+drive-download-20261106T123014Z-1-003/Himachal Pradesh/HimachalPradesh_Elevation_Fuzzy_final.tif.aux.xml,states/Himachal Pradesh/HimachalPradesh_Elevation_Fuzzy_final.tif.aux.xml,452
+drive-download-20261106T123014Z-1-003/Himachal Pradesh/HimachalPradesh_LST_Fuzzy_2023_final.tif,states/Himachal Pradesh/HimachalPradesh_LST_Fuzzy_2023_final.tif,96146
+drive-download-20261106T123014Z-1-003/Himachal Pradesh/HimachalPradesh_NDMI_Fuzzy_2023_final.tif,states/Himachal Pradesh/HimachalPradesh_NDMI_Fuzzy_2023_final.tif,291648
+drive-download-20261106T123014Z-1-003/Himachal Pradesh/HimachalPradesh_WaterProx_JRC_Fuzzy_final.tif,states/Himachal Pradesh/HimachalPradesh_WaterProx_JRC_Fuzzy_final.tif,195182
+drive-download-20261106T123014Z-1-003/Himachal Pradesh/HimachalPradesh_WaterProx_JRC_Fuzzy_final.tif.aux.xml,states/Himachal Pradesh/HimachalPradesh_WaterProx_JRC_Fuzzy_final.tif.aux.xml,411
+drive-download-20261106T123014Z-1-003/Himachal Pradesh/results/HimachalPradesh_Suitability_ByDistrict_2023.csv,states/Himachal Pradesh/results/HimachalPradesh_Suitability_ByDistrict_2023.csv,230
+drive-download-20261106T123014Z-1-003/Himachal Pradesh/results/per_layer_district_means.csv,states/Himachal Pradesh/results/per_layer_district_means.csv,1161
+drive-download-20261106T123014Z-1-003/Himachal Pradesh/results/zonal_LST_2023.gpkg,states/Himachal Pradesh/results/zonal_LST_2023.gpkg,1171456
+drive-download-20261106T123014Z-1-003/Himachal Pradesh/results/zonal_PopDensity.gpkg,states/Himachal Pradesh/results/zonal_PopDensity.gpkg,1171456
+drive-download-20261106T123014Z-1-003/Himachal Pradesh/results/zonal_WaterDist_2023.gpkg,states/Himachal Pradesh/results/zonal_WaterDist_2023.gpkg,1171456
+drive-download-20261106T123014Z-1-003/Himachal Pradesh/results/zonal_WaterProx_JRC.gpkg,states/Himachal Pradesh/results/zonal_WaterProx_JRC.gpkg,1171456
+drive-download-20261106T123014Z-1-003/MAL_IR_AV.png,maps/multi-state/MAL_IR_AV.png,851676
+drive-download-20261106T123014Z-1-003/Punjab/PUNJAB_DISTRICTS.geojson,states/Punjab/PUNJAB_DISTRICTS.geojson,4606985
+drive-download-20261106T123014Z-1-003/Punjab/Punjab_LST_Fuzzy_2023_final.tif.aux.xml,states/Punjab/Punjab_LST_Fuzzy_2023_final.tif.aux.xml,417
+drive-download-20261106T123014Z-1-003/Punjab/Punjab_NDMI_Fuzzy_2023_final.tif,states/Punjab/Punjab_NDMI_Fuzzy_2023_final.tif,256685
+drive-download-20261106T123014Z-1-003/Punjab/Punjab_NDVI_Fuzzy_2023_final.tif,states/Punjab/Punjab_NDVI_Fuzzy_2023_final.tif,607035
+drive-download-20261106T123014Z-1-003/Punjab/Punjab_NDWI_Fuzzy_2023_final.tif,states/Punjab/Punjab_NDWI_Fuzzy_2023_final.tif,455487
+drive-download-20261106T123014Z-1-003/Punjab/Punjab_NDWI_Fuzzy_2023_final.tif.aux.xml,states/Punjab/Punjab_NDWI_Fuzzy_2023_final.tif.aux.xml,419
+drive-download-20261106T123014Z-1-003/Punjab/Punjab_PopDensity_Fuzzy_final.tif,states/Punjab/Punjab_PopDensity_Fuzzy_final.tif,25865433
+drive-download-20261106T123014Z-1-003/Punjab/Punjab_PopDensity_Fuzzy_final.tif.aux.xml,states/Punjab/Punjab_PopDensity_Fuzzy_final.tif.aux.xml,489
+drive-download-20261106T123014Z-1-003/Punjab/Punjab_Rain_Fuzzy_2023_final.tif,states/Punjab/Punjab_Rain_Fuzzy_2023_final.tif,171693
+drive-download-20261106T123014Z-1-003/Punjab/Punjab_SeasonalWater_Fuzzy_final.tif,states/Punjab/Punjab_SeasonalWater_Fuzzy_final.tif,83519
+drive-download-20261106T123014Z-1-003/Punjab/Punjab_WaterDist_Fuzzy_2023_final.tif.aux.xml,states/Punjab/Punjab_WaterDist_Fuzzy_2023_final.tif.aux.xml,409
+drive-download-20261106T123014Z-1-003/Punjab/Punjab_WaterProx_JRC_Fuzzy_final.tif,states/Punjab/Punjab_WaterProx_JRC_Fuzzy_final.tif,63694
+drive-download-20261106T123014Z-1-003/Punjab/results/Punjab_Suitability_AHP_2023.tif,states/Punjab/results/Punjab_Suitability_AHP_2023.tif,503328397
+drive-download-20261106T123014Z-1-003/Punjab/results/per_layer_district_means.csv,states/Punjab/results/per_layer_district_means.csv,1994
+drive-download-20261106T123014Z-1-003/Punjab/results/zonal_NDVI_2023.gpkg,states/Punjab/results/zonal_NDVI_2023.gpkg,1802240
+drive-download-20261106T123014Z-1-003/Rajasthan/Rajasthan_Elevation_Fuzzy_final.tif.aux.xml,states/Rajasthan/Rajasthan_Elevation_Fuzzy_final.tif.aux.xml,452
+drive-download-20261106T123014Z-1-003/Rajasthan/Rajasthan_NDMI_Fuzzy_2023_final.tif,states/Rajasthan/Rajasthan_NDMI_Fuzzy_2023_final.tif,1653870
+drive-download-20261106T123014Z-1-003/Rajasthan/Rajasthan_NDMI_Fuzzy_2023_final.tif.aux.xml,states/Rajasthan/Rajasthan_NDMI_Fuzzy_2023_final.tif.aux.xml,483
+drive-download-20261106T123014Z-1-003/Rajasthan/Rajasthan_NDVI_Fuzzy_2023_final.tif.aux.xml,states/Rajasthan/Rajasthan_NDVI_Fuzzy_2023_final.tif.aux.xml,452
+drive-download-20261106T123014Z-1-003/Rajasthan/Rajasthan_WaterProx_JRC_Fuzzy_final.tif.aux.xml,states/Rajasthan/Rajasthan_WaterProx_JRC_Fuzzy_final.tif.aux.xml,462
+drive-download-20261106T123014Z-1-003/Rajasthan/Rajasthan_gov.xlsx,states/Rajasthan/Rajasthan_gov.xlsx,16060
+drive-download-20261106T123014Z-1-003/Rajasthan/malaria_suitability_dashboard.html,states/Rajasthan/malaria_suitability_dashboard.html,13424
+drive-download-20261106T123014Z-1-003/Rajasthan/results/zonal_Elevation.gpkg,states/Rajasthan/results/zonal_Elevation.gpkg,3514368
+drive-download-20261106T123014Z-1-003/Rajasthan/results/zonal_NDMI_2023.gpkg,states/Rajasthan/results/zonal_NDMI_2023.gpkg,3514368
+drive-download-20261106T123014Z-1-003/Rajasthan/results/zonal_WaterDist_2023.gpkg,states/Rajasthan/results/zonal_WaterDist_2023.gpkg,3514368
+drive-download-20261106T123014Z-1-003/Rajasthan/results/zonal_WaterProx_JRC.gpkg,states/Rajasthan/results/zonal_WaterProx_JRC.gpkg,3514368
+drive-download-20261106T123014Z-1-003/Uttarakhand/Untitled-3.py,states/Uttarakhand/Untitled-3.py,182
+drive-download-20261106T123014Z-1-003/Uttarakhand/Uttarakhand_LST_Fuzzy_2023_final.tif,states/Uttarakhand/Uttarakhand_LST_Fuzzy_2023_final.tif,133553
+drive-download-20261106T123014Z-1-003/Uttarakhand/Uttarakhand_NDMI_Fuzzy_2023_final.tif,states/Uttarakhand/Uttarakhand_NDMI_Fuzzy_2023_final.tif,271532
+drive-download-20261106T123014Z-1-003/Uttarakhand/Uttarakhand_NDVI_Fuzzy_2023_final.tif,states/Uttarakhand/Uttarakhand_NDVI_Fuzzy_2023_final.tif,479594
+drive-download-20261106T123014Z-1-003/Uttarakhand/Uttarakhand_NDWI_Fuzzy_2023_final.tif,states/Uttarakhand/Uttarakhand_NDWI_Fuzzy_2023_final.tif,302032
+drive-download-20261106T123014Z-1-003/Uttarakhand/Uttarakhand_NDWI_Fuzzy_2023_final.tif.aux.xml,states/Uttarakhand/Uttarakhand_NDWI_Fuzzy_2023_final.tif.aux.xml,418
+drive-download-20261106T123014Z-1-003/Uttarakhand/Uttarakhand_Rain_Fuzzy_2023_final.tif,states/Uttarakhand/Uttarakhand_Rain_Fuzzy_2023_final.tif,191065
+drive-download-20261106T123014Z-1-003/Uttarakhand/Uttarakhand_SeasonalWater_Fuzzy_final.tif,states/Uttarakhand/Uttarakhand_SeasonalWater_Fuzzy_final.tif,99093
+drive-download-20261106T123014Z-1-003/Uttarakhand/Uttarakhand_WaterBodies_2023_final.tif,states/Uttarakhand/Uttarakhand_WaterBodies_2023_final.tif,5369
+drive-download-20261106T123014Z-1-003/Uttarakhand/Uttarakhand_WaterProx_JRC_Fuzzy_final.tif.aux.xml,states/Uttarakhand/Uttarakhand_WaterProx_JRC_Fuzzy_final.tif.aux.xml,411
+drive-download-20261106T123014Z-1-003/Uttarakhand/results/Uttarakhand_Suitability_AHP_2023.tif,states/Uttarakhand/results/Uttarakhand_Suitability_AHP_2023.tif,496743636
+drive-download-20261106T123014Z-1-003/Uttarakhand/results/per_layer_district_means.csv,states/Uttarakhand/results/per_layer_district_means.csv,1303
+drive-download-20261106T123014Z-1-003/maps/Bihar_suitability_map.png,maps/multi-state/Bihar_suitability_map.png,218641
+drive-download-20261106T123014Z-1-003/maps/Punjab_suitability_map.png,maps/multi-state/Punjab_suitability_map.png,196931
+drive-download-20261106T123014Z-1-003/maps/Rajasthan_govt_cases_map.png,maps/multi-state/Rajasthan_govt_cases_map.png,202179
+drive-download-20261106T123014Z-1-003/maps/Uttarakhand_comparison_map.png,maps/multi-state/Uttarakhand_comparison_map.png,280854
+drive-download-20261106T123014Z-1-003/pipeline_scripts/__pycache__/state_config.cpython-310.pyc,scripts/multi-state/__pycache__/state_config.cpython-310.pyc,14717
+drive-download-20261106T123014Z-1-003/pipeline_scripts/__pycache__/state_config.cpython-312.pyc,scripts/multi-state/__pycache__/state_config.cpython-312.pyc,19570
+drive-download-20261106T123014Z-1-003/pipeline_scripts/ahp_derive_weights.py,scripts/multi-state/ahp_derive_weights.py,5415
+drive-download-20261106T123014Z-1-003/pipeline_scripts/spearman_validate.py,scripts/multi-state/spearman_validate.py,8318
+drive-download-20261106T130516Z-1-001/4-2 SOP.pdf,docs/reports/4-2 SOP.pdf,445080
+drive-download-20261106T130516Z-1-001/All Diseases.xlsx,data/disease-reports/All Diseases.xlsx,17919
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_Boundary.cpg,states/Uttar Pradesh/gis-data/UP_Boundary.cpg,5
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_Boundary.dbf,states/Uttar Pradesh/gis-data/UP_Boundary.dbf,170
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_Boundary.fix,states/Uttar Pradesh/gis-data/UP_Boundary.fix,25
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_Boundary.prj,states/Uttar Pradesh/gis-data/UP_Boundary.prj,335
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_Boundary.shp,states/Uttar Pradesh/gis-data/UP_Boundary.shp,121572
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_Boundary.shx,states/Uttar Pradesh/gis-data/UP_Boundary.shx,108
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_Elevation_Fuzzy.tif,states/Uttar Pradesh/gis-data/UP_Elevation_Fuzzy.tif,178855233
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_Elevation_Fuzzy.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_Elevation_Fuzzy.tif.aux.xml,468
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_LST_Fuzzy_2022.tif,states/Uttar Pradesh/gis-data/UP_LST_Fuzzy_2022.tif,1355460
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_LST_Fuzzy_2022.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_LST_Fuzzy_2022.tif.aux.xml,451
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_LST_Fuzzy_2023.tif,states/Uttar Pradesh/gis-data/UP_LST_Fuzzy_2023.tif,1561168
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_LST_Fuzzy_2023.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_LST_Fuzzy_2023.tif.aux.xml,449
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_LST_Fuzzy_2024.tif,states/Uttar Pradesh/gis-data/UP_LST_Fuzzy_2024.tif,1750506
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_LST_Fuzzy_2024.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_LST_Fuzzy_2024.tif.aux.xml,451
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDMI_Fuzzy_2022.tif,states/Uttar Pradesh/gis-data/UP_NDMI_Fuzzy_2022.tif,1175162
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDMI_Fuzzy_2022.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_NDMI_Fuzzy_2022.tif.aux.xml,483
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDMI_Fuzzy_2023.tif,states/Uttar Pradesh/gis-data/UP_NDMI_Fuzzy_2023.tif,1177744
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDMI_Fuzzy_2023.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_NDMI_Fuzzy_2023.tif.aux.xml,481
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDMI_Fuzzy_2024.tif,states/Uttar Pradesh/gis-data/UP_NDMI_Fuzzy_2024.tif,1192435
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDMI_Fuzzy_2024.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_NDMI_Fuzzy_2024.tif.aux.xml,482
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDVI_Fuzzy_2022.tif,states/Uttar Pradesh/gis-data/UP_NDVI_Fuzzy_2022.tif,2507567
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDVI_Fuzzy_2022.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_NDVI_Fuzzy_2022.tif.aux.xml,452
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDVI_Fuzzy_2023.tif,states/Uttar Pradesh/gis-data/UP_NDVI_Fuzzy_2023.tif,2440377
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDVI_Fuzzy_2023.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_NDVI_Fuzzy_2023.tif.aux.xml,451
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDVI_Fuzzy_2024.tif,states/Uttar Pradesh/gis-data/UP_NDVI_Fuzzy_2024.tif,2748212
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDVI_Fuzzy_2024.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_NDVI_Fuzzy_2024.tif.aux.xml,452
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDWI_Fuzzy_2022.tif,states/Uttar Pradesh/gis-data/UP_NDWI_Fuzzy_2022.tif,1948008
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDWI_Fuzzy_2022.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_NDWI_Fuzzy_2022.tif.aux.xml,469
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDWI_Fuzzy_2023.tif,states/Uttar Pradesh/gis-data/UP_NDWI_Fuzzy_2023.tif,1771791
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDWI_Fuzzy_2023.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_NDWI_Fuzzy_2023.tif.aux.xml,469
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDWI_Fuzzy_2024.tif,states/Uttar Pradesh/gis-data/UP_NDWI_Fuzzy_2024.tif,2188292
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_NDWI_Fuzzy_2024.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_NDWI_Fuzzy_2024.tif.aux.xml,467
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_PopDensity_Fuzzy.tif,states/Uttar Pradesh/gis-data/UP_PopDensity_Fuzzy.tif,118326761
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_PopDensity_Fuzzy.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_PopDensity_Fuzzy.tif.aux.xml,488
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_Rain_Fuzzy_2022.tif,states/Uttar Pradesh/gis-data/UP_Rain_Fuzzy_2022.tif,376634
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_Rain_Fuzzy_2022.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_Rain_Fuzzy_2022.tif.aux.xml,452
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_Rain_Fuzzy_2023.tif,states/Uttar Pradesh/gis-data/UP_Rain_Fuzzy_2023.tif,369261
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_Rain_Fuzzy_2023.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_Rain_Fuzzy_2023.tif.aux.xml,467
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_Rain_Fuzzy_2024.tif,states/Uttar Pradesh/gis-data/UP_Rain_Fuzzy_2024.tif,162743
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_Rain_Fuzzy_2024.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_Rain_Fuzzy_2024.tif.aux.xml,466
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_WaterBodies_2022.tif,states/Uttar Pradesh/gis-data/UP_WaterBodies_2022.tif,30766
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_WaterBodies_2022.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_WaterBodies_2022.tif.aux.xml,442
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_WaterBodies_2023.tif,states/Uttar Pradesh/gis-data/UP_WaterBodies_2023.tif,31746
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_WaterBodies_2023.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_WaterBodies_2023.tif.aux.xml,442
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_WaterBodies_2024.tif,states/Uttar Pradesh/gis-data/UP_WaterBodies_2024.tif,9141
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_WaterBodies_2024.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_WaterBodies_2024.tif.aux.xml,445
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_WaterDist_Fuzzy_2022.tif,states/Uttar Pradesh/gis-data/UP_WaterDist_Fuzzy_2022.tif,816463
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_WaterDist_Fuzzy_2022.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_WaterDist_Fuzzy_2022.tif.aux.xml,456
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_WaterDist_Fuzzy_2023.tif,states/Uttar Pradesh/gis-data/UP_WaterDist_Fuzzy_2023.tif,691386
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_WaterDist_Fuzzy_2023.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_WaterDist_Fuzzy_2023.tif.aux.xml,457
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_WaterDist_Fuzzy_2024.tif,states/Uttar Pradesh/gis-data/UP_WaterDist_Fuzzy_2024.tif,400259
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_WaterDist_Fuzzy_2024.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_WaterDist_Fuzzy_2024.tif.aux.xml,458
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_WaterProx_JRC_Fuzzy.tif,states/Uttar Pradesh/gis-data/UP_WaterProx_JRC_Fuzzy.tif,355677
+drive-download-20261106T130516Z-1-001/Bio SOP v2/UP_WaterProx_JRC_Fuzzy.tif.aux.xml,states/Uttar Pradesh/gis-data/UP_WaterProx_JRC_Fuzzy.tif.aux.xml,458
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Elevation_Fuzzy_final.tif,states/Uttar Pradesh/gis-data/processed/UP_Elevation_Fuzzy_final.tif,873804
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Elevation_Fuzzy_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_Elevation_Fuzzy_final.tif.aux.xml,468
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_LST_Fuzzy_2022_final.tif,states/Uttar Pradesh/gis-data/processed/UP_LST_Fuzzy_2022_final.tif,1094445
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_LST_Fuzzy_2022_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_LST_Fuzzy_2022_final.tif.aux.xml,482
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_LST_Fuzzy_2023_final.tif,states/Uttar Pradesh/gis-data/processed/UP_LST_Fuzzy_2023_final.tif,1120801
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_LST_Fuzzy_2023_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_LST_Fuzzy_2023_final.tif.aux.xml,482
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_LST_Fuzzy_2024_final.tif,states/Uttar Pradesh/gis-data/processed/UP_LST_Fuzzy_2024_final.tif,1116245
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_LST_Fuzzy_2024_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_LST_Fuzzy_2024_final.tif.aux.xml,482
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDMI_Fuzzy_2022_final.tif,states/Uttar Pradesh/gis-data/processed/UP_NDMI_Fuzzy_2022_final.tif,1004561
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDMI_Fuzzy_2022_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_NDMI_Fuzzy_2022_final.tif.aux.xml,483
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDMI_Fuzzy_2023_final.tif,states/Uttar Pradesh/gis-data/processed/UP_NDMI_Fuzzy_2023_final.tif,1009321
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDMI_Fuzzy_2023_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_NDMI_Fuzzy_2023_final.tif.aux.xml,483
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDMI_Fuzzy_2024_final.tif,states/Uttar Pradesh/gis-data/processed/UP_NDMI_Fuzzy_2024_final.tif,1016511
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDMI_Fuzzy_2024_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_NDMI_Fuzzy_2024_final.tif.aux.xml,482
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDVI_Fuzzy_2022_final.tif,states/Uttar Pradesh/gis-data/processed/UP_NDVI_Fuzzy_2022_final.tif,1135380
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDVI_Fuzzy_2022_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_NDVI_Fuzzy_2022_final.tif.aux.xml,484
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDVI_Fuzzy_2023_final.tif,states/Uttar Pradesh/gis-data/processed/UP_NDVI_Fuzzy_2023_final.tif,1144302
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDVI_Fuzzy_2023_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_NDVI_Fuzzy_2023_final.tif.aux.xml,483
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDVI_Fuzzy_2024_final.tif,states/Uttar Pradesh/gis-data/processed/UP_NDVI_Fuzzy_2024_final.tif,1098977
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDVI_Fuzzy_2024_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_NDVI_Fuzzy_2024_final.tif.aux.xml,482
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDWI_Fuzzy_2022_final.tif,states/Uttar Pradesh/gis-data/processed/UP_NDWI_Fuzzy_2022_final.tif,1164089
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDWI_Fuzzy_2022_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_NDWI_Fuzzy_2022_final.tif.aux.xml,486
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDWI_Fuzzy_2023_final.tif,states/Uttar Pradesh/gis-data/processed/UP_NDWI_Fuzzy_2023_final.tif,1174616
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDWI_Fuzzy_2023_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_NDWI_Fuzzy_2023_final.tif.aux.xml,486
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDWI_Fuzzy_2024_final.tif,states/Uttar Pradesh/gis-data/processed/UP_NDWI_Fuzzy_2024_final.tif,1148760
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_NDWI_Fuzzy_2024_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_NDWI_Fuzzy_2024_final.tif.aux.xml,486
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_PopDensity_Fuzzy_final.tif,states/Uttar Pradesh/gis-data/processed/UP_PopDensity_Fuzzy_final.tif,1000940
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_PopDensity_Fuzzy_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_PopDensity_Fuzzy_final.tif.aux.xml,486
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Rain_Fuzzy_2022_final.tif,states/Uttar Pradesh/gis-data/processed/UP_Rain_Fuzzy_2022_final.tif,541394
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Rain_Fuzzy_2022_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_Rain_Fuzzy_2022_final.tif.aux.xml,450
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Rain_Fuzzy_2023_final.tif,states/Uttar Pradesh/gis-data/processed/UP_Rain_Fuzzy_2023_final.tif,535577
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Rain_Fuzzy_2023_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_Rain_Fuzzy_2023_final.tif.aux.xml,469
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Rain_Fuzzy_2024_final.tif,states/Uttar Pradesh/gis-data/processed/UP_Rain_Fuzzy_2024_final.tif,280506
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Rain_Fuzzy_2024_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_Rain_Fuzzy_2024_final.tif.aux.xml,468
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Suitability_2022.tif,states/Uttar Pradesh/gis-data/processed/UP_Suitability_2022.tif,2172121
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Suitability_2023.tif,states/Uttar Pradesh/gis-data/processed/UP_Suitability_2023.tif,2172119
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Suitability_2024.tif,states/Uttar Pradesh/gis-data/processed/UP_Suitability_2024.tif,2172120
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Suitability_AHP_2022.tif,states/Uttar Pradesh/gis-data/processed/UP_Suitability_AHP_2022.tif,2172120
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Suitability_AHP_2022.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_Suitability_AHP_2022.tif.aux.xml,1083979
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Suitability_AHP_2023.tif,states/Uttar Pradesh/gis-data/processed/UP_Suitability_AHP_2023.tif,2172121
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Suitability_AHP_2023.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_Suitability_AHP_2023.tif.aux.xml,1083977
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Suitability_AHP_2024.tif,states/Uttar Pradesh/gis-data/processed/UP_Suitability_AHP_2024.tif,2172121
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_Suitability_AHP_2024.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_Suitability_AHP_2024.tif.aux.xml,1083978
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_WaterBodies_2022_final.tif,states/Uttar Pradesh/gis-data/processed/UP_WaterBodies_2022_final.tif,1065032
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_WaterBodies_2022_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_WaterBodies_2022_final.tif.aux.xml,474
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_WaterBodies_2023_final.tif,states/Uttar Pradesh/gis-data/processed/UP_WaterBodies_2023_final.tif,1041812
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_WaterBodies_2023_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_WaterBodies_2023_final.tif.aux.xml,474
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_WaterBodies_2024_final.tif,states/Uttar Pradesh/gis-data/processed/UP_WaterBodies_2024_final.tif,281772
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_WaterBodies_2024_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_WaterBodies_2024_final.tif.aux.xml,475
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_WaterDist_Fuzzy_2022_final.tif,states/Uttar Pradesh/gis-data/processed/UP_WaterDist_Fuzzy_2022_final.tif,1073413
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_WaterDist_Fuzzy_2022_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_WaterDist_Fuzzy_2022_final.tif.aux.xml,488
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_WaterDist_Fuzzy_2023_final.tif,states/Uttar Pradesh/gis-data/processed/UP_WaterDist_Fuzzy_2023_final.tif,1017529
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_WaterDist_Fuzzy_2023_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_WaterDist_Fuzzy_2023_final.tif.aux.xml,488
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_WaterDist_Fuzzy_2024_final.tif,states/Uttar Pradesh/gis-data/processed/UP_WaterDist_Fuzzy_2024_final.tif,544927
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_WaterDist_Fuzzy_2024_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_WaterDist_Fuzzy_2024_final.tif.aux.xml,489
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_WaterProx_JRC_Fuzzy_final.tif,states/Uttar Pradesh/gis-data/processed/UP_WaterProx_JRC_Fuzzy_final.tif,227935
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/UP_WaterProx_JRC_Fuzzy_final.tif.aux.xml,states/Uttar Pradesh/gis-data/processed/UP_WaterProx_JRC_Fuzzy_final.tif.aux.xml,458
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/UP_Districts_Stats_2022.gpkg,states/Uttar Pradesh/gis-data/processed/results/UP_Districts_Stats_2022.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/UP_Districts_Stats_2023.gpkg,states/Uttar Pradesh/gis-data/processed/results/UP_Districts_Stats_2023.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/UP_Districts_Stats_2024.gpkg,states/Uttar Pradesh/gis-data/processed/results/UP_Districts_Stats_2024.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/UP_RiskZones_2022.tif,states/Uttar Pradesh/gis-data/processed/results/UP_RiskZones_2022.tif,1085746
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/UP_RiskZones_2023.tif,states/Uttar Pradesh/gis-data/processed/results/UP_RiskZones_2023.tif,1085746
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/UP_RiskZones_2024.tif,states/Uttar Pradesh/gis-data/processed/results/UP_RiskZones_2024.tif,1085746
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/UP_Suitability_ByDistric.csv,states/Uttar Pradesh/gis-data/processed/results/UP_Suitability_ByDistric.csv,3902
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/UP_Suitability_ByDistrict.csv,states/Uttar Pradesh/gis-data/processed/results/UP_Suitability_ByDistrict.csv,3901
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/per_layer_district_means.csv,states/Uttar Pradesh/gis-data/processed/results/per_layer_district_means.csv,14827
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/weight_comparison_final.csv,states/Uttar Pradesh/gis-data/processed/results/weight_comparison_final.csv,459
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_Elevation.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_Elevation.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_LST_2022.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_LST_2022.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_LST_2023.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_LST_2023.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_LST_2024.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_LST_2024.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_NDMI_2022.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_NDMI_2022.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_NDMI_2023.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_NDMI_2023.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_NDMI_2024.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_NDMI_2024.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_NDVI_2022.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_NDVI_2022.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_NDVI_2023.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_NDVI_2023.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_NDVI_2024.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_NDVI_2024.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_NDWI_2022.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_NDWI_2022.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_NDWI_2023.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_NDWI_2023.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_NDWI_2024.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_NDWI_2024.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_PopDensity.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_PopDensity.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_Rain_2022.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_Rain_2022.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_Rain_2023.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_Rain_2023.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_Rain_2024.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_Rain_2024.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_WaterDist_2022.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_WaterDist_2022.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_WaterDist_2023.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_WaterDist_2023.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_WaterDist_2024.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_WaterDist_2024.gpkg,790528
+drive-download-20261106T130516Z-1-001/Bio SOP v2/processed/results/zonal_WaterProx_JRC.gpkg,states/Uttar Pradesh/gis-data/processed/results/zonal_WaterProx_JRC.gpkg,790528
+drive-download-20261106T130516Z-1-001/FINAL MAPS/CHI_IR_AV.png,maps/disease-maps/CHI_IR_AV.png,773337
+drive-download-20261106T130516Z-1-001/FINAL MAPS/CHI_IR_WE.png,maps/disease-maps/CHI_IR_WE.png,764779
+drive-download-20261106T130516Z-1-001/FINAL MAPS/CHI_TREND.png,maps/disease-maps/CHI_TREND.png,796595
+drive-download-20261106T130516Z-1-001/FINAL MAPS/DEN_IR_AV.png,maps/disease-maps/DEN_IR_AV.png,842196
+drive-download-20261106T130516Z-1-001/FINAL MAPS/DEN_IR_WE.png,maps/disease-maps/DEN_IR_WE.png,849335
+drive-download-20261106T130516Z-1-001/FINAL MAPS/DEN_TREND.png,maps/disease-maps/DEN_TREND.png,933140
+drive-download-20261106T130516Z-1-001/FINAL MAPS/MAL_IR_AV.pdf,maps/disease-maps/MAL_IR_AV.pdf,773596
+drive-download-20261106T130516Z-1-001/FINAL MAPS/MAL_IR_AV.png,maps/disease-maps/MAL_IR_AV.png,851676
+drive-download-20261106T130516Z-1-001/FINAL MAPS/MAL_IR_TREND.pdf,maps/disease-maps/MAL_IR_TREND.pdf,791719
+drive-download-20261106T130516Z-1-001/FINAL MAPS/MAL_IR_TREND.png,maps/disease-maps/MAL_IR_TREND.png,864386
+drive-download-20261106T130516Z-1-001/FINAL MAPS/MAL_IR_WE.pdf,maps/disease-maps/MAL_IR_WE.pdf,750918
+drive-download-20261106T130516Z-1-001/FINAL MAPS/MAL_IR_WE.png,maps/disease-maps/MAL_IR_WE.png,842847
+drive-download-20261106T130516Z-1-001/GEE_Methodology (1).docx,docs/reports/GEE_Methodology (1).docx,15054
+drive-download-20261106T130516Z-1-001/Methodology_Validation_Draft_v1.pdf,docs/reports/Methodology_Validation_Draft_v1.pdf,682410
+drive-download-20261106T130516Z-1-001/NorthIndia_Boundary_2024.shp,data/boundaries/other/NorthIndia_Boundary_2024.shp,205720
+drive-download-20261106T130516Z-1-001/UP_Malaria_Consolidated.csv,states/Uttar Pradesh/tables/UP_Malaria_Consolidated.csv,6169
+drive-download-20261106T130516Z-1-001/UP_Malaria_Consolidated.csv.xlsx,states/Uttar Pradesh/tables/UP_Malaria_Consolidated.csv.xlsx,17924
+drive-download-20261106T130516Z-1-001/UP_Malaria_Corrected.csv,states/Uttar Pradesh/tables/UP_Malaria_Corrected.csv,7934
+drive-download-20261106T130516Z-1-001/UP_Malaria_Methodology_Report.docx,docs/reports/UP_Malaria_Methodology_Report.docx,36298
+drive-download-20261106T130516Z-1-001/UP_Validation_Merged.csv,states/Uttar Pradesh/tables/UP_Validation_Merged.csv,6162
+drive-download-20261106T130516Z-1-001/UP_Validation_Methodology.docx,docs/reports/UP_Validation_Methodology.docx,19418
+drive-download-20261106T130516Z-1-001/UP_Weight_Comparison.csv,states/Uttar Pradesh/tables/UP_Weight_Comparison.csv,404
+drive-download-20261106T130516Z-1-001/Untitled-0.py,scripts/uttar-pradesh/Untitled-0.py,5733
+drive-download-20261106T130516Z-1-001/Untitled-1.html,dashboards/uttar-pradesh/Untitled-1.html,10592
+drive-download-20261106T130516Z-1-001/ahp_weights.py,scripts/uttar-pradesh/ahp_weights.py,10022
+drive-download-20261106T130516Z-1-001/classify_and_extract (1).py,scripts/uttar-pradesh/classify_and_extract (1).py,5577
+drive-download-20261106T130516Z-1-001/dengue.xlsx,data/disease-reports/dengue.xlsx,11031
+drive-download-20261106T130516Z-1-001/extract_per_layer_stats.py,scripts/uttar-pradesh/extract_per_layer_stats.py,4295
+drive-download-20261106T130516Z-1-001/final maps UP.qgz,states/Uttar Pradesh/qgis-projects/final maps UP.qgz,42317
+drive-download-20261106T130516Z-1-001/india district file/output.cpg,data/boundaries/india-districts/output.cpg,5
+drive-download-20261106T130516Z-1-001/india district file/output.dbf,data/boundaries/india-districts/output.dbf,111329
+drive-download-20261106T130516Z-1-001/india district file/output.prj,data/boundaries/india-districts/output.prj,143
+drive-download-20261106T130516Z-1-001/india district file/output.shp,data/boundaries/india-districts/output.shp,31602708
+drive-download-20261106T130516Z-1-001/india district file/output.shx,data/boundaries/india-districts/output.shx,5644
+drive-download-20261106T130516Z-1-001/mal.qgz,states/Uttar Pradesh/qgis-projects/mal.qgz,102883
+drive-download-20261106T130516Z-1-001/malaria.xlsx,data/disease-reports/malaria.xlsx,16141
+drive-download-20261106T130516Z-1-001/malaria_project_improvement_roadmap.html,dashboards/uttar-pradesh/malaria_project_improvement_roadmap.html,15191
+drive-download-20261106T130516Z-1-001/malaria_suitability_dashboard_dark.html,dashboards/uttar-pradesh/malaria_suitability_dashboard_dark.html,22979
+drive-download-20261106T130516Z-1-001/malaria_suitability_validation_dashboard.html,dashboards/uttar-pradesh/malaria_suitability_validation_dashboard.html,17729
+drive-download-20261106T130516Z-1-001/misc+docs/Full_12_Page_Malaria_Report.docx,docs/reports/Full_12_Page_Malaria_Report.docx,38576
+drive-download-20261106T130516Z-1-001/misc+docs/GEE_Methodology (1).docx,docs/reports/additional-copies/up/GEE_Methodology (1).docx,15054
+drive-download-20261106T130516Z-1-001/misc+docs/Malaria_GIS_Final_Report.docx,docs/reports/Malaria_GIS_Final_Report.docx,38762
+drive-download-20261106T130516Z-1-001/misc+docs/Malaria_GIS_Methodology.docx,docs/reports/Malaria_GIS_Methodology.docx,37978
+drive-download-20261106T130516Z-1-001/misc+docs/Malaria_MCE_Methodology_Report.docx,docs/reports/Malaria_MCE_Methodology_Report.docx,23118
+drive-download-20261106T130516Z-1-001/misc+docs/Malaria_MCE_Presentation (1).pptx,docs/reports/Malaria_MCE_Presentation (1).pptx,97739
+drive-download-20261106T130516Z-1-001/misc+docs/Malaria_MCE_Presentation.pptx,docs/reports/Malaria_MCE_Presentation.pptx,591261
+drive-download-20261106T130516Z-1-001/misc+docs/Malaria_UP_Full_Guide_v2.docx,docs/reports/Malaria_UP_Full_Guide_v2.docx,35164
+drive-download-20261106T130516Z-1-001/misc+docs/Presentation_Prep_Guide.docx,docs/reports/Presentation_Prep_Guide.docx,23651
+drive-download-20261106T130516Z-1-001/misc+docs/Presentation_Prep_Guide.pdf,docs/reports/Presentation_Prep_Guide.pdf,343863
+drive-download-20261106T130516Z-1-001/misc+docs/Tarunv2.pdf,docs/reports/Tarunv2.pdf,1139987
+drive-download-20261106T130516Z-1-001/misc+docs/UP_Malaria_Suitability_Full_Report.docx,docs/reports/UP_Malaria_Suitability_Full_Report.docx,53055
+drive-download-20261106T130516Z-1-001/misc+docs/generate_maps.py,scripts/uttar-pradesh/helpers/generate_maps.py,12042
+drive-download-20261106T130516Z-1-001/misc+docs/import sys.py,scripts/uttar-pradesh/helpers/import sys.py,332
+drive-download-20261106T130516Z-1-001/misc+docs/template.docx,docs/reports/template.docx,28636
+drive-download-20261106T130516Z-1-001/optimize_weights.py,scripts/uttar-pradesh/optimize_weights.py,6874
+drive-download-20261106T130516Z-1-001/output.cpg,data/boundaries/other/output.cpg,5
+drive-download-20261106T130516Z-1-001/output.dbf,data/boundaries/other/output.dbf,111329
+drive-download-20261106T130516Z-1-001/output.prj,data/boundaries/other/output.prj,143
+drive-download-20261106T130516Z-1-001/output.shp,data/boundaries/other/output.shp,31602708
+drive-download-20261106T130516Z-1-001/output.shx,data/boundaries/other/output.shx,5644
+drive-download-20261106T130516Z-1-001/papers/13658810412331280194.pdf,papers/13658810412331280194.pdf,419457
+drive-download-20261106T130516Z-1-001/papers/1476-072X-7-9.pdf,papers/1476-072X-7-9.pdf,5046354
+drive-download-20261106T130516Z-1-001/papers/Anopheles Mosquito – Malaria Site.pdf,papers/Anopheles Mosquito – Malaria Site.pdf,1130655
+drive-download-20261106T130516Z-1-001/papers/Anopheline minimus in NE India.pdf,papers/Anopheline minimus in NE India.pdf,1640952
+drive-download-20261106T130516Z-1-001/papers/Global maps of forest.pdf,papers/Global maps of forest.pdf,4585361
+drive-download-20261106T130516Z-1-001/papers/Guerra_RemoteSensingGeneralities_2005.pdf,papers/Guerra_RemoteSensingGeneralities_2005.pdf,1733888
+drive-download-20261106T130516Z-1-001/papers/Kar2014_Article_AReviewOfMalariaTransmissionDy(1).pdf,papers/Kar2014_Article_AReviewOfMalariaTransmissionDy(1).pdf,589732
+drive-download-20261106T130516Z-1-001/papers/Kar2014_Article_AReviewOfMalariaTransmissionDy.pdf,papers/Kar2014_Article_AReviewOfMalariaTransmissionDy.pdf,589732
+drive-download-20261106T130516Z-1-001/papers/LandSat Satellite study_South Africa.pdf,papers/LandSat Satellite study_South Africa.pdf,11504656
+drive-download-20261106T130516Z-1-001/papers/Malaria epidemics in India Role of climatic.pdf,papers/Malaria epidemics in India Role of climatic.pdf,1626041
+drive-download-20261106T130516Z-1-001/papers/Malaria link to deforestation.pdf,papers/Malaria link to deforestation.pdf,974706
+drive-download-20261106T130516Z-1-001/papers/Malaria risk Map in India.pdf,papers/Malaria risk Map in India.pdf,893949
+drive-download-20261106T130516Z-1-001/papers/NDTI.jpg,papers/NDTI.jpg,12947
+drive-download-20261106T130516Z-1-001/papers/NDVI.jpg,papers/NDVI.jpg,13547
+drive-download-20261106T130516Z-1-001/papers/RS_GIS_SS-powerful tools(1).pdf,papers/RS_GIS_SS-powerful tools(1).pdf,570189
+drive-download-20261106T130516Z-1-001/papers/RS_GIS_SS-powerful tools.pdf,papers/RS_GIS_SS-powerful tools.pdf,570189
+drive-download-20261106T130516Z-1-001/papers/Spatiotemporal analysis of mal in India.pdf,papers/Spatiotemporal analysis of mal in India.pdf,7901457
+drive-download-20261106T130516Z-1-001/papers/Tropical wetland mapping.pdf,papers/Tropical wetland mapping.pdf,7343671
+drive-download-20261106T130516Z-1-001/papers/remotesensing-12-01585-v2.pdf,papers/remotesensing-12-01585-v2.pdf,9691853
+drive-download-20261106T130516Z-1-001/papers/• India_ annual rainfall volume 2019 _ Statista.pdf,papers/• India_ annual rainfall volume 2019 _ Statista.pdf,119239
+drive-download-20261106T130516Z-1-001/preprocess_UP_layers (1).py,scripts/uttar-pradesh/preprocess_UP_layers (1).py,5008
+drive-download-20261106T130516Z-1-001/preprocess_UP_layers.py,scripts/uttar-pradesh/preprocess_UP_layers.py,5253
+drive-download-20261106T130516Z-1-001/qgis_2024_fix.py,scripts/uttar-pradesh/qgis_2024_fix.py,5513
+drive-download-20261106T130516Z-1-001/qgis_apply_optimized_weights.py,scripts/uttar-pradesh/qgis_apply_optimized_weights.py,3416
+drive-download-20261106T130516Z-1-001/raw data/12145485381746781807.pdf,data/disease-reports/12145485381746781807.pdf,208345
+drive-download-20261106T130516Z-1-001/raw data/12145485381746781807.xlsx,data/disease-reports/12145485381746781807.xlsx,15168
+drive-download-20261106T130516Z-1-001/raw data/Malaria-Annual-Report-2024 (1).xlsx,data/disease-reports/Malaria-Annual-Report-2024 (1).xlsx,157688
+drive-download-20261106T130516Z-1-001/raw data/Malaria-Annual-Report-2024.pdf,data/disease-reports/Malaria-Annual-Report-2024.pdf,323707
+drive-download-20261106T130516Z-1-001/raw data/Malaria-Annual-Report-2024.xlsx,data/disease-reports/Malaria-Annual-Report-2024.xlsx,165689
+drive-download-20261106T130516Z-1-001/raw data/Malaria-AnnualReport-2022.pdf,data/disease-reports/Malaria-AnnualReport-2022.pdf,275842
+drive-download-20261106T130516Z-1-001/raw data/Malaria-AnnualReport-2022.xlsx,data/disease-reports/Malaria-AnnualReport-2022.xlsx,184932
+drive-download-20261106T130516Z-1-001/raw data/Malaria-AnnualReport-2023.pdf,data/disease-reports/Malaria-AnnualReport-2023.pdf,261114
+drive-download-20261106T130516Z-1-001/raw data/Malaria-AnnualReport-2023.xlsx,data/disease-reports/Malaria-AnnualReport-2023.xlsx,187234
+drive-download-20261106T130516Z-1-001/raw data/chikungunya.pdf,data/disease-reports/chikungunya.pdf,169143
+drive-download-20261106T130516Z-1-001/raw data/dengue.pdf,data/disease-reports/dengue.pdf,162071
+drive-download-20261106T130516Z-1-001/raw data/up_malaria_govt data USE THIS.xlsx,data/disease-reports/up_malaria_govt data USE THIS.xlsx,52955
+drive-download-20261106T130516Z-1-001/shp in/ar.dbf,data/boundaries/source-shapefiles/ar.dbf,164
+drive-download-20261106T130516Z-1-001/shp in/ar.prj,data/boundaries/source-shapefiles/ar.prj,132
+drive-download-20261106T130516Z-1-001/shp in/ar.shp,data/boundaries/source-shapefiles/ar.shp,74968
+drive-download-20261106T130516Z-1-001/shp in/ar.shx,data/boundaries/source-shapefiles/ar.shx,108
+drive-download-20261106T130516Z-1-001/shp in/bo.dbf,data/boundaries/source-shapefiles/bo.dbf,162
+drive-download-20261106T130516Z-1-001/shp in/bo.prj,data/boundaries/source-shapefiles/bo.prj,132
+drive-download-20261106T130516Z-1-001/shp in/bo.shp,data/boundaries/source-shapefiles/bo.shp,24012
+drive-download-20261106T130516Z-1-001/shp in/bo.shx,data/boundaries/source-shapefiles/bo.shx,108
+drive-download-20261106T130516Z-1-001/shp in/cl.dbf,data/boundaries/source-shapefiles/cl.dbf,160
+drive-download-20261106T130516Z-1-001/shp in/cl.prj,data/boundaries/source-shapefiles/cl.prj,132
+drive-download-20261106T130516Z-1-001/shp in/cl.shp,data/boundaries/source-shapefiles/cl.shp,274268
+drive-download-20261106T130516Z-1-001/shp in/cl.shx,data/boundaries/source-shapefiles/cl.shx,108
+drive-download-20261106T130516Z-1-001/shp in/in.dbf,data/boundaries/source-shapefiles/in.dbf,2614
+drive-download-20261106T130516Z-1-001/shp in/in.prj,data/boundaries/source-shapefiles/in.prj,132
+drive-download-20261106T130516Z-1-001/shp in/in.shp,data/boundaries/source-shapefiles/in.shp,482408
+drive-download-20261106T130516Z-1-001/shp in/in.shx,data/boundaries/source-shapefiles/in.shx,388
+drive-download-20261106T130516Z-1-001/shp in/license_gis.txt,data/boundaries/source-shapefiles/license_gis.txt,18890
+drive-download-20261106T130516Z-1-001/shp in/my.dbf,data/boundaries/source-shapefiles/my.dbf,163
+drive-download-20261106T130516Z-1-001/shp in/my.prj,data/boundaries/source-shapefiles/my.prj,132
+drive-download-20261106T130516Z-1-001/shp in/my.shp,data/boundaries/source-shapefiles/my.shp,41020
+drive-download-20261106T130516Z-1-001/shp in/my.shx,data/boundaries/source-shapefiles/my.shx,108
+drive-download-20261106T130516Z-1-001/shp in/pe.dbf,data/boundaries/source-shapefiles/pe.dbf,159
+drive-download-20261106T130516Z-1-001/shp in/pe.prj,data/boundaries/source-shapefiles/pe.prj,132
+drive-download-20261106T130516Z-1-001/shp in/pe.shp,data/boundaries/source-shapefiles/pe.shp,38908
+drive-download-20261106T130516Z-1-001/shp in/pe.shx,data/boundaries/source-shapefiles/pe.shx,108
+drive-download-20261106T130516Z-1-001/shp in/uy.dbf,data/boundaries/source-shapefiles/uy.dbf,162
+drive-download-20261106T130516Z-1-001/shp in/uy.prj,data/boundaries/source-shapefiles/uy.prj,132
+drive-download-20261106T130516Z-1-001/shp in/uy.shp,data/boundaries/source-shapefiles/uy.shp,9500
+drive-download-20261106T130516Z-1-001/shp in/uy.shx,data/boundaries/source-shapefiles/uy.shx,108
+drive-download-20261106T130516Z-1-001/spearman final,scripts/uttar-pradesh/spearman final,1009
+drive-download-20261106T130516Z-1-001/spearman_corrected.py,scripts/uttar-pradesh/spearman_corrected.py,5032
+drive-download-20261106T130516Z-1-001/up map gis copy.qgz,states/Uttar Pradesh/qgis-projects/up map gis copy.qgz,23896
+drive-download-20261106T130516Z-1-001/up map gis.qgz,states/Uttar Pradesh/qgis-projects/up map gis.qgz,24083
+drive-download-20261106T130516Z-1-001/up state/up_state.cpg,states/Uttar Pradesh/boundaries/up_state.cpg,5
+drive-download-20261106T130516Z-1-001/up state/up_state.dbf,states/Uttar Pradesh/boundaries/up_state.dbf,571474
+drive-download-20261106T130516Z-1-001/up state/up_state.prj,states/Uttar Pradesh/boundaries/up_state.prj,145
+drive-download-20261106T130516Z-1-001/up state/up_state.shp,states/Uttar Pradesh/boundaries/up_state.shp,616076
+drive-download-20261106T130516Z-1-001/up state/up_state.shx,states/Uttar Pradesh/boundaries/up_state.shx,700
+drive-download-20261106T130516Z-1-001/~$_Malaria_Methodology_Report.docx,docs/reports/~$_Malaria_Methodology_Report.docx,162
+mosquito_ecology_india_brief_notes.docx,docs/notes/mosquito_ecology_india_brief_notes.docx,22233
+exports/drive-download-20261121T073353Z-1-001/Jharkhand_v2_hydro.tif,exports/gee-exports/Jharkhand/Jharkhand_v2_hydro.tif,54373195
+exports/drive-download-20261121T073353Z-1-001/Jharkhand_v2_land.tif,exports/gee-exports/Jharkhand/Jharkhand_v2_land.tif,2909661
+exports/drive-download-20261121T073353Z-1-001/Karnataka_v2_hydro-0000000000-0000000000.tif,exports/gee-exports/Karnataka/Karnataka_v2_hydro-0000000000-0000000000.tif,90101256
+exports/drive-download-20261121T073353Z-1-001/Karnataka_v2_hydro-0000008192-0000000000.tif,exports/gee-exports/Karnataka/Karnataka_v2_hydro-0000008192-0000000000.tif,9316945
+exports/drive-download-20261121T073353Z-1-001/Karnataka_v2_land.tif,exports/gee-exports/Karnataka/Karnataka_v2_land.tif,4860063
+exports/drive-download-20261121T073353Z-1-001/Kerala_v2_hydro.tif,exports/gee-exports/Kerala/Kerala_v2_hydro.tif,23030978
+exports/drive-download-20261121T073353Z-1-001/Kerala_v2_land.tif,exports/gee-exports/Kerala/Kerala_v2_land.tif,1137267
+exports/drive-download-20261121T073353Z-1-001/MadhyaPradesh_v2_extra.tif,exports/gee-exports/MadhyaPradesh/MadhyaPradesh_v2_extra.tif,32822037
+exports/drive-download-20261121T073353Z-1-001/MadhyaPradesh_v2_monthly_2022.tif,exports/gee-exports/MadhyaPradesh/MadhyaPradesh_v2_monthly_2022.tif,51352130
+exports/drive-download-20261121T073353Z-1-001/Maharashtra_v2_hydro-0000000000-0000000000.tif,exports/gee-exports/Maharashtra/Maharashtra_v2_hydro-0000000000-0000000000.tif,119139172
+exports/drive-download-20261121T073353Z-1-001/Maharashtra_v2_hydro-0000000000-0000008192.tif,exports/gee-exports/Maharashtra/Maharashtra_v2_hydro-0000000000-0000008192.tif,45439764
+exports/drive-download-20261121T073353Z-1-001/Maharashtra_v2_hydro-0000008192-0000000000.tif,exports/gee-exports/Maharashtra/Maharashtra_v2_hydro-0000008192-0000000000.tif,6874098
+exports/drive-download-20261121T073353Z-1-001/Maharashtra_v2_hydro-0000008192-0000008192.tif,exports/gee-exports/Maharashtra/Maharashtra_v2_hydro-0000008192-0000008192.tif,2428901
+exports/drive-download-20261121T073353Z-1-001/Maharashtra_v2_land.tif,exports/gee-exports/Maharashtra/Maharashtra_v2_land.tif,8565249
+exports/drive-download-20261122T184637Z-1-001/Chhattisgarh_raw_2023.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_raw_2023.tif,19091464
+exports/drive-download-20261122T184637Z-1-001/Chhattisgarh_raw_2025.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_raw_2025.tif,19656255
+exports/drive-download-20261122T184637Z-1-001/Chhattisgarh_raw_elevation-0000000000-0000000000.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_raw_elevation-0000000000-0000000000.tif,55411502
+exports/drive-download-20261122T184637Z-1-001/Chhattisgarh_raw_elevation-0000008192-0000000000.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_raw_elevation-0000008192-0000000000.tif,47266768
+exports/drive-download-20261122T184637Z-1-001/Chhattisgarh_raw_elevation-0000016384-0000000000.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_raw_elevation-0000016384-0000000000.tif,54635025
+exports/drive-download-20261122T184637Z-1-001/Chhattisgarh_v2_extra.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_v2_extra.tif,17451435
+exports/drive-download-20261122T184637Z-1-001/Chhattisgarh_v2_hydro-0000000000-0000000000.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_v2_hydro-0000000000-0000000000.tif,84977772
+exports/drive-download-20261122T184637Z-1-001/Chhattisgarh_v2_land.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_v2_land.tif,4219931
+exports/drive-download-20261122T184637Z-1-001/Chhattisgarh_v2_monthly_2022.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_v2_monthly_2022.tif,27827410
+exports/drive-download-20261122T184637Z-1-001/Chhattisgarh_v2_monthly_2024.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_v2_monthly_2024.tif,27808868
+exports/drive-download-20261122T184637Z-1-001/Chhattisgarh_v2_monthly_2025.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_v2_monthly_2025.tif,28062153
+exports/drive-download-20261122T184637Z-1-001/Jharkhand_v2_monthly_2023.tif,exports/gee-exports/Jharkhand/Jharkhand_v2_monthly_2023.tif,16900583
+exports/drive-download-20261122T184637Z-1-001/Jharkhand_v2_monthly_2024.tif,exports/gee-exports/Jharkhand/Jharkhand_v2_monthly_2024.tif,16584375
+exports/drive-download-20261122T184637Z-1-001/Karnataka_v2_monthly_2022.tif,exports/gee-exports/Karnataka/Karnataka_v2_monthly_2022.tif,30131968
+exports/drive-download-20261122T184637Z-1-001/Karnataka_v2_monthly_2024.tif,exports/gee-exports/Karnataka/Karnataka_v2_monthly_2024.tif,29969419
+exports/drive-download-20261122T184637Z-1-001/Karnataka_v2_monthly_2025.tif,exports/gee-exports/Karnataka/Karnataka_v2_monthly_2025.tif,31117397
+exports/drive-download-20261122T184637Z-1-001/Kerala_v2_monthly_2024.tif,exports/gee-exports/Kerala/Kerala_v2_monthly_2024.tif,7445489
+exports/drive-download-20261122T184637Z-1-001/Kerala_v2_monthly_2025.tif,exports/gee-exports/Kerala/Kerala_v2_monthly_2025.tif,7579308
+exports/drive-download-20261122T184637Z-1-001/MadhyaPradesh_v2_monthly_2024.tif,exports/gee-exports/MadhyaPradesh/MadhyaPradesh_v2_monthly_2024.tif,53278771
+exports/drive-download-20261122T184637Z-1-001/Maharashtra_v2_extra.tif,exports/gee-exports/Maharashtra/Maharashtra_v2_extra.tif,32709515
+exports/drive-download-20261122T184637Z-1-001/Maharashtra_v2_monthly_2023.tif,exports/gee-exports/Maharashtra/Maharashtra_v2_monthly_2023.tif,53069340
+exports/drive-download-20261122T184637Z-1-001/Maharashtra_v2_monthly_2024.tif,exports/gee-exports/Maharashtra/Maharashtra_v2_monthly_2024.tif,52609776
+exports/drive-download-20261122T184637Z-1-001/Odisha_raw_2022.tif,exports/gee-exports/Odisha/Odisha_raw_2022.tif,17879552
+exports/drive-download-20261122T184637Z-1-001/Odisha_raw_2024.tif,exports/gee-exports/Odisha/Odisha_raw_2024.tif,18620409
+exports/drive-download-20261122T184637Z-1-001/Odisha_raw_elevation-0000000000-0000008192.tif,exports/gee-exports/Odisha/Odisha_raw_elevation-0000000000-0000008192.tif,56976057
+exports/drive-download-20261122T184637Z-1-001/Odisha_raw_elevation-0000000000-0000016384.tif,exports/gee-exports/Odisha/Odisha_raw_elevation-0000000000-0000016384.tif,28293915
+exports/drive-download-20261122T184637Z-1-001/Odisha_raw_elevation-0000008192-0000016384.tif,exports/gee-exports/Odisha/Odisha_raw_elevation-0000008192-0000016384.tif,2915293
+exports/drive-download-20261122T184637Z-1-001/Odisha_raw_elevation-0000016384-0000008192.tif,exports/gee-exports/Odisha/Odisha_raw_elevation-0000016384-0000008192.tif,507372
+exports/drive-download-20261122T184637Z-1-001/Odisha_raw_population.tif,exports/gee-exports/Odisha/Odisha_raw_population.tif,287687771
+exports/drive-download-20261122T184637Z-1-001/Odisha_raw_static.tif,exports/gee-exports/Odisha/Odisha_raw_static.tif,3322893
+exports/drive-download-20261122T184637Z-1-001/Odisha_v2_extra.tif,exports/gee-exports/Odisha/Odisha_v2_extra.tif,15104225
+exports/drive-download-20261122T184637Z-1-001/Odisha_v2_hydro-0000000000-0000000000.tif,exports/gee-exports/Odisha/Odisha_v2_hydro-0000000000-0000000000.tif,74784520
+exports/drive-download-20261122T184637Z-1-001/Odisha_v2_hydro-0000000000-0000008192.tif,exports/gee-exports/Odisha/Odisha_v2_hydro-0000000000-0000008192.tif,310829
+exports/drive-download-20261122T184637Z-1-001/Odisha_v2_land.tif,exports/gee-exports/Odisha/Odisha_v2_land.tif,3778153
+exports/drive-download-20261122T184637Z-1-002/Chhattisgarh_raw_2022.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_raw_2022.tif,18922406
+exports/drive-download-20261122T184637Z-1-002/Chhattisgarh_raw_2024.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_raw_2024.tif,19748805
+exports/drive-download-20261122T184637Z-1-002/Chhattisgarh_raw_elevation-0000000000-0000008192.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_raw_elevation-0000000000-0000008192.tif,52422483
+exports/drive-download-20261122T184637Z-1-002/Chhattisgarh_raw_elevation-0000008192-0000008192.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_raw_elevation-0000008192-0000008192.tif,49994948
+exports/drive-download-20261122T184637Z-1-002/Chhattisgarh_raw_elevation-0000016384-0000008192.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_raw_elevation-0000016384-0000008192.tif,53295930
+exports/drive-download-20261122T184637Z-1-002/Chhattisgarh_raw_population.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_raw_population.tif,321425829
+exports/drive-download-20261122T184637Z-1-002/Chhattisgarh_raw_static.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_raw_static.tif,2612737
+exports/drive-download-20261122T184637Z-1-002/Chhattisgarh_v2_hydro-0000008192-0000000000.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_v2_hydro-0000008192-0000000000.tif,3154608
+exports/drive-download-20261122T184637Z-1-002/Chhattisgarh_v2_monthly_2023.tif,exports/gee-exports/Chhattisgarh/Chhattisgarh_v2_monthly_2023.tif,28052122
+exports/drive-download-20261122T184637Z-1-002/Jharkhand_v2_extra.tif,exports/gee-exports/Jharkhand/Jharkhand_v2_extra.tif,10731965
+exports/drive-download-20261122T184637Z-1-002/Jharkhand_v2_monthly_2022.tif,exports/gee-exports/Jharkhand/Jharkhand_v2_monthly_2022.tif,16536844
+exports/drive-download-20261122T184637Z-1-002/Jharkhand_v2_monthly_2025.tif,exports/gee-exports/Jharkhand/Jharkhand_v2_monthly_2025.tif,16957456
+exports/drive-download-20261122T184637Z-1-002/Karnataka_v2_extra.tif,exports/gee-exports/Karnataka/Karnataka_v2_extra.tif,19281491
+exports/drive-download-20261122T184637Z-1-002/Karnataka_v2_monthly_2023.tif,exports/gee-exports/Karnataka/Karnataka_v2_monthly_2023.tif,30223077
+exports/drive-download-20261122T184637Z-1-002/Kerala_v2_extra.tif,exports/gee-exports/Kerala/Kerala_v2_extra.tif,5087673
+exports/drive-download-20261122T184637Z-1-002/Kerala_v2_monthly_2022.tif,exports/gee-exports/Kerala/Kerala_v2_monthly_2022.tif,7486876
+exports/drive-download-20261122T184637Z-1-002/Kerala_v2_monthly_2023.tif,exports/gee-exports/Kerala/Kerala_v2_monthly_2023.tif,7517513
+exports/drive-download-20261122T184637Z-1-002/MadhyaPradesh_v2_monthly_2023.tif,exports/gee-exports/MadhyaPradesh/MadhyaPradesh_v2_monthly_2023.tif,54046759
+exports/drive-download-20261122T184637Z-1-002/MadhyaPradesh_v2_monthly_2025.tif,exports/gee-exports/MadhyaPradesh/MadhyaPradesh_v2_monthly_2025.tif,53698939
+exports/drive-download-20261122T184637Z-1-002/Maharashtra_v2_monthly_2022.tif,exports/gee-exports/Maharashtra/Maharashtra_v2_monthly_2022.tif,51861551
+exports/drive-download-20261122T184637Z-1-002/Maharashtra_v2_monthly_2025.tif,exports/gee-exports/Maharashtra/Maharashtra_v2_monthly_2025.tif,53762985
+exports/drive-download-20261122T184637Z-1-002/Odisha_raw_2023.tif,exports/gee-exports/Odisha/Odisha_raw_2023.tif,18030793
+exports/drive-download-20261122T184637Z-1-002/Odisha_raw_2025.tif,exports/gee-exports/Odisha/Odisha_raw_2025.tif,18475106
+exports/drive-download-20261122T184637Z-1-002/Odisha_raw_elevation-0000000000-0000000000.tif,exports/gee-exports/Odisha/Odisha_raw_elevation-0000000000-0000000000.tif,46039606
+exports/drive-download-20261122T184637Z-1-002/Odisha_raw_elevation-0000008192-0000000000.tif,exports/gee-exports/Odisha/Odisha_raw_elevation-0000008192-0000000000.tif,61220377
+exports/drive-download-20261122T184637Z-1-002/Odisha_raw_elevation-0000008192-0000008192.tif,exports/gee-exports/Odisha/Odisha_raw_elevation-0000008192-0000008192.tif,44014882
+exports/drive-download-20261122T184637Z-1-002/Odisha_raw_elevation-0000016384-0000000000.tif,exports/gee-exports/Odisha/Odisha_raw_elevation-0000016384-0000000000.tif,14477771
+exports/drive-download-20261122T184637Z-1-002/Odisha_raw_elevation-0000016384-0000016384.tif,exports/gee-exports/Odisha/Odisha_raw_elevation-0000016384-0000016384.tif,114056
+exports/drive-download-20261122T184637Z-1-002/Odisha_v2_monthly_2022.tif,exports/gee-exports/Odisha/Odisha_v2_monthly_2022.tif,23736830
+exports/drive-download-20261122T184637Z-1-002/Odisha_v2_monthly_2023.tif,exports/gee-exports/Odisha/Odisha_v2_monthly_2023.tif,23959491
+exports/drive-download-20261122T184637Z-1-002/Odisha_v2_monthly_2024.tif,exports/gee-exports/Odisha/Odisha_v2_monthly_2024.tif,23604003
+exports/drive-download-20261122T184637Z-1-002/Odisha_v2_monthly_2025.tif,exports/gee-exports/Odisha/Odisha_v2_monthly_2025.tif,23915724

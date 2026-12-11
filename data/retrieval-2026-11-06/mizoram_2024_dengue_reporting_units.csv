@@ -1,0 +1,11 @@
+source_reporting_unit,year,total_positive,deaths,row_type
+Aizawl West,2024,314,1,health_reporting_unit
+Aizawl East,2024,209,0,health_reporting_unit
+Lunglei,2024,183,0,health_reporting_unit
+Siaha,2024,2,0,health_reporting_unit
+Kolasib,2024,3,0,health_reporting_unit
+Mamit,2024,7,0,health_reporting_unit
+Champhai,2024,17,0,health_reporting_unit
+Lawngtlai,2024,1,0,health_reporting_unit
+Serchhip,2024,7,0,health_reporting_unit
+Other State,2024,1,0,outside_state

@@ -1,0 +1,4193 @@
+{
+  "scope": "Internal audit of local data and supplied annual reports. Not independent source certification.",
+  "states": {
+    "HimachalPradesh": {
+      "government_rows": 12,
+      "boundary_rows": 12,
+      "duplicate_names": {},
+      "source_2023_sheet": "Table 9",
+      "source_2023_differences": [],
+      "unused_government_districts": [],
+      "unused_government_records": {},
+      "totals": {
+        "population_000s": 4781.0,
+        "collected_plus_RDT": 297985.0,
+        "examined_plus_RDT": 274839.0,
+        "indigenous": 2.0,
+        "imported": 21.0,
+        "all_cases": 23.0
+      },
+      "printed_total_mismatches": [],
+      "row_arithmetic_issues": [],
+      "missing_numeric": [],
+      "zero_collected_tests": [
+        "Lahul And Spiti"
+      ],
+      "collected_vs_examined_differences": [
+        {
+          "district": "Bilaspur",
+          "collected_plus_RDT": 62723,
+          "examined_plus_RDT": 45823
+        },
+        {
+          "district": "Chamba",
+          "collected_plus_RDT": 1189,
+          "examined_plus_RDT": 806
+        },
+        {
+          "district": "Kangra",
+          "collected_plus_RDT": 108434,
+          "examined_plus_RDT": 106973
+        },
+        {
+          "district": "Kullu",
+          "collected_plus_RDT": 6598,
+          "examined_plus_RDT": 5871
+        },
+        {
+          "district": "Mandi",
+          "collected_plus_RDT": 19130,
+          "examined_plus_RDT": 17154
+        },
+        {
+          "district": "Shimla",
+          "collected_plus_RDT": 3556,
+          "examined_plus_RDT": 2904
+        },
+        {
+          "district": "Sirmaur",
+          "collected_plus_RDT": 12687,
+          "examined_plus_RDT": 12270
+        },
+        {
+          "district": "Solan",
+          "collected_plus_RDT": 12818,
+          "examined_plus_RDT": 12636
+        },
+        {
+          "district": "Una",
+          "collected_plus_RDT": 47665,
+          "examined_plus_RDT": 47217
+        }
+      ],
+      "population_changes_over_30_percent": [
+        {
+          "district": "Kinnaur",
+          "population_2022_000s": 84,
+          "population_2023_000s": 8,
+          "ratio": 0.0952
+        },
+        {
+          "district": "Lahul And Spiti",
+          "population_2022_000s": 32,
+          "population_2023_000s": 1,
+          "ratio": 0.0312
+        },
+        {
+          "district": "Shimla",
+          "population_2022_000s": 273,
+          "population_2023_000s": 156,
+          "ratio": 0.5714
+        },
+        {
+          "district": "Sirmaur",
+          "population_2022_000s": 589,
+          "population_2023_000s": 86,
+          "ratio": 0.146
+        },
+        {
+          "district": "Solan",
+          "population_2022_000s": 652,
+          "population_2023_000s": 123,
+          "ratio": 0.1887
+        }
+      ],
+      "selected_vs_workbook_differences": [],
+      "model_valid_inside_percent": 96.52,
+      "inputs": {
+        "Rain": {
+          "file": "states/Himachal Pradesh/HimachalPradesh_Rain_Fuzzy_2023_final.tif",
+          "native_size": [
+            381,
+            311
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 98.14,
+          "aligned_range": [
+            0.03350464165210724,
+            1.0
+          ]
+        },
+        "WaterDist": {
+          "file": "states/Himachal Pradesh/HimachalPradesh_WaterDist_Fuzzy_2023_final.tif",
+          "native_size": [
+            381,
+            311
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 98.14,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "LST": {
+          "file": "states/Himachal Pradesh/HimachalPradesh_LST_Fuzzy_2023_final.tif",
+          "native_size": [
+            381,
+            311
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 98.14,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "NDVI": {
+          "file": "states/Himachal Pradesh/HimachalPradesh_NDVI_Fuzzy_2023_final.tif",
+          "native_size": [
+            381,
+            311
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 98.14,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "NDMI": {
+          "file": "states/Himachal Pradesh/HimachalPradesh_NDMI_Fuzzy_2023_final.tif",
+          "native_size": [
+            381,
+            311
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 98.14,
+          "aligned_range": [
+            0.41298145055770874,
+            0.9300862550735474
+          ]
+        },
+        "PopDensity": {
+          "file": "states/Himachal Pradesh/HimachalPradesh_PopDensity_Fuzzy_final.tif",
+          "native_size": [
+            3805,
+            3104
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 96.599,
+          "aligned_range": [
+            3.776735297833511e-07,
+            0.10894829779863358
+          ]
+        },
+        "WaterProx_JRC": {
+          "file": "states/Himachal Pradesh/HimachalPradesh_WaterProx_JRC_Fuzzy_final.tif",
+          "native_size": [
+            381,
+            311
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 98.14,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "Elevation": {
+          "file": "states/Himachal Pradesh/HimachalPradesh_Elevation_Fuzzy_final.tif",
+          "native_size": [
+            12680,
+            10344
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 97.404,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "SeasonalWater": {
+          "file": "states/Himachal Pradesh/HimachalPradesh_SeasonalWater_Fuzzy_final.tif",
+          "native_size": [
+            381,
+            311
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 98.14,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "validation": {
+        "state": "HimachalPradesh",
+        "year": 2023,
+        "matched_districts": 12,
+        "ir": {
+          "n": 11,
+          "rho": 0.4000000000000001,
+          "p": 0.22286835013352
+        },
+        "api": {
+          "n": 12,
+          "rho": 0.3930418320670321,
+          "p": 0.2062557566199836
+        },
+        "aber_adjusted": {
+          "n": 11,
+          "rho": 0.19090909090909092,
+          "p": 0.5739131682855213
+        },
+        "excluded_ir_districts": [
+          "Lahul & Spiti"
+        ],
+        "limitation": "Associations with the supplied records; not independent predictive validation."
+      },
+      "run": "runs/HimachalPradesh-2023-20261106T182557974309Z",
+      "district_coverage": [
+        {
+          "district": "Bilaspur",
+          "grid_cells": 1377,
+          "valid_cells": 1242,
+          "valid_percent": 90.196
+        },
+        {
+          "district": "Lahul & Spiti",
+          "grid_cells": 16474,
+          "valid_cells": 15584,
+          "valid_percent": 94.598
+        },
+        {
+          "district": "Una",
+          "grid_cells": 1817,
+          "valid_cells": 1731,
+          "valid_percent": 95.267
+        },
+        {
+          "district": "Chamba",
+          "grid_cells": 7719,
+          "valid_cells": 7363,
+          "valid_percent": 95.388
+        },
+        {
+          "district": "Kinnaur",
+          "grid_cells": 7501,
+          "valid_cells": 7196,
+          "valid_percent": 95.934
+        },
+        {
+          "district": "Kangra",
+          "grid_cells": 6799,
+          "valid_cells": 6553,
+          "valid_percent": 96.382
+        },
+        {
+          "district": "Sirmaur",
+          "grid_cells": 3302,
+          "valid_cells": 3188,
+          "valid_percent": 96.548
+        },
+        {
+          "district": "Shimla",
+          "grid_cells": 6008,
+          "valid_cells": 5874,
+          "valid_percent": 97.77
+        },
+        {
+          "district": "Solan",
+          "grid_cells": 2254,
+          "valid_cells": 2245,
+          "valid_percent": 99.601
+        },
+        {
+          "district": "Hamirpur",
+          "grid_cells": 1312,
+          "valid_cells": 1309,
+          "valid_percent": 99.771
+        },
+        {
+          "district": "Mandi",
+          "grid_cells": 4649,
+          "valid_cells": 4645,
+          "valid_percent": 99.914
+        },
+        {
+          "district": "Kullu",
+          "grid_cells": 6497,
+          "valid_cells": 6492,
+          "valid_percent": 99.923
+        }
+      ]
+    },
+    "Bihar": {
+      "government_rows": 38,
+      "boundary_rows": 38,
+      "duplicate_names": {},
+      "source_2023_sheet": "Table 4",
+      "source_2023_differences": [],
+      "unused_government_districts": [],
+      "unused_government_records": {},
+      "totals": {
+        "population_000s": 136038.0,
+        "collected_plus_RDT": 225722.0,
+        "examined_plus_RDT": 225722.0,
+        "indigenous": 1234.0,
+        "imported": 23.0,
+        "all_cases": 1257.0
+      },
+      "printed_total_mismatches": [],
+      "row_arithmetic_issues": [],
+      "missing_numeric": [],
+      "zero_collected_tests": [],
+      "collected_vs_examined_differences": [],
+      "population_changes_over_30_percent": [],
+      "selected_vs_workbook_differences": [],
+      "model_valid_inside_percent": 93.536,
+      "inputs": {
+        "Rain": {
+          "file": "states/Bihar/Bihar_Rain_Fuzzy_2023_final.tif",
+          "native_size": [
+            555,
+            361
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.916,
+          "aligned_range": [
+            0.3608489753405253,
+            1.0
+          ]
+        },
+        "WaterDist": {
+          "file": "states/Bihar/Bihar_WaterDist_Fuzzy_2023_final.tif",
+          "native_size": [
+            555,
+            361
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.916,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "LST": {
+          "file": "states/Bihar/Bihar_LST_Fuzzy_2023_final.tif",
+          "native_size": [
+            555,
+            361
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.916,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "NDVI": {
+          "file": "states/Bihar/Bihar_NDVI_Fuzzy_2023_final.tif",
+          "native_size": [
+            555,
+            361
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.916,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "NDMI": {
+          "file": "states/Bihar/Bihar_NDMI_Fuzzy_2023_final.tif",
+          "native_size": [
+            555,
+            361
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.916,
+          "aligned_range": [
+            0.40454837679862976,
+            0.7226054668426514
+          ]
+        },
+        "PopDensity": {
+          "file": "states/Bihar/Bihar_PopDensity_Fuzzy_final.tif",
+          "native_size": [
+            5540,
+            3600
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 93.571,
+          "aligned_range": [
+            3.880937219946645e-05,
+            0.20139144361019135
+          ]
+        },
+        "WaterProx_JRC": {
+          "file": "states/Bihar/Bihar_WaterProx_JRC_Fuzzy_final.tif",
+          "native_size": [
+            555,
+            361
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.916,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "Elevation": {
+          "file": "states/Bihar/Bihar_Elevation_Fuzzy_final.tif",
+          "native_size": [
+            18465,
+            11998
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.564,
+          "aligned_range": [
+            0.10000000149011612,
+            1.0
+          ]
+        },
+        "SeasonalWater": {
+          "file": "states/Bihar/Bihar_SeasonalWater_Fuzzy_final.tif",
+          "native_size": [
+            555,
+            361
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.916,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "validation": {
+        "state": "Bihar",
+        "year": 2023,
+        "matched_districts": 38,
+        "ir": {
+          "n": 38,
+          "rho": 0.2279396006063484,
+          "p": 0.16870607872229162
+        },
+        "api": {
+          "n": 38,
+          "rho": -0.27370269044950574,
+          "p": 0.09635699659945897
+        },
+        "aber_adjusted": {
+          "n": 38,
+          "rho": 0.14520188204398732,
+          "p": 0.38440592000277174
+        },
+        "excluded_ir_districts": [],
+        "limitation": "Associations with the supplied records; not independent predictive validation."
+      },
+      "run": "runs/Bihar-2023-20261106T182643831466Z",
+      "district_coverage": [
+        {
+          "district": "Khagaria",
+          "grid_cells": 1667,
+          "valid_cells": 1282,
+          "valid_percent": 76.905
+        },
+        {
+          "district": "Darbhanga",
+          "grid_cells": 2799,
+          "valid_cells": 2202,
+          "valid_percent": 78.671
+        },
+        {
+          "district": "Saran",
+          "grid_cells": 2998,
+          "valid_cells": 2522,
+          "valid_percent": 84.123
+        },
+        {
+          "district": "Bhagalpur",
+          "grid_cells": 2830,
+          "valid_cells": 2383,
+          "valid_percent": 84.205
+        },
+        {
+          "district": "Samastipur",
+          "grid_cells": 3007,
+          "valid_cells": 2604,
+          "valid_percent": 86.598
+        },
+        {
+          "district": "Vaishali",
+          "grid_cells": 2215,
+          "valid_cells": 1923,
+          "valid_percent": 86.817
+        },
+        {
+          "district": "Katihar",
+          "grid_cells": 3378,
+          "valid_cells": 2935,
+          "valid_percent": 86.886
+        },
+        {
+          "district": "Begusarai",
+          "grid_cells": 2126,
+          "valid_cells": 1860,
+          "valid_percent": 87.488
+        },
+        {
+          "district": "Munger",
+          "grid_cells": 1570,
+          "valid_cells": 1375,
+          "valid_percent": 87.58
+        },
+        {
+          "district": "Patna",
+          "grid_cells": 3584,
+          "valid_cells": 3225,
+          "valid_percent": 89.983
+        },
+        {
+          "district": "Lakhisarai",
+          "grid_cells": 1349,
+          "valid_cells": 1219,
+          "valid_percent": 90.363
+        },
+        {
+          "district": "Saharsa",
+          "grid_cells": 1864,
+          "valid_cells": 1685,
+          "valid_percent": 90.397
+        },
+        {
+          "district": "Muzaffarpur",
+          "grid_cells": 3560,
+          "valid_cells": 3264,
+          "valid_percent": 91.685
+        },
+        {
+          "district": "Kishanganj",
+          "grid_cells": 2215,
+          "valid_cells": 2034,
+          "valid_percent": 91.828
+        },
+        {
+          "district": "Supaul",
+          "grid_cells": 2702,
+          "valid_cells": 2528,
+          "valid_percent": 93.56
+        },
+        {
+          "district": "Siwan",
+          "grid_cells": 2478,
+          "valid_cells": 2329,
+          "valid_percent": 93.987
+        },
+        {
+          "district": "Gopalganj",
+          "grid_cells": 2289,
+          "valid_cells": 2154,
+          "valid_percent": 94.102
+        },
+        {
+          "district": "Madhubani",
+          "grid_cells": 3926,
+          "valid_cells": 3719,
+          "valid_percent": 94.727
+        },
+        {
+          "district": "Sheikhpura",
+          "grid_cells": 766,
+          "valid_cells": 734,
+          "valid_percent": 95.822
+        },
+        {
+          "district": "Purba Champaran",
+          "grid_cells": 4457,
+          "valid_cells": 4288,
+          "valid_percent": 96.208
+        },
+        {
+          "district": "Pashchim Champaran",
+          "grid_cells": 5904,
+          "valid_cells": 5691,
+          "valid_percent": 96.392
+        },
+        {
+          "district": "Bhojpur",
+          "grid_cells": 2699,
+          "valid_cells": 2607,
+          "valid_percent": 96.591
+        },
+        {
+          "district": "Purnia",
+          "grid_cells": 3592,
+          "valid_cells": 3477,
+          "valid_percent": 96.798
+        },
+        {
+          "district": "Madhepura",
+          "grid_cells": 2012,
+          "valid_cells": 1957,
+          "valid_percent": 97.266
+        },
+        {
+          "district": "Rohtas",
+          "grid_cells": 4258,
+          "valid_cells": 4143,
+          "valid_percent": 97.299
+        },
+        {
+          "district": "Araria",
+          "grid_cells": 3132,
+          "valid_cells": 3050,
+          "valid_percent": 97.382
+        },
+        {
+          "district": "Nawada",
+          "grid_cells": 2762,
+          "valid_cells": 2690,
+          "valid_percent": 97.393
+        },
+        {
+          "district": "Kaimur (bhabua)",
+          "grid_cells": 3732,
+          "valid_cells": 3635,
+          "valid_percent": 97.401
+        },
+        {
+          "district": "Arwal",
+          "grid_cells": 706,
+          "valid_cells": 690,
+          "valid_percent": 97.734
+        },
+        {
+          "district": "Banka",
+          "grid_cells": 3353,
+          "valid_cells": 3283,
+          "valid_percent": 97.912
+        },
+        {
+          "district": "Sheohar",
+          "grid_cells": 495,
+          "valid_cells": 485,
+          "valid_percent": 97.98
+        },
+        {
+          "district": "Buxar",
+          "grid_cells": 1856,
+          "valid_cells": 1820,
+          "valid_percent": 98.06
+        },
+        {
+          "district": "Sitamarhi",
+          "grid_cells": 2447,
+          "valid_cells": 2401,
+          "valid_percent": 98.12
+        },
+        {
+          "district": "Jamui",
+          "grid_cells": 3424,
+          "valid_cells": 3362,
+          "valid_percent": 98.189
+        },
+        {
+          "district": "Gaya",
+          "grid_cells": 5501,
+          "valid_cells": 5409,
+          "valid_percent": 98.328
+        },
+        {
+          "district": "Aurangabad",
+          "grid_cells": 3667,
+          "valid_cells": 3608,
+          "valid_percent": 98.391
+        },
+        {
+          "district": "Nalanda",
+          "grid_cells": 2612,
+          "valid_cells": 2576,
+          "valid_percent": 98.622
+        },
+        {
+          "district": "Jehanabad",
+          "grid_cells": 1032,
+          "valid_cells": 1030,
+          "valid_percent": 99.806
+        }
+      ]
+    },
+    "Haryana": {
+      "government_rows": 22,
+      "boundary_rows": 22,
+      "duplicate_names": {},
+      "source_2023_sheet": "Table 8",
+      "source_2023_differences": [],
+      "unused_government_districts": [],
+      "unused_government_records": {},
+      "totals": {
+        "population_000s": 29876.0,
+        "collected_plus_RDT": 3708401.0,
+        "examined_plus_RDT": 3708401.0,
+        "indigenous": 85.0,
+        "imported": 0,
+        "all_cases": 85.0
+      },
+      "printed_total_mismatches": [],
+      "row_arithmetic_issues": [],
+      "missing_numeric": [],
+      "zero_collected_tests": [],
+      "collected_vs_examined_differences": [],
+      "population_changes_over_30_percent": [],
+      "selected_vs_workbook_differences": [],
+      "model_valid_inside_percent": 97.947,
+      "inputs": {
+        "Rain": {
+          "file": "states/Haryana/Haryana_Rain_Fuzzy_2023_final.tif",
+          "native_size": [
+            349,
+            366
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.345,
+          "aligned_range": [
+            0.43172565221786496,
+            1.0
+          ]
+        },
+        "WaterDist": {
+          "file": "states/Haryana/Haryana_WaterDist_Fuzzy_2023_final.tif",
+          "native_size": [
+            349,
+            366
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.345,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "LST": {
+          "file": "states/Haryana/Haryana_LST_Fuzzy_2023_final.tif",
+          "native_size": [
+            349,
+            366
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.345,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "NDVI": {
+          "file": "states/Haryana/Haryana_NDVI_Fuzzy_2023_final.tif",
+          "native_size": [
+            349,
+            366
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.345,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "NDMI": {
+          "file": "states/Haryana/Haryana_NDMI_Fuzzy_2023_final.tif",
+          "native_size": [
+            349,
+            366
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.345,
+          "aligned_range": [
+            0.4389417767524719,
+            0.678033709526062
+          ]
+        },
+        "PopDensity": {
+          "file": "states/Haryana/Haryana_PopDensity_Fuzzy_final.tif",
+          "native_size": [
+            3482,
+            3646
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 98.006,
+          "aligned_range": [
+            6.538478919537738e-05,
+            0.14239118993282318
+          ]
+        },
+        "WaterProx_JRC": {
+          "file": "states/Haryana/Haryana_WaterProx_JRC_Fuzzy_final.tif",
+          "native_size": [
+            349,
+            366
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.345,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "Elevation": {
+          "file": "states/Haryana/Haryana_Elevation_Fuzzy_final.tif",
+          "native_size": [
+            11603,
+            12151
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 98.227,
+          "aligned_range": [
+            0.0,
+            0.8914285898208618
+          ]
+        },
+        "SeasonalWater": {
+          "file": "states/Haryana/Haryana_SeasonalWater_Fuzzy_final.tif",
+          "native_size": [
+            349,
+            366
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.345,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "validation": {
+        "state": "Haryana",
+        "year": 2023,
+        "matched_districts": 22,
+        "ir": {
+          "n": 22,
+          "rho": -0.35131490131760434,
+          "p": 0.10888738842869396
+        },
+        "api": {
+          "n": 22,
+          "rho": -0.37298692445083315,
+          "p": 0.08732655375752547
+        },
+        "aber_adjusted": {
+          "n": 22,
+          "rho": -0.27611518915866745,
+          "p": 0.2135538738968803
+        },
+        "excluded_ir_districts": [],
+        "limitation": "Associations with the supplied records; not independent predictive validation."
+      },
+      "run": "runs/Haryana-2023-20261106T182710961176Z",
+      "district_coverage": [
+        {
+          "district": "Panchkula",
+          "grid_cells": 1052,
+          "valid_cells": 976,
+          "valid_percent": 92.776
+        },
+        {
+          "district": "Faridabad",
+          "grid_cells": 872,
+          "valid_cells": 825,
+          "valid_percent": 94.61
+        },
+        {
+          "district": "Yamunanagar",
+          "grid_cells": 1996,
+          "valid_cells": 1902,
+          "valid_percent": 95.291
+        },
+        {
+          "district": "Palwal",
+          "grid_cells": 1528,
+          "valid_cells": 1464,
+          "valid_percent": 95.812
+        },
+        {
+          "district": "Ambala",
+          "grid_cells": 1751,
+          "valid_cells": 1684,
+          "valid_percent": 96.174
+        },
+        {
+          "district": "Mahendragarh",
+          "grid_cells": 2202,
+          "valid_cells": 2118,
+          "valid_percent": 96.185
+        },
+        {
+          "district": "Karnal",
+          "grid_cells": 2837,
+          "valid_cells": 2739,
+          "valid_percent": 96.546
+        },
+        {
+          "district": "Rewari",
+          "grid_cells": 1774,
+          "valid_cells": 1714,
+          "valid_percent": 96.618
+        },
+        {
+          "district": "Nuh",
+          "grid_cells": 1703,
+          "valid_cells": 1658,
+          "valid_percent": 97.358
+        },
+        {
+          "district": "Panipat",
+          "grid_cells": 1456,
+          "valid_cells": 1419,
+          "valid_percent": 97.459
+        },
+        {
+          "district": "Sonipat",
+          "grid_cells": 2509,
+          "valid_cells": 2448,
+          "valid_percent": 97.569
+        },
+        {
+          "district": "Jhajjar",
+          "grid_cells": 2078,
+          "valid_cells": 2032,
+          "valid_percent": 97.786
+        },
+        {
+          "district": "Sirsa",
+          "grid_cells": 4928,
+          "valid_cells": 4819,
+          "valid_percent": 97.788
+        },
+        {
+          "district": "Gurugram",
+          "grid_cells": 1433,
+          "valid_cells": 1413,
+          "valid_percent": 98.604
+        },
+        {
+          "district": "Fatehabad",
+          "grid_cells": 2921,
+          "valid_cells": 2881,
+          "valid_percent": 98.631
+        },
+        {
+          "district": "Kurukshetra",
+          "grid_cells": 1945,
+          "valid_cells": 1927,
+          "valid_percent": 99.075
+        },
+        {
+          "district": "Kaithal",
+          "grid_cells": 2657,
+          "valid_cells": 2633,
+          "valid_percent": 99.097
+        },
+        {
+          "district": "Bhiwani",
+          "grid_cells": 3796,
+          "valid_cells": 3779,
+          "valid_percent": 99.552
+        },
+        {
+          "district": "Hisar",
+          "grid_cells": 4679,
+          "valid_cells": 4659,
+          "valid_percent": 99.573
+        },
+        {
+          "district": "Jind",
+          "grid_cells": 3181,
+          "valid_cells": 3170,
+          "valid_percent": 99.654
+        },
+        {
+          "district": "Rohtak",
+          "grid_cells": 1928,
+          "valid_cells": 1925,
+          "valid_percent": 99.844
+        },
+        {
+          "district": "Charki Dadri",
+          "grid_cells": 1581,
+          "valid_cells": 1579,
+          "valid_percent": 99.873
+        }
+      ]
+    },
+    "Punjab": {
+      "government_rows": 23,
+      "boundary_rows": 22,
+      "duplicate_names": {},
+      "source_2023_sheet": "Table 19",
+      "source_2023_differences": [],
+      "unused_government_districts": [
+        "Malerkotla"
+      ],
+      "unused_government_records": {
+        "Malerkotla": {
+          "pop": 450,
+          "bsc": 36758,
+          "rdt": 6925,
+          "indigenous_total": 0
+        }
+      },
+      "totals": {
+        "population_000s": 30670.0,
+        "collected_plus_RDT": 2823429.0,
+        "examined_plus_RDT": 2823429.0,
+        "indigenous": 44.0,
+        "imported": 31.0,
+        "all_cases": 75.0
+      },
+      "printed_total_mismatches": [],
+      "row_arithmetic_issues": [],
+      "missing_numeric": [],
+      "zero_collected_tests": [],
+      "collected_vs_examined_differences": [],
+      "population_changes_over_30_percent": [],
+      "selected_vs_workbook_differences": [],
+      "model_valid_inside_percent": 97.773,
+      "inputs": {
+        "Rain": {
+          "file": "states/Punjab/Punjab_Rain_Fuzzy_2023_final.tif",
+          "native_size": [
+            341,
+            332
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.357,
+          "aligned_range": [
+            0.20844793033599854,
+            1.0
+          ]
+        },
+        "WaterDist": {
+          "file": "states/Punjab/Punjab_WaterDist_Fuzzy_2023_final.tif",
+          "native_size": [
+            341,
+            332
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.357,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "LST": {
+          "file": "states/Punjab/Punjab_LST_Fuzzy_2023_final.tif",
+          "native_size": [
+            341,
+            332
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.357,
+          "aligned_range": [
+            0.5554545454545405,
+            1.0
+          ]
+        },
+        "NDVI": {
+          "file": "states/Punjab/Punjab_NDVI_Fuzzy_2023_final.tif",
+          "native_size": [
+            341,
+            332
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.357,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "NDMI": {
+          "file": "states/Punjab/Punjab_NDMI_Fuzzy_2023_final.tif",
+          "native_size": [
+            341,
+            332
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.357,
+          "aligned_range": [
+            0.4527982771396637,
+            0.6890168786048889
+          ]
+        },
+        "PopDensity": {
+          "file": "states/Punjab/Punjab_PopDensity_Fuzzy_final.tif",
+          "native_size": [
+            3408,
+            3319
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 97.814,
+          "aligned_range": [
+            8.324433292727917e-05,
+            0.15890143811702728
+          ]
+        },
+        "WaterProx_JRC": {
+          "file": "states/Punjab/Punjab_WaterProx_JRC_Fuzzy_final.tif",
+          "native_size": [
+            341,
+            332
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.357,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "Elevation": {
+          "file": "states/Punjab/Punjab_Elevation_Fuzzy_final.tif",
+          "native_size": [
+            11358,
+            11060
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 98.548,
+          "aligned_range": [
+            0.0,
+            0.9014285802841187
+          ]
+        },
+        "SeasonalWater": {
+          "file": "states/Punjab/Punjab_SeasonalWater_Fuzzy_final.tif",
+          "native_size": [
+            341,
+            332
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.357,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "validation": {
+        "state": "Punjab",
+        "year": 2023,
+        "matched_districts": 22,
+        "ir": {
+          "n": 22,
+          "rho": -0.22877122736625297,
+          "p": 0.3058072010932673
+        },
+        "api": {
+          "n": 22,
+          "rho": -0.2509700526632479,
+          "p": 0.2599159811692274
+        },
+        "aber_adjusted": {
+          "n": 22,
+          "rho": -0.2659514398644834,
+          "p": 0.23157881527331275
+        },
+        "excluded_ir_districts": [],
+        "limitation": "Associations with the supplied records; not independent predictive validation."
+      },
+      "run": "runs/Punjab-2023-20261106T182725290217Z",
+      "district_coverage": [
+        {
+          "district": "Pathankot",
+          "grid_cells": 1138,
+          "valid_cells": 1022,
+          "valid_percent": 89.807
+        },
+        {
+          "district": "S.A.S Nagar",
+          "grid_cells": 1265,
+          "valid_cells": 1153,
+          "valid_percent": 91.146
+        },
+        {
+          "district": "Rupnagar",
+          "grid_cells": 1614,
+          "valid_cells": 1496,
+          "valid_percent": 92.689
+        },
+        {
+          "district": "Tarn Taran",
+          "grid_cells": 2834,
+          "valid_cells": 2715,
+          "valid_percent": 95.801
+        },
+        {
+          "district": "Hoshiarpur",
+          "grid_cells": 3977,
+          "valid_cells": 3836,
+          "valid_percent": 96.455
+        },
+        {
+          "district": "Amritsar",
+          "grid_cells": 3154,
+          "valid_cells": 3045,
+          "valid_percent": 96.544
+        },
+        {
+          "district": "Patiala",
+          "grid_cells": 3820,
+          "valid_cells": 3695,
+          "valid_percent": 96.728
+        },
+        {
+          "district": "Ferozepur",
+          "grid_cells": 2770,
+          "valid_cells": 2682,
+          "valid_percent": 96.823
+        },
+        {
+          "district": "Kapurthala",
+          "grid_cells": 1916,
+          "valid_cells": 1867,
+          "valid_percent": 97.443
+        },
+        {
+          "district": "Mansa",
+          "grid_cells": 2540,
+          "valid_cells": 2476,
+          "valid_percent": 97.48
+        },
+        {
+          "district": "Gurdaspur",
+          "grid_cells": 3076,
+          "valid_cells": 3011,
+          "valid_percent": 97.887
+        },
+        {
+          "district": "Fazilka",
+          "grid_cells": 3355,
+          "valid_cells": 3316,
+          "valid_percent": 98.838
+        },
+        {
+          "district": "Faridkot",
+          "grid_cells": 1720,
+          "valid_cells": 1705,
+          "valid_percent": 99.128
+        },
+        {
+          "district": "Jalandhar",
+          "grid_cells": 3090,
+          "valid_cells": 3065,
+          "valid_percent": 99.191
+        },
+        {
+          "district": "Bathinda",
+          "grid_cells": 3890,
+          "valid_cells": 3859,
+          "valid_percent": 99.203
+        },
+        {
+          "district": "Ludhiana",
+          "grid_cells": 4306,
+          "valid_cells": 4275,
+          "valid_percent": 99.28
+        },
+        {
+          "district": "Sangrur",
+          "grid_cells": 4197,
+          "valid_cells": 4170,
+          "valid_percent": 99.357
+        },
+        {
+          "district": "Sri Muktsar Sahib",
+          "grid_cells": 3067,
+          "valid_cells": 3051,
+          "valid_percent": 99.478
+        },
+        {
+          "district": "Shahid Bhagat Singh Nagar",
+          "grid_cells": 1485,
+          "valid_cells": 1478,
+          "valid_percent": 99.529
+        },
+        {
+          "district": "Moga",
+          "grid_cells": 2613,
+          "valid_cells": 2603,
+          "valid_percent": 99.617
+        },
+        {
+          "district": "Barnala",
+          "grid_cells": 1654,
+          "valid_cells": 1652,
+          "valid_percent": 99.879
+        },
+        {
+          "district": "Fatehgarh Sahib",
+          "grid_cells": 1351,
+          "valid_cells": 1350,
+          "valid_percent": 99.926
+        }
+      ]
+    },
+    "Rajasthan": {
+      "government_rows": 33,
+      "boundary_rows": 33,
+      "duplicate_names": {},
+      "source_2023_sheet": "Table 20",
+      "source_2023_differences": [],
+      "unused_government_districts": [],
+      "unused_government_records": {},
+      "totals": {
+        "population_000s": 86531.0,
+        "collected_plus_RDT": 10085307.0,
+        "examined_plus_RDT": 10085307.0,
+        "indigenous": 2263.0,
+        "imported": 0,
+        "all_cases": 2263.0
+      },
+      "printed_total_mismatches": [],
+      "row_arithmetic_issues": [],
+      "missing_numeric": [],
+      "zero_collected_tests": [],
+      "collected_vs_examined_differences": [],
+      "population_changes_over_30_percent": [
+        {
+          "district": "Baran",
+          "population_2022_000s": 195,
+          "population_2023_000s": 1512,
+          "ratio": 7.7538
+        }
+      ],
+      "selected_vs_workbook_differences": [],
+      "model_valid_inside_percent": 99.121,
+      "inputs": {
+        "Rain": {
+          "file": "states/Rajasthan/Rajasthan_Rain_Fuzzy_2023_final.tif",
+          "native_size": [
+            979,
+            795
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.887,
+          "aligned_range": [
+            0.13586233288049698,
+            1.0
+          ]
+        },
+        "WaterDist": {
+          "file": "states/Rajasthan/Rajasthan_WaterDist_Fuzzy_2023_final.tif",
+          "native_size": [
+            979,
+            795
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.887,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "LST": {
+          "file": "states/Rajasthan/Rajasthan_LST_Fuzzy_2023_final.tif",
+          "native_size": [
+            979,
+            795
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.887,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "NDVI": {
+          "file": "states/Rajasthan/Rajasthan_NDVI_Fuzzy_2023_final.tif",
+          "native_size": [
+            979,
+            795
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.887,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "NDMI": {
+          "file": "states/Rajasthan/Rajasthan_NDMI_Fuzzy_2023_final.tif",
+          "native_size": [
+            979,
+            795
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.887,
+          "aligned_range": [
+            0.30514222383499146,
+            0.7732558250427246
+          ]
+        },
+        "PopDensity": {
+          "file": "states/Rajasthan/Rajasthan_PopDensity_Fuzzy_final.tif",
+          "native_size": [
+            9774,
+            7940
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.135,
+          "aligned_range": [
+            9.078215953195468e-06,
+            0.09404256939888
+          ]
+        },
+        "WaterProx_JRC": {
+          "file": "states/Rajasthan/Rajasthan_WaterProx_JRC_Fuzzy_final.tif",
+          "native_size": [
+            979,
+            795
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.887,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "Elevation": {
+          "file": "states/Rajasthan/Rajasthan_Elevation_Fuzzy_final.tif",
+          "native_size": [
+            32575,
+            26465
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.612,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "SeasonalWater": {
+          "file": "states/Rajasthan/Rajasthan_SeasonalWater_Fuzzy_final.tif",
+          "native_size": [
+            979,
+            795
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 99.887,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "validation": {
+        "state": "Rajasthan",
+        "year": 2023,
+        "matched_districts": 33,
+        "ir": {
+          "n": 33,
+          "rho": -0.4242728421681435,
+          "p": 0.01386318641325629
+        },
+        "api": {
+          "n": 33,
+          "rho": -0.40755602411581315,
+          "p": 0.018562576890193975
+        },
+        "aber_adjusted": {
+          "n": 33,
+          "rho": -0.43114973262032086,
+          "p": 0.01224372623560109
+        },
+        "excluded_ir_districts": [],
+        "limitation": "Associations with the supplied records; not independent predictive validation."
+      },
+      "run": "runs/Rajasthan-2023-20261106T182741997942Z",
+      "district_coverage": [
+        {
+          "district": "Chittaurgarh",
+          "grid_cells": 8637,
+          "valid_cells": 8134,
+          "valid_percent": 94.176
+        },
+        {
+          "district": "Dhaulpur",
+          "grid_cells": 3403,
+          "valid_cells": 3270,
+          "valid_percent": 96.092
+        },
+        {
+          "district": "Jhalawar",
+          "grid_cells": 7000,
+          "valid_cells": 6748,
+          "valid_percent": 96.4
+        },
+        {
+          "district": "Banswara",
+          "grid_cells": 4908,
+          "valid_cells": 4785,
+          "valid_percent": 97.494
+        },
+        {
+          "district": "Bharatpur",
+          "grid_cells": 5711,
+          "valid_cells": 5574,
+          "valid_percent": 97.601
+        },
+        {
+          "district": "Tonk",
+          "grid_cells": 8056,
+          "valid_cells": 7865,
+          "valid_percent": 97.629
+        },
+        {
+          "district": "Baran",
+          "grid_cells": 7741,
+          "valid_cells": 7560,
+          "valid_percent": 97.662
+        },
+        {
+          "district": "Karauli",
+          "grid_cells": 5632,
+          "valid_cells": 5529,
+          "valid_percent": 98.171
+        },
+        {
+          "district": "Kota",
+          "grid_cells": 5686,
+          "valid_cells": 5586,
+          "valid_percent": 98.241
+        },
+        {
+          "district": "Dungarpur",
+          "grid_cells": 4161,
+          "valid_cells": 4091,
+          "valid_percent": 98.318
+        },
+        {
+          "district": "Hanumangarh",
+          "grid_cells": 11177,
+          "valid_cells": 10994,
+          "valid_percent": 98.363
+        },
+        {
+          "district": "Bundi",
+          "grid_cells": 6391,
+          "valid_cells": 6295,
+          "valid_percent": 98.498
+        },
+        {
+          "district": "Pratapgarh",
+          "grid_cells": 4867,
+          "valid_cells": 4794,
+          "valid_percent": 98.5
+        },
+        {
+          "district": "Bhilwara",
+          "grid_cells": 11651,
+          "valid_cells": 11495,
+          "valid_percent": 98.661
+        },
+        {
+          "district": "Sawai Madhopur",
+          "grid_cells": 5615,
+          "valid_cells": 5542,
+          "valid_percent": 98.7
+        },
+        {
+          "district": "Udaipur",
+          "grid_cells": 12905,
+          "valid_cells": 12740,
+          "valid_percent": 98.721
+        },
+        {
+          "district": "Alwar",
+          "grid_cells": 9516,
+          "valid_cells": 9410,
+          "valid_percent": 98.886
+        },
+        {
+          "district": "Ajmer",
+          "grid_cells": 9514,
+          "valid_cells": 9411,
+          "valid_percent": 98.917
+        },
+        {
+          "district": "Sirohi",
+          "grid_cells": 5671,
+          "valid_cells": 5628,
+          "valid_percent": 99.242
+        },
+        {
+          "district": "Jhunjhunun",
+          "grid_cells": 6740,
+          "valid_cells": 6698,
+          "valid_percent": 99.377
+        },
+        {
+          "district": "Ganganagar",
+          "grid_cells": 12557,
+          "valid_cells": 12493,
+          "valid_percent": 99.49
+        },
+        {
+          "district": "Jaisalmer",
+          "grid_cells": 43340,
+          "valid_cells": 43170,
+          "valid_percent": 99.608
+        },
+        {
+          "district": "Barmer",
+          "grid_cells": 31648,
+          "valid_cells": 31541,
+          "valid_percent": 99.662
+        },
+        {
+          "district": "Pali",
+          "grid_cells": 13810,
+          "valid_cells": 13768,
+          "valid_percent": 99.696
+        },
+        {
+          "district": "Dausa",
+          "grid_cells": 3849,
+          "valid_cells": 3838,
+          "valid_percent": 99.714
+        },
+        {
+          "district": "Jaipur",
+          "grid_cells": 12553,
+          "valid_cells": 12530,
+          "valid_percent": 99.817
+        },
+        {
+          "district": "Bikaner",
+          "grid_cells": 34467,
+          "valid_cells": 34410,
+          "valid_percent": 99.835
+        },
+        {
+          "district": "Churu",
+          "grid_cells": 15799,
+          "valid_cells": 15775,
+          "valid_percent": 99.848
+        },
+        {
+          "district": "Sikar",
+          "grid_cells": 8738,
+          "valid_cells": 8726,
+          "valid_percent": 99.863
+        },
+        {
+          "district": "Rajsamand",
+          "grid_cells": 5150,
+          "valid_cells": 5143,
+          "valid_percent": 99.864
+        },
+        {
+          "district": "Jalor",
+          "grid_cells": 11814,
+          "valid_cells": 11800,
+          "valid_percent": 99.881
+        },
+        {
+          "district": "Jodhpur",
+          "grid_cells": 25500,
+          "valid_cells": 25491,
+          "valid_percent": 99.965
+        },
+        {
+          "district": "Nagaur",
+          "grid_cells": 20083,
+          "valid_cells": 20077,
+          "valid_percent": 99.97
+        }
+      ]
+    },
+    "Uttarakhand": {
+      "government_rows": 13,
+      "boundary_rows": 13,
+      "duplicate_names": {},
+      "source_2023_sheet": "Table 26",
+      "source_2023_differences": [],
+      "unused_government_districts": [],
+      "unused_government_records": {},
+      "totals": {
+        "population_000s": 10117.0,
+        "collected_plus_RDT": 706891.0,
+        "examined_plus_RDT": 706891.0,
+        "indigenous": 24.0,
+        "imported": 0,
+        "all_cases": 24.0
+      },
+      "printed_total_mismatches": [],
+      "row_arithmetic_issues": [],
+      "missing_numeric": [],
+      "zero_collected_tests": [],
+      "collected_vs_examined_differences": [],
+      "population_changes_over_30_percent": [],
+      "selected_vs_workbook_differences": [],
+      "model_valid_inside_percent": 96.236,
+      "inputs": {
+        "Rain": {
+          "file": "states/Uttarakhand/Uttarakhand_Rain_Fuzzy_2023_final.tif",
+          "native_size": [
+            388,
+            288
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 97.237,
+          "aligned_range": [
+            0.19919192949930828,
+            1.0
+          ]
+        },
+        "WaterDist": {
+          "file": "states/Uttarakhand/Uttarakhand_WaterDist_Fuzzy_2023_final.tif",
+          "native_size": [
+            388,
+            288
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 97.237,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "LST": {
+          "file": "states/Uttarakhand/Uttarakhand_LST_Fuzzy_2023_final.tif",
+          "native_size": [
+            388,
+            288
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 97.237,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "NDVI": {
+          "file": "states/Uttarakhand/Uttarakhand_NDVI_Fuzzy_2023_final.tif",
+          "native_size": [
+            388,
+            288
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 97.237,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "NDMI": {
+          "file": "states/Uttarakhand/Uttarakhand_NDMI_Fuzzy_2023_final.tif",
+          "native_size": [
+            388,
+            288
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 97.237,
+          "aligned_range": [
+            0.39491376280784607,
+            0.9074083566665649
+          ]
+        },
+        "PopDensity": {
+          "file": "states/Uttarakhand/Uttarakhand_PopDensity_Fuzzy_final.tif",
+          "native_size": [
+            3876,
+            2867
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 96.254,
+          "aligned_range": [
+            1.8212739405498723e-06,
+            0.0776047632098198
+          ]
+        },
+        "WaterProx_JRC": {
+          "file": "states/Uttarakhand/Uttarakhand_WaterProx_JRC_Fuzzy_final.tif",
+          "native_size": [
+            388,
+            288
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 97.237,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "Elevation": {
+          "file": "states/Uttarakhand/Uttarakhand_Elevation_Fuzzy_final.tif",
+          "native_size": [
+            12918,
+            9557
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 96.893,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "SeasonalWater": {
+          "file": "states/Uttarakhand/Uttarakhand_SeasonalWater_Fuzzy_final.tif",
+          "native_size": [
+            388,
+            288
+          ],
+          "nodata": "None",
+          "aligned_valid_inside_percent": 97.237,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "validation": {
+        "state": "Uttarakhand",
+        "year": 2023,
+        "matched_districts": 13,
+        "ir": {
+          "n": 13,
+          "rho": 0.5972750829980367,
+          "p": 0.03112783210745769
+        },
+        "api": {
+          "n": 13,
+          "rho": 0.5972750829980367,
+          "p": 0.03112783210745769
+        },
+        "aber_adjusted": {
+          "n": 13,
+          "rho": 0.5439560439560439,
+          "p": 0.05464653454086549
+        },
+        "excluded_ir_districts": [],
+        "limitation": "Associations with the supplied records; not independent predictive validation."
+      },
+      "run": "runs/Uttarakhand-2023-20261106T182920964377Z",
+      "district_coverage": [
+        {
+          "district": "Uttar Kashi",
+          "grid_cells": 9020,
+          "valid_cells": 7678,
+          "valid_percent": 85.122
+        },
+        {
+          "district": "Udham Singh Nagar",
+          "grid_cells": 3070,
+          "valid_cells": 2817,
+          "valid_percent": 91.759
+        },
+        {
+          "district": "Pithoragarh",
+          "grid_cells": 8372,
+          "valid_cells": 8000,
+          "valid_percent": 95.557
+        },
+        {
+          "district": "Pauri Garhwal",
+          "grid_cells": 6112,
+          "valid_cells": 5986,
+          "valid_percent": 97.938
+        },
+        {
+          "district": "Haridwar",
+          "grid_cells": 2654,
+          "valid_cells": 2613,
+          "valid_percent": 98.455
+        },
+        {
+          "district": "Chamoli",
+          "grid_cells": 9079,
+          "valid_cells": 8968,
+          "valid_percent": 98.777
+        },
+        {
+          "district": "Dehradun",
+          "grid_cells": 3610,
+          "valid_cells": 3571,
+          "valid_percent": 98.92
+        },
+        {
+          "district": "Champawat",
+          "grid_cells": 2036,
+          "valid_cells": 2015,
+          "valid_percent": 98.969
+        },
+        {
+          "district": "Tehri Garhwal",
+          "grid_cells": 4555,
+          "valid_cells": 4548,
+          "valid_percent": 99.846
+        },
+        {
+          "district": "Nainital",
+          "grid_cells": 4578,
+          "valid_cells": 4574,
+          "valid_percent": 99.913
+        },
+        {
+          "district": "Bageshwar",
+          "grid_cells": 2597,
+          "valid_cells": 2595,
+          "valid_percent": 99.923
+        },
+        {
+          "district": "Rudra Prayag",
+          "grid_cells": 2314,
+          "valid_cells": 2313,
+          "valid_percent": 99.957
+        },
+        {
+          "district": "Almora\n",
+          "grid_cells": 3640,
+          "valid_cells": 3639,
+          "valid_percent": 99.973
+        }
+      ]
+    }
+  },
+  "national": {
+    "Dengue": {
+      "population2024_equals_malaria_cases2024": 36,
+      "states": [
+        "Andhra Pradesh",
+        "Arunachal Pradesh",
+        "Assam",
+        "Bihar",
+        "Chhattisgarh",
+        "Goa",
+        "Gujarat",
+        "Haryana",
+        "Himachal Pradesh",
+        "Jharkhand",
+        "Karnataka",
+        "Kerala",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Manipur",
+        "Meghalaya",
+        "Mizoram",
+        "Nagaland",
+        "Odisha",
+        "Punjab",
+        "Rajasthan",
+        "Sikkim",
+        "Tamil Nadu",
+        "Telangana",
+        "Tripura",
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "West Bengal",
+        "Andaman And Nicobar",
+        "Chandigarh",
+        "Delhi",
+        "Jammu And Kashmir",
+        "Ladakh",
+        "Lakshadweep",
+        "Puducherry",
+        "D\u0101dra and Nagar Haveli and Dam\u0101n and Diu"
+      ]
+    },
+    "Chikungunya": {
+      "population2024_equals_malaria_cases2024": 36,
+      "states": [
+        "Andhra Pradesh",
+        "Arunachal Pradesh",
+        "Assam",
+        "Bihar",
+        "Chhattisgarh",
+        "Goa",
+        "Gujarat",
+        "Haryana",
+        "Himachal Pradesh",
+        "Jharkhand",
+        "Karnataka",
+        "Kerala",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Manipur",
+        "Meghalaya",
+        "Mizoram",
+        "Nagaland",
+        "Odisha",
+        "Punjab",
+        "Rajasthan",
+        "Sikkim",
+        "Tamil Nadu",
+        "Telangana",
+        "Tripura",
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "West Bengal",
+        "Andaman And Nicobar",
+        "Chandigarh",
+        "Delhi",
+        "Jammu And Kashmir",
+        "Ladakh",
+        "Lakshadweep",
+        "Puducherry",
+        "D\u0101dra and Nagar Haveli and Dam\u0101n and Diu"
+      ]
+    },
+    "dengue_local_source_differences": [],
+    "national_rows_per_disease": {
+      "Malaria": 36,
+      "Chikungunya": 36,
+      "Dengue": 36
+    },
+    "missing_case_records": {
+      "Malaria": [],
+      "Chikungunya": [
+        {
+          "state": "Nagaland",
+          "year": 2022
+        },
+        {
+          "state": "Ladakh",
+          "year": 2022
+        },
+        {
+          "state": "Ladakh",
+          "year": 2023
+        },
+        {
+          "state": "Ladakh",
+          "year": 2024
+        }
+      ],
+      "Dengue": [
+        {
+          "state": "Ladakh",
+          "year": 2022
+        },
+        {
+          "state": "Ladakh",
+          "year": 2023
+        },
+        {
+          "state": "Ladakh",
+          "year": 2024
+        }
+      ]
+    }
+  },
+  "UP": {
+    "2022": {
+      "districts": 75,
+      "cases": 7039.0,
+      "indigenous": 7039.0,
+      "population_000s": 241079.0,
+      "corrected_table_mismatches": [],
+      "old_table_wrong_case_rows": 72,
+      "old_opposite_year_column_matches": 75,
+      "old_wrong_districts": [
+        "Agra",
+        "Aligarh",
+        "Ambedkar Nagar",
+        "Amethi",
+        "Amroha",
+        "Auraiya",
+        "Ayodhya",
+        "Baghpat",
+        "Bahraich",
+        "Ballia",
+        "Balrampur",
+        "Banda",
+        "Barabanki",
+        "Bareilly",
+        "Basti",
+        "Bhadohi",
+        "Bijnor",
+        "Budaun",
+        "Bulandshahr",
+        "Chandauli",
+        "Chitrakoot",
+        "Deoria",
+        "Etah",
+        "Etawah",
+        "Farrukhabad",
+        "Fatehpur",
+        "Firozabad",
+        "Gautam Buddha Nagar",
+        "Ghaziabad",
+        "Ghazipur",
+        "Gonda",
+        "Gorakhpur",
+        "Hamirpur",
+        "Hapur",
+        "Hardoi",
+        "Hathras",
+        "Jalaun",
+        "Jaunpur",
+        "Jhansi",
+        "Kannauj",
+        "Kanpur Dehat",
+        "Kanpur Nagar",
+        "Kasganj",
+        "Kaushambi",
+        "Kheri",
+        "Kushinagar",
+        "Lalitpur",
+        "Lucknow",
+        "Maharajganj",
+        "Mahoba",
+        "Mathura",
+        "Mau",
+        "Meerut",
+        "Mirzapur",
+        "Moradabad",
+        "Muzaffarnagar",
+        "Pilibhit",
+        "Pratapgarh",
+        "Prayagraj",
+        "Rae Bareli",
+        "Rampur",
+        "Sambhal",
+        "Sant Kabeer Nagar",
+        "Shahjahanpur",
+        "Shamli",
+        "Shravasti",
+        "Siddharth Nagar",
+        "Sitapur",
+        "Sonbhadra",
+        "Sultanpur",
+        "Unnao",
+        "Varanasi"
+      ],
+      "inputs": {
+        "Rain": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 99.99,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "WaterDist": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 93.059,
+          "aligned_range": [
+            -0.024078307673335075,
+            1.0573296546936035
+          ]
+        },
+        "LST": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 93.059,
+          "aligned_range": [
+            -0.13988804817199707,
+            1.2147495746612549
+          ]
+        },
+        "NDWI": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 92.57,
+          "aligned_range": [
+            -0.0991697683930397,
+            1.0476948022842407
+          ]
+        },
+        "NDVI": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 93.059,
+          "aligned_range": [
+            -0.10780119150876999,
+            1.0294803380966187
+          ]
+        },
+        "NDMI": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 93.059,
+          "aligned_range": [
+            0.3675830662250519,
+            0.7356502413749695
+          ]
+        },
+        "PopDensity": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 80.63,
+          "aligned_range": [
+            5.114389932714403e-05,
+            0.13965126872062683
+          ]
+        },
+        "WaterProx_JRC": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 99.99,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "Elevation": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 98.596,
+          "aligned_range": [
+            0.03980197384953499,
+            1.0
+          ]
+        }
+      },
+      "model_valid_inside_percent": 75.791,
+      "input_common_inside_percent": 75.791,
+      "model_valid_without_complete_inputs": 0,
+      "current_AHP_formula_rmse_on_common_cells": 1.0318938631285812e-08,
+      "current_AHP_formula_max_error": 2.980169289124035e-08,
+      "district_CSV_vs_GeoPackage_differences": [],
+      "null_embedded_disease_fields": {
+        "up_malaria": 75,
+        "up_malar_1": 75,
+        "up_malar_2": 75,
+        "up_malar_3": 75,
+        "up_malar_4": 75,
+        "up_malar_5": 75,
+        "up_malar_6": 75,
+        "up_malar_7": 75,
+        "up_malar_8": 75,
+        "up_malar_9": 75,
+        "up_malar10": 75,
+        "up_malar11": 75,
+        "up_malar12": 75,
+        "up_malar13": 75,
+        "up_malar14": 75,
+        "up_malar15": 75,
+        "up_malar16": 75,
+        "up_malar17": 75,
+        "up_malar18": 75,
+        "up_malar19": 75,
+        "up_malar20": 75,
+        "up_malar21": 75,
+        "up_malar22": 75,
+        "up_malar23": 75,
+        "up_malar24": 75,
+        "up_malar25": 75,
+        "up_malar26": 75,
+        "up_malar27": 75,
+        "up_malar28": 75,
+        "up_malar29": 75,
+        "up_malar30": 75,
+        "up_malar31": 75,
+        "up_malar32": 75,
+        "up_malar33": 75,
+        "up_malar34": 75,
+        "up_malar35": 75,
+        "up_malar36": 75,
+        "up_malar37": 75,
+        "up_malar38": 75
+      },
+      "stored_validation_table_different_suitability_rows": 74,
+      "district_coverage": [
+        {
+          "district": "Sonbhadra",
+          "grid_cells": 6806,
+          "valid_cells": 2902,
+          "valid_percent": 42.639
+        },
+        {
+          "district": "Ballia",
+          "grid_cells": 3010,
+          "valid_cells": 1661,
+          "valid_percent": 55.183
+        },
+        {
+          "district": "Jhansi",
+          "grid_cells": 5019,
+          "valid_cells": 2770,
+          "valid_percent": 55.19
+        },
+        {
+          "district": "Kushinagar",
+          "grid_cells": 2904,
+          "valid_cells": 1626,
+          "valid_percent": 55.992
+        },
+        {
+          "district": "Lalitpur",
+          "grid_cells": 5049,
+          "valid_cells": 2934,
+          "valid_percent": 58.111
+        },
+        {
+          "district": "Chandauli",
+          "grid_cells": 2554,
+          "valid_cells": 1487,
+          "valid_percent": 58.222
+        },
+        {
+          "district": "Deoria",
+          "grid_cells": 2525,
+          "valid_cells": 1509,
+          "valid_percent": 59.762
+        },
+        {
+          "district": "Agra",
+          "grid_cells": 4034,
+          "valid_cells": 2424,
+          "valid_percent": 60.089
+        },
+        {
+          "district": "Siddharth Nagar",
+          "grid_cells": 2930,
+          "valid_cells": 1781,
+          "valid_percent": 60.785
+        },
+        {
+          "district": "Chitrakoot",
+          "grid_cells": 3064,
+          "valid_cells": 1875,
+          "valid_percent": 61.195
+        },
+        {
+          "district": "Gautam Buddha Nagar",
+          "grid_cells": 1464,
+          "valid_cells": 922,
+          "valid_percent": 62.978
+        },
+        {
+          "district": "Gorakhpur",
+          "grid_cells": 3343,
+          "valid_cells": 2109,
+          "valid_percent": 63.087
+        },
+        {
+          "district": "Bahraich",
+          "grid_cells": 4350,
+          "valid_cells": 2829,
+          "valid_percent": 65.034
+        },
+        {
+          "district": "Maharajganj",
+          "grid_cells": 2948,
+          "valid_cells": 1947,
+          "valid_percent": 66.045
+        },
+        {
+          "district": "Sant Kabeer Nagar",
+          "grid_cells": 1627,
+          "valid_cells": 1098,
+          "valid_percent": 67.486
+        },
+        {
+          "district": "Mirzapur",
+          "grid_cells": 4526,
+          "valid_cells": 3077,
+          "valid_percent": 67.985
+        },
+        {
+          "district": "Mathura",
+          "grid_cells": 3339,
+          "valid_cells": 2271,
+          "valid_percent": 68.014
+        },
+        {
+          "district": "Rampur",
+          "grid_cells": 2372,
+          "valid_cells": 1624,
+          "valid_percent": 68.465
+        },
+        {
+          "district": "Mahoba",
+          "grid_cells": 2873,
+          "valid_cells": 2000,
+          "valid_percent": 69.614
+        },
+        {
+          "district": "Prayagraj",
+          "grid_cells": 5480,
+          "valid_cells": 3888,
+          "valid_percent": 70.949
+        },
+        {
+          "district": "Shravasti",
+          "grid_cells": 2519,
+          "valid_cells": 1793,
+          "valid_percent": 71.179
+        },
+        {
+          "district": "Ayodhya",
+          "grid_cells": 2751,
+          "valid_cells": 1967,
+          "valid_percent": 71.501
+        },
+        {
+          "district": "Banda",
+          "grid_cells": 4560,
+          "valid_cells": 3298,
+          "valid_percent": 72.325
+        },
+        {
+          "district": "Etawah",
+          "grid_cells": 2321,
+          "valid_cells": 1697,
+          "valid_percent": 73.115
+        },
+        {
+          "district": "Mau",
+          "grid_cells": 1709,
+          "valid_cells": 1253,
+          "valid_percent": 73.318
+        },
+        {
+          "district": "Pilibhit",
+          "grid_cells": 3493,
+          "valid_cells": 2577,
+          "valid_percent": 73.776
+        },
+        {
+          "district": "Saharanpur",
+          "grid_cells": 3728,
+          "valid_cells": 2751,
+          "valid_percent": 73.793
+        },
+        {
+          "district": "Balrampur",
+          "grid_cells": 3057,
+          "valid_cells": 2274,
+          "valid_percent": 74.387
+        },
+        {
+          "district": "Ghazipur",
+          "grid_cells": 3384,
+          "valid_cells": 2531,
+          "valid_percent": 74.793
+        },
+        {
+          "district": "Varanasi",
+          "grid_cells": 1521,
+          "valid_cells": 1138,
+          "valid_percent": 74.819
+        },
+        {
+          "district": "Basti",
+          "grid_cells": 2677,
+          "valid_cells": 2023,
+          "valid_percent": 75.57
+        },
+        {
+          "district": "Shahjahanpur",
+          "grid_cells": 4558,
+          "valid_cells": 3491,
+          "valid_percent": 76.591
+        },
+        {
+          "district": "Bareilly",
+          "grid_cells": 4118,
+          "valid_cells": 3190,
+          "valid_percent": 77.465
+        },
+        {
+          "district": "Kheri",
+          "grid_cells": 7680,
+          "valid_cells": 5976,
+          "valid_percent": 77.812
+        },
+        {
+          "district": "Ghaziabad",
+          "grid_cells": 900,
+          "valid_cells": 703,
+          "valid_percent": 78.111
+        },
+        {
+          "district": "Bhadohi",
+          "grid_cells": 1022,
+          "valid_cells": 801,
+          "valid_percent": 78.376
+        },
+        {
+          "district": "Farrukhabad",
+          "grid_cells": 2183,
+          "valid_cells": 1719,
+          "valid_percent": 78.745
+        },
+        {
+          "district": "Ambedkar Nagar",
+          "grid_cells": 2354,
+          "valid_cells": 1856,
+          "valid_percent": 78.845
+        },
+        {
+          "district": "Azamgarh",
+          "grid_cells": 4212,
+          "valid_cells": 3323,
+          "valid_percent": 78.894
+        },
+        {
+          "district": "Moradabad",
+          "grid_cells": 1987,
+          "valid_cells": 1568,
+          "valid_percent": 78.913
+        },
+        {
+          "district": "Bijnor",
+          "grid_cells": 4542,
+          "valid_cells": 3604,
+          "valid_percent": 79.348
+        },
+        {
+          "district": "Gonda",
+          "grid_cells": 3998,
+          "valid_cells": 3178,
+          "valid_percent": 79.49
+        },
+        {
+          "district": "Baghpat",
+          "grid_cells": 1322,
+          "valid_cells": 1057,
+          "valid_percent": 79.955
+        },
+        {
+          "district": "Jaunpur",
+          "grid_cells": 4035,
+          "valid_cells": 3271,
+          "valid_percent": 81.066
+        },
+        {
+          "district": "Jalaun",
+          "grid_cells": 4555,
+          "valid_cells": 3720,
+          "valid_percent": 81.668
+        },
+        {
+          "district": "Pratapgarh",
+          "grid_cells": 3713,
+          "valid_cells": 3039,
+          "valid_percent": 81.848
+        },
+        {
+          "district": "Kaushambi",
+          "grid_cells": 1774,
+          "valid_cells": 1452,
+          "valid_percent": 81.849
+        },
+        {
+          "district": "Muzaffarnagar",
+          "grid_cells": 2654,
+          "valid_cells": 2177,
+          "valid_percent": 82.027
+        },
+        {
+          "district": "Mainpuri",
+          "grid_cells": 2742,
+          "valid_cells": 2265,
+          "valid_percent": 82.604
+        },
+        {
+          "district": "Budaun",
+          "grid_cells": 4262,
+          "valid_cells": 3552,
+          "valid_percent": 83.341
+        },
+        {
+          "district": "Kasganj",
+          "grid_cells": 1955,
+          "valid_cells": 1632,
+          "valid_percent": 83.478
+        },
+        {
+          "district": "Shamli",
+          "grid_cells": 1371,
+          "valid_cells": 1145,
+          "valid_percent": 83.516
+        },
+        {
+          "district": "Hardoi",
+          "grid_cells": 5995,
+          "valid_cells": 5007,
+          "valid_percent": 83.52
+        },
+        {
+          "district": "Hapur",
+          "grid_cells": 1096,
+          "valid_cells": 916,
+          "valid_percent": 83.577
+        },
+        {
+          "district": "Barabanki",
+          "grid_cells": 3828,
+          "valid_cells": 3210,
+          "valid_percent": 83.856
+        },
+        {
+          "district": "Meerut",
+          "grid_cells": 2586,
+          "valid_cells": 2202,
+          "valid_percent": 85.151
+        },
+        {
+          "district": "Sultanpur",
+          "grid_cells": 2658,
+          "valid_cells": 2273,
+          "valid_percent": 85.515
+        },
+        {
+          "district": "Kannauj",
+          "grid_cells": 2090,
+          "valid_cells": 1802,
+          "valid_percent": 86.22
+        },
+        {
+          "district": "Firozabad",
+          "grid_cells": 2363,
+          "valid_cells": 2038,
+          "valid_percent": 86.246
+        },
+        {
+          "district": "Hamirpur",
+          "grid_cells": 4217,
+          "valid_cells": 3645,
+          "valid_percent": 86.436
+        },
+        {
+          "district": "Fatehpur",
+          "grid_cells": 4145,
+          "valid_cells": 3597,
+          "valid_percent": 86.779
+        },
+        {
+          "district": "Sitapur",
+          "grid_cells": 5734,
+          "valid_cells": 4987,
+          "valid_percent": 86.972
+        },
+        {
+          "district": "Kanpur Nagar",
+          "grid_cells": 3001,
+          "valid_cells": 2624,
+          "valid_percent": 87.438
+        },
+        {
+          "district": "Etah",
+          "grid_cells": 2498,
+          "valid_cells": 2194,
+          "valid_percent": 87.83
+        },
+        {
+          "district": "Bulandshahr",
+          "grid_cells": 3507,
+          "valid_cells": 3093,
+          "valid_percent": 88.195
+        },
+        {
+          "district": "Aligarh",
+          "grid_cells": 3748,
+          "valid_cells": 3311,
+          "valid_percent": 88.34
+        },
+        {
+          "district": "Amethi",
+          "grid_cells": 3105,
+          "valid_cells": 2748,
+          "valid_percent": 88.502
+        },
+        {
+          "district": "Lucknow",
+          "grid_cells": 2530,
+          "valid_cells": 2244,
+          "valid_percent": 88.696
+        },
+        {
+          "district": "Amroha",
+          "grid_cells": 2219,
+          "valid_cells": 1969,
+          "valid_percent": 88.734
+        },
+        {
+          "district": "Auraiya",
+          "grid_cells": 2008,
+          "valid_cells": 1790,
+          "valid_percent": 89.143
+        },
+        {
+          "district": "Sambhal",
+          "grid_cells": 2681,
+          "valid_cells": 2399,
+          "valid_percent": 89.482
+        },
+        {
+          "district": "Rae Bareli",
+          "grid_cells": 3273,
+          "valid_cells": 2941,
+          "valid_percent": 89.856
+        },
+        {
+          "district": "Unnao",
+          "grid_cells": 4557,
+          "valid_cells": 4108,
+          "valid_percent": 90.147
+        },
+        {
+          "district": "Kanpur Dehat",
+          "grid_cells": 3180,
+          "valid_cells": 2868,
+          "valid_percent": 90.189
+        },
+        {
+          "district": "Hathras",
+          "grid_cells": 1780,
+          "valid_cells": 1687,
+          "valid_percent": 94.775
+        }
+      ]
+    },
+    "2023": {
+      "districts": 75,
+      "cases": 13603.0,
+      "indigenous": 13603.0,
+      "population_000s": 237081.0,
+      "corrected_table_mismatches": [],
+      "old_table_wrong_case_rows": 0,
+      "old_opposite_year_column_matches": 75,
+      "old_wrong_districts": [],
+      "inputs": {
+        "Rain": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 99.99,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "WaterDist": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 93.059,
+          "aligned_range": [
+            -0.02668590471148491,
+            1.0525990724563599
+          ]
+        },
+        "LST": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 93.059,
+          "aligned_range": [
+            -0.1256728172302246,
+            1.1201857328414917
+          ]
+        },
+        "NDWI": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 93.059,
+          "aligned_range": [
+            -0.0685182586312294,
+            0.7972446084022522
+          ]
+        },
+        "NDVI": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 93.059,
+          "aligned_range": [
+            -0.06827976554632187,
+            0.9710901975631714
+          ]
+        },
+        "NDMI": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 93.059,
+          "aligned_range": [
+            0.41458991169929504,
+            0.7689065933227539
+          ]
+        },
+        "PopDensity": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 80.63,
+          "aligned_range": [
+            5.114389932714403e-05,
+            0.13965126872062683
+          ]
+        },
+        "WaterProx_JRC": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 99.99,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "Elevation": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 98.596,
+          "aligned_range": [
+            0.03980197384953499,
+            1.0
+          ]
+        }
+      },
+      "model_valid_inside_percent": 76.165,
+      "input_common_inside_percent": 76.165,
+      "model_valid_without_complete_inputs": 0,
+      "current_AHP_formula_rmse_on_common_cells": 1.1322880674128126e-08,
+      "current_AHP_formula_max_error": 2.980186697421061e-08,
+      "district_CSV_vs_GeoPackage_differences": [],
+      "null_embedded_disease_fields": {
+        "up_malaria": 75,
+        "up_malar_1": 75,
+        "up_malar_2": 75,
+        "up_malar_3": 75,
+        "up_malar_4": 75,
+        "up_malar_5": 75,
+        "up_malar_6": 75,
+        "up_malar_7": 75,
+        "up_malar_8": 75,
+        "up_malar_9": 75,
+        "up_malar10": 75,
+        "up_malar11": 75,
+        "up_malar12": 75,
+        "up_malar13": 75,
+        "up_malar14": 75,
+        "up_malar15": 75,
+        "up_malar16": 75,
+        "up_malar17": 75,
+        "up_malar18": 75,
+        "up_malar19": 75,
+        "up_malar20": 75,
+        "up_malar21": 75,
+        "up_malar22": 75,
+        "up_malar23": 75,
+        "up_malar24": 75,
+        "up_malar25": 75,
+        "up_malar26": 75,
+        "up_malar27": 75,
+        "up_malar28": 75,
+        "up_malar29": 75,
+        "up_malar30": 75,
+        "up_malar31": 75,
+        "up_malar32": 75,
+        "up_malar33": 75,
+        "up_malar34": 75,
+        "up_malar35": 75,
+        "up_malar36": 75,
+        "up_malar37": 75,
+        "up_malar38": 75
+      },
+      "stored_validation_table_different_suitability_rows": 74,
+      "district_coverage": [
+        {
+          "district": "Ballia",
+          "grid_cells": 3010,
+          "valid_cells": 1661,
+          "valid_percent": 55.183
+        },
+        {
+          "district": "Jhansi",
+          "grid_cells": 5019,
+          "valid_cells": 2770,
+          "valid_percent": 55.19
+        },
+        {
+          "district": "Sonbhadra",
+          "grid_cells": 6806,
+          "valid_cells": 3803,
+          "valid_percent": 55.877
+        },
+        {
+          "district": "Kushinagar",
+          "grid_cells": 2904,
+          "valid_cells": 1626,
+          "valid_percent": 55.992
+        },
+        {
+          "district": "Lalitpur",
+          "grid_cells": 5049,
+          "valid_cells": 2934,
+          "valid_percent": 58.111
+        },
+        {
+          "district": "Chandauli",
+          "grid_cells": 2554,
+          "valid_cells": 1487,
+          "valid_percent": 58.222
+        },
+        {
+          "district": "Deoria",
+          "grid_cells": 2525,
+          "valid_cells": 1509,
+          "valid_percent": 59.762
+        },
+        {
+          "district": "Agra",
+          "grid_cells": 4034,
+          "valid_cells": 2424,
+          "valid_percent": 60.089
+        },
+        {
+          "district": "Siddharth Nagar",
+          "grid_cells": 2930,
+          "valid_cells": 1781,
+          "valid_percent": 60.785
+        },
+        {
+          "district": "Chitrakoot",
+          "grid_cells": 3064,
+          "valid_cells": 1875,
+          "valid_percent": 61.195
+        },
+        {
+          "district": "Gautam Buddha Nagar",
+          "grid_cells": 1464,
+          "valid_cells": 922,
+          "valid_percent": 62.978
+        },
+        {
+          "district": "Gorakhpur",
+          "grid_cells": 3343,
+          "valid_cells": 2109,
+          "valid_percent": 63.087
+        },
+        {
+          "district": "Bahraich",
+          "grid_cells": 4350,
+          "valid_cells": 2829,
+          "valid_percent": 65.034
+        },
+        {
+          "district": "Maharajganj",
+          "grid_cells": 2948,
+          "valid_cells": 1947,
+          "valid_percent": 66.045
+        },
+        {
+          "district": "Sant Kabeer Nagar",
+          "grid_cells": 1627,
+          "valid_cells": 1098,
+          "valid_percent": 67.486
+        },
+        {
+          "district": "Mirzapur",
+          "grid_cells": 4526,
+          "valid_cells": 3077,
+          "valid_percent": 67.985
+        },
+        {
+          "district": "Mathura",
+          "grid_cells": 3339,
+          "valid_cells": 2271,
+          "valid_percent": 68.014
+        },
+        {
+          "district": "Rampur",
+          "grid_cells": 2372,
+          "valid_cells": 1624,
+          "valid_percent": 68.465
+        },
+        {
+          "district": "Mahoba",
+          "grid_cells": 2873,
+          "valid_cells": 2000,
+          "valid_percent": 69.614
+        },
+        {
+          "district": "Prayagraj",
+          "grid_cells": 5480,
+          "valid_cells": 3888,
+          "valid_percent": 70.949
+        },
+        {
+          "district": "Shravasti",
+          "grid_cells": 2519,
+          "valid_cells": 1793,
+          "valid_percent": 71.179
+        },
+        {
+          "district": "Ayodhya",
+          "grid_cells": 2751,
+          "valid_cells": 1967,
+          "valid_percent": 71.501
+        },
+        {
+          "district": "Banda",
+          "grid_cells": 4560,
+          "valid_cells": 3298,
+          "valid_percent": 72.325
+        },
+        {
+          "district": "Etawah",
+          "grid_cells": 2321,
+          "valid_cells": 1697,
+          "valid_percent": 73.115
+        },
+        {
+          "district": "Mau",
+          "grid_cells": 1709,
+          "valid_cells": 1253,
+          "valid_percent": 73.318
+        },
+        {
+          "district": "Pilibhit",
+          "grid_cells": 3493,
+          "valid_cells": 2577,
+          "valid_percent": 73.776
+        },
+        {
+          "district": "Saharanpur",
+          "grid_cells": 3728,
+          "valid_cells": 2751,
+          "valid_percent": 73.793
+        },
+        {
+          "district": "Balrampur",
+          "grid_cells": 3057,
+          "valid_cells": 2274,
+          "valid_percent": 74.387
+        },
+        {
+          "district": "Ghazipur",
+          "grid_cells": 3384,
+          "valid_cells": 2531,
+          "valid_percent": 74.793
+        },
+        {
+          "district": "Varanasi",
+          "grid_cells": 1521,
+          "valid_cells": 1138,
+          "valid_percent": 74.819
+        },
+        {
+          "district": "Basti",
+          "grid_cells": 2677,
+          "valid_cells": 2023,
+          "valid_percent": 75.57
+        },
+        {
+          "district": "Shahjahanpur",
+          "grid_cells": 4558,
+          "valid_cells": 3491,
+          "valid_percent": 76.591
+        },
+        {
+          "district": "Bareilly",
+          "grid_cells": 4118,
+          "valid_cells": 3190,
+          "valid_percent": 77.465
+        },
+        {
+          "district": "Kheri",
+          "grid_cells": 7680,
+          "valid_cells": 5976,
+          "valid_percent": 77.812
+        },
+        {
+          "district": "Ghaziabad",
+          "grid_cells": 900,
+          "valid_cells": 703,
+          "valid_percent": 78.111
+        },
+        {
+          "district": "Bhadohi",
+          "grid_cells": 1022,
+          "valid_cells": 801,
+          "valid_percent": 78.376
+        },
+        {
+          "district": "Farrukhabad",
+          "grid_cells": 2183,
+          "valid_cells": 1719,
+          "valid_percent": 78.745
+        },
+        {
+          "district": "Ambedkar Nagar",
+          "grid_cells": 2354,
+          "valid_cells": 1856,
+          "valid_percent": 78.845
+        },
+        {
+          "district": "Azamgarh",
+          "grid_cells": 4212,
+          "valid_cells": 3323,
+          "valid_percent": 78.894
+        },
+        {
+          "district": "Moradabad",
+          "grid_cells": 1987,
+          "valid_cells": 1568,
+          "valid_percent": 78.913
+        },
+        {
+          "district": "Bijnor",
+          "grid_cells": 4542,
+          "valid_cells": 3604,
+          "valid_percent": 79.348
+        },
+        {
+          "district": "Gonda",
+          "grid_cells": 3998,
+          "valid_cells": 3178,
+          "valid_percent": 79.49
+        },
+        {
+          "district": "Baghpat",
+          "grid_cells": 1322,
+          "valid_cells": 1057,
+          "valid_percent": 79.955
+        },
+        {
+          "district": "Jaunpur",
+          "grid_cells": 4035,
+          "valid_cells": 3271,
+          "valid_percent": 81.066
+        },
+        {
+          "district": "Jalaun",
+          "grid_cells": 4555,
+          "valid_cells": 3720,
+          "valid_percent": 81.668
+        },
+        {
+          "district": "Pratapgarh",
+          "grid_cells": 3713,
+          "valid_cells": 3039,
+          "valid_percent": 81.848
+        },
+        {
+          "district": "Kaushambi",
+          "grid_cells": 1774,
+          "valid_cells": 1452,
+          "valid_percent": 81.849
+        },
+        {
+          "district": "Muzaffarnagar",
+          "grid_cells": 2654,
+          "valid_cells": 2177,
+          "valid_percent": 82.027
+        },
+        {
+          "district": "Mainpuri",
+          "grid_cells": 2742,
+          "valid_cells": 2265,
+          "valid_percent": 82.604
+        },
+        {
+          "district": "Budaun",
+          "grid_cells": 4262,
+          "valid_cells": 3552,
+          "valid_percent": 83.341
+        },
+        {
+          "district": "Kasganj",
+          "grid_cells": 1955,
+          "valid_cells": 1632,
+          "valid_percent": 83.478
+        },
+        {
+          "district": "Shamli",
+          "grid_cells": 1371,
+          "valid_cells": 1145,
+          "valid_percent": 83.516
+        },
+        {
+          "district": "Hardoi",
+          "grid_cells": 5995,
+          "valid_cells": 5007,
+          "valid_percent": 83.52
+        },
+        {
+          "district": "Hapur",
+          "grid_cells": 1096,
+          "valid_cells": 916,
+          "valid_percent": 83.577
+        },
+        {
+          "district": "Barabanki",
+          "grid_cells": 3828,
+          "valid_cells": 3210,
+          "valid_percent": 83.856
+        },
+        {
+          "district": "Meerut",
+          "grid_cells": 2586,
+          "valid_cells": 2202,
+          "valid_percent": 85.151
+        },
+        {
+          "district": "Sultanpur",
+          "grid_cells": 2658,
+          "valid_cells": 2273,
+          "valid_percent": 85.515
+        },
+        {
+          "district": "Kannauj",
+          "grid_cells": 2090,
+          "valid_cells": 1802,
+          "valid_percent": 86.22
+        },
+        {
+          "district": "Firozabad",
+          "grid_cells": 2363,
+          "valid_cells": 2038,
+          "valid_percent": 86.246
+        },
+        {
+          "district": "Hamirpur",
+          "grid_cells": 4217,
+          "valid_cells": 3645,
+          "valid_percent": 86.436
+        },
+        {
+          "district": "Fatehpur",
+          "grid_cells": 4145,
+          "valid_cells": 3597,
+          "valid_percent": 86.779
+        },
+        {
+          "district": "Sitapur",
+          "grid_cells": 5734,
+          "valid_cells": 4987,
+          "valid_percent": 86.972
+        },
+        {
+          "district": "Kanpur Nagar",
+          "grid_cells": 3001,
+          "valid_cells": 2624,
+          "valid_percent": 87.438
+        },
+        {
+          "district": "Etah",
+          "grid_cells": 2498,
+          "valid_cells": 2194,
+          "valid_percent": 87.83
+        },
+        {
+          "district": "Bulandshahr",
+          "grid_cells": 3507,
+          "valid_cells": 3093,
+          "valid_percent": 88.195
+        },
+        {
+          "district": "Aligarh",
+          "grid_cells": 3748,
+          "valid_cells": 3311,
+          "valid_percent": 88.34
+        },
+        {
+          "district": "Amethi",
+          "grid_cells": 3105,
+          "valid_cells": 2748,
+          "valid_percent": 88.502
+        },
+        {
+          "district": "Lucknow",
+          "grid_cells": 2530,
+          "valid_cells": 2244,
+          "valid_percent": 88.696
+        },
+        {
+          "district": "Amroha",
+          "grid_cells": 2219,
+          "valid_cells": 1969,
+          "valid_percent": 88.734
+        },
+        {
+          "district": "Auraiya",
+          "grid_cells": 2008,
+          "valid_cells": 1790,
+          "valid_percent": 89.143
+        },
+        {
+          "district": "Sambhal",
+          "grid_cells": 2681,
+          "valid_cells": 2399,
+          "valid_percent": 89.482
+        },
+        {
+          "district": "Rae Bareli",
+          "grid_cells": 3273,
+          "valid_cells": 2941,
+          "valid_percent": 89.856
+        },
+        {
+          "district": "Unnao",
+          "grid_cells": 4557,
+          "valid_cells": 4108,
+          "valid_percent": 90.147
+        },
+        {
+          "district": "Kanpur Dehat",
+          "grid_cells": 3180,
+          "valid_cells": 2868,
+          "valid_percent": 90.189
+        },
+        {
+          "district": "Hathras",
+          "grid_cells": 1780,
+          "valid_cells": 1687,
+          "valid_percent": 94.775
+        }
+      ]
+    },
+    "2024": {
+      "districts": 75,
+      "cases": 13477.0,
+      "indigenous": 13474.0,
+      "population_000s": 237081.0,
+      "corrected_table_mismatches": [],
+      "old_table_wrong_case_rows": 72,
+      "old_opposite_year_column_matches": 75,
+      "old_wrong_districts": [
+        "Agra",
+        "Aligarh",
+        "Ambedkar Nagar",
+        "Amethi",
+        "Amroha",
+        "Auraiya",
+        "Ayodhya",
+        "Baghpat",
+        "Bahraich",
+        "Ballia",
+        "Balrampur",
+        "Banda",
+        "Barabanki",
+        "Bareilly",
+        "Basti",
+        "Bhadohi",
+        "Bijnor",
+        "Budaun",
+        "Bulandshahr",
+        "Chandauli",
+        "Chitrakoot",
+        "Deoria",
+        "Etah",
+        "Etawah",
+        "Farrukhabad",
+        "Fatehpur",
+        "Firozabad",
+        "Gautam Buddha Nagar",
+        "Ghaziabad",
+        "Ghazipur",
+        "Gonda",
+        "Gorakhpur",
+        "Hamirpur",
+        "Hapur",
+        "Hardoi",
+        "Hathras",
+        "Jalaun",
+        "Jaunpur",
+        "Jhansi",
+        "Kannauj",
+        "Kanpur Dehat",
+        "Kanpur Nagar",
+        "Kasganj",
+        "Kaushambi",
+        "Kheri",
+        "Kushinagar",
+        "Lalitpur",
+        "Lucknow",
+        "Mahoba",
+        "Maharajganj",
+        "Mathura",
+        "Mau",
+        "Meerut",
+        "Mirzapur",
+        "Moradabad",
+        "Muzaffarnagar",
+        "Pilibhit",
+        "Pratapgarh",
+        "Prayagraj",
+        "Rae Bareli",
+        "Rampur",
+        "Sambhal",
+        "Sant Kabeer Nagar",
+        "Shahjahanpur",
+        "Shamli",
+        "Shravasti",
+        "Siddharth Nagar",
+        "Sitapur",
+        "Sonbhadra",
+        "Sultanpur",
+        "Unnao",
+        "Varanasi"
+      ],
+      "inputs": {
+        "Rain": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 99.99,
+          "aligned_range": [
+            0.22210973501205444,
+            1.0
+          ]
+        },
+        "WaterDist": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 93.059,
+          "aligned_range": [
+            -0.02066030353307724,
+            1.0431771278381348
+          ]
+        },
+        "LST": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 93.059,
+          "aligned_range": [
+            -0.16948050260543823,
+            1.1573213338851929
+          ]
+        },
+        "NDWI": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 92.57,
+          "aligned_range": [
+            -0.0647454634308815,
+            1.0178439617156982
+          ]
+        },
+        "NDVI": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 93.026,
+          "aligned_range": [
+            -0.10971439629793167,
+            1.066105842590332
+          ]
+        },
+        "NDMI": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 93.026,
+          "aligned_range": [
+            0.37576720118522644,
+            0.7888186573982239
+          ]
+        },
+        "PopDensity": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 80.63,
+          "aligned_range": [
+            5.114389932714403e-05,
+            0.13965126872062683
+          ]
+        },
+        "WaterProx_JRC": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 99.99,
+          "aligned_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "Elevation": {
+          "native_size": [
+            744,
+            728
+          ],
+          "grid_matches_LST": true,
+          "valid_inside_percent": 98.596,
+          "aligned_range": [
+            0.03980197384953499,
+            1.0
+          ]
+        }
+      },
+      "model_valid_inside_percent": 75.762,
+      "input_common_inside_percent": 75.762,
+      "model_valid_without_complete_inputs": 0,
+      "current_AHP_formula_rmse_on_common_cells": 1.0663910207200149e-08,
+      "current_AHP_formula_max_error": 2.980213609227178e-08,
+      "district_CSV_vs_GeoPackage_differences": [],
+      "null_embedded_disease_fields": {
+        "up_malaria": 75,
+        "up_malar_1": 75,
+        "up_malar_2": 75,
+        "up_malar_3": 75,
+        "up_malar_4": 75,
+        "up_malar_5": 75,
+        "up_malar_6": 75,
+        "up_malar_7": 75,
+        "up_malar_8": 75,
+        "up_malar_9": 75,
+        "up_malar10": 75,
+        "up_malar11": 75,
+        "up_malar12": 75,
+        "up_malar13": 75,
+        "up_malar14": 75,
+        "up_malar15": 75,
+        "up_malar16": 75,
+        "up_malar17": 75,
+        "up_malar18": 75,
+        "up_malar19": 75,
+        "up_malar20": 75,
+        "up_malar21": 75,
+        "up_malar22": 75,
+        "up_malar23": 75,
+        "up_malar24": 75,
+        "up_malar25": 75,
+        "up_malar26": 75,
+        "up_malar27": 75,
+        "up_malar28": 75,
+        "up_malar29": 75,
+        "up_malar30": 75,
+        "up_malar31": 75,
+        "up_malar32": 75,
+        "up_malar33": 75,
+        "up_malar34": 75,
+        "up_malar35": 75,
+        "up_malar36": 75,
+        "up_malar37": 75,
+        "up_malar38": 75
+      },
+      "stored_validation_table_different_suitability_rows": 75,
+      "district_coverage": [
+        {
+          "district": "Sonbhadra",
+          "grid_cells": 6806,
+          "valid_cells": 2833,
+          "valid_percent": 41.625
+        },
+        {
+          "district": "Ballia",
+          "grid_cells": 3010,
+          "valid_cells": 1661,
+          "valid_percent": 55.183
+        },
+        {
+          "district": "Jhansi",
+          "grid_cells": 5019,
+          "valid_cells": 2770,
+          "valid_percent": 55.19
+        },
+        {
+          "district": "Kushinagar",
+          "grid_cells": 2904,
+          "valid_cells": 1626,
+          "valid_percent": 55.992
+        },
+        {
+          "district": "Lalitpur",
+          "grid_cells": 5049,
+          "valid_cells": 2934,
+          "valid_percent": 58.111
+        },
+        {
+          "district": "Chandauli",
+          "grid_cells": 2554,
+          "valid_cells": 1487,
+          "valid_percent": 58.222
+        },
+        {
+          "district": "Deoria",
+          "grid_cells": 2525,
+          "valid_cells": 1509,
+          "valid_percent": 59.762
+        },
+        {
+          "district": "Agra",
+          "grid_cells": 4034,
+          "valid_cells": 2424,
+          "valid_percent": 60.089
+        },
+        {
+          "district": "Siddharth Nagar",
+          "grid_cells": 2930,
+          "valid_cells": 1781,
+          "valid_percent": 60.785
+        },
+        {
+          "district": "Chitrakoot",
+          "grid_cells": 3064,
+          "valid_cells": 1875,
+          "valid_percent": 61.195
+        },
+        {
+          "district": "Gautam Buddha Nagar",
+          "grid_cells": 1464,
+          "valid_cells": 922,
+          "valid_percent": 62.978
+        },
+        {
+          "district": "Gorakhpur",
+          "grid_cells": 3343,
+          "valid_cells": 2109,
+          "valid_percent": 63.087
+        },
+        {
+          "district": "Bahraich",
+          "grid_cells": 4350,
+          "valid_cells": 2829,
+          "valid_percent": 65.034
+        },
+        {
+          "district": "Maharajganj",
+          "grid_cells": 2948,
+          "valid_cells": 1947,
+          "valid_percent": 66.045
+        },
+        {
+          "district": "Sant Kabeer Nagar",
+          "grid_cells": 1627,
+          "valid_cells": 1098,
+          "valid_percent": 67.486
+        },
+        {
+          "district": "Mirzapur",
+          "grid_cells": 4526,
+          "valid_cells": 3077,
+          "valid_percent": 67.985
+        },
+        {
+          "district": "Mathura",
+          "grid_cells": 3339,
+          "valid_cells": 2271,
+          "valid_percent": 68.014
+        },
+        {
+          "district": "Rampur",
+          "grid_cells": 2372,
+          "valid_cells": 1624,
+          "valid_percent": 68.465
+        },
+        {
+          "district": "Mahoba",
+          "grid_cells": 2873,
+          "valid_cells": 2000,
+          "valid_percent": 69.614
+        },
+        {
+          "district": "Prayagraj",
+          "grid_cells": 5480,
+          "valid_cells": 3888,
+          "valid_percent": 70.949
+        },
+        {
+          "district": "Shravasti",
+          "grid_cells": 2519,
+          "valid_cells": 1793,
+          "valid_percent": 71.179
+        },
+        {
+          "district": "Ayodhya",
+          "grid_cells": 2751,
+          "valid_cells": 1967,
+          "valid_percent": 71.501
+        },
+        {
+          "district": "Banda",
+          "grid_cells": 4560,
+          "valid_cells": 3298,
+          "valid_percent": 72.325
+        },
+        {
+          "district": "Etawah",
+          "grid_cells": 2321,
+          "valid_cells": 1697,
+          "valid_percent": 73.115
+        },
+        {
+          "district": "Mau",
+          "grid_cells": 1709,
+          "valid_cells": 1253,
+          "valid_percent": 73.318
+        },
+        {
+          "district": "Pilibhit",
+          "grid_cells": 3493,
+          "valid_cells": 2577,
+          "valid_percent": 73.776
+        },
+        {
+          "district": "Saharanpur",
+          "grid_cells": 3728,
+          "valid_cells": 2751,
+          "valid_percent": 73.793
+        },
+        {
+          "district": "Balrampur",
+          "grid_cells": 3057,
+          "valid_cells": 2274,
+          "valid_percent": 74.387
+        },
+        {
+          "district": "Ghazipur",
+          "grid_cells": 3384,
+          "valid_cells": 2531,
+          "valid_percent": 74.793
+        },
+        {
+          "district": "Varanasi",
+          "grid_cells": 1521,
+          "valid_cells": 1138,
+          "valid_percent": 74.819
+        },
+        {
+          "district": "Basti",
+          "grid_cells": 2677,
+          "valid_cells": 2023,
+          "valid_percent": 75.57
+        },
+        {
+          "district": "Shahjahanpur",
+          "grid_cells": 4558,
+          "valid_cells": 3491,
+          "valid_percent": 76.591
+        },
+        {
+          "district": "Bareilly",
+          "grid_cells": 4118,
+          "valid_cells": 3190,
+          "valid_percent": 77.465
+        },
+        {
+          "district": "Kheri",
+          "grid_cells": 7680,
+          "valid_cells": 5976,
+          "valid_percent": 77.812
+        },
+        {
+          "district": "Ghaziabad",
+          "grid_cells": 900,
+          "valid_cells": 703,
+          "valid_percent": 78.111
+        },
+        {
+          "district": "Bhadohi",
+          "grid_cells": 1022,
+          "valid_cells": 801,
+          "valid_percent": 78.376
+        },
+        {
+          "district": "Farrukhabad",
+          "grid_cells": 2183,
+          "valid_cells": 1719,
+          "valid_percent": 78.745
+        },
+        {
+          "district": "Ambedkar Nagar",
+          "grid_cells": 2354,
+          "valid_cells": 1856,
+          "valid_percent": 78.845
+        },
+        {
+          "district": "Azamgarh",
+          "grid_cells": 4212,
+          "valid_cells": 3323,
+          "valid_percent": 78.894
+        },
+        {
+          "district": "Moradabad",
+          "grid_cells": 1987,
+          "valid_cells": 1568,
+          "valid_percent": 78.913
+        },
+        {
+          "district": "Bijnor",
+          "grid_cells": 4542,
+          "valid_cells": 3604,
+          "valid_percent": 79.348
+        },
+        {
+          "district": "Gonda",
+          "grid_cells": 3998,
+          "valid_cells": 3178,
+          "valid_percent": 79.49
+        },
+        {
+          "district": "Baghpat",
+          "grid_cells": 1322,
+          "valid_cells": 1057,
+          "valid_percent": 79.955
+        },
+        {
+          "district": "Jaunpur",
+          "grid_cells": 4035,
+          "valid_cells": 3271,
+          "valid_percent": 81.066
+        },
+        {
+          "district": "Jalaun",
+          "grid_cells": 4555,
+          "valid_cells": 3720,
+          "valid_percent": 81.668
+        },
+        {
+          "district": "Pratapgarh",
+          "grid_cells": 3713,
+          "valid_cells": 3039,
+          "valid_percent": 81.848
+        },
+        {
+          "district": "Kaushambi",
+          "grid_cells": 1774,
+          "valid_cells": 1452,
+          "valid_percent": 81.849
+        },
+        {
+          "district": "Muzaffarnagar",
+          "grid_cells": 2654,
+          "valid_cells": 2177,
+          "valid_percent": 82.027
+        },
+        {
+          "district": "Mainpuri",
+          "grid_cells": 2742,
+          "valid_cells": 2265,
+          "valid_percent": 82.604
+        },
+        {
+          "district": "Budaun",
+          "grid_cells": 4262,
+          "valid_cells": 3552,
+          "valid_percent": 83.341
+        },
+        {
+          "district": "Kasganj",
+          "grid_cells": 1955,
+          "valid_cells": 1632,
+          "valid_percent": 83.478
+        },
+        {
+          "district": "Shamli",
+          "grid_cells": 1371,
+          "valid_cells": 1145,
+          "valid_percent": 83.516
+        },
+        {
+          "district": "Hardoi",
+          "grid_cells": 5995,
+          "valid_cells": 5007,
+          "valid_percent": 83.52
+        },
+        {
+          "district": "Hapur",
+          "grid_cells": 1096,
+          "valid_cells": 916,
+          "valid_percent": 83.577
+        },
+        {
+          "district": "Barabanki",
+          "grid_cells": 3828,
+          "valid_cells": 3210,
+          "valid_percent": 83.856
+        },
+        {
+          "district": "Meerut",
+          "grid_cells": 2586,
+          "valid_cells": 2202,
+          "valid_percent": 85.151
+        },
+        {
+          "district": "Sultanpur",
+          "grid_cells": 2658,
+          "valid_cells": 2273,
+          "valid_percent": 85.515
+        },
+        {
+          "district": "Kannauj",
+          "grid_cells": 2090,
+          "valid_cells": 1802,
+          "valid_percent": 86.22
+        },
+        {
+          "district": "Firozabad",
+          "grid_cells": 2363,
+          "valid_cells": 2038,
+          "valid_percent": 86.246
+        },
+        {
+          "district": "Hamirpur",
+          "grid_cells": 4217,
+          "valid_cells": 3645,
+          "valid_percent": 86.436
+        },
+        {
+          "district": "Fatehpur",
+          "grid_cells": 4145,
+          "valid_cells": 3597,
+          "valid_percent": 86.779
+        },
+        {
+          "district": "Sitapur",
+          "grid_cells": 5734,
+          "valid_cells": 4987,
+          "valid_percent": 86.972
+        },
+        {
+          "district": "Kanpur Nagar",
+          "grid_cells": 3001,
+          "valid_cells": 2624,
+          "valid_percent": 87.438
+        },
+        {
+          "district": "Etah",
+          "grid_cells": 2498,
+          "valid_cells": 2194,
+          "valid_percent": 87.83
+        },
+        {
+          "district": "Bulandshahr",
+          "grid_cells": 3507,
+          "valid_cells": 3093,
+          "valid_percent": 88.195
+        },
+        {
+          "district": "Aligarh",
+          "grid_cells": 3748,
+          "valid_cells": 3311,
+          "valid_percent": 88.34
+        },
+        {
+          "district": "Amethi",
+          "grid_cells": 3105,
+          "valid_cells": 2748,
+          "valid_percent": 88.502
+        },
+        {
+          "district": "Lucknow",
+          "grid_cells": 2530,
+          "valid_cells": 2244,
+          "valid_percent": 88.696
+        },
+        {
+          "district": "Amroha",
+          "grid_cells": 2219,
+          "valid_cells": 1969,
+          "valid_percent": 88.734
+        },
+        {
+          "district": "Auraiya",
+          "grid_cells": 2008,
+          "valid_cells": 1790,
+          "valid_percent": 89.143
+        },
+        {
+          "district": "Sambhal",
+          "grid_cells": 2681,
+          "valid_cells": 2399,
+          "valid_percent": 89.482
+        },
+        {
+          "district": "Rae Bareli",
+          "grid_cells": 3273,
+          "valid_cells": 2941,
+          "valid_percent": 89.856
+        },
+        {
+          "district": "Unnao",
+          "grid_cells": 4557,
+          "valid_cells": 4108,
+          "valid_percent": 90.147
+        },
+        {
+          "district": "Kanpur Dehat",
+          "grid_cells": 3180,
+          "valid_cells": 2868,
+          "valid_percent": 90.189
+        },
+        {
+          "district": "Hathras",
+          "grid_cells": 1780,
+          "valid_cells": 1687,
+          "valid_percent": 94.775
+        }
+      ]
+    }
+  },
+  "boundary_geometry": {
+    "Himachal Pradesh": {
+      "features": 12,
+      "empty": 0,
+      "missing": 0,
+      "invalid_names": []
+    },
+    "Bihar": {
+      "features": 38,
+      "empty": 0,
+      "missing": 0,
+      "invalid_names": []
+    },
+    "Haryana": {
+      "features": 22,
+      "empty": 0,
+      "missing": 0,
+      "invalid_names": []
+    },
+    "Punjab": {
+      "features": 22,
+      "empty": 0,
+      "missing": 0,
+      "invalid_names": []
+    },
+    "Rajasthan": {
+      "features": 33,
+      "empty": 0,
+      "missing": 0,
+      "invalid_names": []
+    },
+    "Uttarakhand": {
+      "features": 13,
+      "empty": 0,
+      "missing": 0,
+      "invalid_names": []
+    },
+    "Uttar Pradesh": {
+      "features": 75,
+      "empty": 0,
+      "missing": 0,
+      "invalid_names": []
+    }
+  },
+  "UP_optimized_workflow": {
+    "hardcoded_weight_sum": 1.0198,
+    "saved_final_weight_sum": 0.9999999999999999,
+    "differences": [
+      {
+        "criterion": "Rain",
+        "script": 0.01,
+        "saved_final": 0.0042
+      },
+      {
+        "criterion": "WaterDist",
+        "script": 0.1175,
+        "saved_final": 0.2491
+      },
+      {
+        "criterion": "LST",
+        "script": 0.01,
+        "saved_final": 0.0042
+      },
+      {
+        "criterion": "NDWI",
+        "script": 0.01,
+        "saved_final": 0.0042
+      },
+      {
+        "criterion": "NDVI",
+        "script": 0.2802,
+        "saved_final": 0.1271
+      },
+      {
+        "criterion": "NDMI",
+        "script": 0.2658,
+        "saved_final": 0.243
+      },
+      {
+        "criterion": "PopDensity",
+        "script": 0.2625,
+        "saved_final": 0.2331
+      },
+      {
+        "criterion": "WaterProx_JRC",
+        "script": 0.0538,
+        "saved_final": 0.13
+      },
+      {
+        "criterion": "Elevation",
+        "script": 0.01,
+        "saved_final": 0.0051
+      }
+    ],
+    "saved_OPT_rasters_found": false,
+    "saved_FIXED_rasters_found": false,
+    "note": "No matching named OPT or FIXED rasters were found. This does not prove no alternative version exists under another name."
+  },
+  "methods": {
+    "annual_report_comparison": "Compare district population, BSC, RDT, indigenous cases and total cases with the matching 2023 annual-report worksheet. Compare totals and arithmetic separately. This confirms agreement with supplied files, not source correctness.",
+    "coverage": "Rasterize supplied district polygons on the existing LST grid using pixel centers. Require all nine input bands to be finite and valid. Percentages count grid cells, not exact polygon area. Existing source mask semantics remain unverified.",
+    "UP_formula": "Compare existing AHP output across all common valid cells with the nine supplied processed bands and the legacy hardcoded AHP weights. Largest absolute difference below 3e-8.",
+    "limitations": "No live external source revision check, population replacement, manual verification of every PDF cell, spatial held-out validation, ecological membership verification or new state integration was performed. Source files and viewer were unchanged during this audit."
+  }
+}

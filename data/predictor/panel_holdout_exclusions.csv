@@ -1,0 +1,13 @@
+state,year,kind,unit,reason
+Karnataka,2022,unallocated_unit,A.M.U. Almatti#,NCVBDC malaria 2022 sheet; anti-malaria project unit; the PDFs have no footnote that names a host district
+Karnataka,2022,unallocated_unit,A.M.U. Kembhavi#,NCVBDC malaria 2022 sheet; anti-malaria project unit; the PDFs have no footnote that names a host district
+Karnataka,2022,unallocated_unit,Bhemarayanagudi,"NCVBDC malaria 2022 sheet; anti-malaria project unit (A.M.U. B. Gudi# in 2024; inferred); no footnote names a host district; 2023 population 1,697k is implausible (D5)"
+Karnataka,2022,unallocated_unit,U.K.P.N. PURA#,NCVBDC malaria 2022 sheet; Upper Krishna Project Narayanpur unit (inferred from name); no footnote names a host district
+Karnataka,2023,unallocated_unit,A.M.U. Almatti#,NCVBDC malaria 2023 sheet; anti-malaria project unit; the PDFs have no footnote that names a host district
+Karnataka,2023,unallocated_unit,A.M.U. Kembhavi#,NCVBDC malaria 2023 sheet; anti-malaria project unit; the PDFs have no footnote that names a host district
+Karnataka,2023,unallocated_unit,Bhemarayanagudi,"NCVBDC malaria 2023 sheet; anti-malaria project unit (A.M.U. B. Gudi# in 2024; inferred); no footnote names a host district; 2023 population 1,697k is implausible (D5)"
+Karnataka,2023,unallocated_unit,U.K.P.N. PURA#,NCVBDC malaria 2023 sheet; Upper Krishna Project Narayanpur unit (inferred from name); no footnote names a host district
+Karnataka,2024,unallocated_unit,A.M.U.,"NCVBDC malaria 2024 sheet; unnamed 2024 project unit; population 90k is close to A.M.U. Kembhavi# 2022 (89k), which has no 2024 row (inferred, not proven); no host district evidenced"
+Karnataka,2024,unallocated_unit,A.M.U. Almatti#,NCVBDC malaria 2024 sheet; anti-malaria project unit; the PDFs have no footnote that names a host district
+Karnataka,2024,unallocated_unit,A.M.U. B. Gudi#,NCVBDC malaria 2024 sheet; anti-malaria project unit (probably = Bhemarayanagudi of 2022-23; inferred); no footnote names a host district
+Karnataka,2024,unallocated_unit,U.K.P.N. PURA#,NCVBDC malaria 2024 sheet; Upper Krishna Project Narayanpur unit (inferred from name); no footnote names a host district

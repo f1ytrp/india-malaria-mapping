@@ -1,0 +1,13 @@
+state,year,layer,mapped_sum,unallocated,mapped_plus_unallocated,printed_state_total,no_data_polygons,check
+West Bengal,2022,total,38055,2539,40594,40594,0,PASS
+West Bengal,2022,indigenous,37499,2539,40038,40038,0,PASS
+West Bengal,2022,api,100667,0,100667,100667,0,PASS
+West Bengal,2023,total,24919,1574,26493,26493,0,PASS
+West Bengal,2023,indigenous,22977,1574,24551,24551,0,PASS
+West Bengal,2023,api,102294,0,102294,102294,0,PASS
+West Bengal,2024,total,20440,1362,21802,21802,0,PASS
+West Bengal,2024,indigenous,19468,1362,20830,20830,0,PASS
+West Bengal,2024,api,101077,0,101077,101077,0,PASS
+West Bengal,2025,total,19840,0,19840,19840,0,PASS
+West Bengal,2025,indigenous,19315,0,19315,19315,0,PASS
+West Bengal,2025,api,120035.233,0,120035.233,120035.233,8,PASS
