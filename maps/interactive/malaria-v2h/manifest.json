@@ -1,0 +1,163 @@
+{
+  "MadhyaPradesh-2022-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/MadhyaPradesh-2022/v2h.tif",
+    "source_sha256": "41c32e15ce7f0653b67fbf4df3651b672da796bf6e54281f92f76b3da046df8a",
+    "sha256": "be258cf2e57e513e7652d3da85401e418c90c2d67504dafaa8ce00a8fe4cf7a7"
+  },
+  "MadhyaPradesh-2023-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/MadhyaPradesh-2023/v2h.tif",
+    "source_sha256": "fbf4ed91e635a8046a22f1bd2663f90165471c657e8c0dd6d9c13fd0a1628854",
+    "sha256": "ea85b7bc174b10759c2efc5b361bd759bfbc8a23cd3f38b7924e57ea455e2ed3"
+  },
+  "MadhyaPradesh-2024-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/MadhyaPradesh-2024/v2h.tif",
+    "source_sha256": "53941e51b6b1055d78305c875f8a66d3e88f11bbe9721f06f75f01b6fe68b7ee",
+    "sha256": "9ca99ed53e33a5ef59dbfd1b6f55c9d5955127bf5c32d0a0a2d08ccb53aedb1a"
+  },
+  "MadhyaPradesh-2025-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/MadhyaPradesh-2025/v2h.tif",
+    "source_sha256": "d953d8539d1c0b2d23ba01bd71add1be0ba243cc85bda2bee68311ac7c45fe48",
+    "sha256": "89394767363df8d18e3dcf9163ae85044e340fb2b9d68ca3290de8f911e94a97"
+  },
+  "MadhyaPradesh-district-suitability.geojson": {
+    "sha256": "4d458e54043bbcb3a3060ca2a350456bcbee9bb035165204e64ea8d54f3c0db6"
+  },
+  "Jharkhand-2022-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Jharkhand-2022/v2h.tif",
+    "source_sha256": "ffaf89d44806fe3d13719796db67691cdb68f4fd98fa86f5b8b2776f25e77753",
+    "sha256": "2a78e427d2e802b073a5e3b0733cc51cbf935ce7ff7d6309d1ea773882a09d16"
+  },
+  "Jharkhand-2023-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Jharkhand-2023/v2h.tif",
+    "source_sha256": "6c5766ffee223588132971fbc8a5ffa5ba1382b9e5a13cbdd32add1c39faa801",
+    "sha256": "3c6a27f2f10fa73fb86395a705606bab1465757c49c55ee13213e54dc6af426d"
+  },
+  "Jharkhand-2024-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Jharkhand-2024/v2h.tif",
+    "source_sha256": "88239c8141f6a9cc66e917568f908589162c27de72485e54b11a632a5f40c2c0",
+    "sha256": "a8471242056f1db6701cafd65060939bf60926c30279bc16a2cfc486e5b21f5a"
+  },
+  "Jharkhand-2025-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Jharkhand-2025/v2h.tif",
+    "source_sha256": "e950391bdc629539df8445315b642408a0a8568647ca0cc2465b65e328620d34",
+    "sha256": "f27f5147143ecd398d5ecc58a302e50fa27d7599344033eae28fc3d7eb6e1521"
+  },
+  "Jharkhand-district-suitability.geojson": {
+    "sha256": "be4c237457c128468e76697d07ef628ca45259e521ffbebcfedd99db79fc3c6d"
+  },
+  "Maharashtra-2022-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Maharashtra-2022/v2h.tif",
+    "source_sha256": "166d0695205aeade2d01ffc5a9ef9ac5d91dd6490717143c5e332387df21cf7c",
+    "sha256": "ebbb29e7ef00f86c3ff4f12825cb3ff5066187abd8c550fa3e9250659e7fa510"
+  },
+  "Maharashtra-2023-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Maharashtra-2023/v2h.tif",
+    "source_sha256": "74ab1ccd466f3a346e41615a08eae60faf44e57cbb1d21c6728a498831725b9d",
+    "sha256": "4da4766ecb21530de7cac25a4b4c1b55e2efa3f03e9931dfc5f6247dd9ad2947"
+  },
+  "Maharashtra-2024-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Maharashtra-2024/v2h.tif",
+    "source_sha256": "8023b5ffe8026f0c45056b47d9d6d9700931931de850d45751ced4623320e1b8",
+    "sha256": "e0a966c4a7090746bd8181db54b5d76fd59f7be86350b8261498628131c773b3"
+  },
+  "Maharashtra-2025-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Maharashtra-2025/v2h.tif",
+    "source_sha256": "ed64d42bbfb652232af7354cebebea4b987f32964ece9559fbdf7acf07ca276c",
+    "sha256": "8a693eebafa63c7ae6b52b7d6ca031c1097ec8f35cb2c7329f29107eca52116a"
+  },
+  "Maharashtra-district-suitability.geojson": {
+    "sha256": "e5a6fc75d5b86a4a71c038bf192b4b2c29e3e3931ce253c7baab1e8a33dd88a0"
+  },
+  "Karnataka-2022-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Karnataka-2022/v2h.tif",
+    "source_sha256": "63ea24bc85220d8e28a54e512a3963964e44c2ceffbfe7e4542c4704b5e88557",
+    "sha256": "12f19986d8b53aee0bc99b4d3d2c6ea23efda183394d73789e35b6c418acc86c"
+  },
+  "Karnataka-2023-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Karnataka-2023/v2h.tif",
+    "source_sha256": "fc183b525e1a008bf3000ce2adbf401fcfa241f6ac56fdc816335dd7d56b90be",
+    "sha256": "993ca2586073f427276620fb375e6e303bfd50f12b1b9f1ad328be875375ec2d"
+  },
+  "Karnataka-2024-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Karnataka-2024/v2h.tif",
+    "source_sha256": "304fb7b73dd8f2eda60005a715c6eae15b4299444cc250676fea74fa49837ab7",
+    "sha256": "952b1f00b33c9a3f03432062cec15bdba06d85166402a4e6e76e2298e420158b"
+  },
+  "Karnataka-2025-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Karnataka-2025/v2h.tif",
+    "source_sha256": "80d0e66e38b4e22c64505d4a2723b45caddedda95a88232010d2c3b6d310bf70",
+    "sha256": "9e5d143dff3b194e148c664136e2ce43697e1490b6a6cceb6baae74ff59d5d07"
+  },
+  "Karnataka-district-suitability.geojson": {
+    "sha256": "c0975f9e268589eb76503e7834797200fef61dd75b1d75f2471742946d4ae1a9"
+  },
+  "Kerala-2022-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Kerala-2022/v2h.tif",
+    "source_sha256": "c5e6e6c5a0914d2941883db0b09ae92b1cc4e5f7abdb6cd46ff7ad2490cf30b8",
+    "sha256": "f33ad4429a3653b8df4ccd196feed74154c02613331db561a62c1ac8e79d32c2"
+  },
+  "Kerala-2023-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Kerala-2023/v2h.tif",
+    "source_sha256": "3f8675aaaf13018c7d2c408b209fb2653990642d05acb9bd4c3866335326dc03",
+    "sha256": "de473a8c8b6c51686f06fcda3cb32c6c9b191ed070dce667cd65b11ed3eed034"
+  },
+  "Kerala-2024-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Kerala-2024/v2h.tif",
+    "source_sha256": "1f3e50a341d2048b6e57473a4dcd465ea4b2787fba24ba5b75f0bde5fb5217cc",
+    "sha256": "8c1900c2b9b19d57e5c58ea55b88f3275c8961b40875c605491749526ef55518"
+  },
+  "Kerala-2025-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Kerala-2025/v2h.tif",
+    "source_sha256": "70358b7bb473ac40b666f8146f05c9659c6d4e096303d3df7be43a16ffd8a773",
+    "sha256": "9b9b24ad1b8f12d5a03eac2f2b0083d9249bcc250d8f6ba6573525e97a2c3a29"
+  },
+  "Kerala-district-suitability.geojson": {
+    "sha256": "6c2ace1e7ce85d9faf4cd84a3a0567383e91f31964d9b8198ae7239a830619c4"
+  },
+  "Odisha-2022-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Odisha-2022/v2h.tif",
+    "source_sha256": "a348ca0734d1d55b1787b2dda7262531f86936a251f03af8749a639739d62b85",
+    "sha256": "712a2af437a400d16d8de70dbe3507e3627d5eb9b32764a1af52cf88f7c669cb"
+  },
+  "Odisha-2023-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Odisha-2023/v2h.tif",
+    "source_sha256": "683e250d0a0bb27964ddfe9e2329a2604f750cf2c8d07e230d393ebbbfc32a90",
+    "sha256": "19f7771c5dd055ed0f9fb07cd74125afe42c4b409c9c2029c2abcfe0a7dcd2b3"
+  },
+  "Odisha-2024-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Odisha-2024/v2h.tif",
+    "source_sha256": "3dace2907826615a6b3b15ad6e0de37e59ece7d4a1c216a4962d8e25fd369bbb",
+    "sha256": "aa42e907f83c7f104a1f921cc184f54d4c7337cd6ac5c764fb6ee1692ca49345"
+  },
+  "Odisha-2025-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Odisha-2025/v2h.tif",
+    "source_sha256": "d5fd77f2f23c1e185acf5ad9630eb9e5e10693f73ad0303346b386fc17bb585c",
+    "sha256": "0a55c6e43e776d3b12e0e7b1b710e158c08bb08cfd0a88263e74c9cf5eee9f5e"
+  },
+  "Odisha-district-suitability.geojson": {
+    "sha256": "556ef537fbadfe87bb0fb2a91e37bdac5adae91ff2955e3184b98e72637f7efb"
+  },
+  "Chhattisgarh-2022-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Chhattisgarh-2022/v2h.tif",
+    "source_sha256": "bb54686820453c0b47a48af0c3131d614257bf4111caa2185db5d507495fb1c9",
+    "sha256": "a3950b9c503906b252cefadfa1fa4b5c002c94f857293e7f611678f34d4dc214"
+  },
+  "Chhattisgarh-2023-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Chhattisgarh-2023/v2h.tif",
+    "source_sha256": "a460fe715dce1c97553ae93dbd687c6beee405a39f48536bdecdf2d08c143348",
+    "sha256": "809f6f9bf8eebce78545930fac72011d620659d0b242e93dcc9fd23a955638cc"
+  },
+  "Chhattisgarh-2024-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Chhattisgarh-2024/v2h.tif",
+    "source_sha256": "3ab42a1eaf624726bf8ea82e77a63534ae0db33f61c54ffe68aab6621fb3f71f",
+    "sha256": "1c06b411501e92336592fc8fa0be2736c88412f461e260178c074280e719a3e2"
+  },
+  "Chhattisgarh-2025-V2H.tif": {
+    "source": "runs/v2h-2026-11-29/Chhattisgarh-2025/v2h.tif",
+    "source_sha256": "c68e30d28feeeb95de8654ac21142526531fded5e91fb9f7f409573ef2734f1f",
+    "sha256": "4c79d8ab029797bab284bb05926eeb35370f0bd8fb1df9c3226f8f7ab6f99bdc"
+  },
+  "Chhattisgarh-district-suitability.geojson": {
+    "sha256": "a34f33e2aba416859366e0e21740dbdf30a51ef3402079672338b8044b4fea64"
+  }
+}

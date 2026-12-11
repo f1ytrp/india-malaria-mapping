@@ -1,0 +1,285 @@
+{
+ "AndhraPradesh": {
+  "name": "Andhra Pradesh",
+  "slug": "andhra-pradesh",
+  "file": "andhra-pradesh-malaria-observations.geojson",
+  "features": 13,
+  "layers": {
+   "2022": {
+    "total": {
+     "field": "total_cases_2022",
+     "breaks": [
+      6,
+      12,
+      26,
+      180,
+      4117
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Andhra Pradesh, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/ap/crosswalk_ap.csv). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alluri Sitharama Raju -> Visakhapatnam (aggregated up); Anakapalli -> Visakhapatnam (aggregated up); Annamayya -> Kadapa(YSR) (aggregated up); Bapatla -> Guntur (aggregated up); Eluru -> West Godavari (aggregated up); Kakinada -> East Godavari (aggregated up); Konaseema -> East Godavari (aggregated up); NTR -> Krishna (aggregated up); Nandyal -> Kurnool (aggregated up); Palnadu -> Guntur (aggregated up); Parvathipuram Manyam -> Vizianagaram (aggregated up); Sri Sathya Sai -> Anantapur (aggregated up); Tirupati -> Chittoor (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 2022 + unallocated 0 = printed state total 2022."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2022",
+     "breaks": [
+      6,
+      12,
+      26,
+      180,
+      4114
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Andhra Pradesh, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/ap/crosswalk_ap.csv). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alluri Sitharama Raju -> Visakhapatnam (aggregated up); Anakapalli -> Visakhapatnam (aggregated up); Annamayya -> Kadapa(YSR) (aggregated up); Bapatla -> Guntur (aggregated up); Eluru -> West Godavari (aggregated up); Kakinada -> East Godavari (aggregated up); Konaseema -> East Godavari (aggregated up); NTR -> Krishna (aggregated up); Nandyal -> Kurnool (aggregated up); Palnadu -> Guntur (aggregated up); Parvathipuram Manyam -> Vizianagaram (aggregated up); Sri Sathya Sai -> Anantapur (aggregated up); Tirupati -> Chittoor (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 2022 + unallocated 0 = printed state total 2022."
+     ]
+    },
+    "api": {
+     "field": "api_2022",
+     "breaks": [
+      0.0014,
+      0.0032,
+      0.0057,
+      0.045,
+      1.123
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Andhra Pradesh, NCVBDC annual malaria report 2022 (1 January to 31 December 2022). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/ap/crosswalk_ap.csv). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Prakasam: rate unvalidated: population 2341k is flagged in 3 years.",
+      "Population flag, Krishna: rate unvalidated: population 3854k is flagged in 1 years.",
+      "Population flags follow DECISIONS.md D5. .",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alluri Sitharama Raju -> Visakhapatnam (aggregated up); Anakapalli -> Visakhapatnam (aggregated up); Annamayya -> Kadapa(YSR) (aggregated up); Bapatla -> Guntur (aggregated up); Eluru -> West Godavari (aggregated up); Kakinada -> East Godavari (aggregated up); Konaseema -> East Godavari (aggregated up); NTR -> Krishna (aggregated up); Nandyal -> Kurnool (aggregated up); Palnadu -> Guntur (aggregated up); Parvathipuram Manyam -> Vizianagaram (aggregated up); Sri Sathya Sai -> Anantapur (aggregated up); Tirupati -> Chittoor (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 50894k + unallocated 0k = printed state population 50894k (before any imputed denominator).",
+      "2 map units use the Census 2011 population as the rate denominator because their NCVBDC population failed the check (field api_basis_2022; flags_2022)."
+     ]
+    }
+   },
+   "2023": {
+    "total": {
+     "field": "total_cases_2023",
+     "breaks": [
+      6,
+      12,
+      26,
+      180,
+      4117
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Andhra Pradesh, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/ap/crosswalk_ap.csv). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alluri Sitharama Raju -> Visakhapatnam (aggregated up); Anakapalli -> Visakhapatnam (aggregated up); Annamayya -> Kadapa(YSR) (aggregated up); Bapatla -> Guntur (aggregated up); Eluru -> West Godavari (aggregated up); Kakinada -> East Godavari (aggregated up); Konaseema -> East Godavari (aggregated up); NTR -> Krishna (aggregated up); Nandyal -> Kurnool (aggregated up); Palnadu -> Guntur (aggregated up); Parvathipuram Manyam -> Vizianagaram (aggregated up); Sri Sathya Sai -> Anantapur (aggregated up); Tirupati -> Chittoor (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 5268 + unallocated 0 = printed state total 5268."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2023",
+     "breaks": [
+      6,
+      12,
+      26,
+      180,
+      4114
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Andhra Pradesh, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/ap/crosswalk_ap.csv). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alluri Sitharama Raju -> Visakhapatnam (aggregated up); Anakapalli -> Visakhapatnam (aggregated up); Annamayya -> Kadapa(YSR) (aggregated up); Bapatla -> Guntur (aggregated up); Eluru -> West Godavari (aggregated up); Kakinada -> East Godavari (aggregated up); Konaseema -> East Godavari (aggregated up); NTR -> Krishna (aggregated up); Nandyal -> Kurnool (aggregated up); Palnadu -> Guntur (aggregated up); Parvathipuram Manyam -> Vizianagaram (aggregated up); Sri Sathya Sai -> Anantapur (aggregated up); Tirupati -> Chittoor (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 5268 + unallocated 0 = printed state total 5268."
+     ]
+    },
+    "api": {
+     "field": "api_2023",
+     "breaks": [
+      0.0014,
+      0.0032,
+      0.0057,
+      0.045,
+      1.123
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Andhra Pradesh, NCVBDC annual malaria report 2023 (1 January to 31 December 2023). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/ap/crosswalk_ap.csv). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Prakasam: rate unvalidated: population 2454k is flagged in 3 years.",
+      "Population flag, Sri Potti Sriramulu Nellore: rate unvalidated: population 2649k is flagged in 2 years.",
+      "Population flag, Srikakulam: rate unvalidated: population 2350k is flagged in 2 years.",
+      "Population flags follow DECISIONS.md D5. .",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alluri Sitharama Raju -> Visakhapatnam (aggregated up); Anakapalli -> Visakhapatnam (aggregated up); Annamayya -> Kadapa(YSR) (aggregated up); Bapatla -> Guntur (aggregated up); Eluru -> West Godavari (aggregated up); Kakinada -> East Godavari (aggregated up); Konaseema -> East Godavari (aggregated up); NTR -> Krishna (aggregated up); Nandyal -> Kurnool (aggregated up); Palnadu -> Guntur (aggregated up); Parvathipuram Manyam -> Vizianagaram (aggregated up); Sri Sathya Sai -> Anantapur (aggregated up); Tirupati -> Chittoor (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 53171k + unallocated 0k = printed state population 53171k (before any imputed denominator).",
+      "3 map units use the Census 2011 population as the rate denominator because their NCVBDC population failed the check (field api_basis_2023; flags_2023)."
+     ]
+    }
+   },
+   "2024": {
+    "total": {
+     "field": "total_cases_2024",
+     "breaks": [
+      6,
+      12,
+      26,
+      180,
+      4117
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Andhra Pradesh, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/ap/crosswalk_ap.csv). Cases are total = indigenous + imported.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alluri Sitharama -> Visakhapatnam (aggregated up); Anakapalli -> Visakhapatnam (aggregated up); Annamayya -> Kadapa(YSR) (aggregated up); Bapatla -> Guntur (aggregated up); Dr. B.R. Ambedkar -> East Godavari (aggregated up); Eluru -> West Godavari (aggregated up); Kakinada -> East Godavari (aggregated up); Nandyal -> Kurnool (aggregated up); Ntr -> Krishna (aggregated up); Palnadu -> Guntur (aggregated up); Parvathipuram -> Vizianagaram (aggregated up); Sri Sathya Sai -> Anantapur (aggregated up); Tirupati -> Chittoor (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 7866 + unallocated 0 = printed state total 7866."
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2024",
+     "breaks": [
+      6,
+      12,
+      26,
+      180,
+      4114
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Andhra Pradesh, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/ap/crosswalk_ap.csv). Cases are total = indigenous + imported.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alluri Sitharama -> Visakhapatnam (aggregated up); Anakapalli -> Visakhapatnam (aggregated up); Annamayya -> Kadapa(YSR) (aggregated up); Bapatla -> Guntur (aggregated up); Dr. B.R. Ambedkar -> East Godavari (aggregated up); Eluru -> West Godavari (aggregated up); Kakinada -> East Godavari (aggregated up); Nandyal -> Kurnool (aggregated up); Ntr -> Krishna (aggregated up); Palnadu -> Guntur (aggregated up); Parvathipuram -> Vizianagaram (aggregated up); Sri Sathya Sai -> Anantapur (aggregated up); Tirupati -> Chittoor (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 7853 + unallocated 0 = printed state total 7853."
+     ]
+    },
+    "api": {
+     "field": "api_2024",
+     "breaks": [
+      0.0014,
+      0.0032,
+      0.0057,
+      0.045,
+      1.123
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Andhra Pradesh, NCVBDC annual malaria report 2024 (1 January to 31 December 2024). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/ap/crosswalk_ap.csv). Cases are total = indigenous + imported.",
+      "Layer: API = total cases per 1,000 population. Population (thousands) comes from the same NCVBDC row and is added up in the same way as the cases. It is not the Census 2011 population.",
+      "Population flag, Prakasam: rate unvalidated: population 2467k is flagged in 3 years.",
+      "Population flag, Sri Potti Sriramulu Nellore: rate unvalidated: population 2663k is flagged in 2 years.",
+      "Population flag, Srikakulam: rate unvalidated: population 2363k is flagged in 2 years.",
+      "Population flags follow DECISIONS.md D5. .",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alluri Sitharama -> Visakhapatnam (aggregated up); Anakapalli -> Visakhapatnam (aggregated up); Annamayya -> Kadapa(YSR) (aggregated up); Bapatla -> Guntur (aggregated up); Dr. B.R. Ambedkar -> East Godavari (aggregated up); Eluru -> West Godavari (aggregated up); Kakinada -> East Godavari (aggregated up); Nandyal -> Kurnool (aggregated up); Ntr -> Krishna (aggregated up); Palnadu -> Guntur (aggregated up); Parvathipuram -> Vizianagaram (aggregated up); Sri Sathya Sai -> Anantapur (aggregated up); Tirupati -> Chittoor (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 53450k + unallocated 0k = printed state population 53450k (before any imputed denominator).",
+      "3 map units use the Census 2011 population as the rate denominator because their NCVBDC population failed the check (field api_basis_2024; flags_2024)."
+     ]
+    }
+   },
+   "2025": {
+    "total": {
+     "field": "total_cases_2025",
+     "breaks": [
+      6,
+      14,
+      31,
+      380,
+      4117
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Andhra Pradesh, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/ap/crosswalk_ap.csv). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/ap/malaria_ncvbdc_ap_2025_notes.md.",
+      "Layer: total cases (indigenous + imported).",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alluri Sitharama Raju -> Visakhapatnam (aggregated up); Anakapalli -> Visakhapatnam (aggregated up); Annamayya -> Kadapa(YSR) (aggregated up); Bapatla -> Guntur (aggregated up); Dr. B.R. Ambedkar Konaseema -> East Godavari (aggregated up); Eluru -> West Godavari (aggregated up); Kakinada -> East Godavari (aggregated up); Markapuram -> Prakasam (aggregated up); Nandyal -> Kurnool (aggregated up); Ntr -> Krishna (aggregated up); Palnadu -> Guntur (aggregated up); Parvathipuram Manyam -> Vizianagaram (aggregated up); Polavaram -> East Godavari (aggregated up); Sri Sathya Sai -> Anantapur (aggregated up); Tirupati -> Chittoor (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 7878 + unallocated 0 = printed state total 7878.",
+      "PDF page index 2; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Andhra Pradesh             Total Andhra Pradesh                  53845600   10113295     2786687      2242   10109507      2786687       2242    12902224      12898436     1502      6106          210          0        0    7818            20        38          2        0        0      60   1522      6144       212           0        0     7878      80.68   23.95   0.15     0.06   0.12   0.05     7490    2     6",
+      "PDF page index 2, exact population source line: 24 Andhra Pradesh               Sri Potti Sriramulu Nellore            2648737     451021       72225         0     451021        72225          0      523246        523246           6         2           0        0        0           8         1         2          0        0        0       3         7         4         0        0        0       11      36.36   19.75   0.00     0.00   0.00   0.00        8    0     0",
+      "PDF page index 2, exact population source line: 26 Andhra Pradesh               Srikakulam                             2350262     603691      353843         0     603691       353843          0      957534        957534          48        65           0        0        0      113            0         7          0        0        0       7        48        72         0        0        0      120      60.00   40.74   0.05     0.01   0.03   0.01      120    0     1"
+     ]
+    },
+    "indigenous": {
+     "field": "indigenous_cases_2025",
+     "breaks": [
+      6,
+      14,
+      31,
+      380,
+      4114
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Andhra Pradesh, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/ap/crosswalk_ap.csv). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/ap/malaria_ncvbdc_ap_2025_notes.md.",
+      "Layer: indigenous cases only. Imported cases are not shown.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alluri Sitharama Raju -> Visakhapatnam (aggregated up); Anakapalli -> Visakhapatnam (aggregated up); Annamayya -> Kadapa(YSR) (aggregated up); Bapatla -> Guntur (aggregated up); Dr. B.R. Ambedkar Konaseema -> East Godavari (aggregated up); Eluru -> West Godavari (aggregated up); Kakinada -> East Godavari (aggregated up); Markapuram -> Prakasam (aggregated up); Nandyal -> Kurnool (aggregated up); Ntr -> Krishna (aggregated up); Palnadu -> Guntur (aggregated up); Parvathipuram Manyam -> Vizianagaram (aggregated up); Polavaram -> East Godavari (aggregated up); Sri Sathya Sai -> Anantapur (aggregated up); Tirupati -> Chittoor (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: mapped 7818 + unallocated 0 = printed state total 7818.",
+      "PDF page index 2; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Andhra Pradesh             Total Andhra Pradesh                  53845600   10113295     2786687      2242   10109507      2786687       2242    12902224      12898436     1502      6106          210          0        0    7818            20        38          2        0        0      60   1522      6144       212           0        0     7878      80.68   23.95   0.15     0.06   0.12   0.05     7490    2     6",
+      "PDF page index 2, exact population source line: 24 Andhra Pradesh               Sri Potti Sriramulu Nellore            2648737     451021       72225         0     451021        72225          0      523246        523246           6         2           0        0        0           8         1         2          0        0        0       3         7         4         0        0        0       11      36.36   19.75   0.00     0.00   0.00   0.00        8    0     0",
+      "PDF page index 2, exact population source line: 26 Andhra Pradesh               Srikakulam                             2350262     603691      353843         0     603691       353843          0      957534        957534          48        65           0        0        0      113            0         7          0        0        0       7        48        72         0        0        0      120      60.00   40.74   0.05     0.01   0.03   0.01      120    0     1"
+     ]
+    },
+    "api": {
+     "field": "api_2025",
+     "breaks": [
+      0.0017,
+      0.0035,
+      0.0082,
+      0.083,
+      1.123
+     ],
+     "no_data": 0,
+     "warning": "",
+     "notes": [
+      "Andhra Pradesh, NCVBDC annual malaria report 2025 (1 January to 31 December 2025). Reporting units are added to district polygons using the GEO-01 crosswalk (data/observations/ap/crosswalk_ap.csv). Cases are total = indigenous + imported. Source population is in persons; displayed populations are thousands; API is total cases per 1,000. Exact source lines and SHA-256: data/observations/ap/malaria_ncvbdc_ap_2025_notes.md.",
+      "Layer: API = Total Cases / Total divided by the same-year NCVBDC population in thousands. Source persons are converted once by population_000(). It is not Census population.",
+      "Population flag, Sri Potti Sriramulu Nellore: rate unvalidated: population 2648.737k is flagged in 3 years.",
+      "Population flag, Srikakulam: rate unvalidated: population 2350.262k is flagged in 3 years.",
+      "Population flags follow DECISIONS.md D5. Historical imputation is frozen; 2025 uses all four years.",
+      "Grey = no data (missing, or the rate is not validated). The palest class = reported 0. A missing value is never drawn as 0.",
+      "Source units added into a polygon: Alluri Sitharama Raju -> Visakhapatnam (aggregated up); Anakapalli -> Visakhapatnam (aggregated up); Annamayya -> Kadapa(YSR) (aggregated up); Bapatla -> Guntur (aggregated up); Dr. B.R. Ambedkar Konaseema -> East Godavari (aggregated up); Eluru -> West Godavari (aggregated up); Kakinada -> East Godavari (aggregated up); Markapuram -> Prakasam (aggregated up); Nandyal -> Kurnool (aggregated up); Ntr -> Krishna (aggregated up); Palnadu -> Guntur (aggregated up); Parvathipuram Manyam -> Vizianagaram (aggregated up); Polavaram -> East Godavari (aggregated up); Sri Sathya Sai -> Anantapur (aggregated up); Tirupati -> Chittoor (aggregated up).",
+      "Unallocated reporting units: none.",
+      "Check: population mapped 53845.6k + unallocated 0k = printed state population 53845.6k (before any imputed denominator).",
+      "PDF page index 2; report prints no page numbers. Printed state row (exact pdftotext -layout line):      Andhra Pradesh             Total Andhra Pradesh                  53845600   10113295     2786687      2242   10109507      2786687       2242    12902224      12898436     1502      6106          210          0        0    7818            20        38          2        0        0      60   1522      6144       212           0        0     7878      80.68   23.95   0.15     0.06   0.12   0.05     7490    2     6",
+      "PDF page index 2, exact population source line: 24 Andhra Pradesh               Sri Potti Sriramulu Nellore            2648737     451021       72225         0     451021        72225          0      523246        523246           6         2           0        0        0           8         1         2          0        0        0       3         7         4         0        0        0       11      36.36   19.75   0.00     0.00   0.00   0.00        8    0     0",
+      "PDF page index 2, exact population source line: 26 Andhra Pradesh               Srikakulam                             2350262     603691      353843         0     603691       353843          0      957534        957534          48        65           0        0        0      113            0         7          0        0        0       7        48        72         0        0        0      120      60.00   40.74   0.05     0.01   0.03   0.01      120    0     1",
+      "2 map units use the Census 2011 population as the rate denominator because their NCVBDC population failed the check (field api_basis_2025; flags_2025)."
+     ]
+    }
+   }
+  }
+ }
+}

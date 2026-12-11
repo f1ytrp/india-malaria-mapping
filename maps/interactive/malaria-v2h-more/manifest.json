@@ -1,0 +1,163 @@
+{
+  "UttarPradesh-2022-V2H.tif": {
+    "source": "runs/area-shared/UttarPradesh/scores/2022/v2h.tif",
+    "source_sha256": "ee3e3f4c3b3eb30f5a9d7857caad0e3d2a7472f7b723e1f0a204a9e878064b66",
+    "sha256": "e1ecfd812756ce06ad3e8a96b629ee8b09eb137d99acc7b6a5a09d3ded60ea11"
+  },
+  "UttarPradesh-2023-V2H.tif": {
+    "source": "runs/area-shared/UttarPradesh/scores/2023/v2h.tif",
+    "source_sha256": "6204883ab3458928862bda4c6f6ff59aa19158fe47b7b1a9ed8a177902852e3f",
+    "sha256": "fe89360fe3dfa2e2966c6cec15b9b3682fa43969f7781f37404a31c0681d3258"
+  },
+  "UttarPradesh-2024-V2H.tif": {
+    "source": "runs/area-shared/UttarPradesh/scores/2024/v2h.tif",
+    "source_sha256": "c83e5e59b6d4ba700a7d4067877ba3c5fc8926bc5fd3d737e0c4f449006246a1",
+    "sha256": "4dd0f350263ded0e1006e24686b41fec2764bcf858810ce2354ba62e024e8607"
+  },
+  "UttarPradesh-2025-V2H.tif": {
+    "source": "runs/area-shared/UttarPradesh/scores/2025/v2h.tif",
+    "source_sha256": "d8b4981859248db1fc15bbcb75df9ffa54acd9db5df81f1a712393546bf092d7",
+    "sha256": "caa0b2a746ffd043a5f7f06ef4741c29f11b4d509873f85547e8d5e06ea96b36"
+  },
+  "UttarPradesh-district-suitability.geojson": {
+    "sha256": "b44331b2fe6829538d79d7019b5ac4f05ae721f3c856af7a4f5a2c06a857dfda"
+  },
+  "Bihar-2022-V2H.tif": {
+    "source": "runs/area-shared/Bihar/scores/2022/v2h.tif",
+    "source_sha256": "50faf0b8bfb1b1012e0de4282a4d4cf1ee5eab39b63f0b8f122c46cdde7da7b0",
+    "sha256": "ccda710cca850eee8163e08181d63d61909b0e1e5c733e3091b077ee74e1cdd9"
+  },
+  "Bihar-2023-V2H.tif": {
+    "source": "runs/area-shared/Bihar/scores/2023/v2h.tif",
+    "source_sha256": "6296cbed081c8158d4489f1f327fd740be2476cf1e44f66db79fe93abf5517ff",
+    "sha256": "14d1543e30f5676621a4989d3cccc8be2bb5780794e54d12984e537eecb61ad9"
+  },
+  "Bihar-2024-V2H.tif": {
+    "source": "runs/area-shared/Bihar/scores/2024/v2h.tif",
+    "source_sha256": "0b8cde311efd32b775a4a51df850235e5597f0d6d65da91f891c2e0b30528299",
+    "sha256": "8559dc0e25d97c11665c9161e1ae940f1de184041584346b0653008269b8569e"
+  },
+  "Bihar-2025-V2H.tif": {
+    "source": "runs/area-shared/Bihar/scores/2025/v2h.tif",
+    "source_sha256": "0857ad331d0fd291a96587a8a298fece4d552849a1cc2404a9cbb3a2117d3e01",
+    "sha256": "b0612e0e48d582f40e4aa96477ed0dbffc6b951c982656c9664dca25bf9dd3e4"
+  },
+  "Bihar-district-suitability.geojson": {
+    "sha256": "e910b96c16f6d115850ee8b245856b2bc9be427bccab76fdce5731048dbc13a8"
+  },
+  "Rajasthan-2022-V2H.tif": {
+    "source": "runs/area-shared/Rajasthan/scores/2022/v2h.tif",
+    "source_sha256": "c3f1160d4a1624a7838988b54fd9c3cb742563a768494be0d6f6fae343d72c1c",
+    "sha256": "5e935bd1aedbffe0bed04523ae2406d64c9f46bb779a19dfddf91218bfca9689"
+  },
+  "Rajasthan-2023-V2H.tif": {
+    "source": "runs/area-shared/Rajasthan/scores/2023/v2h.tif",
+    "source_sha256": "89e59b79d008a59c884d437b524bb5637c05b99a2a255c02dd8a4e818aa016fc",
+    "sha256": "e7faf5cce3cf0ae6f8a7767dbdc28449f1b26dc1557bfc367f7ae99b28d92197"
+  },
+  "Rajasthan-2024-V2H.tif": {
+    "source": "runs/area-shared/Rajasthan/scores/2024/v2h.tif",
+    "source_sha256": "95c6a00d50944ce49c1c4d2f96fceb3ee97666162b8007b15890480342957df2",
+    "sha256": "da09b1040fedf9b1c0fa44f236ab5925eb4b579480347ef218f86e3febc7f9d1"
+  },
+  "Rajasthan-2025-V2H.tif": {
+    "source": "runs/area-shared/Rajasthan/scores/2025/v2h.tif",
+    "source_sha256": "fbbdf98ca28aedb2a4dc0de5d5acfb2fc8a5a62f5b5b5af180125593d1a26180",
+    "sha256": "78e2bb27161bcd0c107429f939404b41bee23870ad473042e76ced6e7c7461d9"
+  },
+  "Rajasthan-district-suitability.geojson": {
+    "sha256": "961b1c72b7582ff2c54ba023171a45ca63650e50e48ee6e85e8a9394f3590f7a"
+  },
+  "Haryana-2022-V2H.tif": {
+    "source": "runs/area-shared/Haryana/scores/2022/v2h.tif",
+    "source_sha256": "3af59a7a6116132013584c2a2e96f50e0d3fe08ec26587bdc04e5e2a4a112292",
+    "sha256": "ceec5272e0e29b43765513fc421053b5ff9c64c6b192e8c732013a186af9d834"
+  },
+  "Haryana-2023-V2H.tif": {
+    "source": "runs/area-shared/Haryana/scores/2023/v2h.tif",
+    "source_sha256": "4d578f663b5d063c9cc778b97f477a38a5253b8cd5e7c9b4bb8ac022dcdaf387",
+    "sha256": "e1e994f7a58e9219e611859754b147701a96021ca64a283114999125aefcd79b"
+  },
+  "Haryana-2024-V2H.tif": {
+    "source": "runs/area-shared/Haryana/scores/2024/v2h.tif",
+    "source_sha256": "3db213fb33097ff3b04876c0e2a7dfa039634f57b9847720280a49010d935e2d",
+    "sha256": "212bd124fd6bedf0b3e42be09e01df3a2894c8de4fe365325e30700c677d3ee4"
+  },
+  "Haryana-2025-V2H.tif": {
+    "source": "runs/area-shared/Haryana/scores/2025/v2h.tif",
+    "source_sha256": "bd20d3b5ac1570975adbecb7373a80d3ce44ba8c49829eedca58962f867dbde3",
+    "sha256": "ef3753d846b5f75aa95eb8d85edd06bf95309eb53d906d4987fcd4c22e59e319"
+  },
+  "Haryana-district-suitability.geojson": {
+    "sha256": "897d3d296668ba4c857311c175b49cce015180e25144a0cb8a034db41c500289"
+  },
+  "Punjab-2022-V2H.tif": {
+    "source": "runs/area-shared/Punjab/scores/2022/v2h.tif",
+    "source_sha256": "4f7589cd97b630937c605015bd3e5032491b6cb2b2d6b3d6090ef8bf93956595",
+    "sha256": "5d472a9e2d029c8d74a818715bb6d832a40b83918caf3b7d3106f4b9241df4a3"
+  },
+  "Punjab-2023-V2H.tif": {
+    "source": "runs/area-shared/Punjab/scores/2023/v2h.tif",
+    "source_sha256": "d2567d61deb0c16a7b64a0e05eab10a62bd42a673272d13473c7518ff2f23748",
+    "sha256": "8609bcb963d9ce58ed8f8556a1b4e559bbe3ccfd23ba52a887f394be8adc105b"
+  },
+  "Punjab-2024-V2H.tif": {
+    "source": "runs/area-shared/Punjab/scores/2024/v2h.tif",
+    "source_sha256": "b98253b85ca902d8421e61f10f3452c54bf79ac9b1bc160f40589688bb51351f",
+    "sha256": "abb872f5e601570519a0f22ec897661becc9e3f334f1f6c2782e0d67feba28f3"
+  },
+  "Punjab-2025-V2H.tif": {
+    "source": "runs/area-shared/Punjab/scores/2025/v2h.tif",
+    "source_sha256": "19ef59ec7ff725da14a4fbcaabb64ad503ac87c0a1b2d8055ef8428ac7021432",
+    "sha256": "526406c968eab0a7a36dbdaa4d20bc05b520a0e985d6a27211d8712f80ab8a97"
+  },
+  "Punjab-district-suitability.geojson": {
+    "sha256": "32c117532afc70cd0a46d03eda9ba9eac6278ab9784e020c6ecd6da7f9832b52"
+  },
+  "HimachalPradesh-2022-V2H.tif": {
+    "source": "runs/area-shared/HimachalPradesh/scores/2022/v2h.tif",
+    "source_sha256": "26d0cc1db05c1d9c6809d4257869f6b18ab5b83aee6602dc956c9376031df8d0",
+    "sha256": "bf11d3cdbcba785f607f4caa060dce910e2b06c74ad0891bd30d5f08a0dc3490"
+  },
+  "HimachalPradesh-2023-V2H.tif": {
+    "source": "runs/area-shared/HimachalPradesh/scores/2023/v2h.tif",
+    "source_sha256": "a630bdb13cac28494c0b7c34126b86a209633840df930a327548cdb21ed774ac",
+    "sha256": "26e53a2998e327d12ebcfc6342f233121fa414731b541468b27cd4ee8b4284a4"
+  },
+  "HimachalPradesh-2024-V2H.tif": {
+    "source": "runs/area-shared/HimachalPradesh/scores/2024/v2h.tif",
+    "source_sha256": "d14b3c07f3743de9d2b0cc7fafb44ee1534dd589d341cc22e9ecff4d468a0f5f",
+    "sha256": "37d992f62d8cbceceb9be0cfb9f8ea1233d49d2f7006bba28830e7663968325c"
+  },
+  "HimachalPradesh-2025-V2H.tif": {
+    "source": "runs/area-shared/HimachalPradesh/scores/2025/v2h.tif",
+    "source_sha256": "3edead5375ca37c80c8004b41ee04c291f4fed658c48d6e26e649f61384967e8",
+    "sha256": "b1476c343383895c124534c8d2aa059708b5c432f7113464cae97091910cf91f"
+  },
+  "HimachalPradesh-district-suitability.geojson": {
+    "sha256": "a18b5d3f9e3159a4b1f77fe2b7382868d4579707f4ee26bd4e76f75073a86ea9"
+  },
+  "Uttarakhand-2022-V2H.tif": {
+    "source": "runs/area-shared/Uttarakhand/scores/2022/v2h.tif",
+    "source_sha256": "fada8ca58721b0ea196d8b1e87c09f1bcd57989170b0b85f0e6ccc72d0f29e98",
+    "sha256": "11b5c7e51838ffe97613f8e116f446cd5f81cbba17839c5717e20089d71b40f4"
+  },
+  "Uttarakhand-2023-V2H.tif": {
+    "source": "runs/area-shared/Uttarakhand/scores/2023/v2h.tif",
+    "source_sha256": "92030461facdeea86afe34bc1f90631e8facebe7aa529880283996f397387964",
+    "sha256": "15099debfd8bb4282b6278ca0ebc159a7d049365ad6f9b90defb8f3904b1fe47"
+  },
+  "Uttarakhand-2024-V2H.tif": {
+    "source": "runs/area-shared/Uttarakhand/scores/2024/v2h.tif",
+    "source_sha256": "8fc50cbdf51e8d9f9f178c1f78462b696127593c41704699f3a9d434096ce185",
+    "sha256": "67ae6f7871fd4e870b1eeb8e9b1bfb7d7bda6627ef271994a52c420d31c454e4"
+  },
+  "Uttarakhand-2025-V2H.tif": {
+    "source": "runs/area-shared/Uttarakhand/scores/2025/v2h.tif",
+    "source_sha256": "c133ddc56e56750231418983bca73635e039a5072d75f056500ab185929f2cd9",
+    "sha256": "598e46b6ef0cc5e680ef558b3d090e263b05899f9133b17f730787157237eda0"
+  },
+  "Uttarakhand-district-suitability.geojson": {
+    "sha256": "5d625721e640a64947685c14e5c3c98478fe51471fa4897a2cbf7f25b548f171"
+  }
+}
